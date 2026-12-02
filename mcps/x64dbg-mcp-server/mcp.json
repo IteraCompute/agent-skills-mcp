@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "x64dbg": {
+      "type": "http",
+      "url": "http://localhost:9094/",
+      "headers": {
+        "Authorization": "Bearer YOUR_X64DBG_MCP_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mcptools-proxy": {
+      "command": "mcptools",
+      "args": [
+        "proxy",
+        "start"
+      ]
+    }
+  }
+}

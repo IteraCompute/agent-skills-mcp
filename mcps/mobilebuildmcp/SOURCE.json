@@ -1,0 +1,49 @@
+{
+  "id": "mobilebuildmcp",
+  "name": "MobileBuildMCP",
+  "kind": "mcp",
+  "category": "mobile-app-development",
+  "summary": "Sentry-maintained MCP server and CLI for building, testing, and managing iOS and macOS Xcode projects, simulators, and Apple devices.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MobileBuildMCP",
+      "summary": "Sentry 官方维护的 MCP 服务器与 CLI，为 AI 智能体提供 iOS 和 macOS Xcode 项目构建、模拟器管理及应用调试工具。"
+    },
+    "ja": {
+      "name": "MobileBuildMCP",
+      "summary": "iOSおよびmacOSのXcodeプロジェクトビルド、シミュレータ操作、アプリユーティリティを提供するSentry公式のMCPサーバー＆CLI。"
+    },
+    "ko": {
+      "name": "MobileBuildMCP",
+      "summary": "iOS 및 macOS Xcode 프로젝트 빌드, 시뮬레이터 관리, 앱 유틸리티 도구를 제공하는 Sentry 공식 MCP 서버 및 CLI."
+    }
+  },
+  "tags": [
+    "mcp",
+    "ios",
+    "macos",
+    "xcode",
+    "xcodebuild",
+    "simulator"
+  ],
+  "upstream_url": "https://github.com/getsentry/MobileBuildMCP",
+  "upstream_repo": "getsentry/MobileBuildMCP",
+  "upstream_path": ".",
+  "pinned_commit": "2998ac77ebbca59544e88a27f34bfb830db9d924",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 6619,
+    "pushed_at": "2026-12-01T05:13:22Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.7.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "Sentry-maintained iOS/macOS Xcode MCP server; executes local xcodebuild/xcrun commands and sends opt-out Sentry error telemetry by default."
+  }
+}

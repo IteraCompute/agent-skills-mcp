@@ -1,0 +1,49 @@
+{
+  "id": "bla-mcp",
+  "name": "BLA (Blind LLM Agents) MCP",
+  "kind": "mcp",
+  "category": "security-compliance-audit",
+  "summary": "CLI and MCP server for auditing and hardening JS, WASM, Python, SQLite, ASAR, and native builds against AI reverse-engineering agents.",
+  "i18n": {
+    "zh-CN": {
+      "name": "BLA (Blind LLM Agents) MCP",
+      "summary": "面向 JS、WASM、Python、SQLite、ASAR 与原生构建产物的防御性审计及抗 AI 逆向加固 CLI 与 MCP 服务器。"
+    },
+    "ja": {
+      "name": "BLA (Blind LLM Agents) MCP",
+      "summary": "AI によるリバースエンジニアリング対策として JS・WASM・Python・SQLite・ASAR・ネイティブビルドの監査と難読化保護を行う CLI／MCP サーバー。"
+    },
+    "ko": {
+      "name": "BLA (Blind LLM Agents) MCP",
+      "summary": "AI 역공학 에이전트에 대비해 JS, WASM, Python, SQLite, ASAR 및 네이티브 빌드를 감사하고 보호하는 CLI 및 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "security",
+    "hardening",
+    "anti-reverse-engineering",
+    "wasm",
+    "electron",
+    "mcp-server"
+  ],
+  "upstream_url": "https://github.com/qybaihe/bla",
+  "upstream_repo": "qybaihe/bla",
+  "upstream_path": ".",
+  "pinned_commit": "80d2987e2494c7de9138c708471daddb9f079385",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 7460,
+    "pushed_at": "2026-12-02T05:10:01Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "3.7.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 25,
+    "notes": "PASS_WITH_NOTES: Genuine TypeScript defensive MCP server (bla-agents@3.7.0 mcp). Preflight hardcoded tokens are synthetic challenge canaries, core.wasm is a 98B test fixture, and Persian ZWNJ chars in README_fa.md are legitimate orthography."
+  }
+}

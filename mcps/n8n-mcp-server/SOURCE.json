@@ -1,0 +1,49 @@
+{
+  "id": "n8n-mcp-server",
+  "name": "n8n MCP Server",
+  "kind": "mcp",
+  "category": "agent-workflow-orchestration",
+  "summary": "TypeScript stdio MCP server for managing n8n workflows, executions, and webhooks via the n8n REST API.",
+  "i18n": {
+    "zh-CN": {
+      "name": "n8n MCP 服务",
+      "summary": "基于 TypeScript 的 stdio MCP 服务器，通过 n8n REST API 实现工作流增删改查、启停、执行记录管理与 Webhook 触发。"
+    },
+    "ja": {
+      "name": "n8n MCP サーバー",
+      "summary": "n8n API を通じてワークフローの検索・作成・更新・有効化・実行管理・Webhook 実行を行える TypeScript 製 stdio MCP サーバーです。"
+    },
+    "ko": {
+      "name": "n8n MCP 서버",
+      "summary": "n8n REST API를 통해 워크플로 조회·생성·수정·활성화·실행 관리 및 웹훅 호출을 수행하는 TypeScript stdio MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "n8n",
+    "workflow-automation",
+    "typescript",
+    "stdio",
+    "api-integration",
+    "webhooks"
+  ],
+  "upstream_url": "https://github.com/leonardsellem/n8n-mcp-server",
+  "upstream_repo": "leonardsellem/n8n-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "3b97d467ae076564afd2a597a8e986463c227153",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1629,
+    "pushed_at": "2025-07-09T21:05:08Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.8"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "TypeScript stdio MCP server for n8n API; package.json prepare runs tsc build and run-tests.js spawns Jest for tests only; requires N8N_API_URL and N8N_API_KEY."
+  }
+}

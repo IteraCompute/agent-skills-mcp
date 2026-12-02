@@ -1,0 +1,49 @@
+{
+  "id": "webclaw-mcp",
+  "name": "Webclaw MCP",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Fast Rust-based local-first web scraping, crawling, mapping, and LLM-ready Markdown extraction MCP server with optional cloud fallback.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Webclaw MCP",
+      "summary": "基于 Rust 的本地优先网页抓取、爬取、站点映射与 LLM 就绪 Markdown 提取 MCP 服务器，支持可选云端回退。"
+    },
+    "ja": {
+      "name": "Webclaw MCP",
+      "summary": "Rust製の高速・ローカルファーストなWebスクレイピング、クロール、サイトマップ取得、LLM向けMarkdown抽出MCPサーバー。オプションでクラウド連携に対応。"
+    },
+    "ko": {
+      "name": "Webclaw MCP",
+      "summary": "Rust 기반의 빠른 로컬 우선 웹 스크래핑, 크롤링, 사이트 매핑 및 LLM용 Markdown 추출 MCP 서버로, 선택적 클라우드 폴백을 지원합니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "web-scraping",
+    "crawling",
+    "markdown",
+    "rust",
+    "rag"
+  ],
+  "upstream_url": "https://github.com/0xMassi/webclaw",
+  "upstream_repo": "0xMassi/webclaw",
+  "upstream_path": ".",
+  "pinned_commit": "8b8f940bcd93cd5b2f0df2eda15e7dd6ac694555",
+  "license_spdx": "GPL-family",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2465,
+    "pushed_at": "2026-12-01T18:03:04Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.7.5"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "Benign preflight hits (SSRF/prompt-injection unit tests, setup/VPS docs, npm binary launcher); AGPL-3.0-only license; optional WEBCLAW_API_KEY cloud fallback."
+  }
+}

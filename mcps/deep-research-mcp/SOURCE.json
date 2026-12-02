@@ -1,0 +1,48 @@
+{
+  "id": "deep-research-mcp",
+  "name": "Deep Research MCP",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Next.js deep research app exposing Streamable HTTP and SSE MCP endpoints for multi-LLM web search and report generation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Deep Research MCP 服务器",
+      "summary": "提供 Streamable HTTP 与 SSE MCP 端点的 Next.js 深度研究应用，支持多模型联网检索与研究报告生成。"
+    },
+    "ja": {
+      "name": "Deep Research MCP サーバー",
+      "summary": "マルチLLMによるWeb検索と調査レポート生成のためのStreamable HTTP・SSE MCPエンドポイントを提供するNext.jsアプリ。"
+    },
+    "ko": {
+      "name": "Deep Research MCP 서버",
+      "summary": "다중 LLM 웹 검색 및 심층 리서치 보고서 생성을 위한 Streamable HTTP/SSE MCP 엔드포인트를 제공하는 Next.js 앱."
+    }
+  },
+  "tags": [
+    "deep-research",
+    "web-search",
+    "nextjs",
+    "streamable-http",
+    "report-generation"
+  ],
+  "upstream_url": "https://github.com/u14app/deep-research",
+  "upstream_repo": "u14app/deep-research",
+  "upstream_path": ".",
+  "pinned_commit": "4a211edd9face54d0786ecf73e69ce5257627e20",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 4690,
+    "pushed_at": "2026-06-18T14:43:29Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.11.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 11,
+    "notes": "Self-hosted Next.js app (v0.11.1, private) serving Streamable HTTP (/api/mcp) and SSE (/api/mcp/sse) MCP endpoints. Benign zero-width spaces in docs/comments; set ACCESS_PASSWORD before exposing."
+  }
+}

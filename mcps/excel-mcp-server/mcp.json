@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "excel": {
+      "command": "uvx",
+      "args": [
+        "excel-mcp-server==2.3.8",
+        "stdio",
+        "--allow-dir",
+        "/path/to/workbooks"
+      ],
+      "env": {
+        "EXCEL_FILES_PATH": "/path/to/workbooks"
+      }
+    }
+  }
+}

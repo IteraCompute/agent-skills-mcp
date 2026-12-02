@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "markdownify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-markdownify-server@1.2.0"
+      ],
+      "env": {
+        "MD_ALLOWED_PATHS": "/path/to/allowed/files"
+      }
+    }
+  }
+}

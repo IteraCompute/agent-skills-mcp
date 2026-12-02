@@ -1,0 +1,48 @@
+{
+  "id": "aktools-mcp",
+  "name": "AKTools MCP",
+  "kind": "mcp",
+  "category": "finance-research-quant",
+  "summary": "AKShare financial data MCP server enabling AI assistants to search interfaces, inspect schemas, and fetch or export market datasets.",
+  "i18n": {
+    "zh-CN": {
+      "name": "AKTools MCP",
+      "summary": "AKShare 官方金融数据 MCP 服务器，支持自然语言检索财经接口、查看参数并拉取或导出行情财务数据。"
+    },
+    "ja": {
+      "name": "AKTools MCP",
+      "summary": "AI アシスタントから AKShare の金融データ API を検索・仕様確認・取得・CSV 保存できる MCP サーバー。"
+    },
+    "ko": {
+      "name": "AKTools MCP",
+      "summary": "AI 어시스턴트가 AKShare 금융 데이터 인터페이스를 검색·조회하고 시세 및 재무 데이터를 가져오거나 CSV로 저장할 수 있는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "akshare",
+    "aktools",
+    "financial-data",
+    "quant",
+    "stocks",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/akfamily/aktools",
+  "upstream_repo": "akfamily/aktools",
+  "upstream_path": ".",
+  "pinned_commit": "ec1b67b7bc6fa3faa5e8f23176af417f1d79594d",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1588,
+    "pushed_at": "2026-12-01T14:01:06Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "AKTools MCP v0.1.13; zero preflight findings; clean read-only market queries and safe hash-named CSV export."
+  }
+}

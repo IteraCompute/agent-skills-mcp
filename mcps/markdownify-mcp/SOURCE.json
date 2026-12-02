@@ -1,0 +1,49 @@
+{
+  "id": "markdownify-mcp",
+  "name": "Markdownify MCP Server",
+  "kind": "mcp",
+  "category": "document-writing-publishing",
+  "summary": "MCP server for converting PDFs, images, audio, Office documents, web pages, YouTube transcripts, and Git repos into Markdown.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Markdownify MCP 服务器",
+      "summary": "支持将 PDF、图片、音频、Office 文档、网页、YouTube 字幕和 Git 仓库转换为 Markdown 的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Markdownify MCP サーバー",
+      "summary": "PDF・画像・音声・Office文書・Webページ・YouTube字幕・GitリポジトリをMarkdownへ変換するMCPサーバー。"
+    },
+    "ko": {
+      "name": "Markdownify MCP 서버",
+      "summary": "PDF, 이미지, 오디오, Office 문서, 웹페이지, YouTube 자막 및 Git 저장소를 Markdown으로 변환하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "markdown",
+    "pdf",
+    "markitdown",
+    "document-conversion",
+    "repomix"
+  ],
+  "upstream_url": "https://github.com/zcaceres/markdownify-mcp",
+  "upstream_repo": "zcaceres/markdownify-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "c41b5e84d7b1b4821fee59d3b88d9d7aade56581",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 3008,
+    "pushed_at": "2026-12-02T05:23:25Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.2.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 7,
+    "notes": "Genuine TypeScript+Python MCP server (v1.2.0) for converting files, URLs, and repos to Markdown with SSRF protection. Note preinstall runs uv sync and set MD_ALLOWED_PATHS."
+  }
+}

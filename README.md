@@ -5,7 +5,7 @@
 A public, security-audited directory of high-rated **AI Agent Skills** and **Model Context Protocol (MCP) servers**, curated daily by [IteraCompute](https://github.com/IteraCompute).
 
 <!-- CATALOG:STATS:START -->
-**Live Catalog**: `422` Audited Skills · `2` Audited MCP Servers · `52` Active Sub-Categories (`53` Registered Domains)
+**Live Catalog**: `422` Audited Skills · `82` Audited MCP Servers · `63` Active Sub-Categories (`65` Registered Domains)
 <!-- CATALOG:STATS:END -->
 
 > **Security-First Guarantee**: Every Skill and MCP server is scanned both deterministically (`scripts/security_preflight.py`) and line-by-line by an AI security auditor at a **pinned upstream commit/version**, and merged into `main` only after human maintainer review. No entry enters without a dated `AUDIT.md` and `SOURCE.json`.
@@ -1018,11 +1018,23 @@ _Business planning, day-one operations, SOPs, supplier sourcing, pricing strateg
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <details>
-<summary>More registered fine-grained sub-categories ready for curation (1) — click to view or recommend</summary>
+<summary>More registered fine-grained sub-categories ready for curation (13) — click to view or recommend</summary>
 
 New entries automatically appear under their sub-category once audited. Missing a domain? Add a fine-grained category in `catalog/categories.json` or [recommend one via Issue](https://github.com/IteraCompute/agent-skills-mcp/issues/new?template=recommend-skill-mcp.yml).
 
 - 🎙️ **Audio, Speech & Music** (`audio-speech-music`) — Speech-to-text transcription, TTS synthesis, podcast editing, and audio processing.
+- fold **Local Filesystem Operations** (`local-filesystem-ops`) — Sandboxed local filesystem reading, writing, editing, directory traversal, and path-confined file management tools.
+- brai **Agent Memory & Knowledge Graph** (`agent-memory-context`) — Persistent AI assistant memory, knowledge graphs, entity-relation stores, and cross-session context retention tools.
+- Cloc **Time & Timezone Utilities** (`time-timezone-utilities`) — Current time lookup, calendar/date calculation, and IANA timezone conversion utilities.
+- bina **Reverse Engineering & Binary Analysis** (`reverse-engineering`) — Binary disassembly, decompilation, firmware analysis, debugging, and reverse-engineering workflows for native executables.
+- cpu **EDA & PCB Design** (`eda-pcb-design`) — Electronic design automation (EDA), schematic capture, PCB layout, routing, DRC/ERC verification, and hardware CAD workflows.
+- scal **Legal Research & Statutory Law** (`legal-research-law`) — Statutory lookup, case-law precedent search, regulatory compliance research, and legal citation verification.
+- trai **Travel & Transportation** (`travel-transportation`) — Flight, rail, transit schedules, ticket availability, route planning, and travel booking lookups.
+- 🎮 **Game Engine & 3D Development** (`game-engine-3d-dev`) — Game engine automation, 3D scene manipulation, blueprint/node-graph scripting, and editor plugins for engines such as Unreal Engine and Unity.
+- Game **Game Development & 3D Engines** (`game-development`) — Game engine integrations, scene and asset automation, shader/material pipelines, and interactive 3D runtime tooling.
+- calc **Scientific & Engineering Computing** (`scientific-engineering-computing`) — Scientific computing, numerical simulation, MATLAB/Simulink automation, and engineering computation tools.
+- land **Government & Public Open Data** (`government-public-data`) — Government open data, legislation, public transparency, census, civic statistics, and public-sector APIs.
+- spar **Multimodal Media Generation** (`multimodal-media-generation`) — AI servers and workflows combining speech synthesis, voice cloning, image generation, and video creation.
 
 </details>
 <!-- CATALOG:SKILLS:END -->
@@ -1037,60 +1049,463 @@ High-rated MCP servers are shallow-cloned at a pinned upstream commit/version, a
 <!-- CATALOG:MCPS:START -->
 **Sub-Categories (click to jump):**
 
-- [🌐 Browser Automation (`1`)](#mcps-browser-automation) — Headless or interactive browser control, DOM inspection, form flows, and E2E automation.
-- [🔎 Web Search & Scraping (`1`)](#mcps-web-search-scraping) — Web search, Markdown extraction, site crawling/mapping, and structured web data collection.
+- [🏗️ Architecture & Planning (`2`)](#mcps-architecture-planning) — Brainstorming, system design, technical specs, and structured task planning.
+- [🐛 Debugging & Testing (`1`)](#mcps-debugging-testing) — Root-cause investigation, test-driven workflows, flaky-test bisection, and QA verification.
+- [🔍 Code Review & Refactoring (`1`)](#mcps-code-review-refactoring) — PR auditing, static refactoring patterns, performance profiling, and maintainability upgrades.
+- [🎨 Frontend & UI Engineering (`6`)](#mcps-frontend-ui-design) — Web/mobile UI systems, CSS layout, accessibility, design tokens, and interactive prototypes.
+- [🌐 Browser Automation (`6`)](#mcps-browser-automation) — Headless or interactive browser control, DOM inspection, form flows, and E2E automation.
+- [🔎 Web Search & Scraping (`10`)](#mcps-web-search-scraping) — Web search, Markdown extraction, site crawling/mapping, and structured web data collection.
+- [🖼️ Image Generation & Visual Assets (`3`)](#mcps-image-generation-design) — AI image synthesis, SVG/diagram rendering, asset processing, and brand visual workflows.
+- [🎙️ Audio, Speech & Music (`1`)](#mcps-audio-speech-music) — Speech-to-text transcription, TTS synthesis, podcast editing, and audio processing.
+- [📝 Documents, Office & Publishing (`3`)](#mcps-document-writing-publishing) — PDF/DOCX/PPTX/XLSX generation, technical writing, localization, and content publishing.
+- [📚 Knowledge Base & Collaboration (`3`)](#mcps-knowledge-base-notes) — Wikis, note apps, calendars, mail, IM messaging, and team workspace integrations.
+- [📊 Data Analysis & Visualization (`2`)](#mcps-data-analysis-visualization) — Exploratory data analysis, BI dashboards, chart generation, and statistical reporting.
+- [🗄️ Databases & Storage (`3`)](#mcps-database-storage) — SQL/NoSQL databases, vector stores, object buckets, and cloud file drives.
+- [☁️ DevOps & Cloud Infrastructure (`4`)](#mcps-devops-cloud-infra) — Containers, Kubernetes, edge/cloud platforms, observability, and deployment tooling.
+- [🌿 Git & Project Management (`2`)](#mcps-git-project-management) — GitHub/GitLab workflows, issue trackers, sprint boards, and release coordination.
+- [🛡️ Security & Compliance Audit (`3`)](#mcps-security-compliance-audit) — Static analysis, supply-chain auditing, secret scanning, and vulnerability triage.
+- [📈 Finance & Market Research (`3`)](#mcps-finance-research-quant) — Financial statements, valuation modeling, market data feeds, and investment research.
+- [work Agent Workflow & Orchestration (`4`)](#mcps-agent-workflow-orchestration) — Skill-routing protocols, multi-harness tool mappings, and agent execution orchestration.
+- [plug MCP Server Development (`4`)](#mcps-mcp-server-development) — Design, SDK implementation, schema validation, and evaluation harnesses for Model Context Protocol (MCP) servers.
+- [smar Mobile App Development (`2`)](#mcps-mobile-app-development) — iOS, Android, React Native, Expo, and cross-platform mobile application engineering and performance.
+- [book Academic Research & Papers (`1`)](#mcps-academic-research-papers) — Academic paper lookup, arXiv/PDF/Markdown reading, citation metadata, and research literature workflows.
+- [hard OS & System Utilities (`1`)](#mcps-os-system-utilities) — Local operating system diagnostics, disk storage analysis, cache cleanup, and desktop maintenance tools.
+- [shie Penetration Testing & Red Teaming (`1`)](#mcps-penetration-testing) — Authorized penetration testing, red-team methodologies, offensive security tooling guides, and adversary simulation.
+- [Sear SEO & Growth Marketing (`1`)](#mcps-seo-growth-marketing) — Keyword research, rank tracking, technical SEO audits, Search Console analytics, and paid-vs-organic search optimization.
+- [fold Local Filesystem Operations (`1`)](#mcps-local-filesystem-ops) — Sandboxed local filesystem reading, writing, editing, directory traversal, and path-confined file management tools.
+- [brai Agent Memory & Knowledge Graph (`1`)](#mcps-agent-memory-context) — Persistent AI assistant memory, knowledge graphs, entity-relation stores, and cross-session context retention tools.
+- [Cloc Time & Timezone Utilities (`1`)](#mcps-time-timezone-utilities) — Current time lookup, calendar/date calculation, and IANA timezone conversion utilities.
+- [bina Reverse Engineering & Binary Analysis (`5`)](#mcps-reverse-engineering) — Binary disassembly, decompilation, firmware analysis, debugging, and reverse-engineering workflows for native executables.
+- [cpu EDA & PCB Design (`1`)](#mcps-eda-pcb-design) — Electronic design automation (EDA), schematic capture, PCB layout, routing, DRC/ERC verification, and hardware CAD workflows.
+- [scal Legal Research & Statutory Law (`1`)](#mcps-legal-research-law) — Statutory lookup, case-law precedent search, regulatory compliance research, and legal citation verification.
+- [trai Travel & Transportation (`1`)](#mcps-travel-transportation) — Flight, rail, transit schedules, ticket availability, route planning, and travel booking lookups.
+- [Game Game Development & 3D Engines (`2`)](#mcps-game-development) — Game engine integrations, scene and asset automation, shader/material pipelines, and interactive 3D runtime tooling.
+- [calc Scientific & Engineering Computing (`1`)](#mcps-scientific-engineering-computing) — Scientific computing, numerical simulation, MATLAB/Simulink automation, and engineering computation tools.
+- [land Government & Public Open Data (`1`)](#mcps-government-public-data) — Government open data, legislation, public transparency, census, civic statistics, and public-sector APIs.
+
+<a id="mcps-architecture-planning"></a>
+#### 🏗️ Architecture & Planning (2)
+
+_Brainstorming, system design, technical specs, and structured task planning._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Sequential Thinking MCP Server](mcps/sequentialthinking-mcp) | Official MCP server offering a structured sequentialthinking tool for step-by-step problem solving, thought revision, branching, and hypothesis verification. | `MIT` | 92,428 | `PASS` (2026-12-02) | `mcps/sequentialthinking-mcp` |
+| [AOCI-CODE MCP Server](mcps/aoci-code-mcp) | Local-first Go MCP server maintaining a persistent, Git-versioned codebase and database schema cognition index for coding agents. | `NOASSERTION` | 3,170 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/aoci-code-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-debugging-testing"></a>
+#### 🐛 Debugging & Testing (1)
+
+_Root-cause investigation, test-driven workflows, flaky-test bisection, and QA verification._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [MCP Server for WinDbg](mcps/mcp-windbg) | Python MCP server bridging AI models with Windows cdb.exe/kd.exe for crash dump analysis, remote debugging, and kernel debugging. | `MIT` | 1,685 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-windbg` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-code-review-refactoring"></a>
+#### 🔍 Code Review & Refactoring (1)
+
+_PR auditing, static refactoring patterns, performance profiling, and maintainability upgrades._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Context+ MCP Server](mcps/contextplus-mcp) | Semantic codebase intelligence MCP server combining Tree-sitter AST, Ollama/OpenAI embeddings, blast-radius tracing, static analysis, and memory graphs. | `MIT` | 1,988 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/contextplus-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-frontend-ui-design"></a>
+#### 🎨 Frontend & UI Engineering (6)
+
+_Web/mobile UI systems, CSS layout, accessibility, design tokens, and interactive prototypes._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Talk to Figma MCP](mcps/cursor-talk-to-figma-mcp) | MCP server, local WebSocket relay, and Figma plugin enabling AI agents to inspect, annotate, and programmatically modify Figma designs. | `MIT` | 7,144 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/cursor-talk-to-figma-mcp` |
+| [Magic MCP (21st.dev)](mcps/magic-mcp) | Compatibility stdio-to-HTTP MCP proxy and plugin for 21st.dev to search React/Tailwind UI components, retrieve code, and generate UI with AI. | `ISC` | 6,714 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/magic-mcp` |
+| [Design Extract (designlang) MCP](mcps/design-extract-mcp) | Playwright-backed MCP server that extracts live site design systems into DTCG tokens, Tailwind, Figma, and UI brand drift checks. | `MIT` | 5,250 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/design-extract-mcp` |
+| [shadcn/ui v4 MCP Server](mcps/shadcn-ui-mcp-server) | MCP server giving AI assistants access to shadcn/ui v4 component source, demos, blocks, and metadata for React, Svelte, Vue, and React Native. | `MIT` | 3,114 | `PASS` (2026-12-02) | `mcps/shadcn-ui-mcp-server` |
+| [Figma MCP Server Guide](mcps/mcp-server-guide) | Official remote Streamable HTTP Figma MCP server bringing design context, variables, Code Connect, and canvas tools into AI coding workflows. | `NOASSERTION` | 2,252 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-guide` |
+| [Figwright MCP](mcps/figwright-mcp) | Free bidirectional Figma MCP server pairing with a local Figma plugin to convert designs to code and author canvas layouts. | `MIT` | 1,615 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/figwright-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-browser-automation"></a>
-#### 🌐 Browser Automation (1)
+#### 🌐 Browser Automation (6)
 
 _Headless or interactive browser control, DOM inspection, form flows, and E2E automation._
 
 | Name | Summary | License | Stars | Audit | Directory |
 | --- | --- | --- | ---: | --- | --- |
+| [Chrome DevTools MCP](mcps/chrome-devtools-mcp) | Official Google MCP server for live Chrome DevTools debugging, DOM/network inspection, Puppeteer automation, and performance tracing. | `Apache-2.0` | 60,128 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/chrome-devtools-mcp` |
 | [Playwright MCP](mcps/playwright-mcp) | Official Microsoft Playwright MCP server enabling browser automation via structured accessibility snapshots. | `Apache-2.0` | 40,401 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/playwright-mcp` |
+| [Browser MCP](mcps/mcp) | Local MCP server and daemon that lets AI agents automate tabs in your live Chrome browser via a paired MV3 extension and Playwright. | `Apache-2.0` | 7,436 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp` |
+| [BrowserTools MCP](mcps/browser-tools-mcp) | MCP server and Chrome extension streaming console logs, network traffic, screenshots, and Lighthouse audits from your logged-in Chrome session. | `MIT` | 7,347 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/browser-tools-mcp` |
+| [Stealth Browser MCP](mcps/stealth-browser-mcp) | Stealth Chrome/CDP browser automation MCP server using nodriver with DOM cloning, network interception, and modular tools. | `MIT` | 3,403 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/stealth-browser-mcp` |
+| [Ui.Vision RPA MCP Server](mcps/rpa-mcp) | Browser and desktop RPA MCP server via Ui.Vision extension with OCR, image recognition, JS macro automation, and real mouse/keyboard input. | `AGPL-family` | 2,114 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/rpa-mcp` |
 
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-web-search-scraping"></a>
-#### 🔎 Web Search & Scraping (1)
+#### 🔎 Web Search & Scraping (10)
 
 _Web search, Markdown extraction, site crawling/mapping, and structured web data collection._
 
 | Name | Summary | License | Stars | Audit | Directory |
 | --- | --- | --- | ---: | --- | --- |
+| [Fetch MCP Server](mcps/fetch-mcp) | Official MCP server for fetching web URLs and converting HTML to Markdown, featuring robots.txt compliance, response size caps, and private-IP SSRF guards. | `MIT` | 92,428 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/fetch-mcp` |
+| [Douyin & TikTok Download API MCP](mcps/douyin-tiktok-download-api-mcp) | Self-hosted MCP and REST server for Douyin, TikTok, and Bilibili data extraction, watermark-free media downloads, and offline transcription. | `Apache-2.0` | 21,690 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/douyin-tiktok-download-api-mcp` |
+| [Apify MCP Server](mcps/apify-mcp-server) | Official Apify MCP server giving AI agents access to thousands of Apify Store scrapers, crawlers, web search/fetch tools, and cloud datasets. | `MIT` | 18,857 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/apify-mcp-server` |
 | [Firecrawl MCP Server](mcps/firecrawl-mcp) | Official Firecrawl MCP server for web search, Markdown scraping, crawling, mapping, and document parsing. | `MIT` | 7,972 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/firecrawl-mcp` |
+| [Exa MCP Server](mcps/exa-mcp-server) | Official Exa MCP server connecting AI agents to Exa web search, webpage fetching, code context, and deep research workflows. | `MIT` | 5,289 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/exa-mcp-server` |
+| [Deep Research MCP](mcps/deep-research-mcp) | Next.js deep research app exposing Streamable HTTP and SSE MCP endpoints for multi-LLM web search and report generation. | `MIT` | 4,690 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/deep-research-mcp` |
+| [Webclaw MCP](mcps/webclaw-mcp) | Fast Rust-based local-first web scraping, crawling, mapping, and LLM-ready Markdown extraction MCP server with optional cloud fallback. | `GPL-family` | 2,465 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/webclaw-mcp` |
+| [Grounded Docs MCP Server](mcps/docs-mcp-server) | Local documentation indexer and search MCP server for websites, GitHub repos, npm/PyPI packages, and files with SQLite FTS and vector embeddings. | `MIT` | 1,931 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/docs-mcp-server` |
+| [Brave Search MCP Server](mcps/brave-search-mcp-server) | Official Brave Search MCP server providing web, local, news, image, and video search, LLM context, and grounded Answers. | `MIT` | 1,604 | `PASS` (2026-12-02) | `mcps/brave-search-mcp-server` |
+| [DuckDuckGo MCP Server](mcps/duckduckgo-mcp-server) | DuckDuckGo MCP server offering rate-limited web search and SSRF-guarded webpage fetching with clean text and Markdown parsing. | `MIT` | 1,598 | `PASS` (2026-12-02) | `mcps/duckduckgo-mcp-server` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-image-generation-design"></a>
+#### 🖼️ Image Generation & Visual Assets (3)
+
+_AI image synthesis, SVG/diagram rendering, asset processing, and brand visual workflows._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Next AI Draw.io MCP](mcps/next-ai-draw-io-mcp) | MCP server for creating, editing, and exporting draw.io diagrams with a live browser preview, version history, and cloud icon libraries. | `Apache-2.0` | 37,294 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/next-ai-draw-io-mcp` |
+| [MeiGen AI Design MCP](mcps/meigen-ai-design-mcp) | Remote stdio MCP bridge to MeiGen AI Design for prompt inspiration discovery and AI image/video creation via OAuth or API key. | `MIT` | 1,814 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/meigen-ai-design-mcp` |
+| [Draw.io MCP Server](mcps/drawio-mcp-server) | MCP server and built-in editor for creating, inspecting, and exporting Draw.io (diagrams.net) flowcharts, architecture diagrams, and Mermaid charts. | `MIT` | 1,505 | `PASS` (2026-12-02) | `mcps/drawio-mcp-server` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-audio-speech-music"></a>
+#### 🎙️ Audio, Speech & Music (1)
+
+_Speech-to-text transcription, TTS synthesis, podcast editing, and audio processing._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Ableton Live MCP Server](mcps/ableton-mcp) | MCP server to control Ableton Live for creating MIDI/audio tracks, editing clips, loading instruments, and composing arrangements. | `MIT` | 3,485 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/ableton-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-document-writing-publishing"></a>
+#### 📝 Documents, Office & Publishing (3)
+
+_PDF/DOCX/PPTX/XLSX generation, technical writing, localization, and content publishing._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Excel MCP Server](mcps/excel-mcp-server) | Python MCP server to create, read, and edit Excel workbooks with formulas, charts, and PivotTables without Excel. | `MIT` | 4,394 | `PASS` (2026-12-02) | `mcps/excel-mcp-server` |
+| [kordoc MCP](mcps/kordoc-mcp) | Document parser and generator MCP server for HWP, HWPX, PDF, Office, and scanned images with OCR, form-filling, diffing, and SVG rendering. | `MIT` | 3,203 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/kordoc-mcp` |
+| [Markdownify MCP Server](mcps/markdownify-mcp) | MCP server for converting PDFs, images, audio, Office documents, web pages, YouTube transcripts, and Git repos into Markdown. | `MIT` | 3,008 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/markdownify-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-knowledge-base-notes"></a>
+#### 📚 Knowledge Base & Collaboration (3)
+
+_Wikis, note apps, calendars, mail, IM messaging, and team workspace integrations._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Google Workspace MCP Server](mcps/google-workspace-mcp) | Full-featured Google Workspace MCP server for Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks, Contacts, and Chat with OAuth 2.1. | `MIT` | 3,612 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/google-workspace-mcp` |
+| [Slack MCP Server](mcps/slack-mcp-server) | Go-based MCP server for Slack workspaces supporting stdio/SSE/HTTP, OAuth or session tokens, smart history, DMs, search, and gated message posting. | `MIT` | 1,909 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/slack-mcp-server` |
+| [Arkon Enterprise Knowledge Hub MCP](mcps/arkon-mcp) | Self-hosted enterprise knowledge hub and FastMCP server compiling docs into a scoped wiki with RBAC, OAuth 2.1, and semantic pgvector search. | `NOASSERTION` | 1,533 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/arkon-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-data-analysis-visualization"></a>
+#### 📊 Data Analysis & Visualization (2)
+
+_Exploratory data analysis, BI dashboards, chart generation, and statistical reporting._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [MCP Server Chart](mcps/mcp-server-chart) | AntV MCP server generating 26+ charts, diagrams, pivot tables, and China maps via stdio, SSE, or Streamable HTTP. | `MIT` | 4,423 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-chart` |
+| [data.gouv.fr MCP Server](mcps/datagouv-mcp) | Official data.gouv.fr MCP server to search French national open datasets, inspect OpenAPI dataservices, and query tabular data. | `MIT` | 1,644 | `PASS` (2026-12-02) | `mcps/datagouv-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-database-storage"></a>
+#### 🗄️ Databases & Storage (3)
+
+_SQL/NoSQL databases, vector stores, object buckets, and cloud file drives._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [DBHub Database MCP Server](mcps/dbhub-mcp) | Token-efficient multi-database MCP server supporting PostgreSQL, MySQL, SQLite, SQL Server, Oracle, MariaDB, and ClickHouse with SSH tunneling. | `MIT` | 4,036 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/dbhub-mcp` |
+| [MCP Server for MySQL](mcps/mcp-server-mysql) | MySQL MCP server providing schema inspection and read-only SQL queries by default, with opt-in write flags and PII redaction. | `MIT` | 2,232 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-mysql` |
+| [pg-aiguide MCP Server](mcps/pg-aiguide-mcp) | TigerData MCP server for semantic search across PostgreSQL, TimescaleDB, and PostGIS manuals plus curated Postgres best-practice skills. | `Apache-2.0` | 1,890 | `PASS` (2026-12-02) | `mcps/pg-aiguide-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-devops-cloud-infra"></a>
+#### ☁️ DevOps & Cloud Infrastructure (4)
+
+_Containers, Kubernetes, edge/cloud platforms, observability, and deployment tooling._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Cloudflare MCP Server](mcps/mcp-server-cloudflare) | Official Cloudflare remote Streamable HTTP MCP servers for Docs, Browser Run, Containers, DEX, CASB, and Blog. | `Apache-2.0` | 4,508 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-cloudflare` |
+| [Kubernetes MCP Server](mcps/kubernetes-mcp-server) | Native Go MCP server for managing Kubernetes and OpenShift clusters, pods, Helm charts, Tekton pipelines, and OpenTelemetry observability. | `Apache-2.0` | 2,298 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/kubernetes-mcp-server` |
+| [MCP Server Kubernetes](mcps/mcp-server-kubernetes) | TypeScript MCP server for Kubernetes and Helm operations with argv-injection guards, secret masking, and read-only modes. | `MIT` | 1,617 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-kubernetes` |
+| [Terraform MCP Server](mcps/terraform-mcp-server) | Official HashiCorp MCP server for Terraform Registry lookups, IaC module/provider docs, and HCP Terraform or Enterprise workspace automation. | `MPL-2.0` | 1,564 | `PASS` (2026-12-02) | `mcps/terraform-mcp-server` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-git-project-management"></a>
+#### 🌿 Git & Project Management (2)
+
+_GitHub/GitLab workflows, issue trackers, sprint boards, and release coordination._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Git MCP Server](mcps/git-mcp) | Official MCP server for inspecting status, diffs, logs, branches, and remotes, and committing, staging, checking out, or merging Git repositories. | `MIT` | 92,428 | `PASS` (2026-12-02) | `mcps/git-mcp` |
+| [GitLab MCP Server](mcps/gitlab-mcp) | GitLab MCP server offering 291 tools for merge requests, issues, CI pipelines, repositories, and wikis with progressive tool discovery. | `MIT` | 2,133 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/gitlab-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-security-compliance-audit"></a>
+#### 🛡️ Security & Compliance Audit (3)
+
+_Static analysis, supply-chain auditing, secret scanning, and vulnerability triage._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [BLA (Blind LLM Agents) MCP](mcps/bla-mcp) | CLI and MCP server for auditing and hardening JS, WASM, Python, SQLite, ASAR, and native builds against AI reverse-engineering agents. | `MIT` | 7,460 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/bla-mcp` |
+| [jshookmcp](mcps/jshookmcp) | Search-first MCP server for authorized JavaScript reverse engineering, CDP debugging, deobfuscation, WASM analysis, and network inspection. | `GPL-family` | 2,140 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/jshookmcp` |
+| [CVE MCP Server](mcps/cve-mcp-server) | Security intelligence MCP server with 28 tools across 24 APIs for CVE triage, CVSS/EPSS/KEV risk scoring, threat intel, and dependency scanning. | `Apache-2.0` | 1,798 | `PASS` (2026-12-02) | `mcps/cve-mcp-server` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-finance-research-quant"></a>
+#### 📈 Finance & Market Research (3)
+
+_Financial statements, valuation modeling, market data feeds, and investment research._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [TradingMCP](mcps/tradingmcp) | Python MCP server providing 13 market analysis, options, smart-money, walk-forward backtest, and Marketaux news sentiment tools. | `MIT` | 5,361 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/tradingmcp` |
+| [Financial Datasets MCP Server](mcps/mcp-server) | MCP server providing company financial statements, stock and crypto prices, SEC filings, and market news via the Financial Datasets API. | `MIT` | 2,332 | `PASS` (2026-12-02) | `mcps/mcp-server` |
+| [AKTools MCP](mcps/aktools-mcp) | AKShare financial data MCP server enabling AI assistants to search interfaces, inspect schemas, and fetch or export market datasets. | `MIT` | 1,588 | `PASS` (2026-12-02) | `mcps/aktools-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-agent-workflow-orchestration"></a>
+#### work Agent Workflow & Orchestration (4)
+
+_Skill-routing protocols, multi-harness tool mappings, and agent execution orchestration._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [PAL MCP Server](mcps/pal-mcp-server) | Multi-model MCP orchestration server connecting coding agents to Gemini, OpenAI, Grok, OpenRouter, Ollama, and external AI CLIs. | `Apache-2.0` | 11,869 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/pal-mcp-server` |
+| [MCPHub](mcps/mcphub) | Self-hosted MCP gateway and control plane with semantic smart routing, per-user credentials, OAuth 2.0, logging, and a web dashboard. | `Apache-2.0` | 2,790 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcphub` |
+| [Gemini MCP Tool](mcps/gemini-mcp-tool) | MCP server enabling AI assistants to delegate large-codebase analysis, file inspection, and brainstorming to Google Gemini CLI or Antigravity CLI. | `MIT` | 2,316 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/gemini-mcp-tool` |
+| [n8n MCP Server](mcps/n8n-mcp-server) | TypeScript stdio MCP server for managing n8n workflows, executions, and webhooks via the n8n REST API. | `MIT` | 1,629 | `PASS` (2026-12-02) | `mcps/n8n-mcp-server` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-mcp-server-development"></a>
+#### plug MCP Server Development (4)
+
+_Design, SDK implementation, schema validation, and evaluation harnesses for Model Context Protocol (MCP) servers._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Everything MCP Server](mcps/everything-mcp) | Official MCP reference test server exercising tools, resources, prompts, sampling, tasks, events, and both stdio and Streamable HTTP transports. | `MIT` | 92,428 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/everything-mcp` |
+| [mcp-proxy](mcps/mcp-proxy) | Python bridge translating between stdio and SSE or Streamable HTTP MCP transports with Bearer auth, OAuth2, and named-server support. | `MIT` | 2,850 | `PASS` (2026-12-02) | `mcps/mcp-proxy` |
+| [Unla MCP Gateway](mcps/unla-mcp) | Lightweight Go MCP gateway that transforms REST APIs and existing MCP servers into SSE and Streamable HTTP MCP endpoints via YAML config. | `MIT` | 2,270 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/unla-mcp` |
+| [MCP Tools](mcps/mcptools) | Go CLI and stdio MCP server toolkit for inspecting, mocking, shell-proxying, scaffolding, and guard-filtering MCP servers. | `MIT` | 1,634 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcptools` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-mobile-app-development"></a>
+#### smar Mobile App Development (2)
+
+_iOS, Android, React Native, Expo, and cross-platform mobile application engineering and performance._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Mobile MCP](mcps/mobile-mcp) | Cross-platform MCP server for automating iOS and Android simulators, emulators, and real devices via accessibility trees and screenshots. | `Apache-2.0` | 11,053 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mobile-mcp` |
+| [MobileBuildMCP](mcps/mobilebuildmcp) | Sentry-maintained MCP server and CLI for building, testing, and managing iOS and macOS Xcode projects, simulators, and Apple devices. | `MIT` | 6,619 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mobilebuildmcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-academic-research-papers"></a>
+#### book Academic Research & Papers (1)
+
+_Academic paper lookup, arXiv/PDF/Markdown reading, citation metadata, and research literature workflows._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [arXiv MCP Server](mcps/arxiv-mcp-server) | Local MCP server for arXiv literature workflows: search papers, download full text, read original LaTeX sections, and export BibTeX. | `Apache-2.0` | 3,317 | `PASS` (2026-12-02) | `mcps/arxiv-mcp-server` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-os-system-utilities"></a>
+#### hard OS & System Utilities (1)
+
+_Local operating system diagnostics, disk storage analysis, cache cleanup, and desktop maintenance tools._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [CrossPaste MCP Server](mcps/crosspaste-desktop-mcp) | Local-only MCP server built into CrossPaste desktop clipboard manager, exposing history search, tags, stats, and item creation over HTTP/SSE. | `GPL-family` | 2,757 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/crosspaste-desktop-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-penetration-testing"></a>
+#### shie Penetration Testing & Red Teaming (1)
+
+_Authorized penetration testing, red-team methodologies, offensive security tooling guides, and adversary simulation._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [HexStrike AI MCP](mcps/hexstrike-ai-mcp) | FastMCP cybersecurity automation server bridging AI agents to 150+ local pentesting, recon, web, cloud, and CTF security tools. | `MIT` | 14,084 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/hexstrike-ai-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-seo-growth-marketing"></a>
+#### Sear SEO & Growth Marketing (1)
+
+_Keyword research, rank tracking, technical SEO audits, Search Console analytics, and paid-vs-organic search optimization._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Google Search Console MCP Server](mcps/mcp-gsc) | MCP server connecting Google Search Console to AI assistants for search analytics, URL inspection, sitemap management, and SEO insights. | `MIT` | 2,320 | `PASS` (2026-12-02) | `mcps/mcp-gsc` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-local-filesystem-ops"></a>
+#### fold Local Filesystem Operations (1)
+
+_Sandboxed local filesystem reading, writing, editing, directory traversal, and path-confined file management tools._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Filesystem MCP Server](mcps/filesystem-mcp) | Official MCP server for reading, writing, editing, searching, and managing local files and directories confined to configured allowed or read-only paths. | `MIT` | 92,428 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/filesystem-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-agent-memory-context"></a>
+#### brai Agent Memory & Knowledge Graph (1)
+
+_Persistent AI assistant memory, knowledge graphs, entity-relation stores, and cross-session context retention tools._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Memory MCP Server](mcps/memory-mcp) | Official MCP server providing persistent assistant memory backed by a local JSONL knowledge graph of entities, typed relations, and atomic observations. | `MIT` | 92,428 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/memory-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-time-timezone-utilities"></a>
+#### Cloc Time & Timezone Utilities (1)
+
+_Current time lookup, calendar/date calculation, and IANA timezone conversion utilities._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Time MCP](mcps/time-mcp) | Official MCP reference server for current time lookup, elapsed time offsets, and IANA timezone conversions. | `MIT` | 92,428 | `PASS` (2026-12-02) | `mcps/time-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-reverse-engineering"></a>
+#### bina Reverse Engineering & Binary Analysis (5)
+
+_Binary disassembly, decompilation, firmware analysis, debugging, and reverse-engineering workflows for native executables._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [IDA Pro MCP](mcps/ida-pro-mcp) | MCP server bridging IDA Pro and headless idalib workers to AI agents for disassembly, Hex-Rays decompilation, type recovery, and debugging. | `MIT` | 13,664 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/ida-pro-mcp` |
+| [Ghidra MCP Server](mcps/ghidra-mcp) | Production Ghidra MCP server and bridge exposing 200+ reverse engineering tools for decompilation, P-code analysis, disassembly, and debugging. | `Apache-2.0` | 6,412 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/ghidra-mcp` |
+| [JS Reverse MCP Server](mcps/js-reverse-mcp) | Agent-first JavaScript reverse-engineering MCP server with Chrome DevTools debugging, breakpoints, network/WebSocket tracing, and Patchright stealth. | `Apache-2.0` | 3,112 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/js-reverse-mcp` |
+| [x64dbg-MCP Server](mcps/x64dbg-mcp-server) | Native Zig MCP server plugin for x64dbg exposing 80+ reverse engineering and debugger tools over Streamable HTTP and SSE with Bearer auth. | `MIT` | 2,937 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/x64dbg-mcp-server` |
+| [Cheat Engine MCP Bridge](mcps/cheatengine-mcp-bridge) | Windows MCP bridge connecting AI agents to Cheat Engine for memory scanning, pointer chains, disassembly, debugging, and reverse engineering. | `MIT` | 1,883 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/cheatengine-mcp-bridge` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-eda-pcb-design"></a>
+#### cpu EDA & PCB Design (1)
+
+_Electronic design automation (EDA), schematic capture, PCB layout, routing, DRC/ERC verification, and hardware CAD workflows._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [KiCAD MCP Server](mcps/kicad-mcp-server) | KiCad 9/10 MCP server for schematic capture, PCB layout, autorouting, DRC/ERC checks, JLCPCB parts lookup, and Gerber/BOM exports. | `MIT` | 3,670 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/kicad-mcp-server` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-legal-research-law"></a>
+#### scal Legal Research & Statutory Law (1)
+
+_Statutory lookup, case-law precedent search, regulatory compliance research, and legal citation verification._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [Korean Law MCP Server](mcps/korean-law-mcp) | MCP server and CLI for searching Korean statutes, precedents, ordinances, and treaties via the official 법제처 Open API with citation verification. | `MIT` | 2,955 | `PASS` (2026-12-02) | `mcps/korean-law-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-travel-transportation"></a>
+#### trai Travel & Transportation (1)
+
+_Flight, rail, transit schedules, ticket availability, route planning, and travel booking lookups._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [12306-mcp](mcps/12306-mcp) | MCP server querying China Railway 12306 train tickets, station codes, transfer routes, and stop schedules over stdio or HTTP/SSE. | `MIT` | 2,485 | `PASS` (2026-12-02) | `mcps/12306-mcp` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-game-development"></a>
+#### Game Game Development & 3D Engines (2)
+
+_Game engine integrations, scene and asset automation, shader/material pipelines, and interactive 3D runtime tooling._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [MCP Unity Server](mcps/mcp-unity) | MCP plugin and Node.js bridge connecting AI coding assistants to the Unity Editor for scene, GameObject, material, asset, and test automation. | `MIT` | 2,021 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-unity` |
+| [Cocos Creator MCP Server](mcps/cocos-mcp-server) | Cocos Creator 3.8.6+ editor extension exposing 50 consolidated HTTP MCP tools for scene, node, component, prefab, asset, and build automation. | `NOASSERTION` | 1,512 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/cocos-mcp-server` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-scientific-engineering-computing"></a>
+#### calc Scientific & Engineering Computing (1)
+
+_Scientific computing, numerical simulation, MATLAB/Simulink automation, and engineering computation tools._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [MATLAB MCP Server](mcps/matlab-mcp-server) | Official MathWorks MCP server for starting MATLAB, running and testing MATLAB scripts, and performing static code analysis. | `BSD-2-Clause` | 1,901 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/matlab-mcp-server` |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-government-public-data"></a>
+#### land Government & Public Open Data (1)
+
+_Government open data, legislation, public transparency, census, civic statistics, and public-sector APIs._
+
+| Name | Summary | License | Stars | Audit | Directory |
+| --- | --- | --- | ---: | --- | --- |
+| [mcp-brasil](mcps/mcp-brasil) | MCP server exposing 533 tools across 70 Brazilian public APIs and local DuckDB datasets covering economics, legislation, courts, and transparency. | `MIT` | 1,881 | `PASS` (2026-12-02) | `mcps/mcp-brasil` |
 
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <details>
-<summary>More registered fine-grained sub-categories ready for curation (51) — click to view or recommend</summary>
+<summary>More registered fine-grained sub-categories ready for curation (32) — click to view or recommend</summary>
 
 New entries automatically appear under their sub-category once audited. Missing a domain? Add a fine-grained category in `catalog/categories.json` or [recommend one via Issue](https://github.com/IteraCompute/agent-skills-mcp/issues/new?template=recommend-skill-mcp.yml).
 
-- 🏗️ **Architecture & Planning** (`architecture-planning`) — Brainstorming, system design, technical specs, and structured task planning.
-- 🐛 **Debugging & Testing** (`debugging-testing`) — Root-cause investigation, test-driven workflows, flaky-test bisection, and QA verification.
-- 🔍 **Code Review & Refactoring** (`code-review-refactoring`) — PR auditing, static refactoring patterns, performance profiling, and maintainability upgrades.
-- 🎨 **Frontend & UI Engineering** (`frontend-ui-design`) — Web/mobile UI systems, CSS layout, accessibility, design tokens, and interactive prototypes.
 - 🎬 **Video Creation & Editing** (`video-creation`) — AI video generation, storyboard scripting, FFmpeg editing, subtitles, and short-video workflows.
-- 🖼️ **Image Generation & Visual Assets** (`image-generation-design`) — AI image synthesis, SVG/diagram rendering, asset processing, and brand visual workflows.
-- 🎙️ **Audio, Speech & Music** (`audio-speech-music`) — Speech-to-text transcription, TTS synthesis, podcast editing, and audio processing.
-- 📝 **Documents, Office & Publishing** (`document-writing-publishing`) — PDF/DOCX/PPTX/XLSX generation, technical writing, localization, and content publishing.
-- 📚 **Knowledge Base & Collaboration** (`knowledge-base-notes`) — Wikis, note apps, calendars, mail, IM messaging, and team workspace integrations.
-- 📊 **Data Analysis & Visualization** (`data-analysis-visualization`) — Exploratory data analysis, BI dashboards, chart generation, and statistical reporting.
-- 🗄️ **Databases & Storage** (`database-storage`) — SQL/NoSQL databases, vector stores, object buckets, and cloud file drives.
-- ☁️ **DevOps & Cloud Infrastructure** (`devops-cloud-infra`) — Containers, Kubernetes, edge/cloud platforms, observability, and deployment tooling.
-- 🌿 **Git & Project Management** (`git-project-management`) — GitHub/GitLab workflows, issue trackers, sprint boards, and release coordination.
 - 🤖 **AI/ML & Model Operations** (`ai-ml-model-ops`) — Model hubs, dataset pipelines, fine-tuning, evaluation benchmarks, and inference APIs.
-- 🛡️ **Security & Compliance Audit** (`security-compliance-audit`) — Static analysis, supply-chain auditing, secret scanning, and vulnerability triage.
-- 📈 **Finance & Market Research** (`finance-research-quant`) — Financial statements, valuation modeling, market data feeds, and investment research.
-- work **Agent Workflow & Orchestration** (`agent-workflow-orchestration`) — Skill-routing protocols, multi-harness tool mappings, and agent execution orchestration.
 - 🧩 **Agent Skill Authoring** (`agent-skill-authoring`) — Authoring, structuring, discovery optimization, and behavioral testing of AI agent skills.
 - 🎓 **Education & Learning Guides** (`education-learning-guides`) — Product onboarding, interactive tutorials, course recommendations, and learning resource discovery.
 - 🧐 **Critical Thinking & Verification** (`critical-thinking-verification`) — Fact-checking prompts, assumption probing, reasoning audits, and AI output discernment.
-- plug **MCP Server Development** (`mcp-server-development`) — Design, SDK implementation, schema validation, and evaluation harnesses for Model Context Protocol (MCP) servers.
 - spar **Prompt Engineering & Evals** (`prompt-engineering-evals`) — Authoring, benchmarking, evaluation harnesses, and trigger/prompt optimization for AI agents and skills.
-- smar **Mobile App Development** (`mobile-app-development`) — iOS, Android, React Native, Expo, and cross-platform mobile application engineering and performance.
-- book **Academic Research & Papers** (`academic-research-papers`) — Academic paper lookup, arXiv/PDF/Markdown reading, citation metadata, and research literature workflows.
 - acti **Monitoring & Observability** (`monitoring-observability`) — Application performance monitoring, telemetry instrumentation, metrics querying, error tracking, and distributed tracing.
 - cred **Payments & E-Commerce** (`payment-ecommerce`) — Payment processing, billing, checkout, marketplace payouts, KYC onboarding, and e-commerce revenue workflows.
 - mega **Marketing & Advertising** (`marketing-advertising`) — Paid advertising creative, media buying strategy, copywriting, and performance marketing workflows.
@@ -1101,15 +1516,12 @@ New entries automatically appear under their sub-category once audited. Missing 
 - chec **Personal Productivity & Focus** (`personal-productivity`) — Cognitive accessibility, ADHD-friendly formatting, focus workflows, and personal task execution habits.
 - serv **Backend & API Development** (`backend-api-development`) — Backend service scaffolding, REST/GraphQL API design, routing, validation, and server-side framework patterns.
 - comp **Product Management & Strategy** (`product-management`) — Product strategy, PRDs, OKRs, JTBD discovery, backlog specification, and product lifecycle execution.
-- hard **OS & System Utilities** (`os-system-utilities`) — Local operating system diagnostics, disk storage analysis, cache cleanup, and desktop maintenance tools.
 - shar **Social Media & Content Distribution** (`social-media-marketing`) — Social platform account management, video/article publishing, scheduling, and creator distribution workflows.
 - term **CLI & Terminal Tooling** (`cli-terminal-tooling`) — CLI frameworks, terminal UI, argument parsing, shell completions, and command-line application development.
 - cpu **Systems Programming** (`systems-programming`) — Low-level systems programming, modern C/C++ or native code, memory management, SIMD, concurrency, and native build tooling.
-- shie **Penetration Testing & Red Teaming** (`penetration-testing`) — Authorized penetration testing, red-team methodologies, offensive security tooling guides, and adversary simulation.
 - shie **Penetration Testing & Red Team** (`penetration-testing-red-team`) — Adversary emulation, penetration testing, red-team playbooks, and offensive security assessment methodologies.
 - rock **Product Positioning, Branding & Launch** (`product-marketing-launch`) — User feedback research, product positioning, naming and rebranding, pricing strategy, landing pages, and app store launch workflows.
 - grad **Career & Education Advising** (`career-education-advising`) — Academic major selection, college admissions, graduate planning, and pragmatic career decision advising.
-- Sear **SEO & Growth Marketing** (`seo-growth-marketing`) — Keyword research, rank tracking, technical SEO audits, Search Console analytics, and paid-vs-organic search optimization.
 - book **Creative Writing & Fiction** (`creative-writing-fiction`) — Web novel and creative fiction writing, prose polishing, plot/character tracking, and narrative structure analysis.
 - 📣 **Digital Marketing & Paid Ads** (`digital-marketing-ads`) — Paid advertising audits, campaign structure reviews, ad copy generation, and experiment analysis for Google, Meta, and performance marketing platforms.
 - 🧭 **Product Management & Discovery** (`product-management-discovery`) — Product discovery, Lean UX, hypothesis testing, risk assessment, competitive battle cards, and validation experiments.
@@ -1118,6 +1530,8 @@ New entries automatically appear under their sub-category once audited. Missing 
 - mega **Marketing & Brand Growth** (`marketing-brand-growth`) — Brand identity, positioning, campaign planning, ad hooks, and customer acquisition channels.
 - rock **Startup & Business Validation** (`startup-business-validation`) — Market gap analysis, customer demand validation, offer design, and go-to-market launch planning.
 - brie **Business Strategy & Operations** (`business-strategy-ops`) — Business planning, day-one operations, SOPs, supplier sourcing, pricing strategy, and unit-economics synthesis.
+- 🎮 **Game Engine & 3D Development** (`game-engine-3d-dev`) — Game engine automation, 3D scene manipulation, blueprint/node-graph scripting, and editor plugins for engines such as Unreal Engine and Unity.
+- spar **Multimodal Media Generation** (`multimodal-media-generation`) — AI servers and workflows combining speech synthesis, voice cloning, image generation, and video creation.
 
 </details>
 <!-- CATALOG:MCPS:END -->

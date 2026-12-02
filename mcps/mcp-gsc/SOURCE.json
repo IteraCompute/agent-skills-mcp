@@ -1,0 +1,49 @@
+{
+  "id": "mcp-gsc",
+  "name": "Google Search Console MCP Server",
+  "kind": "mcp",
+  "category": "seo-growth-marketing",
+  "summary": "MCP server connecting Google Search Console to AI assistants for search analytics, URL inspection, sitemap management, and SEO insights.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Google Search Console MCP Server",
+      "summary": "连接 Google Search Console 与 AI 助手的 MCP 服务器，支持搜索分析、URL 索引检查与站点地图管理。"
+    },
+    "ja": {
+      "name": "Google Search Console MCP Server",
+      "summary": "Google Search ConsoleとAIアシスタントを連携し、検索アナリティクス分析、URL検査、サイトマップ管理を行うMCPサーバー。"
+    },
+    "ko": {
+      "name": "Google Search Console MCP Server",
+      "summary": "Google Search Console을 AI 어시스턴트와 연결하여 검색 실적 분석, URL 검사, 사이트맵 관리를 수행하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "seo",
+    "google-search-console",
+    "analytics",
+    "sitemaps",
+    "python"
+  ],
+  "upstream_url": "https://github.com/AminForou/mcp-gsc",
+  "upstream_repo": "AminForou/mcp-gsc",
+  "upstream_path": ".",
+  "pinned_commit": "fb2330c16f45c0adf0a8c4981364a4b26f30df41",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2320,
+    "pushed_at": "2026-11-20T18:31:10Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.4.2"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean FastMCP server for Google Search Console; read-only OAuth scope by default and destructive tools gated behind GSC_ALLOW_DESTRUCTIVE=true."
+  }
+}

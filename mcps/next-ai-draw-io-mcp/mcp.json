@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "drawio": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@next-ai-drawio/mcp-server@0.4.15"
+      ],
+      "env": {
+        "PORT": "6002",
+        "DRAWIO_DATA_DIR": "~/.next-ai-drawio"
+      }
+    }
+  }
+}

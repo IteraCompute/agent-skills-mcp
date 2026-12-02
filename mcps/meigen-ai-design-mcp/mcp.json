@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "meigen": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "meigen@4.0.0"
+      ]
+    }
+  }
+}

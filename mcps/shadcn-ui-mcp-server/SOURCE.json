@@ -1,0 +1,49 @@
+{
+  "id": "shadcn-ui-mcp-server",
+  "name": "shadcn/ui v4 MCP Server",
+  "kind": "mcp",
+  "category": "frontend-ui-design",
+  "summary": "MCP server giving AI assistants access to shadcn/ui v4 component source, demos, blocks, and metadata for React, Svelte, Vue, and React Native.",
+  "i18n": {
+    "zh-CN": {
+      "name": "shadcn/ui v4 MCP 服务器",
+      "summary": "为 AI 助手提供 React、Svelte、Vue 和 React Native 版 shadcn/ui v4 组件源码、示例、区块与元数据的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "shadcn/ui v4 MCP サーバー",
+      "summary": "React・Svelte・Vue・React Native 向けの shadcn/ui v4 コンポーネントソース、デモ、ブロック、メタデータを取得できる MCP サーバー。"
+    },
+    "ko": {
+      "name": "shadcn/ui v4 MCP 서버",
+      "summary": "React, Svelte, Vue, React Native용 shadcn/ui v4 컴포넌트 소스, 데모, 블록 및 메타데이터를 제공하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "shadcn-ui",
+    "react",
+    "svelte",
+    "vue",
+    "react-native"
+  ],
+  "upstream_url": "https://github.com/Jpisnice/shadcn-ui-mcp-server",
+  "upstream_repo": "Jpisnice/shadcn-ui-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "30efb8a0bf8d968e4c6635e4491c20da96e49d20",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 3114,
+    "pushed_at": "2026-10-03T15:17:41Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "3.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean TypeScript MCP server (v3.0.0) for shadcn/ui v4 components across React, Svelte, Vue, and React Native; single medium finding is a release helper script."
+  }
+}

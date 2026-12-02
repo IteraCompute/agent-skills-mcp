@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "webclaw": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@webclaw/mcp@0.7.5"
+      ],
+      "env": {
+        "WEBCLAW_API_KEY": "your-webclaw-api-key-optional"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "kicad": {
+      "command": "node",
+      "args": [
+        "/path/to/KiCAD-MCP-Server/dist/index.js"
+      ],
+      "env": {
+        "PYTHONPATH": "/path/to/kicad/python/site-packages",
+        "LOG_LEVEL": "info",
+        "KICAD_MCP_OPERATING_MODE": "write"
+      }
+    }
+  }
+}

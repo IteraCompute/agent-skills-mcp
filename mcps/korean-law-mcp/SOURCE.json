@@ -1,0 +1,49 @@
+{
+  "id": "korean-law-mcp",
+  "name": "Korean Law MCP Server",
+  "kind": "mcp",
+  "category": "legal-research-law",
+  "summary": "MCP server and CLI for searching Korean statutes, precedents, ordinances, and treaties via the official 법제처 Open API with citation verification.",
+  "i18n": {
+    "zh-CN": {
+      "name": "韩国法律法规 MCP 服务器",
+      "summary": "对接韩国法制处官方 Open API 的 MCP 服务器，支持检索法令、判例、条例、条约并对 AI 引用进行原文核验。"
+    },
+    "ja": {
+      "name": "韓国法令 MCP サーバー",
+      "summary": "韓国法制処の公式 Open API を通じて法令・判例・条例・条約を検索し、AI 回答の法令引用を原文照合できる MCP サーバー。"
+    },
+    "ko": {
+      "name": "국가법령정보 MCP 서버 (Korean Law MCP)",
+      "summary": "법제처 42개 Open API로 법령·판례·행정규칙·자치법규·조약을 조회하고 AI 답변의 인용을 원문과 검증하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "korean-law",
+    "legal-research",
+    "statutes",
+    "case-law",
+    "citation-verification"
+  ],
+  "upstream_url": "https://github.com/chrisryugj/korean-law-mcp",
+  "upstream_repo": "chrisryugj/korean-law-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "e5b67cefc31d987456adc5b3a6ea2afa703fc0d3",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2955,
+    "pushed_at": "2026-12-01T22:11:57Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "4.15.39"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "Clean TypeScript MCP server (v4.15.39) for Korean statutes, precedents, and citation verification via official 법제처 Open API; all preflight findings are benign."
+  }
+}

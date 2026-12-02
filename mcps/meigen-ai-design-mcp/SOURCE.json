@@ -1,0 +1,48 @@
+{
+  "id": "meigen-ai-design-mcp",
+  "name": "MeiGen AI Design MCP",
+  "kind": "mcp",
+  "category": "image-generation-design",
+  "summary": "Remote stdio MCP bridge to MeiGen AI Design for prompt inspiration discovery and AI image/video creation via OAuth or API key.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MeiGen AI Design MCP",
+      "summary": "MeiGen AI 设计服务的远程 MCP 桥接器，支持通过 OAuth 或 API 密钥发现灵感并生成 AI 图像与视频。"
+    },
+    "ja": {
+      "name": "MeiGen AI Design MCP",
+      "summary": "プロンプト着想の検索や最新AIモデルによる画像・動画生成をMeiGen経由で行うリモートMCPブリッジ。"
+    },
+    "ko": {
+      "name": "MeiGen AI Design MCP",
+      "summary": "OAuth 또는 API 키로 MeiGen 호스팅 서비스에 연결해 레퍼런스 탐색과 AI 이미지·영상 생성을 지원하는 MCP 브리지입니다."
+    }
+  },
+  "tags": [
+    "image-generation",
+    "video-generation",
+    "ai-design",
+    "oauth",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/jau123/MeiGen-AI-Design-MCP",
+  "upstream_repo": "jau123/MeiGen-AI-Design-MCP",
+  "upstream_path": ".",
+  "pinned_commit": "95a983cf639fea264db4335491b697ee9c7e429f",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1814,
+    "pushed_at": "2026-11-17T10:29:18Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "4.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Legitimate stdio bridge to hosted MeiGen AI Design MCP; passes with notes on hosted paid service and pinned mcp-remote OAuth hook."
+  }
+}

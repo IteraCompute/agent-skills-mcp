@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "ida-pro-mcp": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "ida-pro-mcp==2.0.0",
+        "idalib-mcp",
+        "--stdio"
+      ],
+      "env": {
+        "IDA_MCP_MAX_WORKERS": "4"
+      }
+    }
+  }
+}

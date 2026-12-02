@@ -1,0 +1,49 @@
+{
+  "id": "next-ai-draw-io-mcp",
+  "name": "Next AI Draw.io MCP",
+  "kind": "mcp",
+  "category": "image-generation-design",
+  "summary": "MCP server for creating, editing, and exporting draw.io diagrams with a live browser preview, version history, and cloud icon libraries.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Next AI Draw.io MCP 绘图服务",
+      "summary": "支持实时浏览器预览、版本回溯与云架构图标库的 draw.io 流程图与架构图 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Next AI Draw.io MCP",
+      "summary": "ライブブラウザプレビュー、履歴管理、各種クラウドアイコンを備え、draw.io図を作成・編集するMCPサーバー。"
+    },
+    "ko": {
+      "name": "Next AI Draw.io MCP",
+      "summary": "실시간 브라우저 미리보기, 버전 기록 및 클라우드 아이콘을 지원하는 draw.io 다이어그램 생성·편집 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "drawio",
+    "diagrams",
+    "architecture",
+    "flowchart",
+    "svg",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/DayuanJiang/next-ai-draw-io",
+  "upstream_repo": "DayuanJiang/next-ai-draw-io",
+  "upstream_path": ".",
+  "pinned_commit": "f89e9c60a9c092281767e7c0db05baec7ac3927c",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 37294,
+    "pushed_at": "2026-12-01T20:57:23Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.4.15"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 8,
+    "notes": "Legitimate draw.io MCP server; critical/high preflight hits are false positives from screenshot checklist prose, unit tests, and husky prepare."
+  }
+}

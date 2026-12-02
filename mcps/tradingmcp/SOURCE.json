@@ -1,0 +1,49 @@
+{
+  "id": "tradingmcp",
+  "name": "TradingMCP",
+  "kind": "mcp",
+  "category": "finance-research-quant",
+  "summary": "Python MCP server providing 13 market analysis, options, smart-money, walk-forward backtest, and Marketaux news sentiment tools.",
+  "i18n": {
+    "zh-CN": {
+      "name": "TradingMCP 市场分析服务器",
+      "summary": "提供行情报价、期权链、主力资金分析、前向步进回测及 Marketaux 新闻情绪等 13 项工具的 Python MCP 服务器。"
+    },
+    "ja": {
+      "name": "TradingMCP 市場分析サーバー",
+      "summary": "13種類の市場データ、オプション、スマートマネー分析、ウォークフォワードバックテスト、Marketauxニュースセンチメントを提供するPython MCPサーバー。"
+    },
+    "ko": {
+      "name": "TradingMCP 시장 분석 서버",
+      "summary": "시세, 옵션, 스마트머니 분석, 워크포워드 백테스트 및 Marketaux 뉴스 감성 분석 등 13개 도구를 제공하는 Python MCP 서버."
+    }
+  },
+  "tags": [
+    "finance",
+    "trading",
+    "backtesting",
+    "yahoo-finance",
+    "crypto",
+    "options"
+  ],
+  "upstream_url": "https://github.com/atilaahmettaner/tradingmcp",
+  "upstream_repo": "atilaahmettaner/tradingmcp",
+  "upstream_path": ".",
+  "pinned_commit": "e63079c60905ba845302a24093737637db908f80",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 5361,
+    "pushed_at": "2026-12-02T06:25:06Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.9.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Verified Python FastMCP server with 13 read-only market/backtest/options/news tools. Requires uvx from pinned GitHub commit because PyPI package is outdated; optional MARKETAUX_API_TOKEN."
+  }
+}

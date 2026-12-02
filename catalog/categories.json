@@ -907,6 +907,210 @@
         "ja": "事業計画の策定、初日オペレーション、SOP、仕入先選定、価格戦略、ユニットエコノミクス統合。",
         "ko": "사업 계획 수립, 초기 운영 프로세스, SOP, 공급업체 소싱, 가격 전략 및 단위 경제성 종합 분석."
       }
+    },
+    {
+      "id": "local-filesystem-ops",
+      "icon": "fold",
+      "order": 540,
+      "names": {
+        "en": "Local Filesystem Operations",
+        "zh-CN": "本地文件系统操作",
+        "ja": "ローカルファイルシステム操作",
+        "ko": "로컬 파일 시스템 작업"
+      },
+      "descriptions": {
+        "en": "Sandboxed local filesystem reading, writing, editing, directory traversal, and path-confined file management tools.",
+        "zh-CN": "受目录权限约束的本地文件系统读写、文本编辑、目录遍历与文件管理工具。",
+        "ja": "サンドボックス化されたローカルファイルの読み書き、編集、ディレクトリ走査、パス制限付きファイル管理ツール。",
+        "ko": "샌드박스된 로컬 파일 시스템 읽기, 쓰기, 편집, 디렉터리 탐색 및 경로 제한 파일 관리 도구."
+      }
+    },
+    {
+      "id": "agent-memory-context",
+      "icon": "brai",
+      "order": 550,
+      "names": {
+        "en": "Agent Memory & Knowledge Graph",
+        "zh-CN": "智能体记忆与知识图谱",
+        "ja": "エージェント記憶・ナレッジグラフ",
+        "ko": "에이전트 메모리 및 지식 그래프"
+      },
+      "descriptions": {
+        "en": "Persistent AI assistant memory, knowledge graphs, entity-relation stores, and cross-session context retention tools.",
+        "zh-CN": "持久化 AI 助手记忆、知识图谱、实体关系存储与跨会话上下文保持工具。",
+        "ja": "永続的な AI アシスタントメモリ、ナレッジグラフ、エンティティ関係ストア、セッション横断のコンテキスト保持ツール。",
+        "ko": "지속적인 AI 어시스턴트 메모리, 지식 그래프, 엔티티-관계 저장소 및 세션 간 컨텍스트 유지 도구."
+      }
+    },
+    {
+      "id": "time-timezone-utilities",
+      "icon": "Cloc",
+      "order": 560,
+      "names": {
+        "en": "Time & Timezone Utilities",
+        "zh-CN": "时间与时区工具",
+        "ja": "時刻・タイムゾーンツール",
+        "ko": "시간 및 시간대 유틸리티"
+      },
+      "descriptions": {
+        "en": "Current time lookup, calendar/date calculation, and IANA timezone conversion utilities.",
+        "zh-CN": "提供当前时间查询、日期时间计算及 IANA 时区转换工具。",
+        "ja": "現在時刻の取得、日付・時刻計算、IANAタイムゾーン変換ユーティリティ。",
+        "ko": "현재 시각 조회, 날짜/시간 계산 및 IANA 시간대 변환 유틸리티입니다."
+      }
+    },
+    {
+      "id": "reverse-engineering",
+      "icon": "bina",
+      "order": 570,
+      "names": {
+        "en": "Reverse Engineering & Binary Analysis",
+        "zh-CN": "逆向工程与二进制分析",
+        "ja": "リバースエンジニアリング・バイナリ解析",
+        "ko": "리버스 엔지니어링 및 바이너리 분석"
+      },
+      "descriptions": {
+        "en": "Binary disassembly, decompilation, firmware analysis, debugging, and reverse-engineering workflows for native executables.",
+        "zh-CN": "原生可执行文件的反汇编、反编译、固件分析、调试与二进制逆向工程工作流。",
+        "ja": "ネイティブ実行ファイルの逆アセンブル、デコンパイル、ファームウェア解析、デバッグ、リバースエンジニアリングワークフロー。",
+        "ko": "네이티브 실행 파일의 디스어셈블리, 디컴파일, 펌웨어 분석, 디버깅 및 리버스 엔지니어링 워크플로입니다."
+      }
+    },
+    {
+      "id": "eda-pcb-design",
+      "icon": "cpu",
+      "order": 580,
+      "names": {
+        "en": "EDA & PCB Design",
+        "zh-CN": "EDA 与 PCB 设计",
+        "ja": "EDA・PCB 設計",
+        "ko": "EDA 및 PCB 설계"
+      },
+      "descriptions": {
+        "en": "Electronic design automation (EDA), schematic capture, PCB layout, routing, DRC/ERC verification, and hardware CAD workflows.",
+        "zh-CN": "电子设计自动化（EDA）、原理图绘制、PCB 布局布线、DRC/ERC 验证与硬件 CAD 工作流。",
+        "ja": "電子設計自動化（EDA）、回路図作成、PCB レイアウト、配線、DRC/ERC 検証、ハードウェア CAD ワークフロー。",
+        "ko": "전자 설계 자동화(EDA), 회로도 작성, PCB 레이아웃, 배선, DRC/ERC 검증 및 하드웨어 CAD 워크플로."
+      }
+    },
+    {
+      "id": "legal-research-law",
+      "icon": "scal",
+      "order": 590,
+      "names": {
+        "en": "Legal Research & Statutory Law",
+        "zh-CN": "法律法规与判例检索",
+        "ja": "法令・判例リサーチ",
+        "ko": "법령·판례 리서치"
+      },
+      "descriptions": {
+        "en": "Statutory lookup, case-law precedent search, regulatory compliance research, and legal citation verification.",
+        "zh-CN": "法律法规检索、判例查询、合规研究及法律条文引用核验工作流。",
+        "ja": "法令検索、判例調査、規制コンプライアンス調査、法的引用検証のワークフロー。",
+        "ko": "법령 조회, 판례 검색, 규제 준수 리서치 및 법률 인용 검증 워크플로."
+      }
+    },
+    {
+      "id": "travel-transportation",
+      "icon": "trai",
+      "order": 600,
+      "names": {
+        "en": "Travel & Transportation",
+        "zh-CN": "出行与交通票务",
+        "ja": "旅行・交通機関",
+        "ko": "여행 및 교통"
+      },
+      "descriptions": {
+        "en": "Flight, rail, transit schedules, ticket availability, route planning, and travel booking lookups.",
+        "zh-CN": "铁路、航班与公共交通时刻表、余票查询、换乘规划及出行检索工具。",
+        "ja": "鉄道・航空・公共交通の時刻表、空席・切符照会、乗り換え案内、旅行関連検索ワークフロー。",
+        "ko": "철도·항공·대중교통 시간표, 승차권 조회, 환승 경로 탐색 및 여행 검색 워크플로."
+      }
+    },
+    {
+      "id": "game-engine-3d-dev",
+      "icon": "🎮",
+      "order": 610,
+      "names": {
+        "en": "Game Engine & 3D Development",
+        "zh-CN": "游戏引擎与 3D 开发",
+        "ja": "ゲームエンジン・3D開発",
+        "ko": "게임 엔진 및 3D 개발"
+      },
+      "descriptions": {
+        "en": "Game engine automation, 3D scene manipulation, blueprint/node-graph scripting, and editor plugins for engines such as Unreal Engine and Unity.",
+        "zh-CN": "面向 Unreal Engine、Unity 等游戏引擎的 3D 场景编辑、蓝图脚本编排与编辑器自动化插件工具。",
+        "ja": "Unreal Engine や Unity などのゲームエンジン自動化、3D シーン操作、ブループリント構築、エディタプラグイン連携。",
+        "ko": "Unreal Engine 및 Unity 등 게임 엔진 자동화, 3D 씬 제어, 블루프린트 스크립팅 및 에디터 플러그인 연동."
+      }
+    },
+    {
+      "id": "game-development",
+      "icon": "Game",
+      "order": 620,
+      "names": {
+        "en": "Game Development & 3D Engines",
+        "zh-CN": "游戏开发与 3D 引擎",
+        "ja": "ゲーム開発・3Dエンジン",
+        "ko": "게임 개발 및 3D 엔진"
+      },
+      "descriptions": {
+        "en": "Game engine integrations, scene and asset automation, shader/material pipelines, and interactive 3D runtime tooling.",
+        "zh-CN": "游戏引擎集成、场景与资产自动化、材质着色器管线及交互式 3D 运行时开发工具。",
+        "ja": "ゲームエンジン連携、シーン・アセット自動化、シェーダー/マテリアル管理、インタラクティブ3D開発ツール。",
+        "ko": "게임 엔진 연동, 씬 및 에셋 자동화, 셰이더/머티리얼 파이프라인, 인터랙티브 3D 런타임 도구."
+      }
+    },
+    {
+      "id": "scientific-engineering-computing",
+      "icon": "calc",
+      "order": 630,
+      "names": {
+        "en": "Scientific & Engineering Computing",
+        "zh-CN": "科学计算与工程仿真",
+        "ja": "科学技術・工学計算",
+        "ko": "과학 및 공학 계산"
+      },
+      "descriptions": {
+        "en": "Scientific computing, numerical simulation, MATLAB/Simulink automation, and engineering computation tools.",
+        "zh-CN": "科学计算、数值仿真、MATLAB/Simulink 自动化与工程计算工具。",
+        "ja": "科学技術計算、数値シミュレーション、MATLAB/Simulink自動化、工学計算ツール。",
+        "ko": "과학 기술 계산, 수치 시뮬레이션, MATLAB/Simulink 자동화 및 공학 연산 도구."
+      }
+    },
+    {
+      "id": "government-public-data",
+      "icon": "land",
+      "order": 640,
+      "names": {
+        "en": "Government & Public Open Data",
+        "zh-CN": "政府与公共开放数据",
+        "ja": "政府・公共オープンデータ",
+        "ko": "정부 및 공공 오픈데이터"
+      },
+      "descriptions": {
+        "en": "Government open data, legislation, public transparency, census, civic statistics, and public-sector APIs.",
+        "zh-CN": "政府开放数据、立法司法公开、政务透明、人口统计与公共部门 API。",
+        "ja": "政府オープンデータ、立法・司法情報、行政透明性、国勢調査、公共統計および公共機関API。",
+        "ko": "정부 공공데이터, 입법·사법 정보, 행정 투명성, 통계 및 공공기관 API."
+      }
+    },
+    {
+      "id": "multimodal-media-generation",
+      "icon": "spar",
+      "order": 650,
+      "names": {
+        "en": "Multimodal Media Generation",
+        "zh-CN": "多模态媒体生成",
+        "ja": "マルチモーダルメディア生成",
+        "ko": "멀티모달 미디어 생성"
+      },
+      "descriptions": {
+        "en": "AI servers and workflows combining speech synthesis, voice cloning, image generation, and video creation.",
+        "zh-CN": "融合语音合成、声音克隆、图像生成与视频创作的多模态媒体生成服务与工具。",
+        "ja": "音声合成、音声クローン、画像生成、動画生成を統合したマルチモーダルメディア生成ツール。",
+        "ko": "음성 합성, 보이스 클로닝, 이미지 생성 및 영상 제작을 통합한 멀티모달 미디어 생성 도구입니다."
+      }
     }
   ]
 }

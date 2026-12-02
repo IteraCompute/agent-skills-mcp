@@ -1,0 +1,48 @@
+{
+  "id": "mcp-windbg",
+  "name": "MCP Server for WinDbg",
+  "kind": "mcp",
+  "category": "debugging-testing",
+  "summary": "Python MCP server bridging AI models with Windows cdb.exe/kd.exe for crash dump analysis, remote debugging, and kernel debugging.",
+  "i18n": {
+    "zh-CN": {
+      "name": "WinDbg MCP 服务器",
+      "summary": "基于 Python 的 MCP 服务器，通过调用 Windows 调试器 cdb.exe / kd.exe 实现崩溃转储分析、用户态远程调试与内核调试。"
+    },
+    "ja": {
+      "name": "WinDbg MCP サーバー",
+      "summary": "Windows の cdb.exe / kd.exe を駆動してクラッシュダンプ解析、リモートデバッグ、カーネルデバッグを行う Python製 MCP サーバー。"
+    },
+    "ko": {
+      "name": "WinDbg MCP 서버",
+      "summary": "Windows cdb.exe / kd.exe를 제어하여 크래시 덤프 분석, 원격 디버깅, 커널 디버깅을 수행하는 Python 기반 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "windbg",
+    "windows",
+    "debugging",
+    "crash-dump"
+  ],
+  "upstream_url": "https://github.com/svnscha/mcp-windbg",
+  "upstream_repo": "svnscha/mcp-windbg",
+  "upstream_path": ".",
+  "pinned_commit": "cf308c236e497ffaa613c54fc38babfa7da59409",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1685,
+    "pushed_at": "2026-11-16T13:41:10Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.6.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Pass with notes: Genuine Python MCP server (mcp-windbg==1.6.0) driving Windows cdb.exe/kd.exe for crash dump and kernel debugging; Windows-only and executes debugger commands locally."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "mcp-brasil": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "mcp-brasil==0.14.0",
+        "python",
+        "-m",
+        "mcp_brasil.server"
+      ],
+      "env": {
+        "TRANSPARENCIA_API_KEY": "<optional-transparencia-api-key>",
+        "DATAJUD_API_KEY": "<optional-datajud-api-key>",
+        "META_ACCESS_TOKEN": "<optional-meta-access-token>"
+      }
+    }
+  }
+}

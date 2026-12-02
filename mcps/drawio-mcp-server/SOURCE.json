@@ -1,0 +1,49 @@
+{
+  "id": "drawio-mcp-server",
+  "name": "Draw.io MCP Server",
+  "kind": "mcp",
+  "category": "image-generation-design",
+  "summary": "MCP server and built-in editor for creating, inspecting, and exporting Draw.io (diagrams.net) flowcharts, architecture diagrams, and Mermaid charts.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Draw.io MCP 服务器",
+      "summary": "支持内置编辑器与浏览器扩展的 Draw.io (diagrams.net) MCP 服务器，可用于创建、检查并导出架构图、流程图和 Mermaid 图表。"
+    },
+    "ja": {
+      "name": "Draw.io MCP サーバー",
+      "summary": "Draw.io (diagrams.net) のフローチャート、アーキテクチャ図、Mermaid図の作成・検査・エクスポートを行う内蔵エディター付きMCPサーバー。"
+    },
+    "ko": {
+      "name": "Draw.io MCP 서버",
+      "summary": "Draw.io(diagrams.net) 순서도, 아키텍처 다이어그램 및 Mermaid 차트를 생성·검사·내보내기하는 내장 에디터 포함 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "drawio",
+    "diagrams-net",
+    "diagramming",
+    "flowchart",
+    "architecture-diagram",
+    "mermaid"
+  ],
+  "upstream_url": "https://github.com/lgazo/drawio-mcp-server",
+  "upstream_repo": "lgazo/drawio-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "7fcbb85f0f350fae2e00229b523d9819b3919daf",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1505,
+    "pushed_at": "2026-11-29T19:21:56Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.6.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Genuine MIT MCP server (v2.6.0); high postinstall hooks are in private dev-only workspace packages, not the published server package."
+  }
+}

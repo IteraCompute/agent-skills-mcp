@@ -1,0 +1,49 @@
+{
+  "id": "cheatengine-mcp-bridge",
+  "name": "Cheat Engine MCP Bridge",
+  "kind": "mcp",
+  "category": "reverse-engineering",
+  "summary": "Windows MCP bridge connecting AI agents to Cheat Engine for memory scanning, pointer chains, disassembly, debugging, and reverse engineering.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Cheat Engine MCP Bridge",
+      "summary": "将 AI 智能体连接到 Cheat Engine 的 Windows MCP 桥接服务器，用于内存扫描、指针链解析、反汇编与逆向调试。"
+    },
+    "ja": {
+      "name": "Cheat Engine MCP Bridge",
+      "summary": "Cheat Engineと連携し、Windowsプロセスのメモリ解析・ポインタ探索・逆アセンブル・デバッグを行うMCPブリッジ。"
+    },
+    "ko": {
+      "name": "Cheat Engine MCP Bridge",
+      "summary": "AI 에이전트를 Cheat Engine에 연결해 메모리 분석, 포인터 스캔, 디스어셈블리 및 디버깅을 자동화하는 Windows용 MCP 브리지입니다."
+    }
+  },
+  "tags": [
+    "cheat-engine",
+    "reverse-engineering",
+    "memory-analysis",
+    "disassembly",
+    "windows",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/miscusi-peek/cheatengine-mcp-bridge",
+  "upstream_repo": "miscusi-peek/cheatengine-mcp-bridge",
+  "upstream_path": ".",
+  "pinned_commit": "6bd7ce90479250a9b4b75e7944df9c105ecb2572",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1883,
+    "pushed_at": "2026-08-14T08:14:14Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "12.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Legitimate Windows Cheat Engine MCP bridge; passes with notes on high-privilege memory/injection tools and gated shell execution."
+  }
+}

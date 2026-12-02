@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "stealth-browser-mcp": {
+      "command": "uvx",
+      "args": [
+        "browserstealthmcp==0.3.4"
+      ],
+      "env": {
+        "BROWSER_IDLE_TIMEOUT": "600",
+        "BROWSER_FILE_UPLOAD_ALLOWED_DIRS": "/path/to/allowed/uploads"
+      }
+    }
+  }
+}

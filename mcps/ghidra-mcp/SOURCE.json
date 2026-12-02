@@ -1,0 +1,49 @@
+{
+  "id": "ghidra-mcp",
+  "name": "Ghidra MCP Server",
+  "kind": "mcp",
+  "category": "reverse-engineering",
+  "summary": "Production Ghidra MCP server and bridge exposing 200+ reverse engineering tools for decompilation, P-code analysis, disassembly, and debugging.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Ghidra MCP Server",
+      "summary": "为 AI 提供反编译、P-code 分析、反汇编与调试器集成等 200 余项逆向工程工具的 Ghidra MCP 服务器与桥接程序。"
+    },
+    "ja": {
+      "name": "Ghidra MCP Server",
+      "summary": "逆コンパイル、P-code解析、逆アセンブル、デバッガ連携など200以上のリバースエンジニアリングツールを提供するGhidra MCPサーバー＆ブリッジ。"
+    },
+    "ko": {
+      "name": "Ghidra MCP Server",
+      "summary": "디컴파일, P-code 분석, 디스어셈블리, 디버거 연동 등 200개 이상의 리버스 엔지니어링 도구를 제공하는 Ghidra MCP 서버 및 브리지."
+    }
+  },
+  "tags": [
+    "mcp",
+    "ghidra",
+    "reverse-engineering",
+    "decompiler",
+    "binary-analysis",
+    "disassembly"
+  ],
+  "upstream_url": "https://github.com/bethington/ghidra-mcp",
+  "upstream_repo": "bethington/ghidra-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "41fffd6ce3fefc5832975d012ec023afc135124c",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 6412,
+    "pushed_at": "2026-11-28T09:07:39Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "7.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "Legitimate Ghidra MCP bridge and extension; requires matching Ghidra 12.2 plugin and bearer token config when exposed beyond loopback."
+  }
+}

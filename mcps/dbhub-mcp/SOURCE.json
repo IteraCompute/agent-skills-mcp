@@ -1,0 +1,49 @@
+{
+  "id": "dbhub-mcp",
+  "name": "DBHub Database MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Token-efficient multi-database MCP server supporting PostgreSQL, MySQL, SQLite, SQL Server, Oracle, MariaDB, and ClickHouse with SSH tunneling.",
+  "i18n": {
+    "zh-CN": {
+      "name": "DBHub 数据库 MCP 服务器",
+      "summary": "高 Token 效率的多数据库 MCP 服务器，支持 PostgreSQL、MySQL、SQLite 等，具备只读护栏与 SSH 隧道功能。"
+    },
+    "ja": {
+      "name": "DBHub データベース MCP サーバー",
+      "summary": "PostgreSQL・MySQL・SQLite 等に対応したトークン効率の高いデータベース MCP サーバー。読み取り専用や SSH トンネルに対応。"
+    },
+    "ko": {
+      "name": "DBHub 데이터베이스 MCP 서버",
+      "summary": "PostgreSQL, MySQL, SQLite 등 다중 DB를 지원하는 토큰 효율적인 MCP 서버. 읽기 전용 및 SSH 터널링 지원."
+    }
+  },
+  "tags": [
+    "mcp",
+    "database",
+    "sql",
+    "postgresql",
+    "mysql",
+    "sqlite"
+  ],
+  "upstream_url": "https://github.com/bytebase/dbhub",
+  "upstream_repo": "bytebase/dbhub",
+  "upstream_path": ".",
+  "pinned_commit": "c87ca57100fe37919f897612b49d8863a420099a",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 4036,
+    "pushed_at": "2026-11-25T09:41:22Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 42,
+    "notes": "Verified @bytebase/dbhub@2.1.0; preflight SSH path & SQL keyword findings are benign features/guardrails. Recommend readonly TOML config."
+  }
+}

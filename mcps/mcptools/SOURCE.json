@@ -1,0 +1,49 @@
+{
+  "id": "mcptools",
+  "name": "MCP Tools",
+  "kind": "mcp",
+  "category": "mcp-server-development",
+  "summary": "Go CLI and stdio MCP server toolkit for inspecting, mocking, shell-proxying, scaffolding, and guard-filtering MCP servers.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP Tools (mcptools)",
+      "summary": "Go 编写的 MCP 命令行与服务端工具集，支持工具调试、交互式 Shell、项目脚手架，以及 stdio 模式的 mock、proxy 和 guard 过滤代理服务。"
+    },
+    "ja": {
+      "name": "MCP Tools (mcptools)",
+      "summary": "MCP サーバーの調査・テスト・スキャフォールドに加え、stdio 型の mock・proxy・guard サーバーとしても動作する Go 製 CLI ツールキットです。"
+    },
+    "ko": {
+      "name": "MCP Tools (mcptools)",
+      "summary": "MCP 서버 탐색·테스트·스캐폴딩과 함께 stdio 기반 mock·proxy·guard 서버 모드를 제공하는 Go CLI 툴킷입니다."
+    }
+  },
+  "tags": [
+    "mcp-cli",
+    "mcp-inspector",
+    "guard-proxy",
+    "mock-server",
+    "scaffolding",
+    "go"
+  ],
+  "upstream_url": "https://github.com/f/mcptools",
+  "upstream_repo": "f/mcptools",
+  "upstream_path": ".",
+  "pinned_commit": "e7bd7246118384095ba22fd219ff38a1bf1cb792",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1634,
+    "pushed_at": "2025-12-18T10:20:08Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "e7bd7246118384095ba22fd219ff38a1bf1cb792"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Go MCP CLI & server toolkit (mock, proxy, guard); proxy mode executes user-registered shell scripts/commands by design; configs mode edits local client files."
+  }
+}

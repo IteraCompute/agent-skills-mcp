@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "docs-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@arabold/docs-mcp-server@3.5.0"
+      ],
+      "env": {
+        "OPENAI_API_KEY": "YOUR_OPENAI_API_KEY",
+        "DOCS_MCP_TELEMETRY": "false"
+      }
+    }
+  }
+}

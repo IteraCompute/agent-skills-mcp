@@ -1,0 +1,49 @@
+{
+  "id": "ida-pro-mcp",
+  "name": "IDA Pro MCP",
+  "kind": "mcp",
+  "category": "reverse-engineering",
+  "summary": "MCP server bridging IDA Pro and headless idalib workers to AI agents for disassembly, Hex-Rays decompilation, type recovery, and debugging.",
+  "i18n": {
+    "zh-CN": {
+      "name": "IDA Pro MCP",
+      "summary": "将 IDA Pro 与无头 idalib 工作进程桥接至 AI 智能体的 MCP 服务器，支持反汇编、Hex-Rays 反编译、类型恢复与调试分析。"
+    },
+    "ja": {
+      "name": "IDA Pro MCP",
+      "summary": "IDA Pro およびヘッドレス idalib ワーカーを AI エージェントに接続し、逆アセンブル、Hex-Rays デコンパイル、型復元、デバッグを行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "IDA Pro MCP",
+      "summary": "IDA Pro 및 헤드리스 idalib 워커를 AI 에이전트에 연결하여 디스어셈블리, Hex-Rays 디컴파일, 타입 복원, 디버깅을 지원하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "ida-pro",
+    "reverse-engineering",
+    "decompiler",
+    "binary-analysis",
+    "idalib",
+    "mcp-server"
+  ],
+  "upstream_url": "https://github.com/mrexodia/ida-pro-mcp",
+  "upstream_repo": "mrexodia/ida-pro-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "127f4da7aaad8a5eceee98b28a82f7387d22cb4f",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 13664,
+    "pushed_at": "2026-12-02T01:21:22Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "PASS_WITH_NOTES: Actively maintained v2.0.0 IDA Pro / idalib MCP server; ELF binaries are test fixtures; note author recommends official Hex-Rays server and py_eval executes Python inside IDA."
+  }
+}

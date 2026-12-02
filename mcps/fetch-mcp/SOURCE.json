@@ -1,0 +1,48 @@
+{
+  "id": "fetch-mcp",
+  "name": "Fetch MCP Server",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Official MCP server for fetching web URLs and converting HTML to Markdown, featuring robots.txt compliance, response size caps, and private-IP SSRF guards.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Fetch 网页抓取 MCP 服务器",
+      "summary": "官方网页抓取与 Markdown 转换 MCP 服务器，内置 robots.txt 校验、响应体大小限制以及内网 IP/SSRF 防护机制。"
+    },
+    "ja": {
+      "name": "Fetch MCP サーバー",
+      "summary": "URL から Web コンテンツを取得し Markdown に変換する公式 MCP サーバー。robots.txt 遵守やプライベート IP 遮断による SSRF 対策を備えています。"
+    },
+    "ko": {
+      "name": "Fetch MCP 서버",
+      "summary": "웹 URL 콘텐츠를 가져와 Markdown으로 변환하는 공식 MCP 서버입니다. robots.txt 준수, 응답 크기 제한 및 사설 IP 차단 기능을 제공합니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "web-fetch",
+    "markdown",
+    "scraping",
+    "python"
+  ],
+  "upstream_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+  "upstream_repo": "modelcontextprotocol/servers",
+  "upstream_path": "src/fetch",
+  "pinned_commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 92428,
+    "pushed_at": "2026-11-30T11:38:29Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2026.11.27"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "Official MCP Fetch server (v2026.11.27); all 3 preflight raw-public-ip-url findings are unit tests verifying SSRF blocking of 169.254.169.254. Default SSRF and robots.txt guards are active."
+  }
+}

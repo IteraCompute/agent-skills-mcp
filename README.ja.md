@@ -5,7 +5,7 @@
 [IteraCompute](https://github.com/IteraCompute) が毎日キュレーション・セキュリティ監査を行う、高評価 **AI Agent Skills** および **Model Context Protocol (MCP) サーバー** の公開カタログです。誰でも自由にクローン・ダウンロード・Issue 作成・PR 投稿が可能です。
 
 <!-- CATALOG:STATS:START -->
-**収録状況**：監査済み Skills `422` 件 · 監査済み MCP Servers `2` 件 · 掲載中サブカテゴリ `52` 件（登録済み細分類 `53` 件・自動拡張対応）
+**収録状況**：監査済み Skills `422` 件 · 監査済み MCP Servers `82` 件 · 掲載中サブカテゴリ `63` 件（登録済み細分類 `65` 件・自動拡張対応）
 <!-- CATALOG:STATS:END -->
 
 > **セキュリティ最優先**：すべての Skill および MCP サーバーは、**上流の固定コミット／バージョン**に対して静的セキュリティ検査（`scripts/security_preflight.py`）と AI によるソースコード逐行監査の両方を通過し、メンテナーのレビュー後にのみ `main` へマージされます。
@@ -1018,11 +1018,23 @@ _事業計画の策定、初日オペレーション、SOP、仕入先選定、�
 [↑ Agent Skills カテゴリ一覧へ戻る](#catalog-skills)
 
 <details>
-<summary>その他の登録済み細分類（未収録 1 件 — クリックで表示・推薦）</summary>
+<summary>その他の登録済み細分類（未収録 13 件 — クリックで表示・推薦）</summary>
 
 新規エントリーは監査完了後に該当サブカテゴリへ自動追加されます。該当分類がない場合は `catalog/categories.json` に新しい細分類を作成できます（[Issue で推薦](https://github.com/IteraCompute/agent-skills-mcp/issues/new?template=recommend-skill-mcp.yml)）。
 
 - 🎙️ **音声・オーディオ・音楽** (`audio-speech-music`) — 音声文字起こし、音声合成（TTS）、ポッドキャスト編集、音響処理。
+- fold **ローカルファイルシステム操作** (`local-filesystem-ops`) — サンドボックス化されたローカルファイルの読み書き、編集、ディレクトリ走査、パス制限付きファイル管理ツール。
+- brai **エージェント記憶・ナレッジグラフ** (`agent-memory-context`) — 永続的な AI アシスタントメモリ、ナレッジグラフ、エンティティ関係ストア、セッション横断のコンテキスト保持ツール。
+- Cloc **時刻・タイムゾーンツール** (`time-timezone-utilities`) — 現在時刻の取得、日付・時刻計算、IANAタイムゾーン変換ユーティリティ。
+- bina **リバースエンジニアリング・バイナリ解析** (`reverse-engineering`) — ネイティブ実行ファイルの逆アセンブル、デコンパイル、ファームウェア解析、デバッグ、リバースエンジニアリングワークフロー。
+- cpu **EDA・PCB 設計** (`eda-pcb-design`) — 電子設計自動化（EDA）、回路図作成、PCB レイアウト、配線、DRC/ERC 検証、ハードウェア CAD ワークフロー。
+- scal **法令・判例リサーチ** (`legal-research-law`) — 法令検索、判例調査、規制コンプライアンス調査、法的引用検証のワークフロー。
+- trai **旅行・交通機関** (`travel-transportation`) — 鉄道・航空・公共交通の時刻表、空席・切符照会、乗り換え案内、旅行関連検索ワークフロー。
+- 🎮 **ゲームエンジン・3D開発** (`game-engine-3d-dev`) — Unreal Engine や Unity などのゲームエンジン自動化、3D シーン操作、ブループリント構築、エディタプラグイン連携。
+- Game **ゲーム開発・3Dエンジン** (`game-development`) — ゲームエンジン連携、シーン・アセット自動化、シェーダー/マテリアル管理、インタラクティブ3D開発ツール。
+- calc **科学技術・工学計算** (`scientific-engineering-computing`) — 科学技術計算、数値シミュレーション、MATLAB/Simulink自動化、工学計算ツール。
+- land **政府・公共オープンデータ** (`government-public-data`) — 政府オープンデータ、立法・司法情報、行政透明性、国勢調査、公共統計および公共機関API。
+- spar **マルチモーダルメディア生成** (`multimodal-media-generation`) — 音声合成、音声クローン、画像生成、動画生成を統合したマルチモーダルメディア生成ツール。
 
 </details>
 <!-- CATALOG:SKILLS:END -->
@@ -1037,60 +1049,463 @@ _事業計画の策定、初日オペレーション、SOP、仕入先選定、�
 <!-- CATALOG:MCPS:START -->
 **細分類ナビゲーション（クリックで移動）：**
 
-- [🌐 ブラウザ自動化 (`1`)](#mcps-browser-automation) — ブラウザ操作、アクセシビリティツリー解析、フォーム操作、E2E自動化。
-- [🔎 Web検索・スクレイピング (`1`)](#mcps-web-search-scraping) — Web検索、Markdown抽出、サイトクロール、構造化データ収集。
+- [🏗️ アーキテクチャ設計・計画 (`2`)](#mcps-architecture-planning) — 要件整理、ブレインストーミング、システム設計、実装計画の作成。
+- [🐛 デバッグ・テスト検証 (`1`)](#mcps-debugging-testing) — 根本原因の調査、テスト駆動開発、不安定テストの切り分け、品質検証。
+- [🔍 コードレビュー・リファクタリング (`1`)](#mcps-code-review-refactoring) — PRレビュー、安全なリファクタリング、性能改善、保守性向上。
+- [🎨 フロントエンド・UI開発 (`6`)](#mcps-frontend-ui-design) — Web/モバイルUI構築、デザインシステム、アクセシビリティ、プロトタイプ制作。
+- [🌐 ブラウザ自動化 (`6`)](#mcps-browser-automation) — ブラウザ操作、アクセシビリティツリー解析、フォーム操作、E2E自動化。
+- [🔎 Web検索・スクレイピング (`10`)](#mcps-web-search-scraping) — Web検索、Markdown抽出、サイトクロール、構造化データ収集。
+- [🖼️ 画像生成・ビジュアル素材 (`3`)](#mcps-image-generation-design) — AI画像生成、図解・SVG生成、画像加工、ブランドビジュアル制作。
+- [🎙️ 音声・オーディオ・音楽 (`1`)](#mcps-audio-speech-music) — 音声文字起こし、音声合成（TTS）、ポッドキャスト編集、音響処理。
+- [📝 ドキュメント作成・オフィス業務 (`3`)](#mcps-document-writing-publishing) — PDF/Word/PPT/Excel処理、技術文書作成、翻訳・ローカライズ、公開作業。
+- [📚 ナレッジベース・チーム連携 (`3`)](#mcps-knowledge-base-notes) — Wiki、ノート管理、カレンダー・メール、チャット連携などの協業ツール。
+- [📊 データ分析・可視化 (`2`)](#mcps-data-analysis-visualization) — データ探索、BIレポート、統計分析、インタラクティブグラフ生成。
+- [🗄️ データベース・ストレージ (`3`)](#mcps-database-storage) — SQL/NoSQLデータベース、ベクトルDB、オブジェクトストレージ、クラウドドライブ。
+- [☁️ DevOps・クラウド基盤 (`4`)](#mcps-devops-cloud-infra) — コンテナ、Kubernetes、クラウド/エッジ基盤、監視、デプロイ自動化。
+- [🌿 Git・プロジェクト管理 (`2`)](#mcps-git-project-management) — GitHub/GitLab操作、Issue・タスク管理、リリース進行管理。
+- [🛡️ セキュリティ・コンプライアンス監査 (`3`)](#mcps-security-compliance-audit) — 静的解析、サプライチェーン監査、シークレット検出、脆弱性トリアージ。
+- [📈 金融リサーチ・市場分析 (`3`)](#mcps-finance-research-quant) — 財務諸表分析、バリュエーション、市場データ取得、投資リサーチ。
+- [work エージェントワークフロー・オーケストレーション (`4`)](#mcps-agent-workflow-orchestration) — スキルルーティング規約、マルチハーネスツールマッピング、エージェント実行オーケストレーション。
+- [plug MCP サーバー開発 (`4`)](#mcps-mcp-server-development) — Model Context Protocol (MCP) サーバーの設計、SDK 実装、スキーマ検証、評価ハーネス構築に関するスキル。
+- [smar モバイルアプリ開発 (`2`)](#mcps-mobile-app-development) — iOS、Android、React Native、Expo などのモバイルアプリ開発とパフォーマンス最適化。
+- [book 学術研究・論文 (`1`)](#mcps-academic-research-papers) — 学術論文の検索、arXiv・PDF・Markdown 閲覧、書誌メタデータ取得、研究文献ワークフロー。
+- [hard OS・システムユーティリティ (`1`)](#mcps-os-system-utilities) — ローカルOS診断、ディスク容量分析、キャッシュ整理、デスクトップ保守ツール。
+- [shie ペネトレーションテスト・レッドチーム (`1`)](#mcps-penetration-testing) — 認可されたペネトレーションテスト、レッドチーム手法、攻撃セキュリティツールガイド、敵対者シミュレーションを扱います。
+- [Sear SEO・グロースマーケティング (`1`)](#mcps-seo-growth-marketing) — キーワード調査、順位トラッキング、テクニカルSEO監査、Search Console分析、検索広告と自然検索の最適化。
+- [fold ローカルファイルシステム操作 (`1`)](#mcps-local-filesystem-ops) — サンドボックス化されたローカルファイルの読み書き、編集、ディレクトリ走査、パス制限付きファイル管理ツール。
+- [brai エージェント記憶・ナレッジグラフ (`1`)](#mcps-agent-memory-context) — 永続的な AI アシスタントメモリ、ナレッジグラフ、エンティティ関係ストア、セッション横断のコンテキスト保持ツール。
+- [Cloc 時刻・タイムゾーンツール (`1`)](#mcps-time-timezone-utilities) — 現在時刻の取得、日付・時刻計算、IANAタイムゾーン変換ユーティリティ。
+- [bina リバースエンジニアリング・バイナリ解析 (`5`)](#mcps-reverse-engineering) — ネイティブ実行ファイルの逆アセンブル、デコンパイル、ファームウェア解析、デバッグ、リバースエンジニアリングワークフロー。
+- [cpu EDA・PCB 設計 (`1`)](#mcps-eda-pcb-design) — 電子設計自動化（EDA）、回路図作成、PCB レイアウト、配線、DRC/ERC 検証、ハードウェア CAD ワークフロー。
+- [scal 法令・判例リサーチ (`1`)](#mcps-legal-research-law) — 法令検索、判例調査、規制コンプライアンス調査、法的引用検証のワークフロー。
+- [trai 旅行・交通機関 (`1`)](#mcps-travel-transportation) — 鉄道・航空・公共交通の時刻表、空席・切符照会、乗り換え案内、旅行関連検索ワークフロー。
+- [Game ゲーム開発・3Dエンジン (`2`)](#mcps-game-development) — ゲームエンジン連携、シーン・アセット自動化、シェーダー/マテリアル管理、インタラクティブ3D開発ツール。
+- [calc 科学技術・工学計算 (`1`)](#mcps-scientific-engineering-computing) — 科学技術計算、数値シミュレーション、MATLAB/Simulink自動化、工学計算ツール。
+- [land 政府・公共オープンデータ (`1`)](#mcps-government-public-data) — 政府オープンデータ、立法・司法情報、行政透明性、国勢調査、公共統計および公共機関API。
+
+<a id="mcps-architecture-planning"></a>
+#### 🏗️ アーキテクチャ設計・計画 (2)
+
+_要件整理、ブレインストーミング、システム設計、実装計画の作成。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Sequential Thinking MCP サーバー](mcps/sequentialthinking-mcp) | 思考の修正・分岐・仮説検証に対応した構造化ステップ思考ツール（sequentialthinking）を提供する公式 MCP サーバー。 | `MIT` | 92,428 | `PASS` (2026-12-02) | `mcps/sequentialthinking-mcp` |
+| [AOCI-CODE MCP サーバー](mcps/aoci-code-mcp) | コードベースとDBスキーマの永続的なGit管理インデックスを維持・提供するローカル優先Go製MCPサーバー。 | `NOASSERTION` | 3,170 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/aoci-code-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-debugging-testing"></a>
+#### 🐛 デバッグ・テスト検証 (1)
+
+_根本原因の調査、テスト駆動開発、不安定テストの切り分け、品質検証。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [WinDbg MCP サーバー](mcps/mcp-windbg) | Windows の cdb.exe / kd.exe を駆動してクラッシュダンプ解析、リモートデバッグ、カーネルデバッグを行う Python製 MCP サーバー。 | `MIT` | 1,685 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-windbg` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-code-review-refactoring"></a>
+#### 🔍 コードレビュー・リファクタリング (1)
+
+_PRレビュー、安全なリファクタリング、性能改善、保守性向上。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Context+ セマンティックコード MCP サーバー](mcps/contextplus-mcp) | Tree-sitter AST、Ollama/OpenAI埋め込み、影響範囲追跡、静的解析、メモリグラフを組み合わせた大規模コードベース向けMCPサーバー。 | `MIT` | 1,988 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/contextplus-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-frontend-ui-design"></a>
+#### 🎨 フロントエンド・UI開発 (6)
+
+_Web/モバイルUI構築、デザインシステム、アクセシビリティ、プロトタイプ制作。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Talk to Figma MCP](mcps/cursor-talk-to-figma-mcp) | AIエージェントがFigmaのデザインをプログラムで読み取り・編集できるようにするMCPサーバー、WebSocketリレー、Figmaプラグイン。 | `MIT` | 7,144 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/cursor-talk-to-figma-mcp` |
+| [Magic MCP (21st.dev)](mcps/magic-mcp) | 21st.dev向けのstdio-to-HTTP互換MCPプロキシおよびプラグイン。React/Tailwind UIコンポーネントの検索、コード取得、AI生成に対応。 | `ISC` | 6,714 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/magic-mcp` |
+| [Design Extract (designlang) MCP](mcps/design-extract-mcp) | PlaywrightでWebサイトのデザインシステムを抽出し、DTCGトークン、Tailwind、Figma変数、ブランドドリフト検証を提供するMCPサーバー。 | `MIT` | 5,250 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/design-extract-mcp` |
+| [shadcn/ui v4 MCP サーバー](mcps/shadcn-ui-mcp-server) | React・Svelte・Vue・React Native 向けの shadcn/ui v4 コンポーネントソース、デモ、ブロック、メタデータを取得できる MCP サーバー。 | `MIT` | 3,114 | `PASS` (2026-12-02) | `mcps/shadcn-ui-mcp-server` |
+| [Figma MCP Server (公式ガイド・リモートMCP)](mcps/mcp-server-guide) | Figma のデザインコンテキスト、変数、コンポーネント情報を AI エージェントへ提供する公式リモート Streamable HTTP MCP サーバー。 | `NOASSERTION` | 2,252 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-guide` |
+| [Figwright MCP](mcps/figwright-mcp) | ローカルの Figma プラグインと連携し、デザインからコード生成およびキャンバス編集を双方向に行う無料 MCP サーバー。 | `MIT` | 1,615 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/figwright-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
 
 <a id="mcps-browser-automation"></a>
-#### 🌐 ブラウザ自動化 (1)
+#### 🌐 ブラウザ自動化 (6)
 
 _ブラウザ操作、アクセシビリティツリー解析、フォーム操作、E2E自動化。_
 
 | 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
 | --- | --- | --- | ---: | --- | --- |
+| [Chrome DevTools MCP](mcps/chrome-devtools-mcp) | ライブのChromeブラウザ制御、ネットワーク/DOM検査、パフォーマンス計測を提供するGoogle公式MCPサーバー。 | `Apache-2.0` | 60,128 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/chrome-devtools-mcp` |
 | [Playwright MCP（Microsoft公式）](mcps/playwright-mcp) | 構造化アクセシビリティスナップショットでWeb操作・自動化を行うMicrosoft公式Playwright MCPサーバー。 | `Apache-2.0` | 40,401 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/playwright-mcp` |
+| [Browser MCP](mcps/mcp) | ペアリング済みの MV3 拡張機能と Playwright を通じて、ユーザーの Chrome ブラウザ上のタブを AI エージェントから直接操作するローカル MCP サーバー。 | `Apache-2.0` | 7,436 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp` |
+| [BrowserTools MCP](mcps/browser-tools-mcp) | ログイン中のChromeセッションからコンソールログ、ネットワーク通信、スクリーンショット、Lighthouse監査を取得するMCPサーバーおよび拡張機能。 | `MIT` | 7,347 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/browser-tools-mcp` |
+| [Stealth Browser MCP](mcps/stealth-browser-mcp) | nodriver と CDP を用いたステルス Chrome ブラウザ自動化 MCP サーバー。DOM クローンやネットワークフックに対応。 | `MIT` | 3,403 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/stealth-browser-mcp` |
+| [Ui.Vision RPA MCP サーバー](mcps/rpa-mcp) | OCR・画像認識・JSマクロ・マウス/キーボード操作でブラウザとデスクトップを自動化するUi.Vision MCPブリッジサーバー。 | `AGPL-family` | 2,114 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/rpa-mcp` |
 
 [↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
 
 <a id="mcps-web-search-scraping"></a>
-#### 🔎 Web検索・スクレイピング (1)
+#### 🔎 Web検索・スクレイピング (10)
 
 _Web検索、Markdown抽出、サイトクロール、構造化データ収集。_
 
 | 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
 | --- | --- | --- | ---: | --- | --- |
+| [Fetch MCP サーバー](mcps/fetch-mcp) | URL から Web コンテンツを取得し Markdown に変換する公式 MCP サーバー。robots.txt 遵守やプライベート IP 遮断による SSRF 対策を備えています。 | `MIT` | 92,428 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/fetch-mcp` |
+| [Douyin & TikTok Download API MCP](mcps/douyin-tiktok-download-api-mcp) | Douyin・TikTok・Bilibiliのデータ取得、透かしなし動画保存、オフライン音声文字起こしを行うセルフホスト型MCPサーバー。 | `Apache-2.0` | 21,690 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/douyin-tiktok-download-api-mcp` |
+| [Apify MCP サーバー](mcps/apify-mcp-server) | 数千の Apify Store スクレイパー、クローラー、Web 検索・取得ツールおよびクラウドデータセットを AI エージェントに提供する公式 MCP サーバー。 | `MIT` | 18,857 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/apify-mcp-server` |
 | [Firecrawl MCP サーバー](mcps/firecrawl-mcp) | Web検索・Markdown抽出・サイトクロール・ドキュメント解析を提供するFirecrawl公式MCPサーバー。 | `MIT` | 7,972 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/firecrawl-mcp` |
+| [Exa MCP サーバー](mcps/exa-mcp-server) | AIエージェントをExaのWeb検索、ページ取得、コードコンテキスト、ディープリサーチ機能に接続する公式MCPサーバー。 | `MIT` | 5,289 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/exa-mcp-server` |
+| [Deep Research MCP サーバー](mcps/deep-research-mcp) | マルチLLMによるWeb検索と調査レポート生成のためのStreamable HTTP・SSE MCPエンドポイントを提供するNext.jsアプリ。 | `MIT` | 4,690 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/deep-research-mcp` |
+| [Webclaw MCP](mcps/webclaw-mcp) | Rust製の高速・ローカルファーストなWebスクレイピング、クロール、サイトマップ取得、LLM向けMarkdown抽出MCPサーバー。オプションでクラウド連携に対応。 | `GPL-family` | 2,465 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/webclaw-mcp` |
+| [Grounded Docs MCP サーバー](mcps/docs-mcp-server) | Webサイト・GitHub・npm/PyPI・ローカル文書をクロールしてSQLite FTSやベクトル検索で提供するドキュメントMCPサーバー。 | `MIT` | 1,931 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/docs-mcp-server` |
+| [Brave Search MCP Server](mcps/brave-search-mcp-server) | Brave Search API 経由で Web・ローカル・ニュース・画像・動画検索や LLM コンテキスト、Answers を提供する公式 MCP サーバー。 | `MIT` | 1,604 | `PASS` (2026-12-02) | `mcps/brave-search-mcp-server` |
+| [DuckDuckGo MCP Server](mcps/duckduckgo-mcp-server) | レート制限と SSRF 保護を備え、DuckDuckGo 検索および Web ページの本文・Markdown 抽出を行う MCP サーバー。 | `MIT` | 1,598 | `PASS` (2026-12-02) | `mcps/duckduckgo-mcp-server` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-image-generation-design"></a>
+#### 🖼️ 画像生成・ビジュアル素材 (3)
+
+_AI画像生成、図解・SVG生成、画像加工、ブランドビジュアル制作。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Next AI Draw.io MCP](mcps/next-ai-draw-io-mcp) | ライブブラウザプレビュー、履歴管理、各種クラウドアイコンを備え、draw.io図を作成・編集するMCPサーバー。 | `Apache-2.0` | 37,294 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/next-ai-draw-io-mcp` |
+| [MeiGen AI Design MCP](mcps/meigen-ai-design-mcp) | プロンプト着想の検索や最新AIモデルによる画像・動画生成をMeiGen経由で行うリモートMCPブリッジ。 | `MIT` | 1,814 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/meigen-ai-design-mcp` |
+| [Draw.io MCP サーバー](mcps/drawio-mcp-server) | Draw.io (diagrams.net) のフローチャート、アーキテクチャ図、Mermaid図の作成・検査・エクスポートを行う内蔵エディター付きMCPサーバー。 | `MIT` | 1,505 | `PASS` (2026-12-02) | `mcps/drawio-mcp-server` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-audio-speech-music"></a>
+#### 🎙️ 音声・オーディオ・音楽 (1)
+
+_音声文字起こし、音声合成（TTS）、ポッドキャスト編集、音響処理。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Ableton Live MCP サーバー](mcps/ableton-mcp) | Ableton Live を自然言語で操作し、トラック・MIDI クリップ作成や楽曲構成・再生制御を行う MCP サーバー。 | `MIT` | 3,485 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/ableton-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-document-writing-publishing"></a>
+#### 📝 ドキュメント作成・オフィス業務 (3)
+
+_PDF/Word/PPT/Excel処理、技術文書作成、翻訳・ローカライズ、公開作業。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Excel MCP サーバー](mcps/excel-mcp-server) | Microsoft Excel 不要で数式・グラフ・ピボットテーブル付きワークブックを作成・編集できる Python 製 MCP サーバー。 | `MIT` | 4,394 | `PASS` (2026-12-02) | `mcps/excel-mcp-server` |
+| [kordoc MCP](mcps/kordoc-mcp) | HWP・HWPX・PDF・Office・スキャン画像を Markdown へ変換し、HWPX 生成・フォーム入力・差分比較・レンダリングを行う MCP サーバー。 | `MIT` | 3,203 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/kordoc-mcp` |
+| [Markdownify MCP サーバー](mcps/markdownify-mcp) | PDF・画像・音声・Office文書・Webページ・YouTube字幕・GitリポジトリをMarkdownへ変換するMCPサーバー。 | `MIT` | 3,008 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/markdownify-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-knowledge-base-notes"></a>
+#### 📚 ナレッジベース・チーム連携 (3)
+
+_Wiki、ノート管理、カレンダー・メール、チャット連携などの協業ツール。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Google Workspace MCP サーバー](mcps/google-workspace-mcp) | Gmail、Drive、Calendar、Docs、Sheets、Slides、Chat 等の操作を OAuth 認証で提供する包括的 Google Workspace MCP サーバー。 | `MIT` | 3,612 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/google-workspace-mcp` |
+| [Slack MCP サーバー](mcps/slack-mcp-server) | stdio/SSE/HTTP、OAuthまたはブラウザセッション認証、スマート履歴取得、DM・検索・制御付き投稿に対応するGo製Slack MCPサーバー。 | `MIT` | 1,909 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/slack-mcp-server` |
+| [Arkon MCP サーバー](mcps/arkon-mcp) | 社内文書をRBAC・OAuth 2.1・pgvector意味検索付きの権限スコープ別Wikiにコンパイルして提供するセルフホスト型エンタープライズ知識ハブ兼FastMCPサーバー。 | `NOASSERTION` | 1,533 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/arkon-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-data-analysis-visualization"></a>
+#### 📊 データ分析・可視化 (2)
+
+_データ探索、BIレポート、統計分析、インタラクティブグラフ生成。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [AntV チャート MCP サーバー](mcps/mcp-server-chart) | 26種類以上のチャート・図表・ピボットテーブル・地図を生成する AntV 製 MCP サーバー（stdio/SSE/Streamable HTTP 対応）。 | `MIT` | 4,423 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-chart` |
+| [data.gouv.fr MCP サーバー](mcps/datagouv-mcp) | フランス国立オープンデータ基盤 data.gouv.fr のデータセット検索・表データ照会・API 仕様取得を行う公式 MCP サーバーです。 | `MIT` | 1,644 | `PASS` (2026-12-02) | `mcps/datagouv-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-database-storage"></a>
+#### 🗄️ データベース・ストレージ (3)
+
+_SQL/NoSQLデータベース、ベクトルDB、オブジェクトストレージ、クラウドドライブ。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [DBHub データベース MCP サーバー](mcps/dbhub-mcp) | PostgreSQL・MySQL・SQLite 等に対応したトークン効率の高いデータベース MCP サーバー。読み取り専用や SSH トンネルに対応。 | `MIT` | 4,036 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/dbhub-mcp` |
+| [MySQL MCP Server (@benborla29/mcp-server-mysql)](mcps/mcp-server-mysql) | デフォルト読み取り専用、スキーマ別権限、PII マスキング、SSH トンネル対応を備えた MySQL 用 MCP サーバー。 | `MIT` | 2,232 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-mysql` |
+| [pg-aiguide MCP Server](mcps/pg-aiguide-mcp) | PostgreSQL・TimescaleDB・PostGIS公式ドキュメントの意味検索と厳選Postgresベストプラクティスを提供するTigerData製MCPサーバー。 | `Apache-2.0` | 1,890 | `PASS` (2026-12-02) | `mcps/pg-aiguide-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-devops-cloud-infra"></a>
+#### ☁️ DevOps・クラウド基盤 (4)
+
+_コンテナ、Kubernetes、クラウド/エッジ基盤、監視、デプロイ自動化。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Cloudflare MCP サーバー](mcps/mcp-server-cloudflare) | Docs、Browser Run、Containers、DEX、CASB、Blog 向けの Cloudflare 公式リモート Streamable HTTP MCP サーバー群。 | `Apache-2.0` | 4,508 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-cloudflare` |
+| [Kubernetes MCP Server](mcps/kubernetes-mcp-server) | KubernetesおよびOpenShiftクラスター、Pod、Helmチャート、Tektonパイプライン、OpenTelemetry可観測性を管理できるGo製ネイティブMCPサーバー。 | `Apache-2.0` | 2,298 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/kubernetes-mcp-server` |
+| [MCP Server Kubernetes](mcps/mcp-server-kubernetes) | kubectl と Helm によるクラスタ操作、ポッド診断、ポートフォワード、読み取り専用・非破壊モードを備えた TypeScript 製 Kubernetes 管理 MCP サーバーです。 | `MIT` | 1,617 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-kubernetes` |
+| [Terraform MCP サーバー](mcps/terraform-mcp-server) | Terraform Registry検索、IaCモジュール・プロバイダードキュメント参照、HCP Terraform/Enterpriseワークスペース自動化を提供するHashiCorp公式MCPサーバー。 | `MPL-2.0` | 1,564 | `PASS` (2026-12-02) | `mcps/terraform-mcp-server` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-git-project-management"></a>
+#### 🌿 Git・プロジェクト管理 (2)
+
+_GitHub/GitLab操作、Issue・タスク管理、リリース進行管理。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Git MCP サーバー](mcps/git-mcp) | Git リポジトリのステータス、差分、履歴、ブランチ、リモートの参照およびステージング、コミット、チェックアウト、マージを行う公式 MCP サーバー。 | `MIT` | 92,428 | `PASS` (2026-12-02) | `mcps/git-mcp` |
+| [GitLab MCP Server (@zereight/mcp-gitlab)](mcps/gitlab-mcp) | プロジェクト、MR、Issue、パイプライン、Wiki 等に対応する 291 ツール搭載の GitLab REST/GraphQL MCP サーバー。 | `MIT` | 2,133 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/gitlab-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-security-compliance-audit"></a>
+#### 🛡️ セキュリティ・コンプライアンス監査 (3)
+
+_静的解析、サプライチェーン監査、シークレット検出、脆弱性トリアージ。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [BLA (Blind LLM Agents) MCP](mcps/bla-mcp) | AI によるリバースエンジニアリング対策として JS・WASM・Python・SQLite・ASAR・ネイティブビルドの監査と難読化保護を行う CLI／MCP サーバー。 | `MIT` | 7,460 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/bla-mcp` |
+| [jshookmcp (JS リバースエンジニアリング MCP)](mcps/jshookmcp) | ブラウザフック、CDP デバッグ、AST 難読化解除、WASM 解析などを統合した検索優先型の JS リバースエンジニアリング MCP サーバー。 | `GPL-family` | 2,140 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/jshookmcp` |
+| [CVE MCP Server](mcps/cve-mcp-server) | NVD・EPSS・CISA KEV・ATT&CK・Shodan・VirusTotalなど24のAPIを統合し、CVEトリアージやリスク評価を行うMCPサーバー。 | `Apache-2.0` | 1,798 | `PASS` (2026-12-02) | `mcps/cve-mcp-server` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-finance-research-quant"></a>
+#### 📈 金融リサーチ・市場分析 (3)
+
+_財務諸表分析、バリュエーション、市場データ取得、投資リサーチ。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [TradingMCP 市場分析サーバー](mcps/tradingmcp) | 13種類の市場データ、オプション、スマートマネー分析、ウォークフォワードバックテスト、Marketauxニュースセンチメントを提供するPython MCPサーバー。 | `MIT` | 5,361 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/tradingmcp` |
+| [Financial Datasets MCP Server](mcps/mcp-server) | Financial Datasets APIを通じて企業の財務諸表、株価・暗号資産価格、SEC提出書類、市場ニュースを取得できるMCPサーバー。 | `MIT` | 2,332 | `PASS` (2026-12-02) | `mcps/mcp-server` |
+| [AKTools MCP](mcps/aktools-mcp) | AI アシスタントから AKShare の金融データ API を検索・仕様確認・取得・CSV 保存できる MCP サーバー。 | `MIT` | 1,588 | `PASS` (2026-12-02) | `mcps/aktools-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-agent-workflow-orchestration"></a>
+#### work エージェントワークフロー・オーケストレーション (4)
+
+_スキルルーティング規約、マルチハーネスツールマッピング、エージェント実行オーケストレーション。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [PAL MCP サーバー](mcps/pal-mcp-server) | コーディングエージェントを Gemini、OpenAI、Grok、OpenRouter、Ollama や外部 AI CLI と連携させるマルチモデルオーケストレーション MCP サーバー。 | `Apache-2.0` | 11,869 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/pal-mcp-server` |
+| [MCPHub](mcps/mcphub) | 意味ベース Smart Routing、ユーザー別暗号化資格情報、OAuth 2.0、ログ管理、Web ダッシュボードを備えたセルフホスト型 MCP ゲートウェイ。 | `Apache-2.0` | 2,790 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcphub` |
+| [Gemini MCP Tool](mcps/gemini-mcp-tool) | AIアシスタントからGoogle Gemini CLIやAntigravity CLIへ大規模コードベース解析、ファイル調査、ブレインストーミングを委譲できるMCPサーバー。 | `MIT` | 2,316 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/gemini-mcp-tool` |
+| [n8n MCP サーバー](mcps/n8n-mcp-server) | n8n API を通じてワークフローの検索・作成・更新・有効化・実行管理・Webhook 実行を行える TypeScript 製 stdio MCP サーバーです。 | `MIT` | 1,629 | `PASS` (2026-12-02) | `mcps/n8n-mcp-server` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-mcp-server-development"></a>
+#### plug MCP サーバー開発 (4)
+
+_Model Context Protocol (MCP) サーバーの設計、SDK 実装、スキーマ検証、評価ハーネス構築に関するスキル。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Everything MCP サーバー](mcps/everything-mcp) | ツール、リソース、プロンプト、サンプリング、タスク等を網羅的にテストする公式 MCP リファレンスサーバー（stdio / Streamable HTTP 対応）。 | `MIT` | 92,428 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/everything-mcp` |
+| [mcp-proxy](mcps/mcp-proxy) | stdio と SSE / Streamable HTTP トランスポート間を相互変換し、Bearer 認証や OAuth2 に対応する Python 製 MCP ブリッジ。 | `MIT` | 2,850 | `PASS` (2026-12-02) | `mcps/mcp-proxy` |
+| [Unla MCP Gateway](mcps/unla-mcp) | 設定ファイルだけで既存のREST APIやMCPサーバーをSSEおよびStreamable HTTP対応のMCPエンドポイントへ変換する軽量Go製MCPゲートウェイ。 | `MIT` | 2,270 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/unla-mcp` |
+| [MCP Tools (mcptools)](mcps/mcptools) | MCP サーバーの調査・テスト・スキャフォールドに加え、stdio 型の mock・proxy・guard サーバーとしても動作する Go 製 CLI ツールキットです。 | `MIT` | 1,634 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcptools` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-mobile-app-development"></a>
+#### smar モバイルアプリ開発 (2)
+
+_iOS、Android、React Native、Expo などのモバイルアプリ開発とパフォーマンス最適化。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Mobile MCP](mcps/mobile-mcp) | アクセシビリティツリーやスクリーンショットを通じてiOS・Android実機やシミュレータ／エミュレータを自動操作するクロスプラットフォームMCPサーバー。 | `Apache-2.0` | 11,053 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mobile-mcp` |
+| [MobileBuildMCP](mcps/mobilebuildmcp) | iOSおよびmacOSのXcodeプロジェクトビルド、シミュレータ操作、アプリユーティリティを提供するSentry公式のMCPサーバー＆CLI。 | `MIT` | 6,619 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mobilebuildmcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-academic-research-papers"></a>
+#### book 学術研究・論文 (1)
+
+_学術論文の検索、arXiv・PDF・Markdown 閲覧、書誌メタデータ取得、研究文献ワークフロー。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [arXiv MCP Server](mcps/arxiv-mcp-server) | arXiv 論文検索、本文ダウンロード、LaTeX セクション単位の閲覧、BibTeX エクスポートを行うローカル MCP サーバー。 | `Apache-2.0` | 3,317 | `PASS` (2026-12-02) | `mcps/arxiv-mcp-server` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-os-system-utilities"></a>
+#### hard OS・システムユーティリティ (1)
+
+_ローカルOS診断、ディスク容量分析、キャッシュ整理、デスクトップ保守ツール。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [CrossPaste MCP Server](mcps/crosspaste-desktop-mcp) | CrossPaste デスクトップクリップボード管理アプリ内蔵のローカル MCP サーバー。HTTP/SSE 経由で履歴検索、タグ一覧、統計取得、項目追加を提供。 | `GPL-family` | 2,757 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/crosspaste-desktop-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-penetration-testing"></a>
+#### shie ペネトレーションテスト・レッドチーム (1)
+
+_認可されたペネトレーションテスト、レッドチーム手法、攻撃セキュリティツールガイド、敵対者シミュレーションを扱います。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [HexStrike AI MCP](mcps/hexstrike-ai-mcp) | 150以上のローカルペネトレーションテスト、偵察、Web、クラウド、CTF セキュリティツールに AI エージェントを接続する FastMCP サーバー。 | `MIT` | 14,084 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/hexstrike-ai-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-seo-growth-marketing"></a>
+#### Sear SEO・グロースマーケティング (1)
+
+_キーワード調査、順位トラッキング、テクニカルSEO監査、Search Console分析、検索広告と自然検索の最適化。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Google Search Console MCP Server](mcps/mcp-gsc) | Google Search ConsoleとAIアシスタントを連携し、検索アナリティクス分析、URL検査、サイトマップ管理を行うMCPサーバー。 | `MIT` | 2,320 | `PASS` (2026-12-02) | `mcps/mcp-gsc` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-local-filesystem-ops"></a>
+#### fold ローカルファイルシステム操作 (1)
+
+_サンドボックス化されたローカルファイルの読み書き、編集、ディレクトリ走査、パス制限付きファイル管理ツール。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Filesystem MCP サーバー](mcps/filesystem-mcp) | 許可されたディレクトリや読み取り専用ディレクトリに制限して、ローカルファイルとディレクトリの読み取り・書き込み・編集・検索を行う公式 MCP サーバー。 | `MIT` | 92,428 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/filesystem-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-agent-memory-context"></a>
+#### brai エージェント記憶・ナレッジグラフ (1)
+
+_永続的な AI アシスタントメモリ、ナレッジグラフ、エンティティ関係ストア、セッション横断のコンテキスト保持ツール。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Memory MCP サーバー](mcps/memory-mcp) | エンティティ、リレーション、オブザベーションからなるローカル JSONL ナレッジグラフで永続的なアシスタント記憶を提供する公式 MCP サーバー。 | `MIT` | 92,428 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/memory-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-time-timezone-utilities"></a>
+#### Cloc 時刻・タイムゾーンツール (1)
+
+_現在時刻の取得、日付・時刻計算、IANAタイムゾーン変換ユーティリティ。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [Time MCP](mcps/time-mcp) | 現在時刻の取得、経過時間の計算、IANAタイムゾーン間の変換を行う公式MCPリファレンスサーバー。 | `MIT` | 92,428 | `PASS` (2026-12-02) | `mcps/time-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-reverse-engineering"></a>
+#### bina リバースエンジニアリング・バイナリ解析 (5)
+
+_ネイティブ実行ファイルの逆アセンブル、デコンパイル、ファームウェア解析、デバッグ、リバースエンジニアリングワークフロー。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [IDA Pro MCP](mcps/ida-pro-mcp) | IDA Pro およびヘッドレス idalib ワーカーを AI エージェントに接続し、逆アセンブル、Hex-Rays デコンパイル、型復元、デバッグを行う MCP サーバー。 | `MIT` | 13,664 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/ida-pro-mcp` |
+| [Ghidra MCP Server](mcps/ghidra-mcp) | 逆コンパイル、P-code解析、逆アセンブル、デバッガ連携など200以上のリバースエンジニアリングツールを提供するGhidra MCPサーバー＆ブリッジ。 | `Apache-2.0` | 6,412 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/ghidra-mcp` |
+| [JS Reverse MCP サーバー](mcps/js-reverse-mcp) | Chrome DevTools、ブレークポイント、ネットワーク/WebSocket解析、Patchright ステルス機能を備えた JavaScript リバースエンジニアリング用 MCP サーバー。 | `Apache-2.0` | 3,112 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/js-reverse-mcp` |
+| [x64dbg-MCP Server](mcps/x64dbg-mcp-server) | Streamable HTTP/SSE と Bearer 認証を備え、80以上のデバッグ・リバースエンジニアリングツールを提供する Zig 製 x64dbg ネイティブ MCP プラグイン。 | `MIT` | 2,937 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/x64dbg-mcp-server` |
+| [Cheat Engine MCP Bridge](mcps/cheatengine-mcp-bridge) | Cheat Engineと連携し、Windowsプロセスのメモリ解析・ポインタ探索・逆アセンブル・デバッグを行うMCPブリッジ。 | `MIT` | 1,883 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/cheatengine-mcp-bridge` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-eda-pcb-design"></a>
+#### cpu EDA・PCB 設計 (1)
+
+_電子設計自動化（EDA）、回路図作成、PCB レイアウト、配線、DRC/ERC 検証、ハードウェア CAD ワークフロー。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [KiCAD MCP サーバー](mcps/kicad-mcp-server) | KiCad 9/10 向けの回路図・PCB 設計、配線、DRC/ERC、JLCPCB 部品検索および製造データ出力を行う MCP サーバー。 | `MIT` | 3,670 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/kicad-mcp-server` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-legal-research-law"></a>
+#### scal 法令・判例リサーチ (1)
+
+_法令検索、判例調査、規制コンプライアンス調査、法的引用検証のワークフロー。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [韓国法令 MCP サーバー](mcps/korean-law-mcp) | 韓国法制処の公式 Open API を通じて法令・判例・条例・条約を検索し、AI 回答の法令引用を原文照合できる MCP サーバー。 | `MIT` | 2,955 | `PASS` (2026-12-02) | `mcps/korean-law-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-travel-transportation"></a>
+#### trai 旅行・交通機関 (1)
+
+_鉄道・航空・公共交通の時刻表、空席・切符照会、乗り換え案内、旅行関連検索ワークフロー。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [12306-mcp](mcps/12306-mcp) | 中国鉄路 12306 の駅コード・直通/乗換切符・停車駅時刻表を stdio または HTTP/SSE で照会できる MCP サーバー。 | `MIT` | 2,485 | `PASS` (2026-12-02) | `mcps/12306-mcp` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-game-development"></a>
+#### Game ゲーム開発・3Dエンジン (2)
+
+_ゲームエンジン連携、シーン・アセット自動化、シェーダー/マテリアル管理、インタラクティブ3D開発ツール。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [MCP Unity エディターサーバー](mcps/mcp-unity) | UnityエディターとAI IDEを接続し、シーン・GameObject・マテリアル・アセット・テスト操作を自動化するMCPプラグイン＆Node.jsブリッジ。 | `MIT` | 2,021 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-unity` |
+| [Cocos Creator MCP サーバー](mcps/cocos-mcp-server) | Cocos Creator 3.8.6+ 向けエディター拡張。シーン、ノード、コンポーネント、プレハブ、アセット、ビルド操作を50個の統合HTTP MCPツールとして公開します。 | `NOASSERTION` | 1,512 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/cocos-mcp-server` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-scientific-engineering-computing"></a>
+#### calc 科学技術・工学計算 (1)
+
+_科学技術計算、数値シミュレーション、MATLAB/Simulink自動化、工学計算ツール。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [MATLAB MCP Server](mcps/matlab-mcp-server) | MATLABの起動、コード実行・テスト、静的コード解析をAIエージェントから行うMathWorks公式MCPサーバー。 | `BSD-2-Clause` | 1,901 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/matlab-mcp-server` |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-government-public-data"></a>
+#### land 政府・公共オープンデータ (1)
+
+_政府オープンデータ、立法・司法情報、行政透明性、国勢調査、公共統計および公共機関API。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 | ディレクトリ |
+| --- | --- | --- | ---: | --- | --- |
+| [mcp-brasil](mcps/mcp-brasil) | 経済・立法・司法・選挙・環境・保健など70のブラジル公共API（533ツール）とローカルDuckDBデータセットを提供するMCPサーバー。 | `MIT` | 1,881 | `PASS` (2026-12-02) | `mcps/mcp-brasil` |
 
 [↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
 
 <details>
-<summary>その他の登録済み細分類（未収録 51 件 — クリックで表示・推薦）</summary>
+<summary>その他の登録済み細分類（未収録 32 件 — クリックで表示・推薦）</summary>
 
 新規エントリーは監査完了後に該当サブカテゴリへ自動追加されます。該当分類がない場合は `catalog/categories.json` に新しい細分類を作成できます（[Issue で推薦](https://github.com/IteraCompute/agent-skills-mcp/issues/new?template=recommend-skill-mcp.yml)）。
 
-- 🏗️ **アーキテクチャ設計・計画** (`architecture-planning`) — 要件整理、ブレインストーミング、システム設計、実装計画の作成。
-- 🐛 **デバッグ・テスト検証** (`debugging-testing`) — 根本原因の調査、テスト駆動開発、不安定テストの切り分け、品質検証。
-- 🔍 **コードレビュー・リファクタリング** (`code-review-refactoring`) — PRレビュー、安全なリファクタリング、性能改善、保守性向上。
-- 🎨 **フロントエンド・UI開発** (`frontend-ui-design`) — Web/モバイルUI構築、デザインシステム、アクセシビリティ、プロトタイプ制作。
 - 🎬 **動画制作・編集** (`video-creation`) — AI動画生成、絵コンテ作成、FFmpeg編集、字幕処理、ショート動画制作。
-- 🖼️ **画像生成・ビジュアル素材** (`image-generation-design`) — AI画像生成、図解・SVG生成、画像加工、ブランドビジュアル制作。
-- 🎙️ **音声・オーディオ・音楽** (`audio-speech-music`) — 音声文字起こし、音声合成（TTS）、ポッドキャスト編集、音響処理。
-- 📝 **ドキュメント作成・オフィス業務** (`document-writing-publishing`) — PDF/Word/PPT/Excel処理、技術文書作成、翻訳・ローカライズ、公開作業。
-- 📚 **ナレッジベース・チーム連携** (`knowledge-base-notes`) — Wiki、ノート管理、カレンダー・メール、チャット連携などの協業ツール。
-- 📊 **データ分析・可視化** (`data-analysis-visualization`) — データ探索、BIレポート、統計分析、インタラクティブグラフ生成。
-- 🗄️ **データベース・ストレージ** (`database-storage`) — SQL/NoSQLデータベース、ベクトルDB、オブジェクトストレージ、クラウドドライブ。
-- ☁️ **DevOps・クラウド基盤** (`devops-cloud-infra`) — コンテナ、Kubernetes、クラウド/エッジ基盤、監視、デプロイ自動化。
-- 🌿 **Git・プロジェクト管理** (`git-project-management`) — GitHub/GitLab操作、Issue・タスク管理、リリース進行管理。
 - 🤖 **AI/ML・モデル運用** (`ai-ml-model-ops`) — モデルハブ、データセット管理、ファインチューニング、評価・推論API。
-- 🛡️ **セキュリティ・コンプライアンス監査** (`security-compliance-audit`) — 静的解析、サプライチェーン監査、シークレット検出、脆弱性トリアージ。
-- 📈 **金融リサーチ・市場分析** (`finance-research-quant`) — 財務諸表分析、バリュエーション、市場データ取得、投資リサーチ。
-- work **エージェントワークフロー・オーケストレーション** (`agent-workflow-orchestration`) — スキルルーティング規約、マルチハーネスツールマッピング、エージェント実行オーケストレーション。
 - 🧩 **Agent スキル作成・テスト** (`agent-skill-authoring`) — AI エージェント用スキルの設計・構造化・発見性最適化およびテスト手法。
 - 🎓 **教育・学習ガイド** (`education-learning-guides`) — 製品オンボーディング、チュートリアル案内、コース推薦および学習リソース探索。
 - 🧐 **批判的思考・事実確認** (`critical-thinking-verification`) — 事実確認プロンプト、前提条件の検証、推論チェックおよびAI出力の吟味。
-- plug **MCP サーバー開発** (`mcp-server-development`) — Model Context Protocol (MCP) サーバーの設計、SDK 実装、スキーマ検証、評価ハーネス構築に関するスキル。
 - spar **プロンプト設計・評価** (`prompt-engineering-evals`) — AI エージェントおよびスキルの設計・ベンチマーク評価・プロンプト/トリガー最適化のためのツール群。
-- smar **モバイルアプリ開発** (`mobile-app-development`) — iOS、Android、React Native、Expo などのモバイルアプリ開発とパフォーマンス最適化。
-- book **学術研究・論文** (`academic-research-papers`) — 学術論文の検索、arXiv・PDF・Markdown 閲覧、書誌メタデータ取得、研究文献ワークフロー。
 - acti **監視・オブザーバビリティ** (`monitoring-observability`) — アプリケーション性能監視（APM）、テレメトリ計測、メトリクス照会、エラー追跡、分散トレーシング。
 - cred **決済・EC・課金基盤** (`payment-ecommerce`) — 決済処理、請求・課金、チェックアウト、マーケットプレイス送金、KYC 本人確認、EC 収益ワークフロー。
 - mega **マーケティング・広告** (`marketing-advertising`) — 有料広告クリエイティブ制作、メディア運用戦略、コピーライティング、パフォーマンスマーケティングのワークフロー。
@@ -1101,15 +1516,12 @@ _Web検索、Markdown抽出、サイトクロール、構造化データ収集�
 - chec **個人の生産性・集中支援** (`personal-productivity`) — 認知アクセシビリティ、ADHD向け出力フォーマット、集中支援、個人のタスク実行ワークフロー。
 - serv **バックエンド・API開発** (`backend-api-development`) — バックエンドサービス構築、REST/GraphQL API 設計、ルーティング、バリデーション、サーバーサイドフレームワークのパターン。
 - comp **プロダクトマネジメント・戦略** (`product-management`) — プロダクト戦略、PRD 作成、OKR 策定、JTBD 分析、バックログ仕様化、プロダクト実行支援。
-- hard **OS・システムユーティリティ** (`os-system-utilities`) — ローカルOS診断、ディスク容量分析、キャッシュ整理、デスクトップ保守ツール。
 - shar **ソーシャルメディア・コンテンツ配信** (`social-media-marketing`) — SNSアカウント管理、動画・記事投稿、予約配信、クリエイター向けコンテンツ配信ワークフロー。
 - term **CLI・ターミナル開発** (`cli-terminal-tooling`) — CLI フレームワーク、ターミナル UI、引数解析、シェル補完、コマンドラインアプリケーション開発。
 - cpu **システムプログラミング** (`systems-programming`) — 低レイヤーシステムプログラミング、モダン C/C++ やネイティブコード、メモリ管理、SIMD、並行処理、ビルドツールを扱います。
-- shie **ペネトレーションテスト・レッドチーム** (`penetration-testing`) — 認可されたペネトレーションテスト、レッドチーム手法、攻撃セキュリティツールガイド、敵対者シミュレーションを扱います。
 - shie **ペネトレーションテスト・レッドチーム** (`penetration-testing-red-team`) — 敵対者エミュレーション、ペネトレーションテスト、レッドチームプレイブック、攻撃的セキュリティ評価手法。
 - rock **製品ポジショニング・ブランド・ローンチ** (`product-marketing-launch`) — ユーザーレビュー調査、製品ポジショニング、ネーミングとリブランド、価格戦略、LP制作、アプリストア公開支援ワークフロー。
 - grad **進路・キャリア助言** (`career-education-advising`) — 大学受験・専攻選択、大学院進学、キャリア形成に関する実践的な意思決定・進路助言。
-- Sear **SEO・グロースマーケティング** (`seo-growth-marketing`) — キーワード調査、順位トラッキング、テクニカルSEO監査、Search Console分析、検索広告と自然検索の最適化。
 - book **創作・小説執筆** (`creative-writing-fiction`) — Web小説や創作フィクションの執筆、文章推敲、プロット・登場人物管理、物語構造分析を行うカテゴリ。
 - 📣 **デジタルマーケティング・運用型広告** (`digital-marketing-ads`) — Google・Meta などの運用型広告を対象としたアカウント構成診断、広告文バリエーション生成、アセット監査、A/Bテスト設計・統計分析。
 - 🧭 **プロダクト管理・ディスカバリー** (`product-management-discovery`) — プロダクトディスカバリー、Lean UX、仮説検証、リスク評価、競合バトルカード、検証実験のワークフロー。
@@ -1118,6 +1530,8 @@ _Web検索、Markdown抽出、サイトクロール、構造化データ収集�
 - mega **マーケティング・ブランド成長** (`marketing-brand-growth`) — ブランドアイデンティティ、ポジショニング、キャンペーン計画、広告フック、顧客獲得チャネル設計。
 - rock **スタートアップ・事業検証** (`startup-business-validation`) — 市場ギャップ分析、顧客需要検証、オファー設計、および市場投入（GTM）ローンチ計画。
 - brie **事業戦略・オペレーション** (`business-strategy-ops`) — 事業計画の策定、初日オペレーション、SOP、仕入先選定、価格戦略、ユニットエコノミクス統合。
+- 🎮 **ゲームエンジン・3D開発** (`game-engine-3d-dev`) — Unreal Engine や Unity などのゲームエンジン自動化、3D シーン操作、ブループリント構築、エディタプラグイン連携。
+- spar **マルチモーダルメディア生成** (`multimodal-media-generation`) — 音声合成、音声クローン、画像生成、動画生成を統合したマルチモーダルメディア生成ツール。
 
 </details>
 <!-- CATALOG:MCPS:END -->

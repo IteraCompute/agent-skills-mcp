@@ -1,0 +1,49 @@
+{
+  "id": "mcphub",
+  "name": "MCPHub",
+  "kind": "mcp",
+  "category": "agent-workflow-orchestration",
+  "summary": "Self-hosted MCP gateway and control plane with semantic smart routing, per-user credentials, OAuth 2.0, logging, and a web dashboard.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCPHub",
+      "summary": "开源自托管 MCP 网关与控制面，提供语义智能路由、分用户凭据隔离、OAuth 2.0、可观测日志与 Web 管理台。"
+    },
+    "ja": {
+      "name": "MCPHub",
+      "summary": "意味ベース Smart Routing、ユーザー別暗号化資格情報、OAuth 2.0、ログ管理、Web ダッシュボードを備えたセルフホスト型 MCP ゲートウェイ。"
+    },
+    "ko": {
+      "name": "MCPHub",
+      "summary": "시맨틱 스마트 라우팅, 사용자별 암호화 자격 증명, OAuth 2.0, 로깅 및 웹 대시보드를 제공하는 셀프 호스팅 MCP 게이트웨이 및 컨트롤 플레인."
+    }
+  },
+  "tags": [
+    "mcp",
+    "gateway",
+    "smart-routing",
+    "oauth",
+    "self-hosted",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/samanhappy/mcphub",
+  "upstream_repo": "samanhappy/mcphub",
+  "upstream_path": ".",
+  "pinned_commit": "04f1c0c6ce105d2c77ba2c19d83faf2aa0b5589e",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2790,
+    "pushed_at": "2026-12-02T06:53:46Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "dev"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 31,
+    "notes": "Self-hosted MCP gateway; preflight matches stem from Dockerfile setup, Chinese prose ZWJ/ZWS, and toolCallGuard SSRF/RCE unit tests."
+  }
+}

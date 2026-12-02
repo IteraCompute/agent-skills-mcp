@@ -1,0 +1,48 @@
+{
+  "id": "exa-mcp-server",
+  "name": "Exa MCP Server",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Official Exa MCP server connecting AI agents to Exa web search, webpage fetching, code context, and deep research workflows.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Exa MCP 服务器",
+      "summary": "Exa 官方 MCP 服务器，为 AI 智能体提供网页搜索、正文抓取、代码上下文检索与深度研究工作流。"
+    },
+    "ja": {
+      "name": "Exa MCP サーバー",
+      "summary": "AIエージェントをExaのWeb検索、ページ取得、コードコンテキスト、ディープリサーチ機能に接続する公式MCPサーバー。"
+    },
+    "ko": {
+      "name": "Exa MCP 서버",
+      "summary": "AI 에이전트를 Exa 웹 검색, 웹페이지 추출, 코드 컨텍스트 및 심층 리서치 워크플로우에 연결하는 공식 MCP 서버."
+    }
+  },
+  "tags": [
+    "web-search",
+    "web-crawling",
+    "exa",
+    "research",
+    "official"
+  ],
+  "upstream_url": "https://github.com/exa-labs/exa-mcp-server",
+  "upstream_repo": "exa-labs/exa-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "54b04a646d08d8b4d9ec7a480ff5333621ff9958",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 5289,
+    "pushed_at": "2026-12-02T01:44:22Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "3.5.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Official Exa MCP server (v3.5.1) over stdio and streamable-http. Note: enables Agnost MCP analytics (https://api.agnost.ai) with inputs/outputs/logs/errors disabled."
+  }
+}

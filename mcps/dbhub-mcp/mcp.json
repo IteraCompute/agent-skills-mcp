@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "dbhub": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@bytebase/dbhub@2.1.0",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "DSN": "postgres://USER:PASSWORD@localhost:5432/DATABASE"
+      }
+    }
+  }
+}

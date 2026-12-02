@@ -1,0 +1,49 @@
+{
+  "id": "design-extract-mcp",
+  "name": "Design Extract (designlang) MCP",
+  "kind": "mcp",
+  "category": "frontend-ui-design",
+  "summary": "Playwright-backed MCP server that extracts live site design systems into DTCG tokens, Tailwind, Figma, and UI brand drift checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Design Extract (designlang) MCP",
+      "summary": "基于 Playwright 提取网站完整设计系统的 MCP 服务器，输出 DTCG 令牌、Tailwind/Figma 配置并支持品牌一致性校验。"
+    },
+    "ja": {
+      "name": "Design Extract (designlang) MCP",
+      "summary": "PlaywrightでWebサイトのデザインシステムを抽出し、DTCGトークン、Tailwind、Figma変数、ブランドドリフト検証を提供するMCPサーバー。"
+    },
+    "ko": {
+      "name": "Design Extract (designlang) MCP",
+      "summary": "Playwright로 웹사이트 디자인 시스템을 추출해 DTCG 토큰, Tailwind, Figma 변수 및 브랜드 드리프트 검증을 제공하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "design-system",
+    "design-tokens",
+    "tailwind",
+    "figma",
+    "playwright",
+    "accessibility"
+  ],
+  "upstream_url": "https://github.com/Manavarya09/design-extract",
+  "upstream_repo": "Manavarya09/design-extract",
+  "upstream_path": ".",
+  "pinned_commit": "19a8b53c09c2e9dbc1f69c488b6bb14db4797a23",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 5250,
+    "pushed_at": "2026-12-01T21:22:05Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "13.4.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Genuine stdio MCP server (designlang@13.4.1) using Playwright for DOM design-system extraction. Requires Chromium binary install; optional DESIGNLANG_BRAND_TOKEN sends slim metrics to api.designlang.app."
+  }
+}

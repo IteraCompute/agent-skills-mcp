@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mcp-proxy": {
+      "command": "uvx",
+      "args": [
+        "mcp-proxy==0.15.2",
+        "http://localhost:8080/sse"
+      ],
+      "env": {
+        "API_ACCESS_TOKEN": "YOUR_API_ACCESS_TOKEN"
+      }
+    }
+  }
+}

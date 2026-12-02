@@ -1,0 +1,49 @@
+{
+  "id": "magic-mcp",
+  "name": "Magic MCP (21st.dev)",
+  "kind": "mcp",
+  "category": "frontend-ui-design",
+  "summary": "Compatibility stdio-to-HTTP MCP proxy and plugin for 21st.dev to search React/Tailwind UI components, retrieve code, and generate UI with AI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Magic MCP (21st.dev)",
+      "summary": "面向 21st.dev 的兼容型 stdio-to-HTTP MCP 代理与插件，支持搜索 React/Tailwind UI 组件、获取代码及 AI 生成界面。"
+    },
+    "ja": {
+      "name": "Magic MCP (21st.dev)",
+      "summary": "21st.dev向けのstdio-to-HTTP互換MCPプロキシおよびプラグイン。React/Tailwind UIコンポーネントの検索、コード取得、AI生成に対応。"
+    },
+    "ko": {
+      "name": "Magic MCP (21st.dev)",
+      "summary": "React/Tailwind UI 컴포넌트 검색, 코드 조회 및 AI UI 생성을 위한 21st.dev 호환 stdio-to-HTTP MCP 프록시 및 플러그인."
+    }
+  },
+  "tags": [
+    "mcp",
+    "21st-dev",
+    "react",
+    "tailwind",
+    "ui-components",
+    "frontend"
+  ],
+  "upstream_url": "https://github.com/21st-dev/magic-mcp",
+  "upstream_repo": "21st-dev/magic-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "6b5299e8a83ceffa73d4fc4e148905bb3eeeeb55",
+  "license_spdx": "ISC",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 6714,
+    "pushed_at": "2026-09-09T20:38:22Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.2.3"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Thin stdio-to-HTTP MCP compatibility proxy forwarding JSON-RPC requests and x-api-key to hosted https://21st.dev/api/mcp."
+  }
+}

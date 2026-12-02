@@ -1,0 +1,49 @@
+{
+  "id": "kordoc-mcp",
+  "name": "kordoc MCP",
+  "kind": "mcp",
+  "category": "document-writing-publishing",
+  "summary": "Document parser and generator MCP server for HWP, HWPX, PDF, Office, and scanned images with OCR, form-filling, diffing, and SVG rendering.",
+  "i18n": {
+    "zh-CN": {
+      "name": "kordoc MCP",
+      "summary": "支持 HWP、HWPX、PDF、Office 与扫描件转 Markdown，并提供 HWPX 公文生成、表单填充、文档对比与渲染的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "kordoc MCP",
+      "summary": "HWP・HWPX・PDF・Office・スキャン画像を Markdown へ変換し、HWPX 生成・フォーム入力・差分比較・レンダリングを行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "kordoc MCP",
+      "summary": "HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로 변환하고 HWPX 생성·양식 채우기·문서 비교·렌더링을 수행하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "hwp",
+    "hwpx",
+    "pdf",
+    "ocr",
+    "document-parser",
+    "korean-documents"
+  ],
+  "upstream_url": "https://github.com/chrisryugj/kordoc",
+  "upstream_repo": "chrisryugj/kordoc",
+  "upstream_path": ".",
+  "pinned_commit": "30e60d0514672e9ebc5b4167cbaecd048b6757ea",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 3203,
+    "pushed_at": "2026-12-02T01:08:47Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "4.25.39"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "Genuine document parsing/generation MCP server for HWP/HWPX/PDF/Office (v4.25.39). Preflight findings are dev notes and build/bench scripts; supports KORDOC_OFFLINE and KORDOC_ROOT isolation."
+  }
+}

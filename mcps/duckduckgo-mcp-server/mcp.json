@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "duckduckgo-search": {
+      "command": "uvx",
+      "args": [
+        "duckduckgo-mcp-server==0.7.0"
+      ],
+      "env": {
+        "DDG_SAFE_SEARCH": "MODERATE",
+        "DDG_REGION": "us-en"
+      }
+    }
+  }
+}

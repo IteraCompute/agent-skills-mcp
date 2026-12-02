@@ -1,0 +1,48 @@
+{
+  "id": "sequentialthinking-mcp",
+  "name": "Sequential Thinking MCP Server",
+  "kind": "mcp",
+  "category": "architecture-planning",
+  "summary": "Official MCP server offering a structured sequentialthinking tool for step-by-step problem solving, thought revision, branching, and hypothesis verification.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Sequential Thinking 顺序思考 MCP 服务器",
+      "summary": "官方结构化推理 MCP 服务器，提供支持逐步拆解、思路修正、分支推理与假设验证的 sequentialthinking 工具。"
+    },
+    "ja": {
+      "name": "Sequential Thinking MCP サーバー",
+      "summary": "思考の修正・分岐・仮説検証に対応した構造化ステップ思考ツール（sequentialthinking）を提供する公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Sequential Thinking MCP 서버",
+      "summary": "단계별 문제 해결, 사고 수정, 분기 및 가설 검증을 지원하는 구조화된 sequentialthinking 도구를 제공하는 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "reasoning",
+    "problem-solving",
+    "planning",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+  "upstream_repo": "modelcontextprotocol/servers",
+  "upstream_path": "src/sequentialthinking",
+  "pinned_commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 92428,
+    "pushed_at": "2026-11-30T11:38:29Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.2.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 4,
+    "notes": "Official MCP Sequential Thinking server (v2.2.0); all 4 preflight findings are benign Docker/.npmrc and npm prepare build hooks. Purely in-memory with bounded thought history."
+  }
+}

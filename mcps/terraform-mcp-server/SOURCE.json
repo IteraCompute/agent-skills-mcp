@@ -1,0 +1,49 @@
+{
+  "id": "terraform-mcp-server",
+  "name": "Terraform MCP Server",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "Official HashiCorp MCP server for Terraform Registry lookups, IaC module/provider docs, and HCP Terraform or Enterprise workspace automation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Terraform MCP 服务器",
+      "summary": "HashiCorp 官方 Terraform MCP 服务器，支持 Registry 检索、IaC 模块/Provider 文档查询以及 HCP Terraform / Enterprise 工作区自动化管理。"
+    },
+    "ja": {
+      "name": "Terraform MCP サーバー",
+      "summary": "Terraform Registry検索、IaCモジュール・プロバイダードキュメント参照、HCP Terraform/Enterpriseワークスペース自動化を提供するHashiCorp公式MCPサーバー。"
+    },
+    "ko": {
+      "name": "Terraform MCP 서버",
+      "summary": "Terraform Registry 조회, IaC 모듈/프로바이더 문서 검색 및 HCP Terraform/Enterprise 워크스페이스 자동화를 지원하는 공식 HashiCorp MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "terraform",
+    "iac",
+    "hashicorp",
+    "devops",
+    "infrastructure",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/hashicorp/terraform-mcp-server",
+  "upstream_repo": "hashicorp/terraform-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "235f6faecbb6e677ff9b16305212cae64c35875f",
+  "license_spdx": "MPL-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1564,
+    "pushed_at": "2026-12-01T20:13:21Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.5.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean official HashiCorp Go MCP server (v1.5.0); 0 preflight findings; supports stdio and streamable-http with optional TFE_TOKEN."
+  }
+}

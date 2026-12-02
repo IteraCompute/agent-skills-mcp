@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "mysql": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@benborla29/mcp-server-mysql@2.0.9"
+      ],
+      "env": {
+        "MYSQL_HOST": "127.0.0.1",
+        "MYSQL_PORT": "3306",
+        "MYSQL_USER": "YOUR_MYSQL_USER",
+        "MYSQL_PASS": "YOUR_MYSQL_PASSWORD",
+        "MYSQL_DB": "YOUR_DATABASE"
+      }
+    }
+  }
+}

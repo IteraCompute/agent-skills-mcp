@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "kordoc": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "kordoc@4.25.39",
+        "mcp"
+      ],
+      "env": {
+        "KORDOC_ROOT": "/path/to/allowed/documents",
+        "KORDOC_OFFLINE": "0"
+      }
+    }
+  }
+}

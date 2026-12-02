@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "deep-research": {
+      "type": "streamable-http",
+      "url": "http://127.0.0.1:3000/api/mcp",
+      "headers": {
+        "Authorization": "Bearer your-access-password"
+      }
+    }
+  }
+}

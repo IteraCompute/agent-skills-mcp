@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "uivision": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "uivision-mcp-bridge@1.7.18"
+      ],
+      "env": {
+        "UIVISION_MCP_PORT": "50888"
+      }
+    }
+  }
+}

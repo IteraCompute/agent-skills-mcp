@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "jshookmcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@jshookmcp/jshook@0.4.9"
+      ],
+      "env": {
+        "JSHOOK_OBSERVABILITY_EXPORTER": "none"
+      }
+    }
+  }
+}

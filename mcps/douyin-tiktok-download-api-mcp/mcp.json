@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "dtk": {
+      "command": "python",
+      "args": [
+        "-m",
+        "dtk.mcp"
+      ],
+      "env": {
+        "DTK_DATABASE_URL": "postgresql+asyncpg://dtk:YOUR_DB_PASSWORD@127.0.0.1:5432/dtk",
+        "DTK_REDIS_URL": "redis://127.0.0.1:6379/0",
+        "DTK_SECRET_KEY": "YOUR_DTK_SECRET_KEY"
+      }
+    }
+  }
+}

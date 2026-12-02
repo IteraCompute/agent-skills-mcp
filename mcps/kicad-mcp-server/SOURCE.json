@@ -1,0 +1,49 @@
+{
+  "id": "kicad-mcp-server",
+  "name": "KiCAD MCP Server",
+  "kind": "mcp",
+  "category": "eda-pcb-design",
+  "summary": "KiCad 9/10 MCP server for schematic capture, PCB layout, autorouting, DRC/ERC checks, JLCPCB parts lookup, and Gerber/BOM exports.",
+  "i18n": {
+    "zh-CN": {
+      "name": "KiCAD MCP 服务器",
+      "summary": "面向 KiCad 9/10 的电子设计自动化 MCP 服务器，支持原理图、PCB 布局布线、DRC/ERC 检查及生产文件导出。"
+    },
+    "ja": {
+      "name": "KiCAD MCP サーバー",
+      "summary": "KiCad 9/10 向けの回路図・PCB 設計、配線、DRC/ERC、JLCPCB 部品検索および製造データ出力を行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "KiCAD MCP 서버",
+      "summary": "KiCad 9/10용 회로도·PCB 설계, 배선, DRC/ERC 검사, JLCPCB 부품 검색 및 제조 파일 내보내기를 지원하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "kicad",
+    "pcb",
+    "eda",
+    "schematic",
+    "hardware"
+  ],
+  "upstream_url": "https://github.com/mixelpixx/KiCAD-MCP-Server",
+  "upstream_repo": "mixelpixx/KiCAD-MCP-Server",
+  "upstream_path": ".",
+  "pinned_commit": "b73ea5a10cd53b5e94a7313c6b9f2ea518bd8035",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 3670,
+    "pushed_at": "2026-12-01T19:44:03Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.9.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Verified kicad-mcp v2.9.0; npm prepare runs tsc, local process spawn runs Python pcbnew worker. Requires local KiCad 9/10."
+  }
+}

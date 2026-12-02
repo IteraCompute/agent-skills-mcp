@@ -1,0 +1,49 @@
+{
+  "id": "js-reverse-mcp",
+  "name": "JS Reverse MCP Server",
+  "kind": "mcp",
+  "category": "reverse-engineering",
+  "summary": "Agent-first JavaScript reverse-engineering MCP server with Chrome DevTools debugging, breakpoints, network/WebSocket tracing, and Patchright stealth.",
+  "i18n": {
+    "zh-CN": {
+      "name": "JS 逆向工程 MCP 服务器",
+      "summary": "面向 AI Agent 的 JavaScript 逆向工程 MCP 服务器，支持有头 Chrome 调试、断点、网络/WebSocket 分析及 Patchright 反检测。"
+    },
+    "ja": {
+      "name": "JS Reverse MCP サーバー",
+      "summary": "Chrome DevTools、ブレークポイント、ネットワーク/WebSocket解析、Patchright ステルス機能を備えた JavaScript リバースエンジニアリング用 MCP サーバー。"
+    },
+    "ko": {
+      "name": "JS Reverse MCP 서버",
+      "summary": "Chrome DevTools 디버깅, 중단점, 네트워크/WebSocket 분석 및 Patchright 안티 디텍션을 제공하는 JS 리버스 엔지니어링 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "javascript",
+    "reverse-engineering",
+    "chrome-devtools",
+    "cdp",
+    "patchright"
+  ],
+  "upstream_url": "https://github.com/zhizhuodemao/js-reverse-mcp",
+  "upstream_repo": "zhizhuodemao/js-reverse-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "bf7dc506e8743ba1ec5bd3325c91818b9192e40e",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 3112,
+    "pushed_at": "2026-09-03T11:45:13Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "4.0.5"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Genuine JS reverse-engineering MCP server (v4.0.5) using CDP and Patchright; preflight findings are benign (.gitignore, sponsor PNG, test runner). Use --allowedRoots."
+  }
+}

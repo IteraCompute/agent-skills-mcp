@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "ghidra-mcp": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "ghidra-mcp-bridge==7.1.0",
+        "bridge-mcp-ghidra"
+      ],
+      "env": {
+        "GHIDRA_MCP_URL": "http://127.0.0.1:8089",
+        "GHIDRA_MCP_AUTH_TOKEN": "YOUR_GHIDRA_MCP_AUTH_TOKEN"
+      }
+    }
+  }
+}
