@@ -1,0 +1,48 @@
+{
+  "id": "slack-mcp-server",
+  "name": "Slack MCP Server",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "Go-based MCP server for Slack workspaces supporting stdio/SSE/HTTP, OAuth or session tokens, smart history, DMs, search, and gated message posting.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Slack MCP 服务器",
+      "summary": "基于 Go 的 Slack MCP 服务器，支持 stdio/SSE/HTTP、OAuth 或会话令牌认证、智能历史拉取、私信检索与受控发帖。"
+    },
+    "ja": {
+      "name": "Slack MCP サーバー",
+      "summary": "stdio/SSE/HTTP、OAuthまたはブラウザセッション認証、スマート履歴取得、DM・検索・制御付き投稿に対応するGo製Slack MCPサーバー。"
+    },
+    "ko": {
+      "name": "Slack MCP 서버",
+      "summary": "stdio/SSE/HTTP, OAuth 및 세션 토큰, 스마트 히스토리 조회, DM, 검색, 안전 제어 메시지 전송을 지원하는 Go 기반 Slack MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "slack",
+    "messaging",
+    "team-collaboration",
+    "go",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/korotovsky/slack-mcp-server",
+  "upstream_repo": "korotovsky/slack-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "b88c0de3f706f4f07337c9eda7133c736d1c9524",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1909,
+    "pushed_at": "2026-07-16T17:14:22Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 7,
+    "notes": "Legitimate Go Slack MCP server (v1.1.0); preflight findings are release Makefile .npmrc rules, ngrok docs example, and binary wrapper execFileSync."
+  }
+}

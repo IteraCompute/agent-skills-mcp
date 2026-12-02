@@ -1,0 +1,49 @@
+{
+  "id": "apify-mcp-server",
+  "name": "Apify MCP Server",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Official Apify MCP server giving AI agents access to thousands of Apify Store scrapers, crawlers, web search/fetch tools, and cloud datasets.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Apify MCP 服务器",
+      "summary": "Apify 官方 MCP 服务器，让 AI 智能体调用 Apify Store 数千款爬虫、网页检索抓取工具及云端数据集。"
+    },
+    "ja": {
+      "name": "Apify MCP サーバー",
+      "summary": "数千の Apify Store スクレイパー、クローラー、Web 検索・取得ツールおよびクラウドデータセットを AI エージェントに提供する公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Apify MCP 서버",
+      "summary": "수천 개의 Apify Store 스크래퍼, 크롤러, 웹 검색/수집 도구 및 클라우드 데이터셋을 AI 에이전트에 제공하는 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "apify",
+    "web-scraping",
+    "crawling",
+    "web-search",
+    "datasets",
+    "mcp-server"
+  ],
+  "upstream_url": "https://github.com/apify/apify-mcp-server",
+  "upstream_repo": "apify/apify-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "b70902e771cf189cf72a5965b661230ee20af516",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 18857,
+    "pushed_at": "2026-12-01T21:25:03Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.23.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Genuine official stdio/HTTP MCP server; 5 medium shell-exec findings are dev/CI/eval scripts; telemetry (Segment/Sentry) is on by default but documented and opt-out."
+  }
+}

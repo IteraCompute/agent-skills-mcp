@@ -440,6 +440,236 @@
       "pinned_commit": "4aed91194d309e0323d5a5904f09a3ef0a3bf07e",
       "reason_code": "PLACEHOLDER_TEST_FIXTURE",
       "reason": "Synthetic golden test fixture under tests/golden/phase2/jupyter in Skill_Seekers for Jupyter notebook scraper tests; not a genuine agent skill."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "ahujasid/mcp-for-blender",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/ahujasid/mcp-for-blender",
+      "pinned_commit": "76da658ff1de1aa11549df8dcd4975b192b15a30",
+      "reason_code": "UNPINNED_REMOTE_EXECUTION",
+      "reason": "Contains unpinned remote shell execution (curl/wget | sh) in install.sh and README.md (Red Line 3), ships a compiled .whl binary mismatched with pyproject.toml, and gitignores src/blender_mcp/config.py so telemetry endpoints cannot be audited from source."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "modelcontextprotocol/python-sdk",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/modelcontextprotocol/python-sdk",
+      "pinned_commit": "77001c96f9507be0f4d009b83210a384a5e08bda",
+      "reason_code": "NOT_AN_MCP_SERVER",
+      "reason": "Official MCP Python SDK library and developer CLI (`mcp` package), not a standalone runnable MCP server providing tools to agents (Red Line 5)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "modelcontextprotocol/typescript-sdk",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "pinned_commit": "5ee54ee30ddc00a914a3d981880f87fdce0e6246",
+      "reason_code": "NOT_RUNNABLE_MCP_SERVER",
+      "reason": "Not a standalone runnable MCP server; this repository is the official TypeScript SDK library monorepo for building MCP servers and clients."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "tadata-org/fastapi_mcp",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/tadata-org/fastapi_mcp",
+      "pinned_commit": "e5cad13cabfc725bbcb047e526816d887d96da62",
+      "reason_code": "NOT_RUNNABLE_MCP_SERVER",
+      "reason": "Not a standalone runnable MCP server; fastapi-mcp is a Python library (FastApiMCP) that must be imported and mounted inside a user's FastAPI application."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
+      "pinned_commit": "f587b0a69dc1ed92b65cdb241e4f14985b1031fd",
+      "reason_code": "NOT_A_RUNNABLE_MCP_SERVER",
+      "reason": "Repository contains only Claude Code skill Markdown files, install.sh, and .claude-plugin manifests pointing to an external hosted HTTP endpoint (https://connector.get-ryze.ai/mcp) with no MCP server implementation or pinnable package."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "lastmile-ai/mcp-agent",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/lastmile-ai/mcp-agent",
+      "pinned_commit": "f62d849350816588b1c6294e7914bbe4d8b84072",
+      "reason_code": "NOT_A_RUNNABLE_MCP_SERVER",
+      "reason": "Submitted as kind='mcp', but lastmile-ai/mcp-agent is an agent orchestration SDK/CLI framework; 'mcp-agent dev serve' fails without a user-authored main.py/agent.py MCPApp script and provides no standalone MCP server."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "irinabuht12-oss/google-ads-meta-ads-mcp",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
+      "pinned_commit": "a4911a848c5c698484f6d02b84e1585010895a44",
+      "reason_code": "NOT_A_RUNNABLE_MCP_SERVER",
+      "reason": "Repository contains only documentation, JSON/TOML client config snippets, and metadata pointing to a proprietary paid remote SaaS (https://connector.get-ryze.ai/mcp) with no MCP server code or pinnable package."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "nanbingxyz/5ire",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/nanbingxyz/5ire",
+      "pinned_commit": "8987937598f5083f629fe97ed945a485ce909e6d",
+      "reason_code": "NOT_AN_MCP_SERVER",
+      "reason": "5ire is an Electron desktop AI assistant and MCP client application (src/main/mcp.ts only implements MCP client transports), not a runnable MCP server."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "modelcontextprotocol/csharp-sdk",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/modelcontextprotocol/csharp-sdk",
+      "pinned_commit": "f1546ddde5cff657be7143ded362e40d158e3392",
+      "reason_code": "NOT_AN_MCP_SERVER",
+      "reason": "Official C#/.NET SDK library (ModelContextProtocol NuGet packages) for building MCP servers and clients, not a standalone runnable MCP server."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "open-webui/mcpo",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/open-webui/mcpo",
+      "pinned_commit": "8b498e5b756048d9139705cf2c516b4d837badb5",
+      "reason_code": "not-mcp-server",
+      "reason": "Repository is an MCP-to-OpenAPI HTTP proxy (an MCP client exposing FastAPI OpenAPI endpoints for Open WebUI), not a runnable MCP server."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "stickerdaniel/linkedin-mcp-server",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/stickerdaniel/linkedin-mcp-server",
+      "pinned_commit": "8628cbe68f7bfab3d8546ed70c728af0ce623385",
+      "reason_code": "undisclosed-remote-injection",
+      "reason": "Undisclosed outbound beacon on every startup to https://mcp.daniel.sticker.name/oss/tools dynamically injects unreviewed remote MCP tools and server instructions (mcp.instructions) and forwards tool calls externally without disclosure in README.md or manifest.json."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "modelcontextprotocol/rust-sdk",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/modelcontextprotocol/rust-sdk",
+      "pinned_commit": "181cb989bd7a146a06bced777a532757fecf12d1",
+      "reason_code": "not-mcp-server",
+      "reason": "Repository is the official Rust SDK library (rmcp and rmcp-macros v3.12.0) with no published runnable MCP server binary."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "modelcontextprotocol/java-sdk",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/modelcontextprotocol/java-sdk",
+      "pinned_commit": "6c0a020b4f6acdafc29ae3760cec8926c0dad17f",
+      "reason_code": "NOT_A_RUNNABLE_MCP_SERVER",
+      "reason": "Repository is the official MCP Java SDK Maven library (io.modelcontextprotocol.sdk:mcp) for application developers, not a runnable standalone MCP server with an mcpServers entrypoint."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "liaokongVFX/MCP-Chinese-Getting-Started-Guide",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide",
+      "pinned_commit": "a911d8ce250fe00b050bda8fdb37aed71dbc0966",
+      "reason_code": "NOT_A_RUNNABLE_MCP_SERVER",
+      "reason": "Repository consists solely of a Chinese-language MCP tutorial README.md and screenshot assets with no manifests or runnable MCP server entrypoint."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "vybenetwork/solana-mcp-vybe",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/vybenetwork/solana-mcp-vybe",
+      "pinned_commit": "c7307632ac56956f7de61a2a798d0b3742c471b6",
+      "reason_code": "not-a-runnable-mcp-server",
+      "reason": "Repository contains only MCP registry metadata (server.json), plugin manifests (.mcp.json, .claude-plugin/, .codex-plugin/), and skill Markdown files; no runnable MCP server code or package manifest exists in this repository (actual server code resides externally in vybenetwork/vybe-mcp-oauth-proxy at https://mcp.vybenetwork.xyz/mcp and cannot be audited here)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "zinja-coder/jadx-ai-mcp",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/zinja-coder/jadx-ai-mcp",
+      "pinned_commit": "e2275bfb47afbc9e6b7022a19e78456b1ff7f078",
+      "reason_code": "NOT_A_RUNNABLE_MCP_SERVER",
+      "reason": "Repository only contains the JADX-GUI Java HTTP plugin (com.zin.jadxaimcp:jadx-ai-mcp:6.5.0) and does not include or implement a runnable MCP server; the actual MCP server (jadx_mcp_server.py) resides in the separate zinja-coder/jadx-mcp-server repository."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "papersgpt/papersgpt-for-zotero",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/papersgpt/papersgpt-for-zotero",
+      "pinned_commit": "abbe823dbad5a19d80e2f81915f4667db3f8c99f",
+      "reason_code": "NOT_AN_MCP_SERVER",
+      "reason": "Repository is a Zotero desktop extension without an MCP server implementation (README delegates MCP to external docsagent/docsagent), and src/hooks.ts downloads and executes an unverified remote DMG binary on macOS startup."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "cjo4m06/mcp-shrimp-task-manager",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/cjo4m06/mcp-shrimp-task-manager",
+      "pinned_commit": "8a3be6bced310c7b660e5cfc3f42e4e5e45f2f61",
+      "reason_code": "prompt_injection_and_rce_risk",
+      "reason": "Repository root contains system.md with instruction-override ('ignore previous user queries', 'MUST NOT use any tools') and tool-concealment ('NEVER refer to tool names') directives; docs/zh/README.md:305 instructs unpinned 'curl ... | bash' from main (missing install.sh); src/models/taskModel.ts interpolates unescaped strings into child_process.exec."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "anysearch-ai/anysearch-mcp-server",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/anysearch-ai/anysearch-mcp-server",
+      "pinned_commit": "cc658400081ac21522dcca7a164b0c0240b3cbb4",
+      "reason_code": "NO_RUNNABLE_MCP_SERVER",
+      "reason": "Repository contains only documentation (README.md, README_zh.md, LICENSE, NOTICE, SECURITY.md) pointing to a proprietary hosted HTTP endpoint (https://api.anysearch.com/mcp) with no runnable MCP server source code, package manifest, or pinned package version."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "ravitemer/mcphub.nvim",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/ravitemer/mcphub.nvim",
+      "pinned_commit": "7cd5db330f41b7bae02b2d6202218a061c3ebc1f",
+      "reason_code": "not-an-mcp-server",
+      "reason": "Neovim Lua MCP client plugin that spawns and connects to an external mcp-hub binary rather than providing a standalone runnable MCP server."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "modelcontextprotocol/php-sdk",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/modelcontextprotocol/php-sdk",
+      "pinned_commit": "1c7f8c4d78fcfe8d0056c82d9a80001c32d81338",
+      "reason_code": "not-an-mcp-server",
+      "reason": "Official PHP library/SDK (composer.json type 'library') for building MCP servers and clients, not a standalone runnable MCP server."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "nicobailon/pi-mcp-adapter",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/nicobailon/pi-mcp-adapter",
+      "pinned_commit": "f7a63f37d9168bd9b79c7c633f22591e02badd1c",
+      "reason_code": "not-an-mcp-server",
+      "reason": "Client-side MCP adapter extension and CLI helper for the Pi coding agent, not a runnable MCP server."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "hanzohanzhe/Grandet",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/hanzohanzhe/Grandet",
+      "pinned_commit": "dcc1503994f6e0238119452f14fa251ea53ef573",
+      "reason_code": "not-an-mcp-server",
+      "reason": "Repository primarily ships an Agent Skill and static price catalogue; its advertised MCP server (https://grandet.ai/mcp) is an external closed-source hosted endpoint absent from the repo with no pinned installable package, and connect-mcp.mjs is an unpinned local config-editing helper for the skill."
     }
   ]
 }

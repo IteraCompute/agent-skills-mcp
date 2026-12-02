@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "aoci-code": {
+      "command": "/path/to/aoci",
+      "args": [
+        "--repo",
+        "/path/to/your/repo",
+        "mcp"
+      ]
+    }
+  }
+}

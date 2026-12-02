@@ -1,0 +1,49 @@
+{
+  "id": "cursor-talk-to-figma-mcp",
+  "name": "Talk to Figma MCP",
+  "kind": "mcp",
+  "category": "frontend-ui-design",
+  "summary": "MCP server, local WebSocket relay, and Figma plugin enabling AI agents to inspect, annotate, and programmatically modify Figma designs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Talk to Figma MCP",
+      "summary": "连接 AI 智能体与 Figma 的 MCP 服务器、本地 WebSocket 中继及 Figma 插件，支持读取和编程修改设计稿。"
+    },
+    "ja": {
+      "name": "Talk to Figma MCP",
+      "summary": "AIエージェントがFigmaのデザインをプログラムで読み取り・編集できるようにするMCPサーバー、WebSocketリレー、Figmaプラグイン。"
+    },
+    "ko": {
+      "name": "Talk to Figma MCP",
+      "summary": "AI 에이전트가 Figma 디자인을 프로그래밍 방식으로 읽고 수정할 수 있도록 연결하는 MCP 서버, WebSocket 릴레이 및 Figma 플러그인."
+    }
+  },
+  "tags": [
+    "mcp",
+    "figma",
+    "ui-design",
+    "design-system",
+    "websocket",
+    "cursor"
+  ],
+  "upstream_url": "https://github.com/grab/cursor-talk-to-figma-mcp",
+  "upstream_repo": "grab/cursor-talk-to-figma-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "ddd90f3a6d454ea0b2fc29f1b084f50fd062b880",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 7144,
+    "pushed_at": "2026-07-26T07:14:26Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.3.5"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Genuine Figma MCP server; plugin UI sends disclosed anonymous GA4 usage events and local WebSocket relay lacks token auth."
+  }
+}

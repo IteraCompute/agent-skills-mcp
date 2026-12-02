@@ -1,0 +1,49 @@
+{
+  "id": "jshookmcp",
+  "name": "jshookmcp",
+  "kind": "mcp",
+  "category": "security-compliance-audit",
+  "summary": "Search-first MCP server for authorized JavaScript reverse engineering, CDP debugging, deobfuscation, WASM analysis, and network inspection.",
+  "i18n": {
+    "zh-CN": {
+      "name": "jshookmcp（JS 逆向与安全分析 MCP）",
+      "summary": "面向 AI 智能体的搜索优先型 JavaScript 逆向工程与安全分析 MCP 服务器，集成浏览器 Hook、CDP 调试、反混淆与 WASM 分析工具。"
+    },
+    "ja": {
+      "name": "jshookmcp (JS リバースエンジニアリング MCP)",
+      "summary": "ブラウザフック、CDP デバッグ、AST 難読化解除、WASM 解析などを統合した検索優先型の JS リバースエンジニアリング MCP サーバー。"
+    },
+    "ko": {
+      "name": "jshookmcp (JS 리버스 엔지니어링 MCP)",
+      "summary": "브라우저 후킹, CDP 디버깅, 난독화 해제 및 WASM 분석 도구를 제공하는 검색 우선형 JavaScript 리버스 엔지니어링 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "reverse-engineering",
+    "javascript",
+    "cdp",
+    "deobfuscation",
+    "wasm",
+    "security-analysis"
+  ],
+  "upstream_url": "https://github.com/vmoranv/jshookmcp",
+  "upstream_repo": "vmoranv/jshookmcp",
+  "upstream_path": ".",
+  "pinned_commit": "ade8af47984b2980dbe27189759f62f2fbe74d18",
+  "license_spdx": "GPL-family",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2140,
+    "pushed_at": "2026-12-01T12:59:19Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.4.9"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 7,
+    "notes": "Dual-use JS reverse-engineering MCP server (@jshookmcp/jshook v0.4.9). Disclosed opt-out OTLP telemetry is on by default (disable via JSHOOK_OBSERVABILITY_EXPORTER=none); memory injection gated by JSHOOK_INJECTION_ENABLE=1."
+  }
+}

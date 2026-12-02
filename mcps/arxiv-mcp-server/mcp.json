@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "arxiv-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "arxiv-mcp-server==0.8.2",
+        "--storage-path",
+        "/path/to/arxiv-papers"
+      ],
+      "env": {
+        "ARXIV_STORAGE_PATH": "/path/to/arxiv-papers",
+        "SEMANTIC_SCHOLAR_API_KEY": "YOUR_OPTIONAL_SEMANTIC_SCHOLAR_API_KEY"
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "browser-tools-mcp",
+  "name": "BrowserTools MCP",
+  "kind": "mcp",
+  "category": "browser-automation",
+  "summary": "MCP server and Chrome extension streaming console logs, network traffic, screenshots, and Lighthouse audits from your logged-in Chrome session.",
+  "i18n": {
+    "zh-CN": {
+      "name": "BrowserTools MCP",
+      "summary": "从已登录的 Chrome 会话实时获取控制台日志、网络请求、截图和 Lighthouse 审计的 MCP 服务器与浏览器扩展。"
+    },
+    "ja": {
+      "name": "BrowserTools MCP",
+      "summary": "ログイン中のChromeセッションからコンソールログ、ネットワーク通信、スクリーンショット、Lighthouse監査を取得するMCPサーバーおよび拡張機能。"
+    },
+    "ko": {
+      "name": "BrowserTools MCP",
+      "summary": "로그인된 Chrome 세션의 콘솔 로그, 네트워크 요청, 스크린샷 및 Lighthouse 감사를 스트리밍하는 MCP 서버 및 브라우저 확장 프로그램."
+    }
+  },
+  "tags": [
+    "mcp",
+    "browser",
+    "chrome",
+    "devtools",
+    "lighthouse",
+    "debugging"
+  ],
+  "upstream_url": "https://github.com/AgentDeskAI/browser-tools-mcp",
+  "upstream_repo": "AgentDeskAI/browser-tools-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "2b30d11677e73e09bfab72c479be83f2836da425",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 7347,
+    "pushed_at": "2026-10-28T19:06:19Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.5"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 19,
+    "notes": "Clean v2 rewrite with loopback binding, bearer auth, credential scrubbing, and SSRF guards; requires companion Chrome extension."
+  }
+}

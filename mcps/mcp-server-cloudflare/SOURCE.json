@@ -1,0 +1,48 @@
+{
+  "id": "mcp-server-cloudflare",
+  "name": "Cloudflare MCP Server",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "Official Cloudflare remote Streamable HTTP MCP servers for Docs, Browser Run, Containers, DEX, CASB, and Blog.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Cloudflare MCP 服务器",
+      "summary": "Cloudflare 官方远程 Streamable HTTP MCP 服务器套件，覆盖文档检索、浏览器渲染、沙盒容器、DEX 与 CASB。"
+    },
+    "ja": {
+      "name": "Cloudflare MCP サーバー",
+      "summary": "Docs、Browser Run、Containers、DEX、CASB、Blog 向けの Cloudflare 公式リモート Streamable HTTP MCP サーバー群。"
+    },
+    "ko": {
+      "name": "Cloudflare MCP 서버",
+      "summary": "Docs, Browser Run, Containers, DEX, CASB 및 Blog용 공식 Cloudflare 원격 Streamable HTTP MCP 서버 모음."
+    }
+  },
+  "tags": [
+    "cloudflare",
+    "workers",
+    "streamable-http",
+    "browser-rendering",
+    "cloud-infra"
+  ],
+  "upstream_url": "https://github.com/cloudflare/mcp-server-cloudflare",
+  "upstream_repo": "cloudflare/mcp-server-cloudflare",
+  "upstream_path": ".",
+  "pinned_commit": "a21972e219289337731a066befb5c66886b9ce7b",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 4508,
+    "pushed_at": "2026-10-22T15:21:16Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official Cloudflare remote Streamable HTTP MCP servers; 0 preflight findings. Some legacy apps/ servers are deprecated in favor of cloudflare/mcp."
+  }
+}

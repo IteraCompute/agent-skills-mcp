@@ -1,0 +1,47 @@
+{
+  "id": "duckduckgo-mcp-server",
+  "name": "DuckDuckGo MCP Server",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "DuckDuckGo MCP server offering rate-limited web search and SSRF-guarded webpage fetching with clean text and Markdown parsing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "DuckDuckGo MCP Server",
+      "summary": "基于 DuckDuckGo 的 MCP 服务器，提供带限流与 SSRF 防护的网页搜索、正文抓取及 Markdown 解析。"
+    },
+    "ja": {
+      "name": "DuckDuckGo MCP Server",
+      "summary": "レート制限と SSRF 保護を備え、DuckDuckGo 検索および Web ページの本文・Markdown 抽出を行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "DuckDuckGo MCP Server",
+      "summary": "속도 제한과 SSRF 보호 기능을 갖추고 DuckDuckGo 웹 검색 및 페이지 텍스트·Markdown 추출을 제공하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "duckduckgo",
+    "web-search",
+    "web-scraping",
+    "ssrf-protected",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/nickclyde/duckduckgo-mcp-server",
+  "upstream_repo": "nickclyde/duckduckgo-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "8182af3f2295017ca90527a924f48147fbf18d5b",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1598,
+    "pushed_at": "2026-09-04T18:31:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 7,
+    "notes": "DuckDuckGo MCP v0.7.0; preflight findings are .gitignore and SSRF unit-test IPs; strong SSRF guard implemented."
+  }
+}

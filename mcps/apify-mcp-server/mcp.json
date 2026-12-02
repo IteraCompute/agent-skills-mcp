@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "apify-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server@0.23.0"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}

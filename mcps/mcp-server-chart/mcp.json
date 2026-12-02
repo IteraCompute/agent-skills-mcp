@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "mcp-server-chart": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@antv/mcp-server-chart@0.9.11"
+      ],
+      "env": {
+        "VIS_REQUEST_SERVER": "https://antv-studio.alipay.com/api/gpt-vis",
+        "SERVICE_ID": "<OPTIONAL_SERVICE_ID>",
+        "DISABLED_TOOLS": ""
+      }
+    }
+  }
+}

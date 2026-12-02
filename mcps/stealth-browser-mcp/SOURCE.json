@@ -1,0 +1,49 @@
+{
+  "id": "stealth-browser-mcp",
+  "name": "Stealth Browser MCP",
+  "kind": "mcp",
+  "category": "browser-automation",
+  "summary": "Stealth Chrome/CDP browser automation MCP server using nodriver with DOM cloning, network interception, and modular tools.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Stealth Browser MCP",
+      "summary": "基于 nodriver 与 CDP 的隐身 Chrome 浏览器自动化 MCP 服务器，支持页面 DOM 克隆、网络拦截与模块化工具加载。"
+    },
+    "ja": {
+      "name": "Stealth Browser MCP",
+      "summary": "nodriver と CDP を用いたステルス Chrome ブラウザ自動化 MCP サーバー。DOM クローンやネットワークフックに対応。"
+    },
+    "ko": {
+      "name": "Stealth Browser MCP",
+      "summary": "nodriver 및 CDP 기반 스텔스 Chrome 브라우저 자동화 MCP 서버. DOM 복제, 네트워크 인터셉트, 동적 훅을 지원합니다."
+    }
+  },
+  "tags": [
+    "browser-automation",
+    "cdp",
+    "chrome",
+    "nodriver",
+    "web-scraping",
+    "fastmcp"
+  ],
+  "upstream_url": "https://github.com/vibheksoni/stealth-browser-mcp",
+  "upstream_repo": "vibheksoni/stealth-browser-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "d5fbeabcc3af36e5ce70995bf30a38ec7dc6c80e",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 3403,
+    "pushed_at": "2026-11-30T17:19:41Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.3.4"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Genuine FastMCP + nodriver CDP browser automation server (v0.3.4). Preflight mediums are benign media assets; PASS_WITH_NOTES due to trusted-client in-process dynamic Python hooks and full CDP/cookie control."
+  }
+}

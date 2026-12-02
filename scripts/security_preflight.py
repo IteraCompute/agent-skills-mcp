@@ -19,6 +19,19 @@ from pathlib import Path
 from typing import Iterable
 
 SKIP_DIRS = {".git", "__pycache__", ".pytest_cache", ".venv", "venv"}
+SKIP_SCAN_FILENAMES = {
+    "package-lock.json",
+    "pnpm-lock.yaml",
+    "yarn.lock",
+    "bun.lock",
+    "bun.lockb",
+    "uv.lock",
+    "poetry.lock",
+    "Cargo.lock",
+    "go.sum",
+    "composer.lock",
+    "Gemfile.lock",
+}
 
 BINARY_HIGH_EXTS = {
     ".exe",
@@ -476,6 +489,9 @@ def scan_directory(
                 )
             continue
 
+        if fpath.name in SKIP_SCAN_FILENAMES or size > 2_000_000:
+            continue
+
         text = raw.decode("utf-8", errors="replace")
 
         if fpath.name.lower() in {"license", "license.md", "license.txt", "copying"} and detected_license is None:
@@ -489,8 +505,10 @@ def scan_directory(
         for line_no, line in enumerate(text.splitlines(), start=1):
             if len(findings) >= max_findings:
                 break
+            # Bound per-line regex scan window to prevent catastrophic backtracking on minified bundles.
+            scan_line = line[:4096] if len(line) > 4096 else line
             for severity, rule_id, pattern, message in RULES:
-                if pattern.search(line):
+                if pattern.search(scan_line):
                     findings.append(
                         Finding(
                             severity=severity,
@@ -498,7 +516,7 @@ def scan_directory(
                             path=rel,
                             line=line_no,
                             message=message,
-                            snippet=line.strip()[:160],
+                            snippet=scan_line.strip()[:160],
                         )
                     )
                     if len(findings) >= max_findings:

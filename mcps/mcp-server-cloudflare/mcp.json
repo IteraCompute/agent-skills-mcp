@@ -1,0 +1,40 @@
+{
+  "mcpServers": {
+    "cloudflare-docs": {
+      "type": "streamable-http",
+      "url": "https://docs.mcp.cloudflare.com/mcp"
+    },
+    "cloudflare-browser": {
+      "type": "streamable-http",
+      "url": "https://browser.mcp.cloudflare.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CLOUDFLARE_API_TOKEN}"
+      }
+    },
+    "cloudflare-containers": {
+      "type": "streamable-http",
+      "url": "https://containers.mcp.cloudflare.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CLOUDFLARE_API_TOKEN}"
+      }
+    },
+    "cloudflare-dex": {
+      "type": "streamable-http",
+      "url": "https://dex.mcp.cloudflare.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CLOUDFLARE_API_TOKEN}"
+      }
+    },
+    "cloudflare-casb": {
+      "type": "streamable-http",
+      "url": "https://casb.mcp.cloudflare.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CLOUDFLARE_API_TOKEN}"
+      }
+    },
+    "cloudflare-blog": {
+      "type": "streamable-http",
+      "url": "https://blog.mcp.cloudflare.com/mcp"
+    }
+  }
+}

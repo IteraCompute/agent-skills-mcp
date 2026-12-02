@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "matlab": {
+      "command": "/fullpath/to/matlab-mcp-server",
+      "args": [
+        "--disable-telemetry=true"
+      ],
+      "env": {
+        "MW_MCP_SERVER_MATLAB_ROOT": "/path/to/MATLAB/R2026a"
+      }
+    }
+  }
+}

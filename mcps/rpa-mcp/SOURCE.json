@@ -1,0 +1,49 @@
+{
+  "id": "rpa-mcp",
+  "name": "Ui.Vision RPA MCP Server",
+  "kind": "mcp",
+  "category": "browser-automation",
+  "summary": "Browser and desktop RPA MCP server via Ui.Vision extension with OCR, image recognition, JS macro automation, and real mouse/keyboard input.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Ui.Vision RPA MCP 服务器",
+      "summary": "基于 Ui.Vision 扩展的浏览器与桌面自动化 MCP 服务器，支持 OCR、图像识别、JS 宏及键鼠控制。"
+    },
+    "ja": {
+      "name": "Ui.Vision RPA MCP サーバー",
+      "summary": "OCR・画像認識・JSマクロ・マウス/キーボード操作でブラウザとデスクトップを自動化するUi.Vision MCPブリッジサーバー。"
+    },
+    "ko": {
+      "name": "Ui.Vision RPA MCP 서버",
+      "summary": "OCR, 이미지 인식, JS 매크로 및 마우스/키보드 입력으로 브라우저와 데스크톱을 자동화하는 Ui.Vision MCP 브리지입니다."
+    }
+  },
+  "tags": [
+    "rpa",
+    "browser-automation",
+    "desktop-automation",
+    "ocr",
+    "uivision",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/A9T9/RPA",
+  "upstream_repo": "A9T9/RPA",
+  "upstream_path": ".",
+  "pinned_commit": "17b6302f1617b838efe2b26d3ef19c2face81350",
+  "license_spdx": "AGPL-family",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2114,
+    "pushed_at": "2026-12-02T01:46:34Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.7.18"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "Benign MCP bridge (uivision-mcp-bridge@1.7.18) for Ui.Vision extension; critical finding is a harmless comment, WASM modules are for visual search."
+  }
+}

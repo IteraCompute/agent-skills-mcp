@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "cheatengine": {
+      "command": "python",
+      "args": [
+        "/path/to/cheatengine-mcp-bridge/MCP_Server/mcp_cheatengine.py"
+      ],
+      "env": {
+        "CE_MCP_TIMEOUT": "30",
+        "CE_MCP_TRANSPORT": "pipe"
+      }
+    }
+  }
+}

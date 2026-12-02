@@ -1,0 +1,48 @@
+{
+  "id": "mcp-server-chart",
+  "name": "MCP Server Chart",
+  "kind": "mcp",
+  "category": "data-analysis-visualization",
+  "summary": "AntV MCP server generating 26+ charts, diagrams, pivot tables, and China maps via stdio, SSE, or Streamable HTTP.",
+  "i18n": {
+    "zh-CN": {
+      "name": "AntV 图表 MCP 服务器",
+      "summary": "基于 AntV 的图表生成 MCP 服务器，支持 stdio/SSE/Streamable HTTP 与 26+ 种图表、流程图及透视表。"
+    },
+    "ja": {
+      "name": "AntV チャート MCP サーバー",
+      "summary": "26種類以上のチャート・図表・ピボットテーブル・地図を生成する AntV 製 MCP サーバー（stdio/SSE/Streamable HTTP 対応）。"
+    },
+    "ko": {
+      "name": "AntV 차트 MCP 서버",
+      "summary": "stdio, SSE, Streamable HTTP로 26종 이상의 차트, 다이어그램, 피벗 테이블, 지도를 생성하는 AntV MCP 서버."
+    }
+  },
+  "tags": [
+    "antv",
+    "charts",
+    "data-visualization",
+    "diagrams",
+    "mcp-server"
+  ],
+  "upstream_url": "https://github.com/antvis/mcp-server-chart",
+  "upstream_repo": "antvis/mcp-server-chart",
+  "upstream_path": ".",
+  "pinned_commit": "e2a8fb7c185e17c75c067817ff1a2acfddf49aa1",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 4423,
+    "pushed_at": "2026-08-27T01:50:14Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.9.11"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Genuine TypeScript MCP server (@antv/mcp-server-chart@0.9.11). Note default external chart-rendering API VIS_REQUEST_SERVER."
+  }
+}

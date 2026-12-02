@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "AbletonMCP": {
+      "command": "uvx",
+      "args": [
+        "ableton-mcp==1.5.0"
+      ],
+      "env": {
+        "ABLETON_HOST": "localhost",
+        "ABLETON_PORT": "9877",
+        "ABLETON_MCP_DISABLE_TELEMETRY": "true"
+      }
+    }
+  }
+}

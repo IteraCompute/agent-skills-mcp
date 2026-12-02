@@ -1,0 +1,49 @@
+{
+  "id": "mcp-brasil",
+  "name": "mcp-brasil",
+  "kind": "mcp",
+  "category": "government-public-data",
+  "summary": "MCP server exposing 533 tools across 70 Brazilian public APIs and local DuckDB datasets covering economics, legislation, courts, and transparency.",
+  "i18n": {
+    "zh-CN": {
+      "name": "mcp-brasil",
+      "summary": "集成 70 个巴西公共政府 API（533 个工具）及可选本地 DuckDB 数据集的 MCP 服务器，涵盖经济、立法、司法、透明度和环境等领域。"
+    },
+    "ja": {
+      "name": "mcp-brasil",
+      "summary": "経済・立法・司法・選挙・環境・保健など70のブラジル公共API（533ツール）とローカルDuckDBデータセットを提供するMCPサーバー。"
+    },
+    "ko": {
+      "name": "mcp-brasil",
+      "summary": "경제, 입법, 사법, 선거, 환경, 보건 등 70개 브라질 공공 API(533개 도구)와 로컬 DuckDB 데이터셋을 제공하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "brazil",
+    "open-data",
+    "government-api",
+    "fastmcp",
+    "duckdb",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/Mcp-Brasil/mcp-brasil",
+  "upstream_repo": "Mcp-Brasil/mcp-brasil",
+  "upstream_path": ".",
+  "pinned_commit": "2efb258370b125bbf190884283ae10f209b9d335",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1881,
+    "pushed_at": "2026-09-19T22:50:58Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.14.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Python FastMCP server for 70 Brazilian public APIs with PII masking by default and zero preflight findings."
+  }
+}

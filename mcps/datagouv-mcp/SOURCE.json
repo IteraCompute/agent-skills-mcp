@@ -1,0 +1,49 @@
+{
+  "id": "datagouv-mcp",
+  "name": "data.gouv.fr MCP Server",
+  "kind": "mcp",
+  "category": "data-analysis-visualization",
+  "summary": "Official data.gouv.fr MCP server to search French national open datasets, inspect OpenAPI dataservices, and query tabular data.",
+  "i18n": {
+    "zh-CN": {
+      "name": "data.gouv.fr MCP 服务",
+      "summary": "法国国家开放数据平台 data.gouv.fr 官方 MCP 服务器，支持检索公开数据集、查询表格数据、查看 API 规范与统计指标。"
+    },
+    "ja": {
+      "name": "data.gouv.fr MCP サーバー",
+      "summary": "フランス国立オープンデータ基盤 data.gouv.fr のデータセット検索・表データ照会・API 仕様取得を行う公式 MCP サーバーです。"
+    },
+    "ko": {
+      "name": "data.gouv.fr MCP 서버",
+      "summary": "프랑스 국가 오픈데이터 플랫폼 data.gouv.fr의 데이터셋 검색, 표 데이터 조회, OpenAPI 명세 확인을 지원하는 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "open-data",
+    "data-gouv-fr",
+    "france",
+    "datasets",
+    "tabular-data",
+    "python"
+  ],
+  "upstream_url": "https://github.com/datagouv/datagouv-mcp",
+  "upstream_repo": "datagouv/datagouv-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "cc126ea702627d77564d6d08b40cf47c6096b99f",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1644,
+    "pushed_at": "2026-11-20T15:54:22Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.3"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 5,
+    "notes": "Official French Open Data (data.gouv.fr) MCP server; all 5 raw-IP preflight findings are SSRF protection tests; Streamable HTTP only, opt-in telemetry."
+  }
+}

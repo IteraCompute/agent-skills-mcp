@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "pg-aiguide": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@tigerdata/pg-aiguide@0.6.1",
+        "stdio"
+      ],
+      "env": {
+        "PGHOST": "localhost",
+        "PGPORT": "5432",
+        "PGDATABASE": "tsdb",
+        "PGUSER": "tsdbadmin",
+        "PGPASSWORD": "<your-pg-password>",
+        "DB_SCHEMA": "docs",
+        "OPENAI_API_KEY": "<your-openai-api-key>"
+      }
+    }
+  }
+}

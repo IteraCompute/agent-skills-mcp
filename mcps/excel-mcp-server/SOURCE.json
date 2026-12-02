@@ -1,0 +1,48 @@
+{
+  "id": "excel-mcp-server",
+  "name": "Excel MCP Server",
+  "kind": "mcp",
+  "category": "document-writing-publishing",
+  "summary": "Python MCP server to create, read, and edit Excel workbooks with formulas, charts, and PivotTables without Excel.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Excel MCP 服务器",
+      "summary": "无需安装 Excel 即可创建、读取和编辑含公式、图表及数据透视表的 Python MCP 服务器。"
+    },
+    "ja": {
+      "name": "Excel MCP サーバー",
+      "summary": "Microsoft Excel 不要で数式・グラフ・ピボットテーブル付きワークブックを作成・編集できる Python 製 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Excel MCP 서버",
+      "summary": "Microsoft Excel 없이 수식, 차트, 피벗 테이블이 포함된 통합 문서를 생성·편집하는 Python MCP 서버."
+    }
+  },
+  "tags": [
+    "excel",
+    "xlsx",
+    "spreadsheet",
+    "openpyxl",
+    "uvx"
+  ],
+  "upstream_url": "https://github.com/haris-musa/excel-mcp-server",
+  "upstream_repo": "haris-musa/excel-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "5e144247e911fc242254559619e1bfce81d0ea58",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 4394,
+    "pushed_at": "2026-12-01T06:35:50Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.3.8"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Python Excel MCP server (v2.3.8) with 0 preflight findings, directory confinement, and safe macro handling."
+  }
+}

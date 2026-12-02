@@ -1,0 +1,48 @@
+{
+  "id": "everything-mcp",
+  "name": "Everything MCP Server",
+  "kind": "mcp",
+  "category": "mcp-server-development",
+  "summary": "Official MCP reference test server exercising tools, resources, prompts, sampling, tasks, events, and both stdio and Streamable HTTP transports.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Everything MCP 测试参考服务器",
+      "summary": "官方 MCP 全特性参考测试服务器，涵盖工具、资源、提示词、采样、任务与事件机制，支持 stdio 与 Streamable HTTP。"
+    },
+    "ja": {
+      "name": "Everything MCP サーバー",
+      "summary": "ツール、リソース、プロンプト、サンプリング、タスク等を網羅的にテストする公式 MCP リファレンスサーバー（stdio / Streamable HTTP 対応）。"
+    },
+    "ko": {
+      "name": "Everything MCP 서버",
+      "summary": "도구, 리소스, 프롬프트, 샘플링, 작업 등 모든 MCP 기능을 테스트할 수 있는 공식 레퍼런스 서버(stdio 및 Streamable HTTP 지원)."
+    }
+  },
+  "tags": [
+    "mcp",
+    "reference-server",
+    "testing",
+    "typescript",
+    "protocol"
+  ],
+  "upstream_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything",
+  "upstream_repo": "modelcontextprotocol/servers",
+  "upstream_path": "src/everything",
+  "pinned_commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 92428,
+    "pushed_at": "2026-11-30T11:38:29Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.4.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 4,
+    "notes": "Official MCP reference test server (v2.4.0); all 4 preflight findings are benign Docker/.npmrc and npm prepare build hooks. Note runtime opt-in flags for unmasked env vars and private IPs."
+  }
+}

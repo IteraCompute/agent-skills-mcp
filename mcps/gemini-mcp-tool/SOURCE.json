@@ -1,0 +1,49 @@
+{
+  "id": "gemini-mcp-tool",
+  "name": "Gemini MCP Tool",
+  "kind": "mcp",
+  "category": "agent-workflow-orchestration",
+  "summary": "MCP server enabling AI assistants to delegate large-codebase analysis, file inspection, and brainstorming to Google Gemini CLI or Antigravity CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Gemini MCP Tool",
+      "summary": "支持 AI 助手将大型代码库分析、文件检查与头脑风暴任务委派给 Google Gemini CLI 或 Antigravity CLI 的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Gemini MCP Tool",
+      "summary": "AIアシスタントからGoogle Gemini CLIやAntigravity CLIへ大規模コードベース解析、ファイル調査、ブレインストーミングを委譲できるMCPサーバー。"
+    },
+    "ko": {
+      "name": "Gemini MCP Tool",
+      "summary": "AI 어시스턴트가 대규모 코드베이스 분석, 파일 검사 및 브레인스토밍을 Google Gemini CLI 또는 Antigravity CLI에 위임할 수 있는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "gemini",
+    "antigravity",
+    "codebase-analysis",
+    "multi-agent",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/jamubc/gemini-mcp-tool",
+  "upstream_repo": "jamubc/gemini-mcp-tool",
+  "upstream_path": ".",
+  "pinned_commit": "588e73dfff07c29f5eeec988e886b46cc8cd6330",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2316,
+    "pushed_at": "2026-11-15T03:06:12Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.1.8"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Safe local CLI wrapper MCP server; preflight findings are error-text install hints, allowlisted gemini/agy subprocess calls, and CVE-2026-0755 @file path traversal guards."
+  }
+}

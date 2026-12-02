@@ -1,0 +1,48 @@
+{
+  "id": "memory-mcp",
+  "name": "Memory MCP Server",
+  "kind": "mcp",
+  "category": "agent-memory-context",
+  "summary": "Official MCP server providing persistent assistant memory backed by a local JSONL knowledge graph of entities, typed relations, and atomic observations.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Memory 知识图谱记忆 MCP 服务器",
+      "summary": "官方持久化记忆 MCP 服务器，基于本地 JSONL 知识图谱存储实体、关系与观察记录，支持多进程文件锁与跨会话上下文记忆。"
+    },
+    "ja": {
+      "name": "Memory MCP サーバー",
+      "summary": "エンティティ、リレーション、オブザベーションからなるローカル JSONL ナレッジグラフで永続的なアシスタント記憶を提供する公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Memory MCP 서버",
+      "summary": "엔티티, 관계, 관찰 내용으로 구성된 로컬 JSONL 지식 그래프를 통해 지속적인 어시스턴트 메모리를 제공하는 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "memory",
+    "knowledge-graph",
+    "persistence",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+  "upstream_repo": "modelcontextprotocol/servers",
+  "upstream_path": "src/memory",
+  "pinned_commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 92428,
+    "pushed_at": "2026-11-30T11:38:29Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.2.2"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 4,
+    "notes": "Official MCP Memory server (v2.2.2); 4 high Docker/.npmrc/prepare findings and 4 medium spawn/spawnSync findings in __tests__/ are benign. Set MEMORY_FILE_PATH to persist graph outside node_modules."
+  }
+}

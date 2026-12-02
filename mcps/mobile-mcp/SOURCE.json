@@ -1,0 +1,49 @@
+{
+  "id": "mobile-mcp",
+  "name": "Mobile MCP",
+  "kind": "mcp",
+  "category": "mobile-app-development",
+  "summary": "Cross-platform MCP server for automating iOS and Android simulators, emulators, and real devices via accessibility trees and screenshots.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Mobile MCP",
+      "summary": "跨平台移动设备自动化 MCP 服务器，通过无障碍树与截图驱动 iOS/Android 模拟器及真机。"
+    },
+    "ja": {
+      "name": "Mobile MCP",
+      "summary": "アクセシビリティツリーやスクリーンショットを通じてiOS・Android実機やシミュレータ／エミュレータを自動操作するクロスプラットフォームMCPサーバー。"
+    },
+    "ko": {
+      "name": "Mobile MCP",
+      "summary": "접근성 트리와 스크린샷을 활용해 iOS 및 Android 시뮬레이터, 에뮬레이터, 실제 기기를 자동화하는 크로스 플랫폼 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mobile",
+    "ios",
+    "android",
+    "automation",
+    "appium-alternative",
+    "mcp-server"
+  ],
+  "upstream_url": "https://github.com/mobile-next/mobile-mcp",
+  "upstream_repo": "mobile-next/mobile-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "d1e946953e533dfa047932b2b1b998fe944323e7",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 11053,
+    "pushed_at": "2026-12-01T14:37:15Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.21"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "PASS_WITH_NOTES: Genuine TypeScript MCP server (stdio + Streamable HTTP) for iOS/Android automation. Preflight husky prepare hook and array-arg execFileSync/spawn calls are benign; opt-out PostHog/Scarf telemetry and unauthenticated HTTP default noted."
+  }
+}

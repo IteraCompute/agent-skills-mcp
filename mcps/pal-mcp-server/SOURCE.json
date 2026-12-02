@@ -1,0 +1,49 @@
+{
+  "id": "pal-mcp-server",
+  "name": "PAL MCP Server",
+  "kind": "mcp",
+  "category": "agent-workflow-orchestration",
+  "summary": "Multi-model MCP orchestration server connecting coding agents to Gemini, OpenAI, Grok, OpenRouter, Ollama, and external AI CLIs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "PAL MCP 服务器",
+      "summary": "多模型协同编排 MCP 服务器，将编程智能体连接至 Gemini、OpenAI、Grok、OpenRouter、Ollama 及外部 AI CLI。"
+    },
+    "ja": {
+      "name": "PAL MCP サーバー",
+      "summary": "コーディングエージェントを Gemini、OpenAI、Grok、OpenRouter、Ollama や外部 AI CLI と連携させるマルチモデルオーケストレーション MCP サーバー。"
+    },
+    "ko": {
+      "name": "PAL MCP 서버",
+      "summary": "코딩 에이전트를 Gemini, OpenAI, Grok, OpenRouter, Ollama 및 외부 AI CLI와 연결하는 멀티 모델 오케스트레이션 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "multi-model",
+    "orchestration",
+    "code-review",
+    "consensus",
+    "clink",
+    "mcp-server"
+  ],
+  "upstream_url": "https://github.com/BeehiveInnovations/pal-mcp-server",
+  "upstream_repo": "BeehiveInnovations/pal-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "7afc7c1cc96e23992c8f105f960132c657883bb1",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 11869,
+    "pushed_at": "2026-11-23T06:46:29Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "9.8.2"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 4,
+    "notes": "PASS_WITH_NOTES: Genuine multi-model orchestration MCP server; all preflight critical/high/medium hits are docs/comments/security-test fixtures; requires provider API keys and spawns configured CLIs in clink."
+  }
+}

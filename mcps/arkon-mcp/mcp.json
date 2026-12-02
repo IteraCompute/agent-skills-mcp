@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "arkon": {
+      "url": "http://localhost:5055/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_ARKON_MCP_TOKEN>"
+      }
+    }
+  }
+}

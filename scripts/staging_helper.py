@@ -61,13 +61,17 @@ def cmd_clone(slug: str, repo_url: str, branch: str = "") -> dict:
     if branch:
         cmd.extend(["--branch", branch])
     cmd.extend([repo_url, str(target)])
+    env = os.environ.copy()
+    env["GIT_LFS_SKIP_SMUDGE"] = "1"
+    env["GIT_TERMINAL_PROMPT"] = "0"
     proc = subprocess.run(
         cmd,
         capture_output=True,
         text=True,
         encoding="utf-8",
         errors="replace",
-        timeout=120,
+        timeout=90,
+        env=env,
     )
     if proc.returncode != 0:
         raise RuntimeError(f"git clone failed: {proc.stderr.strip()}")

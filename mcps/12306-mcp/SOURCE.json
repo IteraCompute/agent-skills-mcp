@@ -1,0 +1,49 @@
+{
+  "id": "12306-mcp",
+  "name": "12306-mcp",
+  "kind": "mcp",
+  "category": "travel-transportation",
+  "summary": "MCP server querying China Railway 12306 train tickets, station codes, transfer routes, and stop schedules over stdio or HTTP/SSE.",
+  "i18n": {
+    "zh-CN": {
+      "name": "12306-mcp",
+      "summary": "基于 MCP 协议的 12306 铁路车票查询服务，支持车站代码检索、余票查询、中转方案与列车经停站查询（支持 stdio 与 HTTP/SSE）。"
+    },
+    "ja": {
+      "name": "12306-mcp",
+      "summary": "中国鉄路 12306 の駅コード・直通/乗換切符・停車駅時刻表を stdio または HTTP/SSE で照会できる MCP サーバー。"
+    },
+    "ko": {
+      "name": "12306-mcp",
+      "summary": "중국 철도 12306 역 코드, 직통/환승 승차권 및 정차역 시간표를 stdio 또는 HTTP/SSE로 조회하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "12306",
+    "railway",
+    "train-tickets",
+    "travel",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/Joooook/12306-mcp",
+  "upstream_repo": "Joooook/12306-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "ff6439da6f63d7d72181abea4568abd69878c600",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2485,
+    "pushed_at": "2026-07-31T06:22:59Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.3.10"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Clean TypeScript 12306 railway ticket search MCP server (v0.3.10) supporting stdio and HTTP/SSE; prepare script only runs tsc build."
+  }
+}

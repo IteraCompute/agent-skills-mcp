@@ -1,0 +1,48 @@
+{
+  "id": "git-mcp",
+  "name": "Git MCP Server",
+  "kind": "mcp",
+  "category": "git-project-management",
+  "summary": "Official MCP server for inspecting status, diffs, logs, branches, and remotes, and committing, staging, checking out, or merging Git repositories.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Git 仓库操作 MCP 服务器",
+      "summary": "官方 Git 仓库管理 MCP 服务器，支持状态查询、Diff 对比、提交历史、分支与远程仓库查看，以及暂存、提交、切换分支和合并操作。"
+    },
+    "ja": {
+      "name": "Git MCP サーバー",
+      "summary": "Git リポジトリのステータス、差分、履歴、ブランチ、リモートの参照およびステージング、コミット、チェックアウト、マージを行う公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Git MCP 서버",
+      "summary": "Git 저장소의 상태, diff, 로그, 브랜치, 원격 정보 조회 및 스테이징, 커밋, 체크아웃, 병합을 지원하는 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "git",
+    "version-control",
+    "python",
+    "repository"
+  ],
+  "upstream_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+  "upstream_repo": "modelcontextprotocol/servers",
+  "upstream_path": "src/git",
+  "pinned_commit": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 92428,
+    "pushed_at": "2026-11-30T11:38:29Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2026.11.27"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official MCP Git server (v2026.11.27); 0 preflight findings. Strong repo hardening disables repo-local hooks/drivers; recommend setting --repository in production."
+  }
+}

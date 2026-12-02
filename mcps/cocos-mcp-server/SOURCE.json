@@ -1,0 +1,49 @@
+{
+  "id": "cocos-mcp-server",
+  "name": "Cocos Creator MCP Server",
+  "kind": "mcp",
+  "category": "game-development",
+  "summary": "Cocos Creator 3.8.6+ editor extension exposing 50 consolidated HTTP MCP tools for scene, node, component, prefab, asset, and build automation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Cocos Creator MCP 服务器插件",
+      "summary": "面向 Cocos Creator 3.8.6+ 的编辑器扩展，提供 50 个集成 HTTP MCP 工具，覆盖场景、节点、组件、预制体、资源与构建自动化控制。"
+    },
+    "ja": {
+      "name": "Cocos Creator MCP サーバー",
+      "summary": "Cocos Creator 3.8.6+ 向けエディター拡張。シーン、ノード、コンポーネント、プレハブ、アセット、ビルド操作を50個の統合HTTP MCPツールとして公開します。"
+    },
+    "ko": {
+      "name": "Cocos Creator MCP 서버",
+      "summary": "Cocos Creator 3.8.6+ 에디터 확장 플러그인으로, 씬·노드·컴포넌트·프리팹·에셋·빌드 자동화를 위한 50개의 통합 HTTP MCP 도구를 제공합니다."
+    }
+  },
+  "tags": [
+    "cocos-creator",
+    "game-development",
+    "game-engine",
+    "mcp",
+    "http",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/DaxianLee/cocos-mcp-server",
+  "upstream_repo": "DaxianLee/cocos-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "a5db895b3299dccd78979ca0268193e4b6ebf037",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1512,
+    "pushed_at": "2026-07-08T07:19:28Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.5.4"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Cocos Creator 3.8.6+ HTTP MCP extension (v1.5.4); preinstall check is benign; README specifies non-commercial license and advertises a paid Pro edition."
+  }
+}

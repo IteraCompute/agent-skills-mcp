@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "browser-tools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@agentdeskai/browser-tools-mcp@2.0.5"
+      ],
+      "env": {
+        "BROWSER_TOOLS_PORT": "3025",
+        "BROWSER_TOOLS_SCREENSHOT_DIR": "/path/to/screenshots"
+      }
+    }
+  }
+}

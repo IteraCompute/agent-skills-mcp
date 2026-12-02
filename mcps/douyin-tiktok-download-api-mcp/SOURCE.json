@@ -1,0 +1,49 @@
+{
+  "id": "douyin-tiktok-download-api-mcp",
+  "name": "Douyin & TikTok Download API MCP",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Self-hosted MCP and REST server for Douyin, TikTok, and Bilibili data extraction, watermark-free media downloads, and offline transcription.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Douyin & TikTok Download API MCP",
+      "summary": "自托管的抖音、TikTok 与 B 站数据采集、无水印媒体下载及离线语音转文字 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Douyin & TikTok Download API MCP",
+      "summary": "Douyin・TikTok・Bilibiliのデータ取得、透かしなし動画保存、オフライン音声文字起こしを行うセルフホスト型MCPサーバー。"
+    },
+    "ko": {
+      "name": "Douyin & TikTok Download API MCP",
+      "summary": "Douyin, TikTok, Bilibili 데이터 추출, 워터마크 없는 다운로드 및 오프라인 음성 전사를 지원하는 자체 호스팅 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "douyin",
+    "tiktok",
+    "bilibili",
+    "scraping",
+    "video-download",
+    "transcription"
+  ],
+  "upstream_url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+  "upstream_repo": "Evil0ctal/Douyin_TikTok_Download_API",
+  "upstream_path": ".",
+  "pinned_commit": "ed4ec42534b1194f8d8c18be7b4ba493334f5321",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 21690,
+    "pushed_at": "2026-12-01T00:52:17Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "5.1.13"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 17,
+    "notes": "Self-hosted Douyin/TikTok/Bilibili data & MCP server; criticals are doc/comment false positives, requires self-hosted Postgres/Redis stack."
+  }
+}

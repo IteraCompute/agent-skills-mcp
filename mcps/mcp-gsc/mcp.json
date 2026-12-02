@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "gscServer": {
+      "command": "uvx",
+      "args": [
+        "mcp-search-console==0.4.2"
+      ],
+      "env": {
+        "GSC_OAUTH_CLIENT_SECRETS_FILE": "/path/to/client_secrets.json",
+        "GSC_ALLOW_DESTRUCTIVE": "false"
+      }
+    }
+  }
+}

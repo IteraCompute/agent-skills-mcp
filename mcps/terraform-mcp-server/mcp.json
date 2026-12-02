@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "terraform": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "TFE_ADDRESS",
+        "-e",
+        "TFE_TOKEN",
+        "docker.io/hashicorp/terraform-mcp-server:1.5.0"
+      ],
+      "env": {
+        "TFE_ADDRESS": "https://app.terraform.io",
+        "TFE_TOKEN": "<YOUR_TFE_TOKEN>"
+      }
+    }
+  }
+}

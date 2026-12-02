@@ -1,0 +1,49 @@
+{
+  "id": "mcp-server-mysql",
+  "name": "MCP Server for MySQL",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "MySQL MCP server providing schema inspection and read-only SQL queries by default, with opt-in write flags and PII redaction.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MySQL MCP Server (@benborla29/mcp-server-mysql)",
+      "summary": "支持默认只读查询、按库粒度读写控制、PII 敏感列脱敏及 SSL/SSH 隧道连接的 MySQL MCP 服务器。"
+    },
+    "ja": {
+      "name": "MySQL MCP Server (@benborla29/mcp-server-mysql)",
+      "summary": "デフォルト読み取り専用、スキーマ別権限、PII マスキング、SSH トンネル対応を備えた MySQL 用 MCP サーバー。"
+    },
+    "ko": {
+      "name": "MySQL MCP Server (@benborla29/mcp-server-mysql)",
+      "summary": "기본 읽기 전용 모드, 스키마별 권한 제어, PII 마스킹 및 원격 HTTP 모드를 지원하는 MySQL MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mysql",
+    "database",
+    "sql",
+    "mcp",
+    "read-only",
+    "pii-redaction"
+  ],
+  "upstream_url": "https://github.com/benborla/mcp-server-mysql",
+  "upstream_repo": "benborla/mcp-server-mysql",
+  "upstream_path": ".",
+  "pinned_commit": "b9c714e182422b9f18437242b80cf003adf1c7ea",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2232,
+    "pushed_at": "2026-07-27T13:36:52Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.9"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 5,
+    "notes": "Verified stdio/HTTP MySQL MCP server (@benborla29/mcp-server-mysql v2.0.9) with read-only defaults and PII redaction; preflight SSH key and prepare hook findings are benign."
+  }
+}

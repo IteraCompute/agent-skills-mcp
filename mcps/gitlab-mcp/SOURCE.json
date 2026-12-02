@@ -1,0 +1,49 @@
+{
+  "id": "gitlab-mcp",
+  "name": "GitLab MCP Server",
+  "kind": "mcp",
+  "category": "git-project-management",
+  "summary": "GitLab MCP server offering 291 tools for merge requests, issues, CI pipelines, repositories, and wikis with progressive tool discovery.",
+  "i18n": {
+    "zh-CN": {
+      "name": "GitLab MCP Server (@zereight/mcp-gitlab)",
+      "summary": "提供 291 个 GitLab REST/GraphQL 工具的 MCP 服务器，支持项目、合并请求、议题、CI 流水线与 Wiki 管理及按需工具发现。"
+    },
+    "ja": {
+      "name": "GitLab MCP Server (@zereight/mcp-gitlab)",
+      "summary": "プロジェクト、MR、Issue、パイプライン、Wiki 等に対応する 291 ツール搭載の GitLab REST/GraphQL MCP サーバー。"
+    },
+    "ko": {
+      "name": "GitLab MCP Server (@zereight/mcp-gitlab)",
+      "summary": "프로젝트, MR, 이슈, 파이프라인 및 위키를 위한 291개 도구를 제공하는 GitLab REST/GraphQL MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "gitlab",
+    "git",
+    "merge-requests",
+    "ci-cd",
+    "devops",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/zereight/gitlab-mcp",
+  "upstream_repo": "zereight/gitlab-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "67a3e523bd1cd5c7327f35f2f85cca54c43a2aa8",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2133,
+    "pushed_at": "2026-12-02T02:22:17Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "3.1.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 8,
+    "notes": "Verified GitLab MCP server (@zereight/mcp-gitlab v3.1.1) with 291 tools and progressive discovery; CI base64 provenance check and version-check/OAuth script options inspected and benign."
+  }
+}

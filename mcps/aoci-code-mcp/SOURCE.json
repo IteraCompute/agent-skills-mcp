@@ -1,0 +1,49 @@
+{
+  "id": "aoci-code-mcp",
+  "name": "AOCI-CODE MCP Server",
+  "kind": "mcp",
+  "category": "architecture-planning",
+  "summary": "Local-first Go MCP server maintaining a persistent, Git-versioned codebase and database schema cognition index for coding agents.",
+  "i18n": {
+    "zh-CN": {
+      "name": "AOCI-CODE MCP 服务器",
+      "summary": "基于 Go 的本地优先 MCP 服务器，用于维护和治理持久化的 Git 版本化代码库与数据库结构索引。"
+    },
+    "ja": {
+      "name": "AOCI-CODE MCP サーバー",
+      "summary": "コードベースとDBスキーマの永続的なGit管理インデックスを維持・提供するローカル優先Go製MCPサーバー。"
+    },
+    "ko": {
+      "name": "AOCI-CODE MCP 서버",
+      "summary": "코드베이스와 DB 스키마의 영구적인 Git 버전 관리 인덱스를 유지·제공하는 로컬 우선 Go 기반 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "go",
+    "codebase-index",
+    "architecture",
+    "git",
+    "database-schema"
+  ],
+  "upstream_url": "https://github.com/aoci-spec/aoci-code",
+  "upstream_repo": "aoci-spec/aoci-code",
+  "upstream_path": ".",
+  "pinned_commit": "b419b4f5d4dfe2d55ec7d8fde1e6301c0f8ca027",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 3170,
+    "pushed_at": "2026-12-02T06:48:32Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.2.0-rc8"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Genuine Go MCP server (v0.2.0-rc8) for persistent Git-versioned codebase/DB schema indexing; all preflight findings are benign defensive/test code. Note FSL-1.1-MIT license."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "unla-mcp",
+  "name": "Unla MCP Gateway",
+  "kind": "mcp",
+  "category": "mcp-server-development",
+  "summary": "Lightweight Go MCP gateway that transforms REST APIs and existing MCP servers into SSE and Streamable HTTP MCP endpoints via YAML config.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Unla MCP Gateway",
+      "summary": "轻量级 Go MCP 网关，无需修改代码即可通过 YAML 配置将现有 REST API 与 MCP 服务转换为 SSE 和 Streamable HTTP MCP 端点。"
+    },
+    "ja": {
+      "name": "Unla MCP Gateway",
+      "summary": "設定ファイルだけで既存のREST APIやMCPサーバーをSSEおよびStreamable HTTP対応のMCPエンドポイントへ変換する軽量Go製MCPゲートウェイ。"
+    },
+    "ko": {
+      "name": "Unla MCP Gateway",
+      "summary": "코드 수정 없이 YAML 설정만으로 기존 REST API와 MCP 서버를 SSE 및 Streamable HTTP MCP 엔드포인트로 변환하는 경량 Go MCP 게이트웨이입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "gateway",
+    "proxy",
+    "openapi",
+    "streamable-http",
+    "go"
+  ],
+  "upstream_url": "https://github.com/AmoyLab/Unla",
+  "upstream_repo": "AmoyLab/Unla",
+  "upstream_path": ".",
+  "pinned_commit": "de8ab0b980ce48e7b82e062c26d25667a75a6205",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2270,
+    "pushed_at": "2026-10-20T09:33:18Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.10.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Genuine Go MCP Gateway exposing SSE/Streamable-HTTP endpoints; preflight hits are Docker NodeSource install and SSRF metadata-block unit test. Requires Docker/service setup and changing default admin/JWT secrets."
+  }
+}

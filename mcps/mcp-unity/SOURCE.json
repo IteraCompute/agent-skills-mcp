@@ -1,0 +1,48 @@
+{
+  "id": "mcp-unity",
+  "name": "MCP Unity Server",
+  "kind": "mcp",
+  "category": "game-development",
+  "summary": "MCP plugin and Node.js bridge connecting AI coding assistants to the Unity Editor for scene, GameObject, material, asset, and test automation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP Unity 编辑器服务器",
+      "summary": "连接 AI 编程助手与 Unity 编辑器的 MCP 插件及 Node.js 桥接服务，支持场景、对象、材质、资源与测试自动化。"
+    },
+    "ja": {
+      "name": "MCP Unity エディターサーバー",
+      "summary": "UnityエディターとAI IDEを接続し、シーン・GameObject・マテリアル・アセット・テスト操作を自動化するMCPプラグイン＆Node.jsブリッジ。"
+    },
+    "ko": {
+      "name": "MCP Unity 에디터 서버",
+      "summary": "AI 코딩 도우미와 Unity 에디터를 연결해 씬, GameObject, 머티리얼, 에셋, 테스트 자동화를 지원하는 MCP 플러그인입니다."
+    }
+  },
+  "tags": [
+    "unity",
+    "unity3d",
+    "game-development",
+    "3d-engine",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/CoderGamester/mcp-unity",
+  "upstream_repo": "CoderGamester/mcp-unity",
+  "upstream_path": ".",
+  "pinned_commit": "d572dc88f1b982a0fdfc09cd14cfdfd760b658e8",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2021,
+    "pushed_at": "2026-10-11T12:20:40Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.5.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Genuine Unity Editor MCP bridge (v1.5.0); preflight high finding is standard websocket-sharp.dll used by the C# Editor WebSocket server."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "arkon-mcp",
+  "name": "Arkon Enterprise Knowledge Hub MCP",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "Self-hosted enterprise knowledge hub and FastMCP server compiling docs into a scoped wiki with RBAC, OAuth 2.1, and semantic pgvector search.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Arkon MCP 知识库服务器",
+      "summary": "自托管企业级 AI 知识库与 FastMCP 服务器，可将团队文档编译为支持部门隔离、RBAC、OAuth 2.1 与 pgvector 语义检索的结构化 Wiki。"
+    },
+    "ja": {
+      "name": "Arkon MCP サーバー",
+      "summary": "社内文書をRBAC・OAuth 2.1・pgvector意味検索付きの権限スコープ別Wikiにコンパイルして提供するセルフホスト型エンタープライズ知識ハブ兼FastMCPサーバー。"
+    },
+    "ko": {
+      "name": "Arkon MCP 서버",
+      "summary": "사내 문서를 RBAC, OAuth 2.1 및 pgvector 시맨틱 검색을 갖춘 권한 범위별 위키로 컴파일해 제공하는 셀프 호스팅 엔터프라이즈 지식 허브 겸 FastMCP 서버입니다."
+    }
+  },
+  "tags": [
+    "knowledge-base",
+    "wiki",
+    "rag",
+    "pgvector",
+    "rbac",
+    "oauth2"
+  ],
+  "upstream_url": "https://github.com/nduckmink/arkon",
+  "upstream_repo": "nduckmink/arkon",
+  "upstream_path": ".",
+  "pinned_commit": "5e4069df67b80b3ebcea1a4e841196b6f263d28e",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1533,
+    "pushed_at": "2026-06-03T18:41:48Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Preflight criticals verified false-positive/doc-only; PolyForm Internal Use 1.0.0 license and requires self-hosted 7-container Docker stack."
+  }
+}

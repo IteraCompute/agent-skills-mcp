@@ -1,0 +1,49 @@
+{
+  "id": "contextplus-mcp",
+  "name": "Context+ MCP Server",
+  "kind": "mcp",
+  "category": "code-review-refactoring",
+  "summary": "Semantic codebase intelligence MCP server combining Tree-sitter AST, Ollama/OpenAI embeddings, blast-radius tracing, static analysis, and memory graphs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Context+ 语义代码智能 MCP 服务器",
+      "summary": "结合 Tree-sitter AST、Ollama/OpenAI 向量嵌入、影响范围追踪、静态分析与记忆图谱的代码库导航 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Context+ セマンティックコード MCP サーバー",
+      "summary": "Tree-sitter AST、Ollama/OpenAI埋め込み、影響範囲追跡、静的解析、メモリグラフを組み合わせた大規模コードベース向けMCPサーバー。"
+    },
+    "ko": {
+      "name": "Context+ 시맨틱 코드 MCP 서버",
+      "summary": "Tree-sitter AST, Ollama/OpenAI 임베딩, 영향 범위 추적, 정적 분석, 메모리 그래프를 결합한 대규모 코드베이스용 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "ast",
+    "semantic-search",
+    "tree-sitter",
+    "refactoring",
+    "static-analysis",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/forloopcodes/contextplus",
+  "upstream_repo": "forloopcodes/contextplus",
+  "upstream_path": ".",
+  "pinned_commit": "1b59b37f313047bd99d95e50ad8e5f0e2e38467f",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1988,
+    "pushed_at": "2026-07-13T09:40:42Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.9"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Legitimate AST/semantic code intelligence MCP (contextplus@1.0.9); notes unpinned Vercel resource fetch for contextplus://instructions."
+  }
+}
