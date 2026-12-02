@@ -1,0 +1,52 @@
+{
+  "id": "trader-scanner",
+  "name": "Trader Scanner",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "Scans US equities from Nasdaq Trader and Yahoo Finance for daily technical setups and intraday opening-range breakouts.",
+  "i18n": {
+    "zh-CN": {
+      "name": "美股图表扫描器",
+      "summary": "结合 Nasdaq Trader 股票列表与雅虎财经行情，扫描日线技术形态及盘中 5 分钟开盘区间突破标的。"
+    },
+    "ja": {
+      "name": "米国株チャートスキャナー",
+      "summary": "Nasdaq Traderの銘柄一覧とYahoo Financeのデータを用い、日足テクニカル条件や5分足オープニングレンジブレイクをスキャンします。"
+    },
+    "ko": {
+      "name": "미국 주식 차트 스캐너",
+      "summary": "Nasdaq Trader 종목 목록과 Yahoo Finance 데이터를 스캔하여 일봉 기술적 패턴 및 장중 시가 범위 돌파 종목을 찾습니다."
+    }
+  },
+  "tags": [
+    "stock-scanner",
+    "technical-analysis",
+    "opening-range-breakout",
+    "nasdaq-trader",
+    "yahoo-finance"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/day-trader-skill/tree/main/trader-scanner",
+  "upstream_repo": "Jakeschincariol/day-trader-skill",
+  "upstream_path": "trader-scanner",
+  "pinned_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10531,
+    "pushed_at": "2026-10-20T14:18:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Stdlib Python equity scanner querying Nasdaq Trader SymDir and Yahoo Finance spark/chart APIs; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "scan.py": "2cc0d99a4f21d2b8a28b6917d527ca17e3a71dea0951365d5f82c6b5afcac913",
+    "SKILL.md": "8db022339f3ddd3a5f0574152040d154c484ef4c56f5dbc4a4d6c5768b8c92f7"
+  }
+}

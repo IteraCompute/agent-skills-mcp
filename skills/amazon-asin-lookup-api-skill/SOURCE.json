@@ -1,0 +1,52 @@
+{
+  "id": "amazon-asin-lookup-api-skill",
+  "name": "Amazon ASIN Lookup API Skill",
+  "kind": "skill",
+  "category": "web-search-scraping",
+  "summary": "Retrieve structured Amazon product details, pricing, ratings, and specifications by ASIN using the BrowserAct workflow API.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Amazon ASIN 商品查询 API 技能",
+      "summary": "通过 BrowserAct 工作流 API 根据 ASIN 提取结构化的 Amazon 商品详情、价格、评分与规格数据。"
+    },
+    "ja": {
+      "name": "Amazon ASIN 商品詳細取得 API スキル",
+      "summary": "BrowserAct ワークフロー API を使用して、ASIN から Amazon 商品の詳細情報、価格、評価、仕様を構造化データとして取得します。"
+    },
+    "ko": {
+      "name": "Amazon ASIN 상품 조회 API 스킬",
+      "summary": "BrowserAct 워크플로 API를 통해 ASIN 기반으로 Amazon 상품 상세 정보, 가격, 평점 및 사양을 구조화된 데이터로 추출합니다."
+    }
+  },
+  "tags": [
+    "amazon",
+    "asin",
+    "ecommerce",
+    "browseract",
+    "product-data"
+  ],
+  "upstream_url": "https://github.com/browser-act/skills/tree/main/solutions/ecommerce/amazon-asin-lookup-api-skill",
+  "upstream_repo": "browser-act/skills",
+  "upstream_path": "solutions/ecommerce/amazon-asin-lookup-api-skill",
+  "pinned_commit": "593316aa0f8ccd88bdf745c92b24a50641701973",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6454,
+    "pushed_at": "2026-11-04T10:27:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean BrowserAct workflow API client for ASIN lookups; requires BROWSERACT_API_KEY and requests library."
+  },
+  "file_sha256": {
+    "LICENSE": "ea8eaae0fd525d840d432430af5133224cb363703cc0e3b265988d34c7601906",
+    "scripts/amazon_asin_lookup_api.py": "093648e7d23af7ca7c166633dd31d5df6a0750597b3e845ea1d87cfead855240",
+    "SKILL.md": "132bf473c3ace2506b5243ec485d98c3bcd0bc98db71b1cb273cd37748c20856"
+  }
+}

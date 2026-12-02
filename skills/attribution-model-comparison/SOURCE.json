@@ -1,0 +1,47 @@
+{
+  "id": "attribution-model-comparison",
+  "name": "Attribution Model Comparison",
+  "kind": "skill",
+  "category": "digital-marketing-ads",
+  "summary": "Compare Google Ads and Meta Ads conversion data across last-click, first-click, linear, time-decay, position-based, and data-driven attribution models.",
+  "i18n": {
+    "zh-CN": {
+      "name": "归因模型对比分析",
+      "summary": "将 Google 与 Meta 广告转化数据置于末次点击、首次点击、线性、时间衰减等归因模型下横向对比，指导预算调整。"
+    },
+    "ja": {
+      "name": "アトリビューションモデル比較",
+      "summary": "Google・Meta広告のコンバージョンデータをラストクリックや線形・減衰など複数のアトリビューションモデルで横並び比較し予算配分を最適化するスキル。"
+    },
+    "ko": {
+      "name": "어트리뷰션 모델 비교",
+      "summary": "Google·Meta 전환 데이터를 라스트 클릭, 퍼스트 클릭, 선형, 시간 감쇠 등 다양한 어트리뷰션 모델로 비교 분석해 예산 배분을 개선합니다."
+    }
+  },
+  "tags": [
+    "marketing",
+    "attribution",
+    "google-ads",
+    "meta-ads",
+    "roas"
+  ],
+  "upstream_url": "https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/attribution-model-comparison",
+  "upstream_repo": "irinabuht12-oss/marketing-skills",
+  "upstream_path": "skills/attribution-model-comparison",
+  "pinned_commit": "b3bdcd618a61034509f66e48ac0bb588f8defceb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8560,
+    "pushed_at": "2026-10-27T08:57:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Static markdown playbook with zero preflight findings; notes NOASSERTION license and optional third-party Ryze MCP connector."
+  }
+}

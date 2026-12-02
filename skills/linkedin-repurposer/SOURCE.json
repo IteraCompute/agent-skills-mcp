@@ -1,0 +1,51 @@
+{
+  "id": "linkedin-repurposer",
+  "name": "LinkedIn Repurposer",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Transform tweets, threads, YouTube scripts, blogs, or newsletters into native LinkedIn posts with fold-safe hooks, whitespace, and AI-tell scrubbing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "LinkedIn 多平台内容改写助手",
+      "summary": "将推文、长串、YouTube 脚本、博客或通讯内容重构为原生 LinkedIn 帖子，适配折叠前钩子、排版留白并去除 AI 痕迹。"
+    },
+    "ja": {
+      "name": "LinkedIn リパーパサー",
+      "summary": "X の投稿やスレッド、YouTube 台本、ブログ記事などを LinkedIn 向けのフック・余白・文体に再構成して投稿案を作成するスキル。"
+    },
+    "ko": {
+      "name": "LinkedIn 콘텐츠 리퍼포저",
+      "summary": "트윗, 스레드, YouTube 스크립트, 블로그 글 등을 LinkedIn 알고리즘에 맞는 훅과 여백을 갖춘 네이티브 게시물로 재구성합니다."
+    }
+  },
+  "tags": [
+    "linkedin",
+    "content-repurposing",
+    "copywriting",
+    "cross-posting",
+    "social-media"
+  ],
+  "upstream_url": "https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-repurposer",
+  "upstream_repo": "sergebulaev/linkedin-skills",
+  "upstream_path": "skills/linkedin-repurposer",
+  "pinned_commit": "c6a9c4183d6d9d3136e7b887e485361f0406a27b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6346,
+    "pushed_at": "2026-12-01T18:13:26Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed content repurposing skill with 0 preflight findings and explicit approval gate; references parent bundle voice/memory files and optional Publora publishing."
+  },
+  "file_sha256": {
+    "LICENSE": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+    "SKILL.md": "5034031d3db3a2ccd965ce1ab16d60e7aa3f6233aa003195b086a5800b01221b"
+  }
+}

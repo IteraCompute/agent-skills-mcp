@@ -1,0 +1,52 @@
+{
+  "id": "offensive-active-directory",
+  "name": "Offensive Active Directory",
+  "kind": "skill",
+  "category": "penetration-testing",
+  "summary": "Active Directory red-team assessment methodology covering BloodHound recon, Kerberoasting, delegation, ADCS ESC1-ESC15, and lateral movement.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Active Directory 红队渗透方法论",
+      "summary": "覆盖 BloodHound 侦察、Kerberoasting、委派滥用、ADCS ESC1-ESC15 与横向移动的授权域渗透评估指南。"
+    },
+    "ja": {
+      "name": "Active Directory ペネトレーションテスト手法",
+      "summary": "BloodHound 偵察、Kerberoasting、委任悪用、ADCS ESC1-ESC15、横展開を網羅した認可済み AD レッドチーム評価手法です。"
+    },
+    "ko": {
+      "name": "Active Directory 모의해킹 방법론",
+      "summary": "BloodHound 정찰, Kerberoasting, 위임 악용, ADCS ESC1-ESC15 및 측면 이동을 다루는 인가된 AD 레드팀 평가 방법론입니다."
+    }
+  },
+  "tags": [
+    "active-directory",
+    "red-team",
+    "penetration-testing",
+    "kerberos",
+    "adcs",
+    "bloodhound"
+  ],
+  "upstream_url": "https://github.com/SnailSploit/Claude-Red/tree/main/Skills/active-directory/offensive-active-directory",
+  "upstream_repo": "SnailSploit/Claude-Red",
+  "upstream_path": "Skills/active-directory/offensive-active-directory",
+  "pinned_commit": "6196ba7464662de34e8744d359f175d1a7bca530",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11796,
+    "pushed_at": "2026-11-17T14:13:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Dual-use AD red-team methodology in pure Markdown (no scripts); requires strict authorized-engagement scope."
+  },
+  "file_sha256": {
+    "LICENSE": "f2ebf01e609ee09215fbe0334dc8a96e7474a186f07a73e24e983fa2462e0ff9",
+    "SKILL.md": "00e5b7cea50d450daf515cd0e541d3eb659347bb39f04caf0d88a470ca9a4c19"
+  }
+}

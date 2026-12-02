@@ -1,0 +1,51 @@
+{
+  "id": "animation-performance",
+  "name": "Animation Performance Diagnostics",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Diagnose and fix janky web animations by keeping motion within the 8–16ms frame budget using compositor properties, WAAPI/CSS, and layout-free updates.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Web 动效性能诊断与掉帧优化",
+      "summary": "排查并修复网页动效卡顿掉帧，利用合成器属性、CSS/WAAPI 脱离主线程及避免每帧重渲染将耗时控制在 8–16ms 帧预算内。"
+    },
+    "ja": {
+      "name": "Webアニメーション性能診断・最適化",
+      "summary": "コンポジタ専用プロパティやCSS/WAAPI移行、再レンダリング・CSS変数継承の解消により、8〜16msのフレーム予算内でWebアニメーションのカクつきを診断・修正するスキル。"
+    },
+    "ko": {
+      "name": "웹 애니메이션 성능 진단 및 최적화",
+      "summary": "합성기 전용 속성, CSS/WAAPI 전환, 프레임당 리렌더링 및 상속 CSS 변수 제거로 8~16ms 프레임 예산 내 애니메이션 끊김을 진단하고 수정합니다."
+    }
+  },
+  "tags": [
+    "animation-performance",
+    "web-performance",
+    "fps",
+    "css-transitions",
+    "waapi"
+  ],
+  "upstream_url": "https://github.com/emilkowalski/skills/tree/main/skills/animation-performance",
+  "upstream_repo": "emilkowalski/skills",
+  "upstream_path": "skills/animation-performance",
+  "pinned_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 61969,
+    "pushed_at": "2026-11-29T17:58:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed web animation performance diagnostics skill; zero scripts or preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "SKILL.md": "6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80"
+  }
+}

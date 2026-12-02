@@ -1,0 +1,51 @@
+{
+  "id": "audience-research",
+  "name": "Audience Research",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Evaluate creator and brand audience fit using public profile metrics, TikTok demographics, regional and language signals, comments, and niche alignment.",
+  "i18n": {
+    "zh-CN": {
+      "name": "受众画像与匹配度调研",
+      "summary": "结合公开主页指标、TikTok 受众人口统计、地域语言信号、评论及内容契合度，评估创作者或品牌的受众匹配与合作价值。"
+    },
+    "ja": {
+      "name": "オーディエンス調査",
+      "summary": "公開プロフィール指標、TikTokの視聴者属性、地域・言語シグナル、コメントなどからクリエイターやブランドの視聴者適合性を評価します。"
+    },
+    "ko": {
+      "name": "오디언스 리서치",
+      "summary": "공개 프로필 지표, TikTok 오디언스 인구통계, 지역·언어 신호, 댓글 등을 바탕으로 크리에이터 및 브랜드의 타겟 적합도를 평가합니다."
+    }
+  },
+  "tags": [
+    "social-media",
+    "audience-research",
+    "influencer-marketing",
+    "demographics",
+    "scrapecreators"
+  ],
+  "upstream_url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/audience-research",
+  "upstream_repo": "ScrapeCreators/social-media-research-skills",
+  "upstream_path": "skills/audience-research",
+  "pinned_commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 8549,
+    "pushed_at": "2026-08-26T17:26:01Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown skill; requires SCRAPECREATORS_API_KEY and broad tool permissions (Bash, Read, Write, WebFetch)."
+  },
+  "file_sha256": {
+    "LICENSE": "37a2301a00eef329530cc65ddb9f1c1085a2fbfb1bb748adb9eb6fa05bde4f9b",
+    "SKILL.md": "3ced7d3268b80ac18073ffc69393635e02acb4bab23314e203dbdbac73d05477"
+  }
+}

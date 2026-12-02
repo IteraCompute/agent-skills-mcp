@@ -1,0 +1,56 @@
+{
+  "id": "tw93-hunt",
+  "name": "Hunt Root-Cause Debugging",
+  "kind": "skill",
+  "category": "debugging-testing",
+  "summary": "Systematic root-cause debugging skill enforcing one-sentence hypotheses, git bisect protection, runtime evidence ladders, and sibling-bug sweeps before fixes.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Hunt 根因排查调试",
+      "summary": "强调先定位根因再修复的系统化调试技能，涵盖单句假设验证、git bisect 工作树保护、运行时证据阶梯及同类问题举一反三排查。"
+    },
+    "ja": {
+      "name": "Hunt 根本原因デバッグ",
+      "summary": "修正前に一行の仮説、git bisect保護、ランタイム証拠ラダー、類似バグ横断調査を強制する体系的な根本原因デバッグスキル。"
+    },
+    "ko": {
+      "name": "Hunt 근본 원인 디버깅",
+      "summary": "수정 전 한 문장 가설 수립, git bisect 워크트리 보호, 런타임 증거 검증 및 유사 결함 일괄 점검을 수행하는 체계적 디버깅 스킬입니다."
+    }
+  },
+  "tags": [
+    "debugging",
+    "root-cause-analysis",
+    "git-bisect",
+    "regression",
+    "diagnostics"
+  ],
+  "upstream_url": "https://github.com/tw93/Waza/tree/main/skills/hunt",
+  "upstream_repo": "tw93/Waza",
+  "upstream_path": "skills/hunt",
+  "pinned_commit": "b944ba7b815f0c6fec21049e42e7d16efb2da565",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 7672,
+    "pushed_at": "2026-11-18T14:11:54Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown-only debugging skill (MIT); 0 preflight findings; no scripts or network calls."
+  },
+  "file_sha256": {
+    "LICENSE": "83ef2e3caa22ff257740df8684627ef8c4e21102986cf943e3fdd31ca7b430d5",
+    "references/durable-context.md": "c2308bdca7cd0d3f587d70c91cbc24b0574f235ea714b5098ccd31d450115bfc",
+    "references/failure-patterns.md": "8ca151b06f8d0b0a76e53e0fd79fede70883c52b0caef97cf01ae06b2357083b",
+    "references/ime-unicode.md": "3b379d5388f461faf03965e97f2721be4c7057e1a8fcf4b78c4550d7d10c5230",
+    "references/logging-techniques.md": "466c28d2995c8f27fc10afb89d5a8ea5bb6d41d073ec30b50100dccf1e4f2414",
+    "references/rendering-debug.md": "6043fd14bac1b33443d96a0a1033a5cee26a8ede9914886ac443eceb489425b7",
+    "SKILL.md": "8ae2315c6242a7f59a938650e398d977569831ade1346e0fceee5a12cf69d1a1"
+  }
+}

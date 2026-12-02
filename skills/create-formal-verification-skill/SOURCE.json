@@ -1,0 +1,52 @@
+{
+  "id": "create-formal-verification-skill",
+  "name": "Create Formal Verification Skill",
+  "kind": "skill",
+  "category": "agent-skill-authoring",
+  "summary": "Generate a repo-local formal verification skill (TLA+, model checker, or SMT verifier) and prove it catches a seeded property break.",
+  "i18n": {
+    "zh-CN": {
+      "name": "形式化验证技能生成器",
+      "summary": "为高风险代码生成项目级形式化验证技能（如 TLA+、模型检测或 SMT 验证器），并用破坏性变体实测拦截效果。"
+    },
+    "ja": {
+      "name": "形式検証スキル生成",
+      "summary": "対象コードに最適なTLA+やモデル検査などのプロジェクト固有スキルを生成し、意図的な破壊変更の検知まで検証します。"
+    },
+    "ko": {
+      "name": "정형 검증 스킬 생성기",
+      "summary": "코드베이스의 고위험 영역에 맞는 TLA+·모델 체커 기반 로컬 검증 스킬을 생성하고 결함 탐지 여부를 실증합니다."
+    }
+  },
+  "tags": [
+    "formal-verification",
+    "tla-plus",
+    "skill-authoring",
+    "verification",
+    "pstack"
+  ],
+  "upstream_url": "https://github.com/backnotprop/pstack/tree/main/skills/create-formal-verification-skill",
+  "upstream_repo": "backnotprop/pstack",
+  "upstream_path": "skills/create-formal-verification-skill",
+  "pinned_commit": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5673,
+    "pushed_at": "2026-12-02T05:02:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed formal-verification skill generator; zero preflight findings and no security risks."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "SKILL.md": "30ef0ac27612ecd16fdc081112113221d673053cef3f8603db11932193861211"
+  }
+}

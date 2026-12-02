@@ -1,0 +1,53 @@
+{
+  "id": "team-composition-patterns",
+  "name": "Agent Team Composition Patterns",
+  "kind": "skill",
+  "category": "agent-workflow-orchestration",
+  "summary": "Design multi-agent team compositions with sizing heuristics, preset team templates, subagent role selection, and display mode configuration.",
+  "i18n": {
+    "zh-CN": {
+      "name": "智能体团队编排与组建模式",
+      "summary": "提供多智能体团队组建最佳实践，涵盖团队规模启发式规则、预设团队模板、子智能体角色选择及显示模式配置。"
+    },
+    "ja": {
+      "name": "エージェントチーム構成パターン",
+      "summary": "チーム規模の指針、プリセットチーム構成、サブエージェントの役割選定、表示モード設定により最適なマルチエージェントチームを設計します。"
+    },
+    "ko": {
+      "name": "에이전트 팀 구성 패턴",
+      "summary": "팀 규모 휴리스틱, 프리셋 팀 템플릿, 서브에이전트 역할 선택 및 디스플레이 모드 설정으로 최적의 다중 에이전트 팀을 설계합니다."
+    }
+  },
+  "tags": [
+    "agent-teams",
+    "team-composition",
+    "subagent-selection",
+    "preset-teams",
+    "orchestration"
+  ],
+  "upstream_url": "https://github.com/wshobson/agents/tree/main/plugins/agent-teams/skills/team-composition-patterns",
+  "upstream_repo": "wshobson/agents",
+  "upstream_path": "plugins/agent-teams/skills/team-composition-patterns",
+  "pinned_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 43128,
+    "pushed_at": "2026-11-30T01:08:36Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed Markdown skill for multi-agent team sizing, preset teams, and subagent role selection; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746",
+    "references/agent-type-selection.md": "55a19d72af4b4dd4d94c72ead428f9b5dedebbd67944e85c49e1cdc5824d7dbb",
+    "references/preset-teams.md": "40c072b475b56a33da10cb0fbf14b1296dfeb454828d84c1655257f1fda8edfc",
+    "SKILL.md": "e158dd0e38d875f7efd8d22fc00f800293585c9a44cce7c0715715f87feb164a"
+  }
+}

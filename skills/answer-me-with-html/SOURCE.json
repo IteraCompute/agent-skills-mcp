@@ -1,0 +1,56 @@
+{
+  "id": "answer-me-with-html",
+  "name": "Answer Me With HTML",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Turns complex explanations into self-contained interactive HTML pages, diagrams, charts, or narrated explainer videos via a bundled Node.js CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Answer Me With HTML（一页HTML可视化解释器）",
+      "summary": "通过内置 Node.js CLI 将 Markdown 草稿渲染为含架构图、图表或配音解说视频的单页交互式 HTML。"
+    },
+    "ja": {
+      "name": "Answer Me With HTML（ビジュアルHTML解説生成）",
+      "summary": "Markdown原稿から図解・グラフ・ナレーション付き解説動画を含む自己完結型の1ページHTMLを自動生成するスキル。"
+    },
+    "ko": {
+      "name": "Answer Me With HTML (시각화 HTML 해설 생성)",
+      "summary": "Markdown 초안을 바탕으로 다이어그램·차트·나레이션 해설 영상까지 포함된 단일 HTML 설명 페이지를 생성하는 스킬."
+    }
+  },
+  "tags": [
+    "html",
+    "diagrams",
+    "visualization",
+    "explainer",
+    "video"
+  ],
+  "upstream_url": "https://github.com/QingYunA/answer-me-with-html/tree/main/skills/answer-me-with-html",
+  "upstream_repo": "QingYunA/answer-me-with-html",
+  "upstream_path": "skills/answer-me-with-html",
+  "pinned_commit": "4b65906f31335fd6d55c8811681cd9bd5d53e857",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6766,
+    "pushed_at": "2026-12-02T03:13:57Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Legitimate Node.js HTML/video explainer CLI; high preflight finding is a secret-exclusion guard, with optional network/TTS/browser spawns noted."
+  },
+  "file_sha256": {
+    "LICENSE": "752a1a34b40ae8e64e86f546ec699a691aff573179e1f96997e82757b2ee5d3f",
+    "licenses/OFL-Bangers.txt": "09ef36fcae68a2ba21cc319fd44c09ba40f43163076bcafc14fdfe4cc033e7a2",
+    "references/codebase.md": "73cf0cae118a2bdb7e109b058e2d96761fa6a8c99d6d7215b7811666c23b93cf",
+    "references/settings.md": "5bd7371ad64479dbc0adb4734ca964332de4c11fd28ddda9182eabcf99c11996",
+    "references/video.md": "07bc890d308519a55a385790955acf192132889711d7075368a112e5905b2e4d",
+    "scripts/am.mjs": "206b61b318eb0fdc18d0e2800d6f66cc557da880a24603bda59b2e61bc9f1705",
+    "SKILL.md": "db90d3957fe19aebfc7a3ff86a52366a52d10a39e070f6d774bc57ff5767dd4a"
+  }
+}

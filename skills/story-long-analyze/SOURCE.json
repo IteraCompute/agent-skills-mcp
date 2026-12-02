@@ -1,0 +1,64 @@
+{
+  "id": "story-long-analyze",
+  "name": "Story Long Novel Analyzer",
+  "kind": "skill",
+  "category": "creative-writing-fiction",
+  "summary": "Structured long-form web-novel analysis pipeline with deterministic chapter indexing, golden-three-chapter diagnostics, pacing, and relation charts.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Story Long Analyze 长篇网文拆文",
+      "summary": "长篇小说结构化拆解管线，完成章节索引、黄金三章体检、逐章摘要、节奏与情绪模块提取、人设分析及人物关系图生成。"
+    },
+    "ja": {
+      "name": "Story Long Analyze（長編Web小説構造分析）",
+      "summary": "長編小説を機械的に章分割し、黄金の三章診断・各章要約・テンポ・感情設計・人物相関図を段階的に分析・出力するスキル。"
+    },
+    "ko": {
+      "name": "Story Long Analyze (장편 웹소설 구조 분석)",
+      "summary": "장편 웹소설의 챕터 인덱스를 구축하고 초반 3화 진단, 회차 요약, 전개 리듬, 인물 관계도까지 단계별로 심층 분석합니다."
+    }
+  },
+  "tags": [
+    "novel-analysis",
+    "web-novel",
+    "story-structure",
+    "mermaid-charts",
+    "creative-writing"
+  ],
+  "upstream_url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story-long-analyze",
+  "upstream_repo": "zenstory-ai/oh-story-claudecode",
+  "upstream_path": "skills/story-long-analyze",
+  "pinned_commit": "7f2eb1c11d61bc23c2ded5d2ee6ebf00dccb2cdf",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 9064,
+    "pushed_at": "2026-11-29T03:25:37Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Offline Node.js & Python pipeline for chapter indexing, batch analysis state, and Mermaid/PNG character relation charts; zero preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "52c71355258924a967927780245f70677b38ff7d073c03f9096df33888f34653",
+    "references/author-facing.md": "a29aa96310aeedd377788d674d94df6fee318bab930f2bcf3cd23dd829526472",
+    "references/pipeline-ops.md": "dfa9121078b1b5501bd179634d4b27126b1caedadd36119fe48604c22f492b04",
+    "references/stage1-golden-chapters.md": "260a47d6cd7b9cd205b728b048ff34e7416a1da8b181d82d761bef8ee2ecc282",
+    "references/stage2-extraction.md": "b175196983174a7aa87b1b72d65e2fc748e5ffd372fad923e08b0c85b34c3b12",
+    "references/stage3-plot-rhythm.md": "ad7924b9479fbb0bdbf65016f6f44798041f6383b8c75878266f16816239cc5e",
+    "references/stage4-characters-settings.md": "f13f88ce25dedb0aa4d5814ac5e29129559c7a04babe2b2a8c886f925e184b03",
+    "references/stage5-report.md": "bfacfc940271c2165731d220770ecfc86335cd58c6814ee404a6034fe64e8b76",
+    "references/style-profile-generator.md": "750cafb269915d77a1823c3b66ab7f677c1c33b005f3f2487faedc052f116e36",
+    "references/synthesis-inputs.md": "2c6b980e8b0f9a74b0839f54552cdcaacf61fa0629d3044a0e23201f096fc7b4",
+    "scripts/build_chapter_index.js": "cf14fb73515ce29dd0608a644daee8828abc0ab621c6539409c0d18b7da74371",
+    "scripts/inspect_existing_assets.js": "8f22126f731cc38a7db32457484504daffbd9751e9c9c29797b7489fa89f0f39",
+    "scripts/manage_analysis_run.js": "f082494780035eea79b00ea2fcd11019aa8f052d291b7e070f90f1170dd7403d",
+    "scripts/render_relation_chart.py": "2cc59b80aada707c2c92273508e4e8881b2016e00bfe0790bd33f3fa37c0a5b5",
+    "SKILL.md": "f8c0239c3977ce0c590a490e00235b8e9bf4903d5c8c61b2d5a525bf0017005c"
+  }
+}

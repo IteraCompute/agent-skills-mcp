@@ -1,0 +1,67 @@
+{
+  "id": "ai-seo",
+  "name": "AI SEO",
+  "kind": "skill",
+  "category": "seo-search-marketing",
+  "summary": "Optimize sites and content to earn citations and recommendations in AI search engines like ChatGPT, Perplexity, and Google AI Overviews.",
+  "i18n": {
+    "zh-CN": {
+      "name": "AI 搜索优化 (AI SEO / AEO·GEO)",
+      "summary": "优化网站结构与内容，提升品牌在 ChatGPT、Perplexity 和 Google AI Overviews 等 AI 回答中的引用与推荐率。"
+    },
+    "ja": {
+      "name": "AI検索最適化 (AI SEO / AEO・GEO)",
+      "summary": "ChatGPT、Perplexity、Google AI OverviewsなどのAI検索で引用・推薦されるためのサイト構造化とコンテンツ最適化を支援。"
+    },
+    "ko": {
+      "name": "AI 검색 최적화 (AI SEO / AEO·GEO)",
+      "summary": "ChatGPT, Perplexity, Google AI Overviews 등 AI 검색 답변에서 인용 및 추천을 얻도록 사이트와 콘텐츠를 최적화합니다."
+    }
+  },
+  "tags": [
+    "ai-seo",
+    "aeo",
+    "geo",
+    "llms-txt",
+    "search-visibility"
+  ],
+  "upstream_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo",
+  "upstream_repo": "coreyhaines31/marketingskills",
+  "upstream_path": "skills/ai-seo",
+  "pinned_commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63864,
+    "pushed_at": "2026-12-01T19:23:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill + evals under MIT; 0 preflight findings; optional npx audit tools & vendor disclosures documented cleanly."
+  },
+  "file_sha256": {
+    "evals/evals.json": "3824a16a8a8179ac69d40df5148560ad57421b05433b2c78fd191c7ea0a013b6",
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "references/agent-defaults.md": "4f009f323b381553961914bf7d67755ee3c178dd10f1570f61fe306cd0054b21",
+    "references/agent-readiness.md": "2d2d3b47c4efa6151bd463f8bdbd346101d7e9606946d7479f97aeb694cc7561",
+    "references/ai-attribution.md": "accaf004e50fd92d16e5e1b57ce0aa5f5c0f88d1ba7bb2ce6939de29fe3e1728",
+    "references/answer-accuracy.md": "9c9115a720c6891fc7e0122d465ed38643170b026fa461de5971feb642f0da57",
+    "references/citations-vs-recommendations.md": "90adc950592b24d8ebd46460ef7ada6a2c4df0f4e4752903c93341cbe182b919",
+    "references/content-patterns.md": "07ac95563bf96fdefc2dc0513908c8cf0241dfbf4d90ce61f9b4fbe8ed628d65",
+    "references/content-types.md": "2323104990cb3057f3ce135c2b7bac71e5369992d5aeb24cec009c8f6d841d0b",
+    "references/format-volatility.md": "235858ee4d820dd0b89d3c7ffc65f4f59c7904f63feef7d2fff78cc6818caddf",
+    "references/linkedin-ai-citations.md": "2bd191703b543fc5f3ae36f5e367ed6d5504ad38e7446797cd3c5fe23ababd4b",
+    "references/multilingual-and-commerce.md": "5d65db4b85c9c257f4d052a9b3b65bb2f72af140076e2b2dc4cf7dd34d111057",
+    "references/okf.md": "4abcab5b8ee90b63c5d09c98387a8ec3cdb8f5df33e75d3b4b91eb817283bfd8",
+    "references/platform-ranking-factors.md": "82951391c75008b01d6025e591d8141f222cbb578054727f685cfb8178e5e49a",
+    "references/positioning-and-consensus.md": "b7618247e57a4560c3785155c34de77adc232784b7dd91b2c44a77a73617b9b4",
+    "references/prompt-portfolio.md": "8891f4e747d4eb17a4a2f1d075a081d4261a6084eaa1e9fdb862ed09ebb505c0",
+    "references/youtube-ai-citations.md": "eee24cd9f377db5f59933c775a740f5ff7ece9f238b051157ba72531d9507a99",
+    "SKILL.md": "1eb9e2c4d35adc3b98e10703c03909a92d2e45244095287f88e023ce7c307024"
+  }
+}

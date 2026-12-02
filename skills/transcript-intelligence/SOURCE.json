@@ -1,0 +1,51 @@
+{
+  "id": "transcript-intelligence",
+  "name": "Transcript Intelligence",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Extract hooks, claims, quotes, CTAs, and reusable content angles from public video transcripts across TikTok, Instagram, YouTube, Facebook, X, LinkedIn, and Reddit.",
+  "i18n": {
+    "zh-CN": {
+      "name": "视频口播字幕洞察",
+      "summary": "从 TikTok、Instagram、YouTube、Facebook、X、LinkedIn 和 Reddit 视频字幕中提炼开头钩子、核心观点、金句与可复用内容素材。"
+    },
+    "ja": {
+      "name": "動画文字起こしインテリジェンス",
+      "summary": "TikTok、Instagram、YouTube、Facebook、X、LinkedIn、Redditの動画文字起こしからフック、主張、引用、CTA、再利用可能な企画を抽出します。"
+    },
+    "ko": {
+      "name": "영상 트랜스크립트 인텔리전스",
+      "summary": "TikTok, Instagram, YouTube, Facebook, X, LinkedIn, Reddit 영상 자막에서 후크, 핵심 주장, 인용구, CTA 및 재활용 콘텐츠 아이디어를 추출합니다."
+    }
+  },
+  "tags": [
+    "transcripts",
+    "video-analysis",
+    "content-repurposing",
+    "copywriting-hooks",
+    "social-media"
+  ],
+  "upstream_url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/transcript-intelligence",
+  "upstream_repo": "ScrapeCreators/social-media-research-skills",
+  "upstream_path": "skills/transcript-intelligence",
+  "pinned_commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 8549,
+    "pushed_at": "2026-08-26T17:26:01Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT skill (0 preflight findings). Requires SCRAPECREATORS_API_KEY and Bash/WebFetch to fetch video transcripts via ScrapeCreators; no red flags."
+  },
+  "file_sha256": {
+    "LICENSE": "37a2301a00eef329530cc65ddb9f1c1085a2fbfb1bb748adb9eb6fa05bde4f9b",
+    "SKILL.md": "599e19d53de3496785329626f76486ce751b491ac8cd762ee98afa8c25f0594c"
+  }
+}

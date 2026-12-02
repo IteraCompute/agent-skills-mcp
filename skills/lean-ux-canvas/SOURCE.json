@@ -1,0 +1,47 @@
+{
+  "id": "lean-ux-canvas",
+  "name": "Lean UX Canvas",
+  "kind": "skill",
+  "category": "product-management-discovery",
+  "summary": "Guided 8-box Lean UX Canvas v2 workshop to frame business problems, surface risky assumptions, and design minimal experiments.",
+  "i18n": {
+    "zh-CN": {
+      "name": "精益 UX 画布",
+      "summary": "引导完成八宫格 Lean UX Canvas v2 工作坊，梳理业务问题、暴露核心假设并设计最小验证实验。"
+    },
+    "ja": {
+      "name": "Lean UX キャンバス",
+      "summary": "8ボックス構成のLean UX Canvas v2を対話形式で進め、事業課題の整理、仮説化、最小実験の設計を行うスキル。"
+    },
+    "ko": {
+      "name": "Lean UX 캔버스",
+      "summary": "8개 영역의 Lean UX Canvas v2 워크숍을 안내해 비즈니스 문제 정의, 위험 가정 도출, 최소 실험 설계를 돕는 스킬."
+    }
+  },
+  "tags": [
+    "product-management",
+    "lean-ux",
+    "product-discovery",
+    "hypothesis-testing",
+    "workshop"
+  ],
+  "upstream_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/plugins/pm-define/skills/lean-ux-canvas",
+  "upstream_repo": "deanpeters/Product-Manager-Skills",
+  "upstream_path": "plugins/pm-define/skills/lean-ux-canvas",
+  "pinned_commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8220,
+    "pushed_at": "2026-11-13T15:19:58Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill with 0 preflight issues; note CC BY-NC-SA 4.0 non-commercial license and sibling skill references."
+  }
+}

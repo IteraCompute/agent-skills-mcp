@@ -1,0 +1,51 @@
+{
+  "id": "apk-redteam-pipeline",
+  "name": "APK Red-Team Pipeline",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "End-to-end Android APK security assessment pipeline covering acquisition, jadx decompilation, secret/JWT/Firebase checks, cert extraction, and Frida.",
+  "i18n": {
+    "zh-CN": {
+      "name": "APK 红队安全评估流程",
+      "summary": "端到端 Android APK 授权安全评估指南，涵盖样本获取、jadx 反编译、密钥/JWT/Firebase 排查、证书提取与 Frida 运行时插桩。"
+    },
+    "ja": {
+      "name": "APK レッドチームパイプライン",
+      "summary": "Android APK の取得、jadx 逆コンパイル、シークレット・JWT・Firebase 検査、証明書抽出、Frida 動的解析を網羅する認可済みセキュリティ評価手順。"
+    },
+    "ko": {
+      "name": "APK 레드팀 파이프라인",
+      "summary": "Android APK 수집, jadx 디컴파일, 시크릿·JWT·Firebase 점검, 인증서 추출, Frida 런타임 계측을 다루는 인가된 보안 평가 파이프라인입니다."
+    }
+  },
+  "tags": [
+    "android-security",
+    "apk-analysis",
+    "red-team",
+    "jadx",
+    "frida"
+  ],
+  "upstream_url": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/apk-redteam-pipeline",
+  "upstream_repo": "elementalsouls/Claude-BugHunter",
+  "upstream_path": "skills/apk-redteam-pipeline",
+  "pinned_commit": "9fe0cb8964200088444562b40e57e8b020387df4",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32109,
+    "pushed_at": "2026-12-02T06:52:31Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Authorized Android APK security assessment playbook; no malicious code or prompt injection, but requires explicit scope authorization and isolated test devices."
+  },
+  "file_sha256": {
+    "LICENSE": "177adb7c8613539a985a98b4c6d51ba09a2d3f435eb396d25cc45f4e0bf8cb45",
+    "SKILL.md": "402c191f641f4ba06cdc05201ee9df49d329b259e547b038a25ce3bbeafc862b"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "competitor-social-research",
+  "name": "Competitor Social Research",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Compare competitors' social media strategies across major platforms to benchmark cadence, spot outlier content, and uncover messaging and format gaps.",
+  "i18n": {
+    "zh-CN": {
+      "name": "竞品社媒策略调研",
+      "summary": "跨主流社媒平台对比竞品账号的发布频率、爆款内容、表现形式与选题空白，输出可落地的社媒竞争策略简报。"
+    },
+    "ja": {
+      "name": "競合SNSリサーチ",
+      "summary": "主要プラットフォーム上の競合アカウントの投稿頻度、伸びている企画、フォーマットや空白領域を比較分析し、実践的なSNS戦略ブリーフを作成します。"
+    },
+    "ko": {
+      "name": "경쟁사 소셜 리서치",
+      "summary": "주요 플랫폼에서 경쟁사의 소셜 미디어 전략과 게시 빈도, 고성과 콘텐츠, 메시지 공백을 비교 분석하여 실행 가능한 전략 브리프를 작성합니다."
+    }
+  },
+  "tags": [
+    "social-media",
+    "competitor-analysis",
+    "content-strategy",
+    "benchmarking",
+    "scrapecreators"
+  ],
+  "upstream_url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/competitor-social-research",
+  "upstream_repo": "ScrapeCreators/social-media-research-skills",
+  "upstream_path": "skills/competitor-social-research",
+  "pinned_commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 8549,
+    "pushed_at": "2026-08-26T17:26:01Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown skill; requires SCRAPECREATORS_API_KEY and broad tool permissions (Bash, Read, Write, WebFetch)."
+  },
+  "file_sha256": {
+    "LICENSE": "37a2301a00eef329530cc65ddb9f1c1085a2fbfb1bb748adb9eb6fa05bde4f9b",
+    "SKILL.md": "3a5179df374d1fd11b244c4a874a75fb1e48cc22f4f91cde2f6fcddbfda60ce7"
+  }
+}

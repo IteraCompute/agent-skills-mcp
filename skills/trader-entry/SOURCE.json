@@ -1,0 +1,52 @@
+{
+  "id": "trader-entry",
+  "name": "Trader Entry",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "Monitors US equity 1m/5m bars from Yahoo Finance to detect closed-bar opening-range breakouts or level triggers without placing orders.",
+  "i18n": {
+    "zh-CN": {
+      "name": "交易入场时机监控器",
+      "summary": "基于雅虎财经 1 分钟或 5 分钟已收盘 K 线监控开盘区间突破或关键价位触发信号，仅记录信号而不下单。"
+    },
+    "ja": {
+      "name": "トレーダー・エントリータイマー",
+      "summary": "Yahoo Financeの1分・5分確定足からオープニングレンジブレイクや指定価格突破を監視し、発注せずにエントリー時刻を通知します。"
+    },
+    "ko": {
+      "name": "트레이더 진입 타이머",
+      "summary": "Yahoo Finance 1분/5분 완성 봉을 모니터링하여 시가 범위 돌파 또는 지정 가격 돌파 시점을 주문 없이 포착합니다."
+    }
+  },
+  "tags": [
+    "trading",
+    "entry-timing",
+    "opening-range-breakout",
+    "yahoo-finance",
+    "equities"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/day-trader-skill/tree/main/trader-entry",
+  "upstream_repo": "Jakeschincariol/day-trader-skill",
+  "upstream_path": "trader-entry",
+  "pinned_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10531,
+    "pushed_at": "2026-10-20T14:18:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Stdlib Python entry-timer querying public Yahoo Finance chart JSON; no order execution, 0 preflight findings."
+  },
+  "file_sha256": {
+    "entry.py": "11518ca87e329520741044329e37066207d8a096d37809cd29ebed9f6d2776ec",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "e61e10c703915a7dad118b38d0a61fd6457d34e320e36f48abcac5f6ede1a5af"
+  }
+}

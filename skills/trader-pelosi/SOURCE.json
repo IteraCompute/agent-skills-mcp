@@ -1,0 +1,52 @@
+{
+  "id": "trader-pelosi",
+  "name": "Trader Pelosi",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "Monitors US House Clerk STOCK Act Periodic Transaction Reports (PTRs) and parses filings into structured trade summaries.",
+  "i18n": {
+    "zh-CN": {
+      "name": "美国国会股票交易（PTR）追踪器",
+      "summary": "抓取并解析美国众议院书记处公开的 STOCK 法案定期交易报告（PTR），汇总议员及配偶披露的股票与期权交易。"
+    },
+    "ja": {
+      "name": "米国議会株取引（PTR）トラッカー",
+      "summary": "米下院書記局が公開するSTOCK法に基づく定期取引報告書（PTR）を取得・解析し、新規開示や取引内容を整理します。"
+    },
+    "ko": {
+      "name": "미국 의회 주식 거래(PTR) 추적기",
+      "summary": "미국 하원 서기처의 공개 STOCK Act 정기 거래 보고서(PTR)를 조회하고 PDF 공시를 구조화된 거래 내역으로 파싱합니다."
+    }
+  },
+  "tags": [
+    "congress-trades",
+    "stock-act",
+    "public-disclosures",
+    "equities",
+    "finance"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/day-trader-skill/tree/main/trader-pelosi",
+  "upstream_repo": "Jakeschincariol/day-trader-skill",
+  "upstream_path": "trader-pelosi",
+  "pinned_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10531,
+    "pushed_at": "2026-10-20T14:18:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Stdlib Python House Clerk STOCK Act PTR fetcher/parser; safe list-arg pdftotext call, 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "ptr.py": "b325c8b56a9580f8ce6a447b5b5d3d9c34508bbed3d67d50d3f71603807e9fcc",
+    "SKILL.md": "960f2fb1c2a1921c3cbb70f837fd942a05b74a345e3ef05d0c90c7b2341f67bb"
+  }
+}

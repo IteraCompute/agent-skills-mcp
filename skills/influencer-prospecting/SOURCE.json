@@ -1,0 +1,51 @@
+{
+  "id": "influencer-prospecting",
+  "name": "Influencer Prospecting",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Discover and score creators, influencers, and affiliates across TikTok, Instagram, and YouTube from public social data into outreach-ready prospect lists.",
+  "i18n": {
+    "zh-CN": {
+      "name": "达人发掘与建联筛选",
+      "summary": "基于 TikTok、Instagram 和 YouTube 公开数据挖掘垂直领域创作者与分销达人，完成多维评分并导出可建联 CSV 名单。"
+    },
+    "ja": {
+      "name": "インフルエンサー発掘・リスト化",
+      "summary": "TikTok・Instagram・YouTubeの公開データからニッチに合うクリエイターを発掘・スコアリングし、連絡導線付きのCSVリストを作成します。"
+    },
+    "ko": {
+      "name": "인플루언서 발굴 및 리스트업",
+      "summary": "TikTok, Instagram, YouTube의 공개 데이터를 바탕으로 니치에 맞는 크리에이터와 제휴 후보를 발굴·평가하여 아웃리치용 CSV 리스트를 생성합니다."
+    }
+  },
+  "tags": [
+    "social-media",
+    "influencer-marketing",
+    "prospecting",
+    "outreach",
+    "scrapecreators"
+  ],
+  "upstream_url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/influencer-prospecting",
+  "upstream_repo": "ScrapeCreators/social-media-research-skills",
+  "upstream_path": "skills/influencer-prospecting",
+  "pinned_commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 8549,
+    "pushed_at": "2026-08-26T17:26:01Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown skill; requires SCRAPECREATORS_API_KEY and enforces public-links-only contact collection."
+  },
+  "file_sha256": {
+    "LICENSE": "37a2301a00eef329530cc65ddb9f1c1085a2fbfb1bb748adb9eb6fa05bde4f9b",
+    "SKILL.md": "670e840f96ef5f13c8b1d479b10fc8bd3c24033f2b2d5bf78924d10f5d60f1b3"
+  }
+}

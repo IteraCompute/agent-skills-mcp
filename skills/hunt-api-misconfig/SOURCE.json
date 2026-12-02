@@ -1,0 +1,52 @@
+{
+  "id": "hunt-api-misconfig",
+  "name": "Hunt API Misconfig",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Authorized API security testing guide covering mass assignment, prototype pollution, server-side parameter pollution, OData WAF bypasses, and exposed OpenAPI specs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "API 安全配置错误审计",
+      "summary": "面向授权安全测试的 API 配置错误排查指南，涵盖批量赋值、原型链污染、服务端参数污染、OData WAF 绕过及 OpenAPI 文档暴露检测。"
+    },
+    "ja": {
+      "name": "API設定不備のセキュリティ診断",
+      "summary": "認可されたAPI診断向けに、マスアサインメント、プロトタイプ汚染、サーバー側パラメータ汚染、OData WAF回避、OpenAPI仕様露出の検証手法を解説。"
+    },
+    "ko": {
+      "name": "API 보안 설정 오류 진단",
+      "summary": "인가된 API 보안 점검을 위한 가이드로, 대량 할당, 프로토타입 오염, 서버 측 파라미터 오염, OData WAF 우회, 노출된 OpenAPI 명세 점검을 다룹니다."
+    }
+  },
+  "tags": [
+    "security",
+    "api-security",
+    "prototype-pollution",
+    "mass-assignment",
+    "openapi",
+    "odata"
+  ],
+  "upstream_url": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-api-misconfig",
+  "upstream_repo": "elementalsouls/Claude-BugHunter",
+  "upstream_path": "skills/hunt-api-misconfig",
+  "pinned_commit": "9fe0cb8964200088444562b40e57e8b020387df4",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32109,
+    "pushed_at": "2026-12-02T06:52:31Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "2 medium shell-exec-call findings are benign Markdown payload examples; authorized scope required."
+  },
+  "file_sha256": {
+    "LICENSE": "177adb7c8613539a985a98b4c6d51ba09a2d3f435eb396d25cc45f4e0bf8cb45",
+    "SKILL.md": "d27a00337ac1c708ddd7540e8425d6131c61af27cc964f4de3bf845372b6a8cd"
+  }
+}

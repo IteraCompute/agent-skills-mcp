@@ -1,0 +1,52 @@
+{
+  "id": "founder-plan",
+  "name": "Founder Plan",
+  "kind": "skill",
+  "category": "business-strategy-ops",
+  "summary": "Compiles founder research into a markdown business plan, summary, and one-pager with a deterministic profitability verdict via compile.py.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Founder Plan（商业计划汇编）",
+      "summary": "将各 founder 技能产出汇编为完整商业计划、执行摘要与一页纸简报，并通过 compile.py 基于数据自动计算盈利结论。"
+    },
+    "ja": {
+      "name": "Founder Plan（事業計画コンパイラ）",
+      "summary": "各スキルの調査結果を統合し、compile.pyで収益性判定を自動算出した事業計画書、エグゼクティブサマリー、1ページ概要を生成します。"
+    },
+    "ko": {
+      "name": "Founder Plan (사업계획서 컴파일러)",
+      "summary": "다른 founder 스킬 결과를 취합하고 compile.py로 수익성 판정을 계산해 사업계획서, 요약본 및 1페이지 브리프를 생성합니다."
+    }
+  },
+  "tags": [
+    "business-plan",
+    "executive-summary",
+    "unit-economics",
+    "startup",
+    "python"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/founder-skill/tree/main/skills/founder-plan",
+  "upstream_repo": "Jakeschincariol/founder-skill",
+  "upstream_path": "skills/founder-plan",
+  "pinned_commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5664,
+    "pushed_at": "2026-10-07T01:07:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean stdlib-only compile.py and Markdown instructions; passes with note that compile.py imports sibling ../founder-cfo/unit_economics.py when numbers.json exists."
+  },
+  "file_sha256": {
+    "compile.py": "1527c065d8258971cffd0dc9862aaf72fad18a64be69efc33b3ac817901098b7",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "a1f31d0b0d3186f3628416639d9d3d7e4ba95b39fd956d667eaf7a3d5336abab"
+  }
+}

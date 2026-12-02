@@ -1,0 +1,10 @@
+# Audit Prep Assistant
+
+Prepares codebases for external security audits using Trail of Bits' checklist, static analysis, coverage, and docs.
+
+- **Upstream**: https://github.com/trailofbits/skills/tree/main/plugins/building-secure-contracts/skills/audit-prep-assistant
+- **Pinned Commit**: `149d7b21f4067765b82e67029730b42d228ef4b4`
+- **License**: `CC-BY-SA-4.0` (*metadata-only entry: upstream files are not vendored because no permissive OSI license was verified for redistribution; install directly from upstream*)
+- **Category**: `security-compliance-audit`
+
+See [`AUDIT.md`](AUDIT.md) for the security & quality audit performed at commit `149d7b21f4067765b82e67029730b42d228ef4b4`.

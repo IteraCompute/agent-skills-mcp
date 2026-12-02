@@ -1,0 +1,47 @@
+{
+  "id": "secure-workflow-guide",
+  "name": "Secure Development Workflow",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Guides smart contract teams through Trail of Bits' 5-step secure workflow with Slither, fuzzing, and manual review.",
+  "i18n": {
+    "zh-CN": {
+      "name": "安全开发工作流指南",
+      "summary": "通过 Slither 扫描、可升级性/ERC 校验、安全视图、模糊测试与人工审查五步流程全面加固智能合约。"
+    },
+    "ja": {
+      "name": "セキュア開発ワークフローガイド",
+      "summary": "Slither 解析、アップグレード/ERC検証、図示、ファジング、手動レビューの5段階でスマートコントラクトの安全性を高めます。"
+    },
+    "ko": {
+      "name": "안전한 컨트랙트 개발 워크플로우 가이드",
+      "summary": "Slither 분석, 업그레이드·ERC 검증, 보안 다이어그램, 퍼징 및 수동 점검의 5단계 보안 워크플로우를 안내합니다."
+    }
+  },
+  "tags": [
+    "slither",
+    "echidna",
+    "solidity",
+    "secure-development",
+    "trail-of-bits"
+  ],
+  "upstream_url": "https://github.com/trailofbits/skills/tree/main/plugins/building-secure-contracts/skills/secure-workflow-guide",
+  "upstream_repo": "trailofbits/skills",
+  "upstream_path": "plugins/building-secure-contracts/skills/secure-workflow-guide",
+  "pinned_commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+  "license_spdx": "CC-BY-SA-4.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8591,
+    "pushed_at": "2026-12-01T15:50:04Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Trail of Bits skill (0 preflight findings). Caveats: CC-BY-SA-4.0 (permissive_for_vendoring=false) and optional Slither/Echidna/Manticore CLI tools."
+  }
+}

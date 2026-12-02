@@ -1,0 +1,52 @@
+{
+  "id": "offensive-cloud",
+  "name": "Offensive Cloud Testing Methodology",
+  "kind": "skill",
+  "category": "penetration-testing-red-team",
+  "summary": "Offensive security testing methodology for AWS, Azure, and GCP covering identity discovery, IAM privilege escalation, IMDS, data exposure, and posture tooling.",
+  "i18n": {
+    "zh-CN": {
+      "name": "云环境（AWS/Azure/GCP）红队渗透评估方法论",
+      "summary": "覆盖 AWS、Azure 与 GCP 的云安全红队测试方法论，涵盖身份探测、IAM 权限提升、IMDS、数据暴露与云安全态势评估工具。"
+    },
+    "ja": {
+      "name": "クラウド環境（AWS/Azure/GCP）攻撃的評価手法",
+      "summary": "AWS、Azure、GCP における ID 探索、IAM 権限昇格、IMDS、データ露出、CSPM/態勢評価ツールを網羅したクラウド向けレッドチーム手法ガイド。"
+    },
+    "ko": {
+      "name": "클라우드(AWS/Azure/GCP) 공격적 보안 점검 방법론",
+      "summary": "AWS, Azure, GCP 환경의 자격 증명 식별, IAM 권한 상승, IMDS, 데이터 노출 및 보안 태세 점검 도구를 다루는 클라우드 모의 침투 방법론입니다."
+    }
+  },
+  "tags": [
+    "cloud-security",
+    "aws",
+    "azure",
+    "gcp",
+    "iam",
+    "red-team"
+  ],
+  "upstream_url": "https://github.com/SnailSploit/Claude-Red/tree/main/Skills/cloud/offensive-cloud",
+  "upstream_repo": "SnailSploit/Claude-Red",
+  "upstream_path": "Skills/cloud/offensive-cloud",
+  "pinned_commit": "6196ba7464662de34e8744d359f175d1a7bca530",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11796,
+    "pushed_at": "2026-11-17T14:13:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 4,
+    "notes": "Dual-use cloud pentesting methodology for AWS/Azure/GCP; preflight 169.254.169.254 findings are link-local IMDS doc examples. Authorized scope only."
+  },
+  "file_sha256": {
+    "LICENSE": "f2ebf01e609ee09215fbe0334dc8a96e7474a186f07a73e24e983fa2462e0ff9",
+    "SKILL.md": "5dd13c1cac582a03db3e1ab8c9c0c147a93c2121e4cb275b8d39763cb9a144cb"
+  }
+}

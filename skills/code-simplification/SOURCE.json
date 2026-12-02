@@ -1,0 +1,51 @@
+{
+  "id": "code-simplification",
+  "name": "Code Simplification",
+  "kind": "skill",
+  "category": "code-review-refactoring",
+  "summary": "Simplifies code by reducing unnecessary complexity while preserving exact behavior, project conventions, and test coverage.",
+  "i18n": {
+    "zh-CN": {
+      "name": "代码简化重构",
+      "summary": "在严格保持原有行为与测试不变的前提下，遵循项目规范逐步简化复杂代码逻辑，提升可读性。"
+    },
+    "ja": {
+      "name": "コード簡素化",
+      "summary": "既存の挙動やテストを保ったまま、プロジェクト規約に沿って複雑なコードを段階的に整理・簡素化するスキル。"
+    },
+    "ko": {
+      "name": "코드 단순화",
+      "summary": "기존 동작과 테스트를 그대로 유지하면서 프로젝트 규칙에 따라 복잡한 코드를 단계적으로 정리하고 단순화합니다."
+    }
+  },
+  "tags": [
+    "refactoring",
+    "code-simplification",
+    "readability",
+    "clean-code",
+    "maintainability"
+  ],
+  "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/code-simplification",
+  "upstream_repo": "addyosmani/agent-skills",
+  "upstream_path": "skills/code-simplification",
+  "pinned_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 121920,
+    "pushed_at": "2026-11-24T07:11:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure documentation refactoring skill with 0 preflight findings; emphasizes behavior preservation."
+  },
+  "file_sha256": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "e13b433345e6bf425c3625442ac1b3507b371c18d7ea3e3db822da7a7f742a29"
+  }
+}

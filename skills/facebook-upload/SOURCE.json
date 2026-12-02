@@ -1,0 +1,54 @@
+{
+  "id": "facebook-upload",
+  "name": "Facebook Profile Upload",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Manage Facebook personal profile login, immediate video/image-note publishing, post verification, and trash/permanent deletion via the sau CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Facebook 个人主页发布",
+      "summary": "通过 sau CLI 管理 Facebook 个人主页登录、立即发布视频或图文、核验原作品及移入垃圾箱或永久删除。"
+    },
+    "ja": {
+      "name": "Facebook 個人プロフィール投稿",
+      "summary": "sau CLI を用いて Facebook 個人アカウントのログイン確認、動画・画像投稿、検証および削除を行うスキル。"
+    },
+    "ko": {
+      "name": "Facebook 개인 프로필 업로드",
+      "summary": "sau CLI를 통해 Facebook 개인 프로필 로그인, 동영상·이미지 게시, 게시물 검증 및 삭제를 수행하는 스킬."
+    }
+  },
+  "tags": [
+    "social-media",
+    "facebook",
+    "video-upload",
+    "publishing",
+    "sau-cli"
+  ],
+  "upstream_url": "https://github.com/dreammis/social-auto-upload/tree/main/skills/facebook-upload",
+  "upstream_repo": "dreammis/social-auto-upload",
+  "upstream_path": "skills/facebook-upload",
+  "pinned_commit": "ea113097bd14956975129f0008ecccd221d02218",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 17180,
+    "pushed_at": "2026-11-27T03:07:43Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean CLI wrapper skill for Facebook profile publishing; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "8fd1171ac198090942b3e7f15887ec682cf010227e7afe74ee97f57351fd9f36",
+    "scripts/examples/facebook_cli_template.py": "69addd0f74d663606a6672d918a6b675e018fabb9bebdbb8673f9c50aee556b7",
+    "scripts/examples/facebook_commands.ps1": "69c1225b1c30d9abca3d9ac927720d8b48390d45a5b83747946f27e0ece21801",
+    "scripts/examples/facebook_commands.sh": "1ff33be01e1afe67e9fb775d422bce814a9bfb311e0dad41cff2d5178fbaa124",
+    "SKILL.md": "36f79b4f2a0cc703124aadecb49fe63aa15e94abe03025163d722084659bdfb6"
+  }
+}

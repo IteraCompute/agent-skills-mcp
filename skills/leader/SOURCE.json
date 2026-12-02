@@ -1,0 +1,53 @@
+{
+  "id": "leader",
+  "name": "Leader Task Brief Orchestrator",
+  "kind": "skill",
+  "category": "agent-workflow-orchestration",
+  "summary": "Transforms rough ideas into <=4000-char autonomous /goal task briefs with anti-cheating checks and multi-agent boundaries.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Leader 任务书拆解与编排",
+      "summary": "将一句话想法拆解为4000字符以内的Agent可执行/goal目标任务书，内置防作弊验收、止损与多Agent并行边界。"
+    },
+    "ja": {
+      "name": "Leader (エージェント目標仕様書作成)",
+      "summary": "曖昧なアイデアを検証・停止条件・マルチエージェント境界付きの4000文字以内の/goal仕様書へ変換するスキル。"
+    },
+    "ko": {
+      "name": "Leader (에이전트 목표 명세 작성)",
+      "summary": "간단한 아이디어를 검증 기준, 치팅 방지 규칙, 멀티 에이전트 경계가 포함된 4000자 이하 /goal 명세서로 구조화합니다."
+    }
+  },
+  "tags": [
+    "orchestration",
+    "goal-brief",
+    "multi-agent",
+    "planning",
+    "verification"
+  ],
+  "upstream_url": "https://github.com/KKKKhazix/khazix-skills/tree/main/leader",
+  "upstream_repo": "KKKKhazix/khazix-skills",
+  "upstream_path": "leader",
+  "pinned_commit": "76fc0f8e8245b40a809d8eed89b27f04cbcf81bb",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 22746,
+    "pushed_at": "2026-11-18T12:51:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Prompt-only task-brief & /goal orchestration skill (3 Markdown files); 0 preflight findings; enforces explicit authorization boundaries."
+  },
+  "file_sha256": {
+    "LICENSE": "b7f53d07ea4ae2eef26a4f8b28cb7d4df95586e2aa713df408f1ffde9f5a0fea",
+    "references/anatomy.md": "1abed4a29117e9055c40791e5536658bbe1ef8d9251e306937a43077fb64147b",
+    "references/style.md": "c35fa9f2a3c3b7215a4a0e066af5d9e5674d7a6f05c00d30e516032c604fac4f",
+    "SKILL.md": "cab1f7997c251d8ee28e1b39d449abec55f5996594c34e94e56f04e2b2ae3d1a"
+  }
+}

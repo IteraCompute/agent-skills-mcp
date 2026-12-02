@@ -1,0 +1,51 @@
+{
+  "id": "scrapecreators-api",
+  "name": "ScrapeCreators API",
+  "kind": "skill",
+  "category": "web-search-scraping",
+  "summary": "Route social media scraping and lookup requests across 27+ platforms via the ScrapeCreators REST API, covering profiles, posts, comments, transcripts, and ad libraries.",
+  "i18n": {
+    "zh-CN": {
+      "name": "ScrapeCreators 社媒抓取 API",
+      "summary": "通过 ScrapeCreators REST API 路由抓取 27 个以上社交平台的公开主页、帖子、评论、视频字幕及广告库数据。"
+    },
+    "ja": {
+      "name": "ScrapeCreators API ルーター",
+      "summary": "ScrapeCreators REST API を使って27以上のSNSから公開プロフィール、投稿、コメント、文字起こし、広告ライブラリを取得・抽出します。"
+    },
+    "ko": {
+      "name": "ScrapeCreators API 라우터",
+      "summary": "ScrapeCreators REST API를 통해 27개 이상의 소셜 플랫폼에서 공개 프로필, 게시물, 댓글, 자막 및 광고 라이브러리를 수집합니다."
+    }
+  },
+  "tags": [
+    "scraping",
+    "social-media-api",
+    "rest-api",
+    "ad-library",
+    "transcripts"
+  ],
+  "upstream_url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/scrapecreators-api",
+  "upstream_repo": "ScrapeCreators/social-media-research-skills",
+  "upstream_path": "skills/scrapecreators-api",
+  "pinned_commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 8549,
+    "pushed_at": "2026-08-26T17:26:01Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT API-routing skill (0 preflight findings). Requires SCRAPECREATORS_API_KEY; explicitly warns about high-credit endpoints and public-data scope."
+  },
+  "file_sha256": {
+    "LICENSE": "37a2301a00eef329530cc65ddb9f1c1085a2fbfb1bb748adb9eb6fa05bde4f9b",
+    "SKILL.md": "016154fe955fe3a41e83e8e00af82adf2ba34e47eeadf6f121b43f2ccacea418"
+  }
+}

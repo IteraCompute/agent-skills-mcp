@@ -1,0 +1,52 @@
+{
+  "id": "amazon-listing-competitor-analysis-skill",
+  "name": "Amazon Listing Competitor Analysis Skill",
+  "kind": "skill",
+  "category": "payment-ecommerce",
+  "summary": "Extract Amazon competitor listing data by ASIN via BrowserAct and synthesize structured SEO, content, visual, and review gap insights.",
+  "i18n": {
+    "zh-CN": {
+      "name": "亚马逊商品详情页竞品分析技能",
+      "summary": "通过 BrowserAct API 按 ASIN 提取亚马逊竞品详情页数据，并生成 SEO、文案、视觉与评论差距及机会洞察。"
+    },
+    "ja": {
+      "name": "Amazonリスティング競合分析スキル",
+      "summary": "BrowserAct APIでAmazon商品のASINデータを抽出し、SEO・コピー・画像・レビューのギャップと戦略的機会を分析します。"
+    },
+    "ko": {
+      "name": "Amazon 리스팅 경쟁사 분석 스킬",
+      "summary": "BrowserAct API로 Amazon ASIN 데이터를 추출해 SEO, 카피, 이미지, 리뷰 공백과 전략적 기회를 도출합니다."
+    }
+  },
+  "tags": [
+    "amazon",
+    "ecommerce",
+    "competitor-analysis",
+    "seo",
+    "browseract"
+  ],
+  "upstream_url": "https://github.com/browser-act/skills/tree/main/solutions/ecommerce/amazon-listing-competitor-analysis-skill",
+  "upstream_repo": "browser-act/skills",
+  "upstream_path": "solutions/ecommerce/amazon-listing-competitor-analysis-skill",
+  "pinned_commit": "593316aa0f8ccd88bdf745c92b24a50641701973",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6454,
+    "pushed_at": "2026-11-04T10:27:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean two-phase Amazon ASIN analysis skill using BrowserAct API; requires BROWSERACT_API_KEY env var and python."
+  },
+  "file_sha256": {
+    "LICENSE": "ea8eaae0fd525d840d432430af5133224cb363703cc0e3b265988d34c7601906",
+    "scripts/amazon_listing_competitor_analysis.py": "88d8dbb9e9e6cacdbfb33c5b6285f5881caa75c3ee575d14f454bbd79046819b",
+    "SKILL.md": "471fbae825de3622bda1025d57b3514c7637c8a7c205d1c0bffad8aa2390098f"
+  }
+}

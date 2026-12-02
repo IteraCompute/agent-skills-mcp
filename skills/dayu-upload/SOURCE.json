@@ -1,0 +1,54 @@
+{
+  "id": "dayu-upload",
+  "name": "Dayuhao Video & Article Upload",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Publish or schedule videos and HTML/Markdown/TXT articles to Alibaba Dayuhao (大鱼号) via sau CLI with prepare-only mode and verification.",
+  "i18n": {
+    "zh-CN": {
+      "name": "大鱼号视频与文章发布",
+      "summary": "通过 sau dayu CLI 完成大鱼号登录校验、视频与 HTML/Markdown/TXT 文章的立即或定时发布，支持预检查与结果核验。"
+    },
+    "ja": {
+      "name": "大魚号（Dayuhao）動画・記事投稿",
+      "summary": "sau dayu CLI を用いて大魚号への動画および HTML/Markdown/TXT 記事の即時・予約投稿、準備モード、結果検証を行うスキル。"
+    },
+    "ko": {
+      "name": "다위하오(大鱼号) 동영상·기사 발행",
+      "summary": "sau dayu CLI로 대어호에 동영상 및 HTML/Markdown/TXT 기사를 즉시·예약 발행하고 사전 준비 확인 및 결과 검증을 수행하는 스킬."
+    }
+  },
+  "tags": [
+    "dayuhao",
+    "video-upload",
+    "article-publishing",
+    "social-media",
+    "sau-cli"
+  ],
+  "upstream_url": "https://github.com/dreammis/social-auto-upload/tree/main/skills/dayu-upload",
+  "upstream_repo": "dreammis/social-auto-upload",
+  "upstream_path": "skills/dayu-upload",
+  "pinned_commit": "ea113097bd14956975129f0008ecccd221d02218",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 17180,
+    "pushed_at": "2026-11-27T03:07:43Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT/MIT-0 skill for `sau dayu` video and article publishing. Strong safety boundaries (`--prepare-only`, Beijing timezone validation, and `sau dayu verify` before retrying on timeout)."
+  },
+  "file_sha256": {
+    "LICENSE": "8fd1171ac198090942b3e7f15887ec682cf010227e7afe74ee97f57351fd9f36",
+    "scripts/examples/dayu_cli_template.py": "f1961ac555eb9d0269682423742ddd8f92ed772dd6ed73735b8b605f375a41ee",
+    "scripts/examples/dayu_commands.ps1": "71491274cc4763ca10662e30afb528fcee64adadecaf261fd8da9f7324fd2910",
+    "scripts/examples/dayu_commands.sh": "e961aaa670efdf1a9e2a6cf7923d7631ba251f33f9bb001150ff7aa44841ba4d",
+    "SKILL.md": "8768a6128ca50f469ce2cfa1fa51082ad5a4ff66afe066e6b3df6be1029119d0"
+  }
+}

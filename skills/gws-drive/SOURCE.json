@@ -1,0 +1,52 @@
+{
+  "id": "gws-drive",
+  "name": "Google Drive",
+  "kind": "skill",
+  "category": "database-storage",
+  "summary": "Manage Google Drive files, folders, permissions, comments, revisions, and shared drives via the gws CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Google 云端硬盘管理",
+      "summary": "通过 gws CLI 管理 Google 云端硬盘的文件、文件夹、权限、评论、版本及共享云端硬盘。"
+    },
+    "ja": {
+      "name": "Google ドライブ管理",
+      "summary": "gws CLI を使って Google ドライブのファイル、フォルダ、権限、コメント、リビジョン、共有ドライブを管理します。"
+    },
+    "ko": {
+      "name": "Google 드라이브 관리",
+      "summary": "gws CLI를 통해 Google 드라이브의 파일, 폴더, 권한, 댓글, 수정 버전 및 공유 드라이브를 관리합니다."
+    }
+  },
+  "tags": [
+    "google-workspace",
+    "google-drive",
+    "gws",
+    "cloud-storage",
+    "files",
+    "permissions"
+  ],
+  "upstream_url": "https://github.com/googleworkspace/cli/tree/main/skills/gws-drive",
+  "upstream_repo": "googleworkspace/cli",
+  "upstream_path": "skills/gws-drive",
+  "pinned_commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32600,
+    "pushed_at": "2026-11-24T22:05:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean gws CLI skill (0 preflight findings). Requires `gws` binary, Google Drive OAuth/service account auth, and `../gws-shared/SKILL.md`."
+  },
+  "file_sha256": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "SKILL.md": "d37fad56bb9547d2e169bfd04fbf1f4a377281456765c6243f092f32c973cdac"
+  }
+}

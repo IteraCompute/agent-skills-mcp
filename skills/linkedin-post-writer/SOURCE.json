@@ -1,0 +1,57 @@
+{
+  "id": "linkedin-post-writer",
+  "name": "LinkedIn Post Writer",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Draft LinkedIn posts using 20 tested hook formulas and founder angles, with source grounding, clean-context judge checks, and approval-gated publishing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "LinkedIn 帖子撰写助手",
+      "summary": "基于 20 种高互动开头公式与创始人视角撰写 LinkedIn 长文，支持信源核验、独立评审与人工确认后发布。"
+    },
+    "ja": {
+      "name": "LinkedIn 投稿ライター",
+      "summary": "20種類のフック公式やファウンダー向け視点を用いて LinkedIn 投稿を作成し、根拠確認・審査・承認後公開まで支援するスキル。"
+    },
+    "ko": {
+      "name": "LinkedIn 게시물 라이터",
+      "summary": "20가지 훅 공식과 창업자 관점을 활용해 LinkedIn 게시물을 작성하고, 근거 검증·심사·승인 후 게시까지 지원합니다."
+    }
+  },
+  "tags": [
+    "linkedin",
+    "copywriting",
+    "hooks",
+    "content-creation",
+    "social-media"
+  ],
+  "upstream_url": "https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-post-writer",
+  "upstream_repo": "sergebulaev/linkedin-skills",
+  "upstream_path": "skills/linkedin-post-writer",
+  "pinned_commit": "c6a9c4183d6d9d3136e7b887e485361f0406a27b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6346,
+    "pushed_at": "2026-12-01T18:13:26Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed drafting skill with 0 preflight findings and explicit approval-before-publish gates; references parent bundle files and optional Publora/Pixfaro integrations."
+  },
+  "file_sha256": {
+    "LICENSE": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+    "references/algorithm-heuristics.md": "52f2508ad1374bc8c5a021bcd4d6fa78a927822ad60bd2896656d7b8abebb0d1",
+    "references/hook-formulas.md": "3140a869ea0857039fbb12a11bb5e418d7ee8f49e7315afddcb6507bc214f0de",
+    "references/humanizer-checklist.md": "36340062a0c8d119fae3da31923a6d1791cf7b6819f0cb263d95426a3e9290d8",
+    "references/pair-mode.md": "914816fb112148fb313ffd18ca95511833a2f5fd5cd031b0c41c2670c746a272",
+    "references/reach-caveats-2026.md": "c5a715e0f32e5adfe4b9c77806b57bdc7d1b9a2f605d8ff0b31a5f94986bfa64",
+    "references/source-grounding.md": "5bb6283ed08c00f42ae6dfbfcfddebc57f50292034d1415ae9467ff104193681",
+    "SKILL.md": "a4d3b77616055c2367691bef04d54a85fee3792b2f0fd13fb010721af095933e"
+  }
+}

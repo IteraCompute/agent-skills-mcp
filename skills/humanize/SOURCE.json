@@ -1,0 +1,51 @@
+{
+  "id": "humanize",
+  "name": "Humanize Entry Command (/humanize)",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Slash-command entrypoint (/humanize) invoking the humanize-korean pipeline with route_hint selection or --strict three-call mode for Korean prose polishing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "/humanize 入口命令技能",
+      "summary": "作为 /humanize 斜杠命令入口，按 route_hint 或 --strict 参数调用 humanize-korean 流水线对韩语文本进行去 AI 化润色。"
+    },
+    "ja": {
+      "name": "/humanize コマンド入口",
+      "summary": "韓国語AI文章を自然な表現に整えるhumanize-koreanパイプライン（route_hintまたは--strict）を起動するスラッシュコマンド入口スキル。"
+    },
+    "ko": {
+      "name": "/humanize 실행 진입 스킬",
+      "summary": "route_hint 또는 --strict 옵션에 따라 humanize-korean 파이프라인을 호출해 한국어 텍스트를 자연스럽게 윤문하는 슬래시 명령 진입 스킬입니다."
+    }
+  },
+  "tags": [
+    "korean",
+    "slash-command",
+    "copyediting",
+    "prose-polishing",
+    "writing"
+  ],
+  "upstream_url": "https://github.com/epoko77-ai/im-not-ai/tree/main/skills/humanize",
+  "upstream_repo": "epoko77-ai/im-not-ai",
+  "upstream_path": "skills/humanize",
+  "pinned_commit": "e9793d75a584169108906ee5f7332b27898efef4",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6882,
+    "pushed_at": "2026-11-23T14:47:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean slash-command wrapper for humanize-korean (MIT); 0 preflight findings; delegates to humanize-korean."
+  },
+  "file_sha256": {
+    "LICENSE": "4cc7e8c439fe42f09d98457599c129ea6df9e5d0e622750d75952b441a38343f",
+    "SKILL.md": "be786276eb870716ff1834c5043a992f773e3c607e229ea86490c40676bb933f"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "competitor-profiling",
+  "name": "Competitor Profiling",
+  "kind": "skill",
+  "category": "marketing-growth",
+  "summary": "Build structured, source-cited competitor profiles combining site scraping and SEO/market data while keeping observed facts separate from inference.",
+  "i18n": {
+    "zh-CN": {
+      "name": "竞品画像与市场情报分析",
+      "summary": "结合网页抓取与 SEO/市场数据生成结构化竞品档案，严格区分客观观察事实与主观推论。"
+    },
+    "ja": {
+      "name": "競合プロファイリング・市場調査",
+      "summary": "サイトスクレイピングとSEO・市場データを組み合わせ、観察事実と推論を明確に分けて日付付きの競合分析ドキュメントを作成するスキル。"
+    },
+    "ko": {
+      "name": "경쟁사 프로파일링 및 시장 조사",
+      "summary": "웹 스크래핑과 SEO·시장 데이터를 결합해 관찰 사실과 추론을 분리한 날짜별 경쟁사 분석 문서를 작성하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "competitor-analysis",
+    "competitive-intelligence",
+    "seo",
+    "market-research",
+    "firecrawl"
+  ],
+  "upstream_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitor-profiling",
+  "upstream_repo": "coreyhaines31/marketingskills",
+  "upstream_path": "skills/competitor-profiling",
+  "pinned_commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63864,
+    "pushed_at": "2026-12-01T19:23:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed competitive intelligence skill with explicit untrusted-input defense; zero scripts or preflight findings."
+  },
+  "file_sha256": {
+    "evals/evals.json": "89e7a8dee7c688adde18f2885ee4b52011faab29255f182c401b19fe78caf264",
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "references/templates.md": "710d78cb519012eb7e39f63643e22d7b9026c91c569262b44c45535c10717a91",
+    "references/tool-reference.md": "fda64910bc1b3a2bc7df21c15701220849b4b79a58a51f9d3ccae1b7311dbd79",
+    "SKILL.md": "ebe96d2a92094b6da24b7b1be489302dcd547f4aabf5b820778605cbb4ef741d"
+  }
+}

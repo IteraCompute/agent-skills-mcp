@@ -1,0 +1,56 @@
+{
+  "id": "api-designer",
+  "name": "API Designer",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Design REST and GraphQL APIs with OpenAPI 3.1 specs, resource modeling, versioning, pagination, and RFC 7807 error handling.",
+  "i18n": {
+    "zh-CN": {
+      "name": "API 架构设计师",
+      "summary": "使用 OpenAPI 3.1 规范设计 REST 与 GraphQL API，涵盖资源建模、版本控制、分页模式及 RFC 7807 错误处理。"
+    },
+    "ja": {
+      "name": "API デザイナー",
+      "summary": "OpenAPI 3.1 仕様、リソースモデリング、バージョニング、ページネーション、RFC 7807 エラー設計を含む REST/GraphQL API を設計します。"
+    },
+    "ko": {
+      "name": "API 디자이너",
+      "summary": "OpenAPI 3.1 명세, 리소스 모델링, 버전 관리, 페이지네이션, RFC 7807 오류 처리를 포함해 REST 및 GraphQL API를 설계합니다."
+    }
+  },
+  "tags": [
+    "api-design",
+    "openapi",
+    "rest",
+    "graphql",
+    "rfc-7807"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/api-designer",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/api-designer",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean documentation-only skill for REST/GraphQL and OpenAPI 3.1 API design; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/error-handling.md": "3bef30b2f2a646301d49d94210d6ae9abdf292c7e9a54e476ec434bc34db6a3f",
+    "references/openapi.md": "cef05ac175cb3f69e3ff247fba5b05838229d3644ad7f9f4e53b1eff1750988f",
+    "references/pagination.md": "a60e1adc26437d5e0e9b08be370e53e73a5aeef2aff9a88bdcd48f64b621aba8",
+    "references/rest-patterns.md": "d1d493065f10387a5c9198ea5c0c1d45c7757daf188aff763e582f342c8ce21b",
+    "references/versioning.md": "7abc655037778fbf09a575f7b245a18710d49a11e340ca0eee62e97fcd76a034",
+    "SKILL.md": "02f7480c64238595ad94b340c6fcefa1d4050dc3c562ea96de3a7be29a7b0f7a"
+  }
+}

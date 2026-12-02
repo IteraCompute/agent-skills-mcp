@@ -1,0 +1,52 @@
+{
+  "id": "trader-exit",
+  "name": "Trader Exit",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "Calculates stop-loss and R-multiple take-profit exit plans before entry using opening-range, price, percent, or ATR rules.",
+  "i18n": {
+    "zh-CN": {
+      "name": "交易止损止盈规划器",
+      "summary": "在入场前基于开盘区间、指定价位、百分比或 ATR 规则计算止损与 R 倍数止盈计划。"
+    },
+    "ja": {
+      "name": "トレーダー・イグジット計画ツール",
+      "summary": "エントリー前にオープニングレンジ・価格・割合・ATRルールで損切りとR倍数利確目標を算出し、決済計画を作成します。"
+    },
+    "ko": {
+      "name": "트레이더 청산 플래너",
+      "summary": "진입 전 시가 범위, 지정가, 비율 또는 ATR 규칙을 사용해 손절가와 R-배수 목표가 청산 계획을 계산합니다."
+    }
+  },
+  "tags": [
+    "trading",
+    "stop-loss",
+    "risk-reward",
+    "atr",
+    "equities"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/day-trader-skill/tree/main/trader-exit",
+  "upstream_repo": "Jakeschincariol/day-trader-skill",
+  "upstream_path": "trader-exit",
+  "pinned_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10531,
+    "pushed_at": "2026-10-20T14:18:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Stdlib Python exit-plan calculator with optional Yahoo ATR lookup; no order placement, 0 preflight findings."
+  },
+  "file_sha256": {
+    "exit.py": "8183a2cc5c71cecef33d7ae6a401416a5d042aeb7d130a1f8d5e8a51642447fc",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "4bccdfff09c8414eee3a486e239bff9602b219d8439e9b0f8bce4743a5999841"
+  }
+}

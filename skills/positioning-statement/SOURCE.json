@@ -1,0 +1,47 @@
+{
+  "id": "positioning-statement",
+  "name": "Positioning Statement",
+  "kind": "skill",
+  "category": "product-management-strategy",
+  "summary": "Creates a Geoffrey Moore-style product positioning statement defining target customer, underserved need, category, outcome benefit, and competitive differentiation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "产品定位陈述生成器",
+      "summary": "基于杰弗里·摩尔框架生成产品定位陈述，清晰界定目标客户、未被满足的需求、产品品类、核心收益与差异化优势。"
+    },
+    "ja": {
+      "name": "ポジショニング・ステートメント作成",
+      "summary": "ジェフリー・ムーアのフレームワークに基づき、対象顧客・未充足ニーズ・カテゴリ・提供価値・競合との差別化を明確化するスキル。"
+    },
+    "ko": {
+      "name": "포지셔닝 스테이트먼트 작성",
+      "summary": "제프리 무어 프레임워크를 기반으로 타깃 고객, 미충족 니즈, 카테고리, 핵심 가치, 경쟁 차별화를 명확히 정의합니다."
+    }
+  },
+  "tags": [
+    "product-management",
+    "positioning",
+    "strategy",
+    "messaging",
+    "value-proposition"
+  ],
+  "upstream_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/plugins/pm-define/skills/positioning-statement",
+  "upstream_repo": "deanpeters/Product-Manager-Skills",
+  "upstream_path": "plugins/pm-define/skills/positioning-statement",
+  "pinned_commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8220,
+    "pushed_at": "2026-11-13T15:19:58Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean prompt-only positioning framework with template and examples; NOASSERTION license (not permissive for vendoring)."
+  }
+}

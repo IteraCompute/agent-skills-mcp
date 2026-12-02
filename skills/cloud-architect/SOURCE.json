@@ -1,0 +1,56 @@
+{
+  "id": "cloud-architect",
+  "name": "Cloud Architect",
+  "kind": "skill",
+  "category": "devops-cloud-infra",
+  "summary": "Design multi-cloud architectures, migration plans, disaster recovery strategies, and FinOps cost optimizations across AWS, Azure, and GCP.",
+  "i18n": {
+    "zh-CN": {
+      "name": "云架构师",
+      "summary": "面向 AWS、Azure 与 GCP 设计多云架构、迁移方案、容灾策略及 FinOps 成本优化实践。"
+    },
+    "ja": {
+      "name": "クラウドアーキテクト",
+      "summary": "AWS、Azure、GCP 向けにマルチクラウドアーキテクチャ、移行計画、災害復旧戦略、FinOps コスト最適化を設計します。"
+    },
+    "ko": {
+      "name": "클라우드 아키텍트",
+      "summary": "AWS, Azure, GCP 전반의 멀티 클라우드 아키텍처, 마이그레이션 계획, 재해 복구 전략 및 FinOps 비용 최적화를 설계합니다."
+    }
+  },
+  "tags": [
+    "cloud-architecture",
+    "aws",
+    "azure",
+    "gcp",
+    "finops"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/cloud-architect",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/cloud-architect",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Benign multi-cloud architecture skill; 1 high preflight alert on AWS IMDS 169.254.169.254 is a false positive in docs."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/aws.md": "9287e5abec7fe478a98ecc3a4e3808c91e09daa395c51e3b7cea976f15bf7c92",
+    "references/azure.md": "46bc118a0baf8143a291a2455d53c1fa415b9f71e2fedcc11c5093c0191e1d90",
+    "references/cost.md": "bafaaa1ea6c51648d06e1d34cdb5afdcb26dc136054f0424c0cd8a2071548abf",
+    "references/gcp.md": "963b2cc473222b423e98b8d0bf08394847d759b6a39929c27059ca30c261b8ff",
+    "references/multi-cloud.md": "b60a27e9ec7e6304e1ba85af4fd1dc451527efd48b97b55209cc44f244c6baa2",
+    "SKILL.md": "25180d324dcb07b96755049662bca4e544e932078b021f738e7c5ed0e8ba7c64"
+  }
+}

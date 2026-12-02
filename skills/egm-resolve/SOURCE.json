@@ -1,0 +1,54 @@
+{
+  "id": "egm-resolve",
+  "name": "EGM Goldfish Resolve",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Evaluates Goldfish review findings into CONTEST, ESCALATE, PROPOSE FIX, or DECLINE and applies user-approved document edits via interactive gates.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EGM Goldfish 评审裁决与修复",
+      "summary": "将 Goldfish 评审员的缺陷报告分类为 CONTEST、ESCALATE、PROPOSE FIX 或 DECLINE，并通过交互确认门应用批准的修改。"
+    },
+    "ja": {
+      "name": "EGM Goldfish 指摘解決",
+      "summary": "Goldfish レビュアーの指摘を CONTEST・ESCALATE・PROPOSE FIX・DECLINE に分類し、対話ゲート経由で承認済み修正を適用します。"
+    },
+    "ko": {
+      "name": "EGM Goldfish 리뷰 해결",
+      "summary": "Goldfish 리뷰어의 지적 사항을 CONTEST, ESCALATE, PROPOSE FIX, DECLINE으로 분류하고 대화형 게이트를 통해 승인된 수정을 적용합니다."
+    }
+  },
+  "tags": [
+    "egm",
+    "design-review",
+    "triage",
+    "remediation"
+  ],
+  "upstream_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-resolve",
+  "upstream_repo": "google/elephant-goldfish-model",
+  "upstream_path": "skills/egm-resolve",
+  "pinned_commit": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 24448,
+    "pushed_at": "2026-12-02T01:28:34Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 review-resolution skill; 0 preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "7ad63dc69777e6e8b2e3d33cf4105149043038ffb489e750b3f483be7836cf30",
+    "assets/icon.svg": "14ac0ad863fc6ab83ba5fd5f7bd46fd11b609d65f9e482b3fcddd7a139834733",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "SKILL.md": "fe12b8712f88b51780d817e6c8f0ac5e7a29961ee111d0fd19bfc2f738d2f531",
+    "TEST.md": "e4e0723be01ade8a2cd270c5b49a2f1c35b36c28dccbc5ce9374d3b31604030a",
+    "test_scenarios.yaml": "6d667608097ff4c80fb861da2c7580cf7b7f5d01290895ea74422890254a0570"
+  }
+}

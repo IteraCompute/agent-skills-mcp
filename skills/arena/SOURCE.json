@@ -1,0 +1,52 @@
+{
+  "id": "arena",
+  "name": "Arena",
+  "kind": "skill",
+  "category": "agent-workflow-orchestration",
+  "summary": "Parallel multi-agent design competition workflow that spawns isolated candidates, cross-judges against a rubric, grafts strengths, and verifies output.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Arena 多智能体竞优",
+      "summary": "并行派生多个隔离候选智能体执行同一任务，经跨厂商评审打分、选取基准方案、人工融合优点并完成验证的编排技能。"
+    },
+    "ja": {
+      "name": "Arena 並列設計コンペ",
+      "summary": "複数のサブエージェントに同一課題を並列実行させ、別ベンダーの審査役で評価・最良案の統合と検証を行うオーケストレーションスキル。"
+    },
+    "ko": {
+      "name": "Arena 병렬 경합 워크플로우",
+      "summary": "여러 병렬 서브에이전트 후보를 생성해 루브릭 교차 평가 후 기준안을 선택하고 강점을 이식·검증하는 멀티 에이전트 오케스트레이션 스킬입니다."
+    }
+  },
+  "tags": [
+    "multi-agent",
+    "orchestration",
+    "cross-judging",
+    "subagents",
+    "pstack"
+  ],
+  "upstream_url": "https://github.com/backnotprop/pstack/tree/main/skills/arena",
+  "upstream_repo": "backnotprop/pstack",
+  "upstream_path": "skills/arena",
+  "pinned_commit": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5673,
+    "pushed_at": "2026-12-02T05:02:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean parallel multi-agent candidate competition and synthesis workflow with zero preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "SKILL.md": "378f97354f4b8151f3e70c29e8828d0ca04275de1b3cfbba947e30aaa35a175d"
+  }
+}

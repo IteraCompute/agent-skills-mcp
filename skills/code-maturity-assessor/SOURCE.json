@@ -1,0 +1,47 @@
+{
+  "id": "code-maturity-assessor",
+  "name": "Code Maturity Assessor",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Assesses smart contract codebase maturity across Trail of Bits' 9-category framework with evidence-based ratings.",
+  "i18n": {
+    "zh-CN": {
+      "name": "代码成熟度评估器",
+      "summary": "依据 Trail of Bits 九大维度框架评估智能合约代码成熟度，生成带代码证据的评分表与改进路线图。"
+    },
+    "ja": {
+      "name": "コード成熟度評価アシスタント",
+      "summary": "Trail of Bits の9カテゴリ評価基準に基づき、スマートコントラクトの成熟度を根拠付きで採点し改善計画を作成します。"
+    },
+    "ko": {
+      "name": "코드 성숙도 평가 도구",
+      "summary": "Trail of Bits의 9개 영역 기준을 바탕으로 스마트 컨트랙트 성숙도를 근거 중심으로 평가하고 개선 로드맵을 제시합니다."
+    }
+  },
+  "tags": [
+    "code-maturity",
+    "smart-contracts",
+    "security-assessment",
+    "trail-of-bits",
+    "blockchain"
+  ],
+  "upstream_url": "https://github.com/trailofbits/skills/tree/main/plugins/building-secure-contracts/skills/code-maturity-assessor",
+  "upstream_repo": "trailofbits/skills",
+  "upstream_path": "plugins/building-secure-contracts/skills/code-maturity-assessor",
+  "pinned_commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+  "license_spdx": "CC-BY-SA-4.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8591,
+    "pushed_at": "2026-12-01T15:50:04Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Trail of Bits skill (0 preflight findings). Caveats: CC-BY-SA-4.0 (permissive_for_vendoring=false); documentation-driven assessment workflow."
+  }
+}

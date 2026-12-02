@@ -1,0 +1,57 @@
+{
+  "id": "egm-bootstrap",
+  "name": "EGM Bootstrap",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Scans repository subtrees to generate grounded README.md architectural contracts (Interface, Invariants, Side Effects) with a >15 dir safety gate.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EGM Bootstrap（目录文档契约生成）",
+      "summary": "扫描代码仓库子树并生成包含接口、不变量和副作用的 README.md 架构契约文档，内置超 15 目录审批门禁。"
+    },
+    "ja": {
+      "name": "EGM Bootstrap",
+      "summary": "リポジトリのサブツリーを走査し、Interface・Invariants・Side Effects を備えた README.md 設計契約を生成します。"
+    },
+    "ko": {
+      "name": "EGM Bootstrap",
+      "summary": "저장소 하위 트리를 스캔해 Interface, Invariants, Side Effects를 포함한 README.md 계약을 생성합니다."
+    }
+  },
+  "tags": [
+    "documentation",
+    "readme",
+    "architecture-contracts",
+    "egm",
+    "codebase-onboarding"
+  ],
+  "upstream_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-bootstrap",
+  "upstream_repo": "google/elephant-goldfish-model",
+  "upstream_path": "skills/egm-bootstrap",
+  "pinned_commit": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 24448,
+    "pushed_at": "2026-12-02T01:28:34Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 documentation-generation skill by Google with strict >15 subdir user approval gate and no-code-modification constraints; notes external references to parent plugin docs and sibling egm-drift-report skill."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "e5f83ece63fce8c73329efedd990f912ab395e1e8339f89f83f9e6efef00fb27",
+    "assets/icon.svg": "e1f021c3074bc22d982301bff8374cf1c2ff7c032d1834b66fed91a9ab57d370",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "references/templates.md": "f49793727cccbd72afdc4a0569a1d8e8138e943d2fc9b0df772b09deaca80437",
+    "references/worker-return.schema.json": "f18a3822f60a0f117e1582cccac78a90cf14154afca811d4e81ea3fe562e52a5",
+    "SKILL.md": "f52d9984fbc71f1d6f866a1bc5a4e579799ed1ad1a7e945640ded2f14c4c31e5",
+    "TEST.md": "3eaab8391d63792f82f17259f3e14495f0c8cb54c6dcf03dcb54c7ab22896335",
+    "test_scenarios.yaml": "60692aa18bc7b121dca4d3377d9370564e708a99c94c492f32e7d07031b51887"
+  }
+}

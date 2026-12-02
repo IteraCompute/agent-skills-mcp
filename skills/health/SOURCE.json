@@ -1,0 +1,73 @@
+{
+  "id": "health",
+  "name": "Health (Agent Config & Maintainability)",
+  "kind": "skill",
+  "category": "agent-skill-authoring",
+  "summary": "Audits and prunes Claude, Codex, and Pi agent configs, instruction drift, hooks/MCP surfaces, skill supply-chain security, and AI maintainability.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Health 智能体配置与可维护性审计",
+      "summary": "审计并精简 Claude/Codex/Pi 智能体配置、指令漂移、Hooks/MCP、技能供应链安全与 AI 代码可维护性。"
+    },
+    "ja": {
+      "name": "Health エージェント設定・保守性監査",
+      "summary": "Claude/Codex/Pi の設定ドリフト、フック・MCP、スキルのサプライチェーン安全性、AIコード保守性を監査・整理するスキル。"
+    },
+    "ko": {
+      "name": "Health 에이전트 설정 및 유지보수성 감사",
+      "summary": "Claude/Codex/Pi 설정 불일치, 훅/MCP 구성, 스킬 공급망 보안 및 AI 코드 유지보수성을 점검하고 규칙을 정돈합니다."
+    }
+  },
+  "tags": [
+    "agent-config",
+    "skill-security",
+    "maintainability",
+    "claude-code",
+    "codex"
+  ],
+  "upstream_url": "https://github.com/tw93/Waza/tree/main/plugins/waza/skills/health",
+  "upstream_repo": "tw93/Waza",
+  "upstream_path": "plugins/waza/skills/health",
+  "pinned_commit": "b944ba7b815f0c6fec21049e42e7d16efb2da565",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 7672,
+    "pushed_at": "2026-11-18T14:11:54Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed agent config and maintainability auditor; reads local Claude/Codex configs and session logs locally with strict secret redaction."
+  },
+  "file_sha256": {
+    "agents/inspector-context.md": "0d7dd06c531f6443a3f68242d192d143fbc2a7702bf9d77699fc64cc4493ea3d",
+    "agents/inspector-control.md": "788ee912e64d19f33a44e2f7743b6fd2b9ecdfe13f7630b8859305f4b8cf6ca5",
+    "agents/inspector-maintainability.md": "0b48e5561bac9b11880caeca7e6dba3414acf5ba104ed79c05e0fed8f3ca1da8",
+    "LICENSE": "83ef2e3caa22ff257740df8684627ef8c4e21102986cf943e3fdd31ca7b430d5",
+    "references/durable-context.md": "c2308bdca7cd0d3f587d70c91cbc24b0574f235ea714b5098ccd31d450115bfc",
+    "references/long-running-agents.md": "edc1ee3470f87668bf5c8fff98554ad8d1aa716c159c917199b3d527e74fe09c",
+    "references/maintainability-findings.md": "934f663125ec82cba29c7f124b685fd02036ef879e2bb30016b0af8d766f6850",
+    "references/prune.md": "3717fc6a999a15f09c37c204a6e93248e369d5f62e66151ca78b9525e166af74",
+    "scripts/block-pipe-to-shell.py": "34713fdf0c48d564c87edf21f88a367331bcba50356f32515b7d02ed2193c67a",
+    "scripts/check-agent-context.sh": "d4c74fe963cf9f71c9020e7ef93d0f4d4b20ed202f5f99686570a5850a9a7ba1",
+    "scripts/check-doc-refs.sh": "be790dffc718986ff854bfdd684f717025634371e79bfc869f4fdbd4e275069f",
+    "scripts/check-maintainability.sh": "a1a0120494315953f135b95da133f30d67ed9c61850ee8d618f7f6afaa88a43b",
+    "scripts/check-verifier-output.sh": "c4de5fb4f5a2375d0aa917b4f883d0a11449f8079938797b822c17fd38fae480",
+    "scripts/check_agent_context.py": "0c8a94272785568bfc6ad7925e93f2dff9a7183201e25b5848bc3f3ce2849101",
+    "scripts/check_doc_refs.py": "cc51b4d80902347e2f92e12aa87aab612cc870cd884be17b71d544e616ae5044",
+    "scripts/check_maintainability.py": "871571fba123f8ae2656112cbf82f638eb7e86d1a454340d681b3245c69ea578",
+    "scripts/check_moved_lines.py": "29a1645fe75d457e8958eb54c203321b918004fd52b7a452fd36b4f0f33f1e82",
+    "scripts/check_verifier_output.py": "15b7be020d913b2a59805e7af8bad5674f53f69a4c3bf96d817fcf0e9d4c07bb",
+    "scripts/collect-data.sh": "58fb00c047a6c389d0b7eba180de9ebf2f9cfbda66187282e50539649bbce8ec",
+    "scripts/conversation_audit.py": "804d83456976dab39c1a05ec6dc73269ba32693188d0c0267e335ae5cfe7dc77",
+    "scripts/read_skill_description.py": "f60fa80d48306aea81b0e9ba269ef713565ce827592b78d0b932231893143107",
+    "scripts/run-health.ps1": "36329f079ed07f3699699e1665fd49c2a3865bfef23dc9f1a9e85232ad16404d",
+    "scripts/scan_skill_security.py": "4ab83c18721f4266ade44a7d0b2f44fdbf3e2cef622e33a845ae4a56310a1424",
+    "SKILL.md": "c9224be374b5175cc6f2acb956ec19b7b630aa5b625a892d86e9df2a8cd1a1b2"
+  }
+}

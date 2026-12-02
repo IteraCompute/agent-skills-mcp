@@ -1,0 +1,51 @@
+{
+  "id": "browser-act",
+  "name": "BrowserAct",
+  "kind": "skill",
+  "category": "browser-automation",
+  "summary": "Skill wrapper for the BrowserAct CLI enabling multi-session headless/headed browser automation, DOM extraction, network capture, and form interaction.",
+  "i18n": {
+    "zh-CN": {
+      "name": "BrowserAct（AI 浏览器自动化 CLI）",
+      "summary": "对接 BrowserAct CLI，支持多会话隔离浏览器控制、JS 渲染提取、网络抓包、截图及表单交互操作。"
+    },
+    "ja": {
+      "name": "BrowserAct（AIエージェント向けブラウザ自動化CLI）",
+      "summary": "独立したマルチセッション環境、JSレンダリング取得、ネットワークキャプチャ、フォーム操作を提供するBrowserAct CLI連携スキル。"
+    },
+    "ko": {
+      "name": "BrowserAct (AI 에이전트용 브라우저 자동화 CLI)",
+      "summary": "독립 다중 세션, JS 렌더링 추출, 네트워크 캡처, 폼 자동화를 지원하는 BrowserAct CLI 연동 스킬."
+    }
+  },
+  "tags": [
+    "browser-automation",
+    "cli",
+    "playwright",
+    "network-capture",
+    "web-extraction"
+  ],
+  "upstream_url": "https://github.com/browser-act/skills/tree/main/browser-act",
+  "upstream_repo": "browser-act/skills",
+  "upstream_path": "browser-act",
+  "pinned_commit": "593316aa0f8ccd88bdf745c92b24a50641701973",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6454,
+    "pushed_at": "2026-11-04T10:27:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Valid browser automation CLI stub with explicit confirmation gates; PyPI install command is unpinned and skill body loads from CLI."
+  },
+  "file_sha256": {
+    "LICENSE": "ea8eaae0fd525d840d432430af5133224cb363703cc0e3b265988d34c7601906",
+    "SKILL.md": "3abf50c82b15db4fdd293f9afa6b845a892ab7b315f59c3dddd71287b1f5fc99"
+  }
+}

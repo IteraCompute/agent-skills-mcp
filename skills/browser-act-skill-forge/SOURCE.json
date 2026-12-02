@@ -1,0 +1,54 @@
+{
+  "id": "browser-act-skill-forge",
+  "name": "BrowserAct Skill Forge",
+  "kind": "skill",
+  "category": "browser-automation",
+  "summary": "Guides agents through exploring target websites via browser-act to forge reusable SKILL.md and Python/JS automation packages.",
+  "i18n": {
+    "zh-CN": {
+      "name": "BrowserAct Skill Forge（网页技能锻造器）",
+      "summary": "通过 browser-act 探索目标网站内部 API 与 DOM 结构，自动生成可复用的 SKILL.md 及 Python/JS 自动化技能包。"
+    },
+    "ja": {
+      "name": "BrowserAct Skill Forge（Web自動化スキル生成）",
+      "summary": "browser-act で対象サイトのAPIやDOMを調査し、再利用可能な SKILL.md と Python/JS スクリプト群を自動生成するスキル。"
+    },
+    "ko": {
+      "name": "BrowserAct Skill Forge (웹 자동화 스킬 생성기)",
+      "summary": "browser-act로 대상 웹사이트의 API와 DOM을 탐색해 재사용 가능한 SKILL.md 및 Python/JS 스크립트 패키지를 생성하는 스킬."
+    }
+  },
+  "tags": [
+    "browser-automation",
+    "skill-generator",
+    "api-discovery",
+    "web-scraping",
+    "har"
+  ],
+  "upstream_url": "https://github.com/browser-act/skills/tree/main/browser-act-skill-forge",
+  "upstream_repo": "browser-act/skills",
+  "upstream_path": "browser-act-skill-forge",
+  "pinned_commit": "593316aa0f8ccd88bdf745c92b24a50641701973",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6454,
+    "pushed_at": "2026-11-04T10:27:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean exploration-to-skill-generation framework using browser-act; enforces offline HAR safety verification for write actions."
+  },
+  "file_sha256": {
+    "LICENSE": "ea8eaae0fd525d840d432430af5133224cb363703cc0e3b265988d34c7601906",
+    "references/exploration_extraction.md": "9ab74f79085189f3b5086a5419db610e99ef235c9b891996f5ca653887787efb",
+    "references/exploration_operation.md": "504dcd855ec9e0d0489a39ea5b67704e12c5815bad568b2909de109eac7c612e",
+    "references/output_template.md": "142ebf48ffe99d20789c203eac6fbc7ab02f1f3b55c3621e01509de99b574036",
+    "SKILL.md": "b83bf3e963e7ff24c0971814c58c76226bead965469231b1d03dc367baf29ba5"
+  }
+}

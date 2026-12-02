@@ -1,0 +1,51 @@
+{
+  "id": "create-prd",
+  "name": "Create PRD",
+  "kind": "skill",
+  "category": "product-management",
+  "summary": "Draft a lean, decision-ready 8-section Product Requirements Document featuring market segments, 6-part JTBD value propositions, OKRs, and release scope.",
+  "i18n": {
+    "zh-CN": {
+      "name": "创建产品需求文档 (PRD)",
+      "summary": "生成结构精炼、可支撑决策的八段式 PRD 文档，涵盖市场细分、六要素 JTBD 价值主张、OKR 与发布范围。"
+    },
+    "ja": {
+      "name": "PRD 作成ガイド",
+      "summary": "市場セグメント、6 要素の JTBD バリュープロポジション、OKR、リリース範囲を備えた簡潔な 8 章構成の PRD を作成します。"
+    },
+    "ko": {
+      "name": "PRD 작성 가이드",
+      "summary": "시장 세그먼트, 6단계 JTBD 가치 제안, OKR 및 릴리스 범위를 포함한 간결한 8개 섹션의 PRD를 작성합니다."
+    }
+  },
+  "tags": [
+    "prd",
+    "product-management",
+    "jtbd",
+    "requirements",
+    "specification"
+  ],
+  "upstream_url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/create-prd",
+  "upstream_repo": "phuryn/pm-skills",
+  "upstream_path": "pm-execution/skills/create-prd",
+  "pinned_commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 28445,
+    "pushed_at": "2026-11-08T23:10:04Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown PRD authoring skill; 0 preflight findings, no scripts or secret access."
+  },
+  "file_sha256": {
+    "LICENSE": "a2c922f9b81b4f40347ddfa79c38eda0f1278b5a6d108bd4099b4da254c774ee",
+    "SKILL.md": "e3aa10a437ed7f748a957bd5d1eb06d8fa3f56dc728dcb93ce484387ecc3fa13"
+  }
+}

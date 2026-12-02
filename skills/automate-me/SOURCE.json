@@ -1,0 +1,52 @@
+{
+  "id": "automate-me",
+  "name": "Automate Me",
+  "kind": "skill",
+  "category": "agent-skill-authoring",
+  "summary": "Guided workflow to mine workspace session transcripts and user preferences into a tailored personal -mode agent skill via create-skill and unslop.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Automate Me 个人模式技能生成",
+      "summary": "从当前工作区对话历史与用户问答中提炼工作习惯，借助 create-skill 与 unslop 生成或更新个人专属 -mode 技能的引导工作流。"
+    },
+    "ja": {
+      "name": "Automate Me（個人モードスキル生成）",
+      "summary": "現在ワークスペースの対話履歴とユーザー確認から作業スタイルを抽出し、個人用 -mode スキルを作成するガイド付きワークフロー。"
+    },
+    "ko": {
+      "name": "Automate Me (개인 모드 스킬 생성)",
+      "summary": "현재 워크스페이스의 세션 기록과 사용자 질의를 바탕으로 작업 스타일을 추출해 개인 맞춤형 -mode 스킬을 작성·개선하는 워크플로우입니다."
+    }
+  },
+  "tags": [
+    "skill-authoring",
+    "personalization",
+    "transcript-mining",
+    "mode-skill",
+    "pstack"
+  ],
+  "upstream_url": "https://github.com/backnotprop/pstack/tree/main/skills/automate-me",
+  "upstream_repo": "backnotprop/pstack",
+  "upstream_path": "skills/automate-me",
+  "pinned_commit": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5673,
+    "pushed_at": "2026-12-02T05:02:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Workspace-scoped session mining and personal -mode skill authoring guide with zero preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "SKILL.md": "a2e0e2af44a42b22bb29f89866b38220dd46bb23e25ef71b38b8285abf67bde6"
+  }
+}

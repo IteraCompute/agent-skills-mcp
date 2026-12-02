@@ -1,0 +1,54 @@
+{
+  "id": "meta-upload",
+  "name": "Facebook Page Upload",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Manage Facebook Page login, immediate or Asia/Shanghai scheduled video and image-note publishing, verification, and deletion via the sau CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Facebook Page 发布与排期",
+      "summary": "通过 sau CLI 登录 Facebook Page，立即或按北京时间排期发布视频与图文，并核验或删除作品。"
+    },
+    "ja": {
+      "name": "Facebook ページ投稿・予約管理",
+      "summary": "sau CLI を用いて Facebook ページのログイン、動画・記事の即時または予約投稿、検証、削除を行うスキル。"
+    },
+    "ko": {
+      "name": "Facebook 페이지 업로드 및 예약 관리",
+      "summary": "sau CLI를 통해 Facebook 페이지 로그인, 동영상·이미지 즉시 또는 예약 게시, 검증 및 삭제를 수행하는 스킬."
+    }
+  },
+  "tags": [
+    "social-media",
+    "facebook-page",
+    "meta",
+    "scheduling",
+    "sau-cli"
+  ],
+  "upstream_url": "https://github.com/dreammis/social-auto-upload/tree/main/skills/meta-upload",
+  "upstream_repo": "dreammis/social-auto-upload",
+  "upstream_path": "skills/meta-upload",
+  "pinned_commit": "ea113097bd14956975129f0008ecccd221d02218",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 17180,
+    "pushed_at": "2026-11-27T03:07:43Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean CLI wrapper skill for Facebook Page publishing and scheduling; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "8fd1171ac198090942b3e7f15887ec682cf010227e7afe74ee97f57351fd9f36",
+    "scripts/examples/meta_cli_template.py": "df30cd16cb8e3e84038110e68c48536297ad67912e7a003ec345e49c0df40480",
+    "scripts/examples/meta_commands.ps1": "0db10e8fbcc80ce4dcba0730881d61df0c9ea95b284e2e7a4767cb8ddcca6f84",
+    "scripts/examples/meta_commands.sh": "095dee8481bfc4c9ebb872df22cacf97e2ab12df4fb1a0ff90d544bbf0ce1c8a",
+    "SKILL.md": "06103a4121980eb1d50eed5305e5569b463a59ab55416d52654b8a9208458fe5"
+  }
+}

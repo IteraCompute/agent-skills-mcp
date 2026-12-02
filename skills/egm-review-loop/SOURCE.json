@@ -1,0 +1,54 @@
+{
+  "id": "egm-review-loop",
+  "name": "EGM Review Loop",
+  "kind": "skill",
+  "category": "agent-workflow-orchestration",
+  "summary": "Iterative multi-agent review loop driver coordinating concurrent Goldfish subagent auditors and the Elephant resolver until convergence.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EGM 多轮评审循环驱动",
+      "summary": "驱动多智能体对抗式文档评审循环，协调并发 Goldfish 审计子智能体与 Elephant 修复流程直至收敛。"
+    },
+    "ja": {
+      "name": "EGM レビューループ",
+      "summary": "複数の Goldfish サブエージェント監査役と Elephant 解決役を調整し、収束するまで設計文書レビューを反復実行します。"
+    },
+    "ko": {
+      "name": "EGM 리뷰 루프",
+      "summary": "동시 실행되는 Goldfish 서브에이전트 감사자와 Elephant 해결자를 조율하여 수렴할 때까지 설계 문서 리뷰를 반복 실행합니다."
+    }
+  },
+  "tags": [
+    "egm",
+    "multi-agent",
+    "orchestration",
+    "review-loop"
+  ],
+  "upstream_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-review-loop",
+  "upstream_repo": "google/elephant-goldfish-model",
+  "upstream_path": "skills/egm-review-loop",
+  "pinned_commit": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 24448,
+    "pushed_at": "2026-12-02T01:28:34Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 multi-agent review loop, but relies on parent plugin persona/standard files."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "2073f27ed2c084c8db710f72dac367d26cb8cbc16aa2195546feb732b47a23ce",
+    "assets/icon.svg": "d6d5537843253fe634d248b6eadd5a5bcd2ef7742e016896eb11c583174eb530",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "SKILL.md": "844b174055d32a7394f1096964a289987272109fff531a080fc9c3c9acef26fa",
+    "TEST.md": "c065b1b0fe6ff5663e52f6c63fd4b5312d97a8055cd8698614eefd843e8b81e8",
+    "test_scenarios.yaml": "6dfa8d74a74f1a65d195cca0787b801e78e061f6517d1400c80bf9ab989ec0b8"
+  }
+}

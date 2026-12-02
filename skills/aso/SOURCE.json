@@ -1,0 +1,57 @@
+{
+  "id": "aso",
+  "name": "ASO Audit",
+  "kind": "skill",
+  "category": "seo-search-marketing",
+  "summary": "Audit and optimize Apple App Store and Google Play listings across metadata, keywords, screenshots, ratings, and competitor benchmarks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "应用商店优化审计 (ASO Audit)",
+      "summary": "审计并优化 Apple App Store 与 Google Play 应用页，涵盖标题、关键词、截图视觉、评分与竞品对比。"
+    },
+    "ja": {
+      "name": "アプリストア最適化 (ASO Audit)",
+      "summary": "Apple App Store・Google Playの掲載情報を監査・最適化。タイトル、キーワード、スクリーンショット、評価、競合比較を評価。"
+    },
+    "ko": {
+      "name": "앱스토어 최적화 (ASO Audit)",
+      "summary": "Apple App Store 및 Google Play 등록 정보를 감사·최적화합니다. 제목, 키워드, 스크린샷, 평점 및 경쟁 앱 비교를 지원합니다."
+    }
+  },
+  "tags": [
+    "aso",
+    "app-store",
+    "google-play",
+    "mobile-growth",
+    "keyword-optimization"
+  ],
+  "upstream_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/aso",
+  "upstream_repo": "coreyhaines31/marketingskills",
+  "upstream_path": "skills/aso",
+  "pinned_commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63864,
+    "pushed_at": "2026-12-01T19:23:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill + evals under MIT; 0 preflight findings; enforces read-only asc CLI and untrusted-listing prompt-injection defense."
+  },
+  "file_sha256": {
+    "evals/evals.json": "9b665d9e1eea16e46591ee42790642c396a4e20fd61306ec3171f9083a87b4d0",
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "references/apple-specs.md": "f7186eeff06b4ae0b24bc4360b3061b0fe98b1c20b7f6a95c6492437b827bfe9",
+    "references/benchmarks.md": "64b33412338388f8d6b4cafc12a8547afff9d64ca37646a996cf1baecf54043c",
+    "references/google-play-specs.md": "8a47707817aa40684f51ccc16e8b718ca6acaa27e3b1a00d2fdc21dd63b6ad9e",
+    "references/report-template.md": "f67c8827c4600cb1e392c8cad05ed5740f9cd01321fd715a9e851e37ec0047b2",
+    "references/scoring-criteria.md": "9792e3c9a93dc6e2dffda0a87e0ed6e592dd778c29f614d52b883df7f9956340",
+    "SKILL.md": "30ced5720993da542560b72d97f4a9874bb1a615e3fc2e8cbdb3bcd3d5fda039"
+  }
+}

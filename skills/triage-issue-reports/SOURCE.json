@@ -1,0 +1,53 @@
+{
+  "id": "triage-issue-reports",
+  "name": "Triage Issue Reports",
+  "kind": "skill",
+  "category": "git-project-management",
+  "summary": "Fail-closed Slack issue triage skill with cause-aware routing, tracker deduplication, bounded ticket creation, and immutable thread-only verdicts.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Issue 报告分诊",
+      "summary": "安全闭环的 Slack 问题报告分诊技能，支持原因追踪路由、追踪器去重、受控建单及不可变原线程单一结论回复。"
+    },
+    "ja": {
+      "name": "Issue レポートのトリアージ",
+      "summary": "Slack の不具合報告を調査・分類し、原因に基づくルーティング、重複排除、スレッド限定の結果投稿を行うフェイルクローズ型スキル。"
+    },
+    "ko": {
+      "name": "이슈 리포트 분류",
+      "summary": "Slack 이슈 리포트를 분석·분류해 원인 기반 라우팅, 중복 확인, 티켓 생성 및 스레드 전용 판정 게시를 수행하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "issue-triage",
+    "slack-bot",
+    "deduplication",
+    "routing",
+    "benny",
+    "pstack"
+  ],
+  "upstream_url": "https://github.com/backnotprop/pstack/tree/main/automations/benny/skills/triage-issue-reports",
+  "upstream_repo": "backnotprop/pstack",
+  "upstream_path": "automations/benny/skills/triage-issue-reports",
+  "pinned_commit": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5673,
+    "pushed_at": "2026-12-02T05:02:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Fail-closed Slack issue triage and deduplication skill with strict thread-only posting and zero preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "references/routing.example.md": "e5e53013692568cf69da8e8b302fff929fe2fbc9aec1a4651fd7997e2c7a4025",
+    "SKILL.md": "e88bb1ccc619f93d4b787bd9156fba5159f061c653fca00b6f08c65b6c77701a"
+  }
+}

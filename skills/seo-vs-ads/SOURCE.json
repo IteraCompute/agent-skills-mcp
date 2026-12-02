@@ -1,0 +1,51 @@
+{
+  "id": "seo-vs-ads",
+  "name": "SEO vs Ads",
+  "kind": "skill",
+  "category": "seo-growth-marketing",
+  "summary": "Cross-reference Google Ads search terms with Search Console organic rankings to uncover double-paid brand clicks, wasted ad spend, and organic content gaps.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SEO 与广告重叠分析",
+      "summary": "交叉比对 Google Ads 搜索词与 Search Console 自然排名，识别重复付费点击、无效广告支出及自然流量内容缺口。"
+    },
+    "ja": {
+      "name": "SEO対広告の重複分析",
+      "summary": "Google広告の検索語句とSearch Consoleの自然検索順位を突き合わせ、重複課金しているブランドワードや無駄な広告費、コンテンツの空白領域を特定します。"
+    },
+    "ko": {
+      "name": "SEO vs 광고 중복 분석",
+      "summary": "Google Ads 검색어와 Search Console 자연 검색 순위를 교차 분석해 중복 지출 중인 키워드, 낭비되는 광고비, 콘텐츠 공백을 찾아냅니다."
+    }
+  },
+  "tags": [
+    "seo",
+    "google-ads",
+    "ppc",
+    "google-search-console",
+    "ad-spend-optimization"
+  ],
+  "upstream_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/tree/main/skills/seo-vs-ads",
+  "upstream_repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "upstream_path": "skills/seo-vs-ads",
+  "pinned_commit": "f587b0a69dc1ed92b65cdb241e4f14985b1031fd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10768,
+    "pushed_at": "2026-10-27T08:57:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean instruction-only SEO-vs-Ads analysis skill; requires external Ryze HTTP MCP connector with Google Ads and GSC access."
+  },
+  "file_sha256": {
+    "LICENSE": "2df13980592521711925f0cf7acccc27167f6b825e774f19bbe07fae0c9f9436",
+    "SKILL.md": "883b461d76654180dcd5cc4f8569bac6a8744b896f7b9e632bf1051bbb3e4599"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "prompt-master",
+  "name": "Prompt Master",
+  "kind": "skill",
+  "category": "prompt-engineering-evals",
+  "summary": "Structured prompt engineering skill that routes requests to 14 tool-specific templates, enforces scope and grounding rules, and trims wasted tokens.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Prompt Master 提示词大师",
+      "summary": "结构化提示词工程技能，按目标 AI 工具匹配 14 套专用模板，强化范围与事实约束并减少无效 Token 消耗。"
+    },
+    "ja": {
+      "name": "Prompt Master",
+      "summary": "14種のツール別テンプレートに振り分け、スコープや根拠付けの制約を適用し、無駄なトークンを削減するプロンプト設計スキル。"
+    },
+    "ko": {
+      "name": "Prompt Master",
+      "summary": "14가지 도구별 템플릿으로 라우팅하고 범위 및 근거 제약을 적용해 불필요한 토큰 낭비를 줄이는 프롬프트 엔지니어링 스킬입니다."
+    }
+  },
+  "tags": [
+    "prompt-engineering",
+    "prompt-optimization",
+    "templates",
+    "claude-code",
+    "llm-routing"
+  ],
+  "upstream_url": "https://github.com/nidhinjs/prompt-master",
+  "upstream_repo": "nidhinjs/prompt-master",
+  "upstream_path": ".",
+  "pinned_commit": "49b3a72469b1e7287d66387004ccfcca90e5968a",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 16511,
+    "pushed_at": "2026-10-22T13:26:18Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed prompt engineering skill with 5 inspected markdown/license files, 0 preflight findings, and explicit credential/prompt-injection guardrails."
+  },
+  "file_sha256": {
+    "LICENSE": "29e8ba0b54274eaa92b7cb074fe1765ba7b83993e0d2605e5308c6972a47daa7",
+    "README.md": "3a43506bd5d3c19e39fd16cdacfc8b199107291801867099dbf330c5da5a38e7",
+    "references/patterns.md": "95e7b16c32cdf7a5971a952cd40841875dea97fa7c96154e42f1afd2cf468d91",
+    "references/templates.md": "164f151958cc8aa64954a1d35c1b57f99a58f2c57be9742a86defb9f171fabed",
+    "SKILL.md": "36e68cdcd62c38b2f99c2538c83fefb8c8837ea9b7eed75297fe76e45c452e75"
+  }
+}

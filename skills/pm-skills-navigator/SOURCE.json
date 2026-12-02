@@ -1,0 +1,47 @@
+{
+  "id": "pm-skills-navigator",
+  "name": "PM Skills Navigator",
+  "kind": "skill",
+  "category": "agent-workflow-orchestration",
+  "summary": "Guided lifecycle triage that maps a product situation to validated vs. assumed phases and routes to matching PM skills.",
+  "i18n": {
+    "zh-CN": {
+      "name": "PM 技能导航器",
+      "summary": "根据已验证证据与假设判断所处产品生命周期阶段，并路由推荐最合适的 PM 技能与执行顺序。"
+    },
+    "ja": {
+      "name": "PMスキルナビゲーター",
+      "summary": "検証済み事項と仮定を整理して製品ライフサイクル上の現在地を判定し、最適なPMスキルと実行順序を提案するナビゲーションスキル。"
+    },
+    "ko": {
+      "name": "PM 스킬 내비게이터",
+      "summary": "검증된 사실과 가정을 기준으로 제품 수명주기 단계를 진단하고 적합한 PM 스킬 경로를 추천하는 라우팅 스킬."
+    }
+  },
+  "tags": [
+    "skill-routing",
+    "product-management",
+    "lifecycle-triage",
+    "workflow-orchestration",
+    "navigation"
+  ],
+  "upstream_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/plugins/pm-define/skills/pm-skills-navigator",
+  "upstream_repo": "deanpeters/Product-Manager-Skills",
+  "upstream_path": "plugins/pm-define/skills/pm-skills-navigator",
+  "pinned_commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8220,
+    "pushed_at": "2026-11-13T15:19:58Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown routing skill with 0 preflight issues; note CC BY-NC-SA 4.0 license and external sibling skill links."
+  }
+}

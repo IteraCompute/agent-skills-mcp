@@ -1,0 +1,51 @@
+{
+  "id": "bro",
+  "name": "Bro (Plain-Language Restatement)",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Restate the previous AI response in clear, concise, jargon-free human language.",
+  "i18n": {
+    "zh-CN": {
+      "name": "大白话重述（Bro）",
+      "summary": "去除专业术语，用简洁自然的日常语言重新表述上一条 AI 回复。"
+    },
+    "ja": {
+      "name": "平易な言葉への言い換え（Bro）",
+      "summary": "直前のAI応答を専門用語なしの分かりやすい自然な言葉で簡潔に言い換えます。"
+    },
+    "ko": {
+      "name": "쉬운 말로 다시 설명(Bro)",
+      "summary": "직전 AI 응답을 전문 용어 없이 간결하고 이해하기 쉬운 일상 언어로 다시 설명합니다."
+    }
+  },
+  "tags": [
+    "plain-language",
+    "communication",
+    "simplification",
+    "pstack"
+  ],
+  "upstream_url": "https://github.com/backnotprop/pstack/tree/main/skills/bro",
+  "upstream_repo": "backnotprop/pstack",
+  "upstream_path": "skills/bro",
+  "pinned_commit": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5673,
+    "pushed_at": "2026-12-02T05:02:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Minimal but clean MIT-licensed plain-language restatement prompt; zero preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "SKILL.md": "aa329d0ceeeecb6822a7174ad76bb07a7826a3c52ceb6a588dec4138815084bb"
+  }
+}

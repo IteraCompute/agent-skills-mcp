@@ -1,0 +1,59 @@
+{
+  "id": "code-documenter",
+  "name": "Code Documenter",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Generate and validate docstrings, JSDoc, OpenAPI/Swagger specs, developer guides, and static documentation portals.",
+  "i18n": {
+    "zh-CN": {
+      "name": "代码文档工程师",
+      "summary": "生成并校验代码注释（Docstring/JSDoc）、OpenAPI/Swagger 接口文档、开发指南与静态文档站点。"
+    },
+    "ja": {
+      "name": "コードドキュメンター",
+      "summary": "Docstring、JSDoc、OpenAPI/Swagger 仕様、開発者ガイド、静的ドキュメントポータルを生成・検証します。"
+    },
+    "ko": {
+      "name": "코드 문서화 전문가",
+      "summary": "Docstring, JSDoc, OpenAPI/Swagger 명세, 개발자 가이드 및 정적 문서 포털을 생성하고 검증합니다."
+    }
+  },
+  "tags": [
+    "documentation",
+    "docstrings",
+    "jsdoc",
+    "openapi",
+    "technical-writing"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/code-documenter",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/code-documenter",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean technical documentation skill for docstrings, JSDoc, OpenAPI, and doc portals; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/api-docs-fastapi-django.md": "5506708ca897d28169ea43be038f1e4346a518bf8194d4b5b13a3779b4946413",
+    "references/api-docs-nestjs-express.md": "fb1b07526b74edc5b3ba7e704a50a0f3aa5f542f97d80dffc90c95f585c4c9b5",
+    "references/coverage-reports.md": "8688b82cbc2963f2909194a229901e2aa75231ebfc86801542380ea85e9900a6",
+    "references/documentation-systems.md": "06fce97a79747baffb84afa8f84916066d105cc13a8ff78093ef5397718e9f0c",
+    "references/interactive-api-docs.md": "155011d6c1ff80eaf1536c8fe7f34f71f7926313d4b0fdebd38b03e05545d706",
+    "references/python-docstrings.md": "f852d307f2dfaa44b7ec27137933ae4ace086991454e832f59fdeaa6d0a40a25",
+    "references/typescript-jsdoc.md": "a100430b78e885b3c2070740491590578dcb3d35918755c1495e8c8b621a6b2d",
+    "references/user-guides-tutorials.md": "cd62fdd3096cbbb038ec2186d93943ed34dd2ecf4ebaa226c503bd82dfa35faa",
+    "SKILL.md": "c317493f9b94df59ccb48a6783492bcb48e7f1c3d5299ed44718bd568eb8cdb0"
+  }
+}

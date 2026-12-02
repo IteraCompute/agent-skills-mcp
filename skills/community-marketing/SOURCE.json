@@ -1,0 +1,53 @@
+{
+  "id": "community-marketing",
+  "name": "Community Marketing",
+  "kind": "skill",
+  "category": "marketing-growth",
+  "summary": "Design, launch, and scale online communities on Discord, Slack, or forums with member activation playbooks, ambassador programs, and health metrics.",
+  "i18n": {
+    "zh-CN": {
+      "name": "社区营销与增长策略",
+      "summary": "在 Discord、Slack 或论坛中设计、启动并运营线上社区，涵盖成员激活、品牌大使计划与社区健康度指标。"
+    },
+    "ja": {
+      "name": "コミュニティマーケティング戦略",
+      "summary": "Discord・Slack・フォーラム等でのオンラインコミュニティの立ち上げ、活性化、アンバサダー施策、健全性指標を設計するスキル。"
+    },
+    "ko": {
+      "name": "커뮤니티 마케팅 전략",
+      "summary": "Discord, Slack, 포럼 등에서 온라인 커뮤니티를 기획·출시·성장시키고 앰배서더 프로그램과 건강 지표를 설계하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "community-marketing",
+    "community-led-growth",
+    "ambassadors",
+    "discord",
+    "slack"
+  ],
+  "upstream_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/community-marketing",
+  "upstream_repo": "coreyhaines31/marketingskills",
+  "upstream_path": "skills/community-marketing",
+  "pinned_commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63864,
+    "pushed_at": "2026-12-01T19:23:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed markdown skill with evals and community model reference; zero scripts or preflight findings."
+  },
+  "file_sha256": {
+    "evals/evals.json": "fa15fb195c71bd91099919f5a736007362a2b7c0574ffb4692eb300f213bd22f",
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "references/community-models.md": "6da82069b761bc557803d497b091c60c0798f921fe9c81c45c45bc4d7d7240cd",
+    "SKILL.md": "d5b84b418c3010bee36a19bb4ad45b8b39aebcc96d98c65ae8bd68e3b13333c5"
+  }
+}

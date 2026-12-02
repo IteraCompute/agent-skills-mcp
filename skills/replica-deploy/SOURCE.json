@@ -1,0 +1,52 @@
+{
+  "id": "replica-deploy",
+  "name": "Replica Deploy",
+  "kind": "skill",
+  "category": "devops-cloud-infra",
+  "summary": "Production launch workflow covering preflight gates, database setup, DNS and email records, Stripe live mode, OAuth redirects, and monitoring.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Replica Deploy（生产上线部署）",
+      "summary": "涵盖上线前门禁检查、生产数据库与环境变量配置、域名与邮件DNS、Stripe生产模式、OAuth回调、监控及移动端发布的完整上线清单。"
+    },
+    "ja": {
+      "name": "Replica Deploy（本番公開チェックリスト）",
+      "summary": "事前ゲート検証、本番DB・環境変数設定、DNS・メール認証、Stripe本番化、OAuth設定、監視およびモバイル公開を網羅するデプロイ手順です。"
+    },
+    "ko": {
+      "name": "Replica Deploy (프로덕션 배포 체크리스트)",
+      "summary": "사전 검증 게이트, 프로덕션 DB 및 환경 변수, DNS·이메일 레코드, Stripe 라이브 전환, OAuth 리디렉션, 모니터링과 앱 스토어 출시를 안내합니다."
+    }
+  },
+  "tags": [
+    "deployment",
+    "preflight",
+    "dns",
+    "production-ops",
+    "checklist"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/replica-skill/tree/main/replica-deploy",
+  "upstream_repo": "Jakeschincariol/replica-skill",
+  "upstream_path": "replica-deploy",
+  "pinned_commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11165,
+    "pushed_at": "2026-10-03T12:07:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT deployment checklist skill with explicit user-gate rules and no credential handling."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "preflight.md": "21b48093be2cfd9a28554155bab3ad3972f6e524751a29bdbb113497e255193d",
+    "SKILL.md": "3f91a04a0f38162a4090a25bc28aca72fceed5b6e0ded49c6c11682366733b3d"
+  }
+}

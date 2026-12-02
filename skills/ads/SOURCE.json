@@ -1,0 +1,68 @@
+{
+  "id": "ads",
+  "name": "Paid Ads",
+  "kind": "skill",
+  "category": "digital-marketing-growth",
+  "summary": "Plan, audit, and optimize paid ad campaigns across Google, Meta, and LinkedIn with payback math, RSA specs, and kill/scale guardrails.",
+  "i18n": {
+    "zh-CN": {
+      "name": "付费广告投放与优化 (Paid Ads)",
+      "summary": "规划、审计并优化 Google、Meta 与 LinkedIn 付费广告，内置回本周期测算、RSA 规范及账户操作护栏。"
+    },
+    "ja": {
+      "name": "有料広告運用・最適化 (Paid Ads)",
+      "summary": "Google、Meta、LinkedInの有料広告キャンペーンを企画・監査・最適化。回収期間計算やRSA仕様、厳格な判断ガードレールを網羅。"
+    },
+    "ko": {
+      "name": "유료 광고 운영 및 최적화 (Paid Ads)",
+      "summary": "Google, Meta, LinkedIn 유료 광고 캠페인을 기획·감사·최적화합니다. 투자 회수 계산, RSA 규격 및 라이브 계정 가드레일을 제공합니다."
+    }
+  },
+  "tags": [
+    "paid-ads",
+    "google-ads",
+    "meta-ads",
+    "linkedin-ads",
+    "performance-marketing"
+  ],
+  "upstream_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads",
+  "upstream_repo": "coreyhaines31/marketingskills",
+  "upstream_path": "skills/ads",
+  "pinned_commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63864,
+    "pushed_at": "2026-12-01T19:23:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill + evals under MIT; 0 preflight findings; includes prompt-injection & live-account draft guardrails."
+  },
+  "file_sha256": {
+    "evals/evals.json": "664a2229af8c8e86a61ff77045be3b55e639be7756941db64877c3bbbbe05365",
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "references/abm-playbook.md": "acb5c89ced4497674d012d015504a5c8e17c619bd2fc1f0191d833a9957eb44a",
+    "references/ad-copy-templates.md": "853ab37e23b75aa3355bdbed9a1357948e635dbdf737be5a1a7aa0126d701206",
+    "references/audience-targeting.md": "21ed7c99fb1124ca38635d6f313cc2f3ca49a192f390cd55293b7bd5a028e1b1",
+    "references/audit-guardrails.md": "5373841bb69dc8fa16bd3c4effff2a259712a4beaa32d7b9b745f46f1e83daa0",
+    "references/b2b-paid-playbook.md": "21dc1125905f8d985763996afb24a2bf54539330535b7b2b45c052901c5b2006",
+    "references/creative-research-automation.md": "1dd23921401b5efe2c844e17dee30d6e460da37ef0e42870f9438227d3858a19",
+    "references/google-ads-audit-checklist.md": "81fca20e69acd0ad2a2a639f95d48412d405ef67afecaa713933ca77ba914e11",
+    "references/google-search-playbook.md": "8055f63b09e4869f3a936debd403ebae6459d8089c9a48a6380a6f750900f07e",
+    "references/linkedin-b2b-playbook.md": "8f38aadbf24c1a554fbaa47bf2f24bac0c4773fa16f65d34c1c600e5e3d8a6ee",
+    "references/meta-andromeda-playbook.md": "803653f4096a3ff0b28b40d776bed777036f2cb7126575233b7574f9d3c35717",
+    "references/meta-decision-system.md": "130382166cb1caab91cde47824e599cf0e03326be38755798df84e04c7626201",
+    "references/operating-check.md": "14420af7a732cefc02873a129b6d738b82bf766b9e6154cb5873510fe55a6fe6",
+    "references/payback-period.md": "77b0f35b65b35cdee53881105a16498e3e4538b657923a176b99a19b807daba1",
+    "references/platform-setup-checklists.md": "de264906dcecb812f8ff57ad71fc05986bf5667708acb42f2769e845403969a5",
+    "references/reading-google-ads-data.md": "e5bb10f5bd81eabaae63c005a9be8c3f70d63df60e192dcd37faf3718ff0fd09",
+    "references/rsa-output-spec.md": "285fec5c1671c9cc1a4cdfbcf06d8a54a022cbad52693941457d90e1f2c5f503",
+    "SKILL.md": "abed4d7d69b8dad1de41927d36ae249c63fe86aa302cbda5113c0c4ab4263f79"
+  }
+}

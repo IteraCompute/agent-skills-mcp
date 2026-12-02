@@ -482,6 +482,431 @@
         "ja": "決済処理、請求・課金、チェックアウト、マーケットプレイス送金、KYC 本人確認、EC 収益ワークフロー。",
         "ko": "결제 처리, 청구 및 과금, 체크아웃, 마켓플레이스 정산, KYC 인증 및 전자상거래 수익 워크플로."
       }
+    },
+    {
+      "id": "marketing-advertising",
+      "icon": "mega",
+      "order": 290,
+      "names": {
+        "en": "Marketing & Advertising",
+        "zh-CN": "营销与广告投放",
+        "ja": "マーケティング・広告",
+        "ko": "마케팅 및 광고"
+      },
+      "descriptions": {
+        "en": "Paid advertising creative, media buying strategy, copywriting, and performance marketing workflows.",
+        "zh-CN": "付费广告创意策划、投放策略、营销文案及效果营销工作流。",
+        "ja": "有料広告クリエイティブ制作、メディア運用戦略、コピーライティング、パフォーマンスマーケティングのワークフロー。",
+        "ko": "유료 광고 크리에이티브 제작, 미디어 운영 전략, 카피라이팅 및 퍼포먼스 마케팅 워크플로우."
+      }
+    },
+    {
+      "id": "digital-marketing-growth",
+      "icon": "📣",
+      "order": 300,
+      "names": {
+        "en": "Digital Marketing & Growth",
+        "zh-CN": "数字营销与增长运营",
+        "ja": "デジタルマーケティング・グロース",
+        "ko": "디지털 마케팅 및 그로스"
+      },
+      "descriptions": {
+        "en": "Paid acquisition, co-marketing partnerships, customer retention, churn prevention, and growth strategy.",
+        "zh-CN": "付费广告投放、联合营销合作、客户留存、流失挽回及增长策略运营。",
+        "ja": "有料広告運用、共同マーケティング提携、顧客リテンション、解約防止およびグロース戦略。",
+        "ko": "유료 광고 운영, 공동 마케팅 파트너십, 고객 유지, 이탈 방지 및 그로스 전략."
+      }
+    },
+    {
+      "id": "seo-search-marketing",
+      "icon": "🧭",
+      "order": 310,
+      "names": {
+        "en": "SEO, AI Search & ASO",
+        "zh-CN": "搜索引擎与 AI/应用商店优化",
+        "ja": "SEO・AI検索・ASO最適化",
+        "ko": "SEO·AI 검색 및 앱스토어 최적화"
+      },
+      "descriptions": {
+        "en": "Search engine optimization, AI answer visibility (AEO/GEO), and App Store / Google Play listing optimization.",
+        "zh-CN": "搜索引擎优化、AI 回答引用可见性（AEO/GEO）以及应用商店列表优化。",
+        "ja": "検索エンジン最適化、AI検索での引用対策（AEO/GEO）、アプリストア掲載最適化。",
+        "ko": "검색엔진 최적화, AI 답변 가시성(AEO/GEO) 및 앱스토어·구글 플레이 등록 최적화."
+      }
+    },
+    {
+      "id": "marketing-analytics",
+      "icon": "📈",
+      "order": 320,
+      "names": {
+        "en": "Marketing & Product Analytics",
+        "zh-CN": "营销分析与归因追踪",
+        "ja": "マーケティング・プロダクト分析",
+        "ko": "마케팅 및 프로덕트 분석"
+      },
+      "descriptions": {
+        "en": "Event tracking plans, GA4/GTM/PostHog instrumentation, UTM governance, and marketing attribution modeling.",
+        "zh-CN": "事件埋点规划、GA4/GTM/PostHog 追踪实施、UTM 规范治理及营销归因建模。",
+        "ja": "イベント計測設計、GA4/GTM/PostHog 実装、UTM 管理、マーケティングアトリビューション分析。",
+        "ko": "이벤트 추적 설계, GA4/GTM/PostHog 계측, UTM 거버넌스 및 마케팅 어트리뷰션 모델링."
+      }
+    },
+    {
+      "id": "marketing-growth",
+      "icon": "tren",
+      "order": 330,
+      "names": {
+        "en": "Marketing & Growth",
+        "zh-CN": "营销与增长运营",
+        "ja": "マーケティング・グロース",
+        "ko": "마케팅 및 그로스"
+      },
+      "descriptions": {
+        "en": "B2B outbound outreach, community-led growth, competitive intelligence, SEO, copywriting, and growth marketing workflows.",
+        "zh-CN": "涵盖 B2B 冷启动外联、社区增长、竞品情报分析、SEO 优化、文案撰写与增长营销的工作流。",
+        "ja": "B2Bアウトバウンド、コミュニティ主導の成長、競合分析、SEO、コピーライティング、グロースマーケティングのワークフロー。",
+        "ko": "B2B 아웃바운드, 커뮤니티 주도 성장, 경쟁사 분석, SEO, 카피라이팅 및 그로스 마케팅 워크플로입니다."
+      }
+    },
+    {
+      "id": "personal-productivity",
+      "icon": "chec",
+      "order": 340,
+      "names": {
+        "en": "Personal Productivity & Focus",
+        "zh-CN": "个人效率与专注辅助",
+        "ja": "個人の生産性・集中支援",
+        "ko": "개인 생산성 및 집중"
+      },
+      "descriptions": {
+        "en": "Cognitive accessibility, ADHD-friendly formatting, focus workflows, and personal task execution habits.",
+        "zh-CN": "认知无障碍、ADHD 友好排版、专注力辅助与个人任务执行工作流。",
+        "ja": "認知アクセシビリティ、ADHD向け出力フォーマット、集中支援、個人のタスク実行ワークフロー。",
+        "ko": "인지 접근성, ADHD 친화적 출력 형식, 집중 보조 및 개인 작업 실행 워크플로입니다."
+      }
+    },
+    {
+      "id": "backend-api-development",
+      "icon": "serv",
+      "order": 350,
+      "names": {
+        "en": "Backend & API Development",
+        "zh-CN": "后端与 API 开发",
+        "ja": "バックエンド・API開発",
+        "ko": "백엔드 및 API 개발"
+      },
+      "descriptions": {
+        "en": "Backend service scaffolding, REST/GraphQL API design, routing, validation, and server-side framework patterns.",
+        "zh-CN": "后端服务脚手架、REST/GraphQL API 设计、路由校验与服务端框架实践。",
+        "ja": "バックエンドサービス構築、REST/GraphQL API 設計、ルーティング、バリデーション、サーバーサイドフレームワークのパターン。",
+        "ko": "백엔드 서비스 스캐폴딩, REST/GraphQL API 설계, 라우팅, 유효성 검증 및 서버 측 프레임워크 패턴."
+      }
+    },
+    {
+      "id": "product-management",
+      "icon": "comp",
+      "order": 360,
+      "names": {
+        "en": "Product Management & Strategy",
+        "zh-CN": "产品管理与战略",
+        "ja": "プロダクトマネジメント・戦略",
+        "ko": "제품 관리 및 전략"
+      },
+      "descriptions": {
+        "en": "Product strategy, PRDs, OKRs, JTBD discovery, backlog specification, and product lifecycle execution.",
+        "zh-CN": "产品战略规划、PRD 撰写、OKR 制定、JTBD 需求洞察与产品全周期执行。",
+        "ja": "プロダクト戦略、PRD 作成、OKR 策定、JTBD 分析、バックログ仕様化、プロダクト実行支援。",
+        "ko": "제품 전략, PRD 작성, OKR 수립, JTBD 탐색, 백로그 명세 및 제품 실행 관리."
+      }
+    },
+    {
+      "id": "os-system-utilities",
+      "icon": "hard",
+      "order": 370,
+      "names": {
+        "en": "OS & System Utilities",
+        "zh-CN": "系统工具与磁盘维护",
+        "ja": "OS・システムユーティリティ",
+        "ko": "OS 및 시스템 유틸리티"
+      },
+      "descriptions": {
+        "en": "Local operating system diagnostics, disk storage analysis, cache cleanup, and desktop maintenance tools.",
+        "zh-CN": "本地操作系统诊断、磁盘存储分析、缓存清理与桌面环境维护工具。",
+        "ja": "ローカルOS診断、ディスク容量分析、キャッシュ整理、デスクトップ保守ツール。",
+        "ko": "로컬 OS 진단, 디스크 용량 분석, 캐시 정리 및 데스크톱 유지보수 도구입니다."
+      }
+    },
+    {
+      "id": "social-media-marketing",
+      "icon": "shar",
+      "order": 380,
+      "names": {
+        "en": "Social Media & Content Distribution",
+        "zh-CN": "社交媒体与内容分发",
+        "ja": "ソーシャルメディア・コンテンツ配信",
+        "ko": "소셜 미디어 및 콘텐츠 배포"
+      },
+      "descriptions": {
+        "en": "Social platform account management, video/article publishing, scheduling, and creator distribution workflows.",
+        "zh-CN": "社交媒体账号管理、视频与图文发布、定时排期及创作者内容分发工作流。",
+        "ja": "SNSアカウント管理、動画・記事投稿、予約配信、クリエイター向けコンテンツ配信ワークフロー。",
+        "ko": "소셜 미디어 계정 관리, 동영상·게시물 업로드, 예약 발행 및 크리에이터 콘텐츠 배포 워크플로."
+      }
+    },
+    {
+      "id": "cli-terminal-tooling",
+      "icon": "term",
+      "order": 390,
+      "names": {
+        "en": "CLI & Terminal Tooling",
+        "zh-CN": "CLI 与终端工具开发",
+        "ja": "CLI・ターミナル開発",
+        "ko": "CLI 및 터미널 도구 개발"
+      },
+      "descriptions": {
+        "en": "CLI frameworks, terminal UI, argument parsing, shell completions, and command-line application development.",
+        "zh-CN": "命令行框架、终端交互界面、参数解析、Shell 自动补全及跨平台 CLI 应用开发。",
+        "ja": "CLI フレームワーク、ターミナル UI、引数解析、シェル補完、コマンドラインアプリケーション開発。",
+        "ko": "CLI 프레임워크, 터미널 UI, 인자 파싱, 셸 자동 완성 및 명령줄 애플리케이션 개발."
+      }
+    },
+    {
+      "id": "systems-programming",
+      "icon": "cpu",
+      "order": 400,
+      "names": {
+        "en": "Systems Programming",
+        "zh-CN": "系统编程与原生开发",
+        "ja": "システムプログラミング",
+        "ko": "시스템 프로그래밍"
+      },
+      "descriptions": {
+        "en": "Low-level systems programming, modern C/C++ or native code, memory management, SIMD, concurrency, and native build tooling.",
+        "zh-CN": "底层系统编程、现代 C/C++ 与原生代码开发、内存管理、SIMD 优化、并发编程及原生构建工具链。",
+        "ja": "低レイヤーシステムプログラミング、モダン C/C++ やネイティブコード、メモリ管理、SIMD、並行処理、ビルドツールを扱います。",
+        "ko": "저수준 시스템 프로그래밍, 모던 C/C++ 및 네이티브 코드, 메모리 관리, SIMD, 동시성, 네이티브 빌드 도구를 다룹니다."
+      }
+    },
+    {
+      "id": "penetration-testing",
+      "icon": "shie",
+      "order": 410,
+      "names": {
+        "en": "Penetration Testing & Red Teaming",
+        "zh-CN": "渗透测试与红队评估",
+        "ja": "ペネトレーションテスト・レッドチーム",
+        "ko": "모의해킹 및 레드팀"
+      },
+      "descriptions": {
+        "en": "Authorized penetration testing, red-team methodologies, offensive security tooling guides, and adversary simulation.",
+        "zh-CN": "授权渗透测试、红队评估方法论、攻防演练工具手册与对抗模拟。",
+        "ja": "認可されたペネトレーションテスト、レッドチーム手法、攻撃セキュリティツールガイド、敵対者シミュレーションを扱います。",
+        "ko": "인가된 모의해킹, 레드팀 방법론, 공격 보안 도구 가이드 및 적대적 시뮬레이션을 다룹니다."
+      }
+    },
+    {
+      "id": "penetration-testing-red-team",
+      "icon": "shie",
+      "order": 420,
+      "names": {
+        "en": "Penetration Testing & Red Team",
+        "zh-CN": "渗透测试与红队评估",
+        "ja": "ペネトレーションテスト・レッドチーム",
+        "ko": "모의 침투 테스트 및 레드팀"
+      },
+      "descriptions": {
+        "en": "Adversary emulation, penetration testing, red-team playbooks, and offensive security assessment methodologies.",
+        "zh-CN": "红队评估、渗透测试剧本、攻击面枚举及授权对抗演练方法论。",
+        "ja": "敵対者エミュレーション、ペネトレーションテスト、レッドチームプレイブック、攻撃的セキュリティ評価手法。",
+        "ko": "적대적 에뮬레이션, 모의 침투 테스트, 레드팀 플레이북 및 공격적 보안 평가 방법론."
+      }
+    },
+    {
+      "id": "product-marketing-launch",
+      "icon": "rock",
+      "order": 430,
+      "names": {
+        "en": "Product Positioning, Branding & Launch",
+        "zh-CN": "产品定位、品牌与上线发布",
+        "ja": "製品ポジショニング・ブランド・ローンチ",
+        "ko": "제품 포지셔닝·브랜딩·출시"
+      },
+      "descriptions": {
+        "en": "User feedback research, product positioning, naming and rebranding, pricing strategy, landing pages, and app store launch workflows.",
+        "zh-CN": "用户反馈调研、产品定位、命名与品牌重塑、定价策略、着陆页及应用商店上线发布工作流。",
+        "ja": "ユーザーレビュー調査、製品ポジショニング、ネーミングとリブランド、価格戦略、LP制作、アプリストア公開支援ワークフロー。",
+        "ko": "사용자 리뷰 조사, 제품 포지셔닝, 네이밍 및 리브랜딩, 가격 전략, 랜딩 페이지, 앱 스토어 출시 워크플로우."
+      }
+    },
+    {
+      "id": "career-education-advising",
+      "icon": "grad",
+      "order": 440,
+      "names": {
+        "en": "Career & Education Advising",
+        "zh-CN": "升学与职业规划",
+        "ja": "進路・キャリア助言",
+        "ko": "진학·커리어 자문"
+      },
+      "descriptions": {
+        "en": "Academic major selection, college admissions, graduate planning, and pragmatic career decision advising.",
+        "zh-CN": "高考志愿、专业选择、考研深造与务实职业路径规划建议。",
+        "ja": "大学受験・専攻選択、大学院進学、キャリア形成に関する実践的な意思決定・進路助言。",
+        "ko": "대학 진학, 전공 선택, 대학원 및 실용적 커리어 의사결정 자문."
+      }
+    },
+    {
+      "id": "seo-growth-marketing",
+      "icon": "Sear",
+      "order": 450,
+      "names": {
+        "en": "SEO & Growth Marketing",
+        "zh-CN": "SEO 与增长营销",
+        "ja": "SEO・グロースマーケティング",
+        "ko": "SEO 및 그로스 마케팅"
+      },
+      "descriptions": {
+        "en": "Keyword research, rank tracking, technical SEO audits, Search Console analytics, and paid-vs-organic search optimization.",
+        "zh-CN": "关键词研究、排名追踪、技术 SEO 审计、Search Console 数据分析及自然搜索与付费广告协同优化。",
+        "ja": "キーワード調査、順位トラッキング、テクニカルSEO監査、Search Console分析、検索広告と自然検索の最適化。",
+        "ko": "키워드 리서치, 순위 추적, 기술 SEO 감사, Search Console 분석 및 유료/자연 검색 최적화."
+      }
+    },
+    {
+      "id": "creative-writing-fiction",
+      "icon": "book",
+      "order": 460,
+      "names": {
+        "en": "Creative Writing & Fiction",
+        "zh-CN": "小说创作与故事写作",
+        "ja": "創作・小説執筆",
+        "ko": "창작 및 소설 집필"
+      },
+      "descriptions": {
+        "en": "Web novel and creative fiction writing, prose polishing, plot/character tracking, and narrative structure analysis.",
+        "zh-CN": "网络小说与虚构文学创作、文本润色去AI味、剧情人物追踪及叙事结构分析。",
+        "ja": "Web小説や創作フィクションの執筆、文章推敲、プロット・登場人物管理、物語構造分析を行うカテゴリ。",
+        "ko": "웹소설 및 창작 픽션 집필, 문체 다듬기, 플롯·인물 추적, 서사 구조 분석을 위한 카테고리입니다."
+      }
+    },
+    {
+      "id": "digital-marketing-ads",
+      "icon": "📣",
+      "order": 470,
+      "names": {
+        "en": "Digital Marketing & Paid Ads",
+        "zh-CN": "数字营销与广告投放",
+        "ja": "デジタルマーケティング・運用型広告",
+        "ko": "디지털 마케팅 및 유료 광고"
+      },
+      "descriptions": {
+        "en": "Paid advertising audits, campaign structure reviews, ad copy generation, and experiment analysis for Google, Meta, and performance marketing platforms.",
+        "zh-CN": "面向 Google、Meta 等效果营销平台的广告账户结构审计、广告文案变体生成、附加信息核查与 A/B 测试分析。",
+        "ja": "Google・Meta などの運用型広告を対象としたアカウント構成診断、広告文バリエーション生成、アセット監査、A/Bテスト設計・統計分析。",
+        "ko": "Google, Meta 등 퍼포먼스 마케팅 플랫폼을 위한 광고 계정 구조 점검, 광고 문구 변형 생성, 확장 소재 감사 및 A/B 테스트 분석."
+      }
+    },
+    {
+      "id": "product-management-discovery",
+      "icon": "🧭",
+      "order": 480,
+      "names": {
+        "en": "Product Management & Discovery",
+        "zh-CN": "产品管理与探索验证",
+        "ja": "プロダクト管理・ディスカバリー",
+        "ko": "프로덕트 관리 및 디스커버리"
+      },
+      "descriptions": {
+        "en": "Product discovery, Lean UX, hypothesis testing, risk assessment, competitive battle cards, and validation experiments.",
+        "zh-CN": "产品探索、Lean UX、假设验证、风险评估、竞品战斗卡与轻量验证实验工作流。",
+        "ja": "プロダクトディスカバリー、Lean UX、仮説検証、リスク評価、競合バトルカード、検証実験のワークフロー。",
+        "ko": "프로덕트 디스커버리, Lean UX, 가설 검증, 리스크 평가, 경쟁 배틀카드 및 검증 실험 워크플로."
+      }
+    },
+    {
+      "id": "product-management-strategy",
+      "icon": "targ",
+      "order": 490,
+      "names": {
+        "en": "Product Management & Strategy",
+        "zh-CN": "产品管理与战略",
+        "ja": "プロダクトマネジメント・戦略",
+        "ko": "프로덕트 매니지먼트 및 전략"
+      },
+      "descriptions": {
+        "en": "Product positioning, hypothesis validation, discovery canvases, pricing, and go-to-market product strategy frameworks.",
+        "zh-CN": "产品定位、假设验证、发现画布、风险评估与商业化策略等产品管理框架。",
+        "ja": "製品ポジショニング、仮説検証、ディスカバリーキャンバス、事業性評価などのプロダクトマネジメント戦略フレームワーク。",
+        "ko": "제품 포지셔닝, 가설 검증, 디스커버리 캔버스, 리스크 평가 등 프로덕트 매니지먼트 및 전략 프레임워크."
+      }
+    },
+    {
+      "id": "startup-business-strategy",
+      "icon": "brie",
+      "order": 500,
+      "names": {
+        "en": "Startup & Business Strategy",
+        "zh-CN": "创业评估与商业策略",
+        "ja": "スタートアップ・事業戦略",
+        "ko": "스타트업 및 비즈니스 전략"
+      },
+      "descriptions": {
+        "en": "Business idea validation, market positioning, pricing strategy, competitive analysis, and startup go-to-market planning.",
+        "zh-CN": "商业创意压力测试、市场定位、定价策略、竞品分析与创业冷启动规划。",
+        "ja": "ビジネスアイデアの検証、市場ポジショニング、価格戦略、競合分析、スタートアップの事業計画。",
+        "ko": "비즈니스 아이디어 검증, 시장 포지셔닝, 가격 전략, 경쟁 분석 및 스타트업 시장 진출 계획."
+      }
+    },
+    {
+      "id": "marketing-brand-growth",
+      "icon": "mega",
+      "order": 510,
+      "names": {
+        "en": "Marketing & Brand Growth",
+        "zh-CN": "营销与品牌增长",
+        "ja": "マーケティング・ブランド成長",
+        "ko": "마케팅 및 브랜드 성장"
+      },
+      "descriptions": {
+        "en": "Brand identity, positioning, campaign planning, ad hooks, and customer acquisition channels.",
+        "zh-CN": "品牌识别、市场定位、营销活动策划、广告钩子与获客渠道规划。",
+        "ja": "ブランドアイデンティティ、ポジショニング、キャンペーン計画、広告フック、顧客獲得チャネル設計。",
+        "ko": "브랜드 아이덴티티, 포지셔닝, 캠페인 기획, 광고 훅 및 고객 확보 채널 설계."
+      }
+    },
+    {
+      "id": "startup-business-validation",
+      "icon": "rock",
+      "order": 520,
+      "names": {
+        "en": "Startup & Business Validation",
+        "zh-CN": "创业与商业验证",
+        "ja": "スタートアップ・事業検証",
+        "ko": "스타트업 및 사업 검증"
+      },
+      "descriptions": {
+        "en": "Market gap analysis, customer demand validation, offer design, and go-to-market launch planning.",
+        "zh-CN": "市场空白分析、客户需求验证、产品方案设计与上市启动规划。",
+        "ja": "市場ギャップ分析、顧客需要検証、オファー設計、および市場投入（GTM）ローンチ計画。",
+        "ko": "시장 공백 분석, 고객 수요 검증, 오퍼 설계 및 출시(GTM) 계획 수립."
+      }
+    },
+    {
+      "id": "business-strategy-ops",
+      "icon": "brie",
+      "order": 530,
+      "names": {
+        "en": "Business Strategy & Operations",
+        "zh-CN": "商业策略与运营规划",
+        "ja": "事業戦略・オペレーション",
+        "ko": "비즈니스 전략 및 운영"
+      },
+      "descriptions": {
+        "en": "Business planning, day-one operations, SOPs, supplier sourcing, pricing strategy, and unit-economics synthesis.",
+        "zh-CN": "商业计划编制、首日运营流程、SOP、供应商寻源、定价策略与单位经济效益综合分析。",
+        "ja": "事業計画の策定、初日オペレーション、SOP、仕入先選定、価格戦略、ユニットエコノミクス統合。",
+        "ko": "사업 계획 수립, 초기 운영 프로세스, SOP, 공급업체 소싱, 가격 전략 및 단위 경제성 종합 분석."
+      }
     }
   ]
 }

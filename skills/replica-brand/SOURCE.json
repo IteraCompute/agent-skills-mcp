@@ -1,0 +1,52 @@
+{
+  "id": "replica-brand",
+  "name": "Replica Brand",
+  "kind": "skill",
+  "category": "product-marketing-launch",
+  "summary": "Name, rebrand, and screen an app clone with trademark checks, WCAG-checked palettes, brand voice, and an automated codebase leftover sweep.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Replica Brand（命名与品牌重塑）",
+      "summary": "提供应用命名、商标与域名筛查、配色替换、Logo简报、品牌语调指南及代码库残留品牌扫描工具，确保产品彻底去原品牌化。"
+    },
+    "ja": {
+      "name": "Replica Brand（ネーミング・リブランド監査）",
+      "summary": "商標・ドメイン確認、WCAG対応配色、ブランドボイス作成、およびコードベース内の元アプリ痕跡スキャンでアプリをリブランドします。"
+    },
+    "ko": {
+      "name": "Replica Brand (네이밍·리브랜딩 점검)",
+      "summary": "상표·도메인 스크리닝, WCAG 대비 검사 색상, 브랜드 보이스 가이드 및 코드베이스 잔여 브랜드 스캔으로 클론 앱을 리브랜딩합니다."
+    }
+  },
+  "tags": [
+    "branding",
+    "rebrand",
+    "naming",
+    "trademark-check",
+    "codebase-sweep"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/replica-skill/tree/main/replica-brand",
+  "upstream_repo": "Jakeschincariol/replica-skill",
+  "upstream_path": "replica-brand",
+  "pinned_commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11165,
+    "pushed_at": "2026-10-03T12:07:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT skill and stdlib Python brand-sweep tool; no security findings or external network calls."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "3838f17043dc395f75cf3c4f615f2a64455f15e1e9693f499b8b5b0d28711ead",
+    "sweep.py": "e70165b721ff19465a820dfdb1fab5f8604ff7fed9515c245703ba21a707330d"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "offensive-cicd-pipeline",
+  "name": "Offensive CI/CD Pipeline Exploitation",
+  "kind": "skill",
+  "category": "penetration-testing-red-team",
+  "summary": "Red-team methodology for auditing CI/CD pipelines across GitHub Actions, Jenkins, GitLab CI, and Azure DevOps, with MITRE ATT&CK mapping and detection guidance.",
+  "i18n": {
+    "zh-CN": {
+      "name": "CI/CD 流水线红队安全评估",
+      "summary": "覆盖 GitHub Actions、Jenkins、GitLab CI 与 Azure DevOps 的 CI/CD 流水线红队渗透评估方法论，含 MITRE ATT&CK 映射与防御检测建议。"
+    },
+    "ja": {
+      "name": "CI/CD パイプライン攻撃的セキュリティ監査",
+      "summary": "GitHub Actions、Jenkins、GitLab CI、Azure DevOps における CI/CD パイプラインの脅威評価、MITRE ATT&CK マッピング、検知対策をまとめたレッドチーム手法ガイド。"
+    },
+    "ko": {
+      "name": "CI/CD 파이프라인 공격적 보안 감사",
+      "summary": "GitHub Actions, Jenkins, GitLab CI, Azure DevOps 전반의 CI/CD 파이프라인 취약점 점검, MITRE ATT&CK 매핑 및 탐지 가이드를 다루는 레드팀 방법론입니다."
+    }
+  },
+  "tags": [
+    "cicd",
+    "github-actions",
+    "jenkins",
+    "gitlab-ci",
+    "red-team",
+    "mitre-attack"
+  ],
+  "upstream_url": "https://github.com/SnailSploit/Claude-Red/tree/main/Skills/cicd/offensive-cicd-pipeline",
+  "upstream_repo": "SnailSploit/Claude-Red",
+  "upstream_path": "Skills/cicd/offensive-cicd-pipeline",
+  "pinned_commit": "6196ba7464662de34e8744d359f175d1a7bca530",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11796,
+    "pushed_at": "2026-11-17T14:13:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Dual-use red-team methodology for CI/CD pipeline auditing; preflight credential-path snippet is illustrative documentation only. Authorized security testing only."
+  },
+  "file_sha256": {
+    "LICENSE": "f2ebf01e609ee09215fbe0334dc8a96e7474a186f07a73e24e983fa2462e0ff9",
+    "SKILL.md": "24518b4ee312dadd456cef225d351b733a9803187293a5e32380d290b8a1ab3f"
+  }
+}

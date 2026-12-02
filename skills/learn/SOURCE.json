@@ -1,0 +1,51 @@
+{
+  "id": "learn",
+  "name": "Learn",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Runs a six-phase research workflow from primary source collection and digestion to outlining, drafting, refining, and publish-ready self-review.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Learn（深度研究与成稿）",
+      "summary": "运行六阶段研究工作流（采集一手信源、消化建模、列大纲、填充、润色、自审），将陌生领域资料整理为可发布的深度文章或一站式参考文档。"
+    },
+    "ja": {
+      "name": "Learn（リサーチ＆構成執筆）",
+      "summary": "一次情報の収集・精読・構成・執筆・推敲・自己レビューの6段階リサーチワークフローで、未経験領域の資料を体系的な記事やリファレンスにまとめるスキル。"
+    },
+    "ko": {
+      "name": "Learn (심층 리서치 및 문서화)",
+      "summary": "원천 자료 수집, 소화, 개요 작성, 집필, 다듬기, 자체 검토의 6단계 리서치 워크플로를 통해 낯선 도메인의 자료를 출판 가능한 글이나 레퍼런스로 정리합니다."
+    }
+  },
+  "tags": [
+    "research",
+    "technical-writing",
+    "synthesis",
+    "knowledge-compilation",
+    "waza"
+  ],
+  "upstream_url": "https://github.com/tw93/Waza/tree/main/plugins/waza/skills/learn",
+  "upstream_repo": "tw93/Waza",
+  "upstream_path": "plugins/waza/skills/learn",
+  "pinned_commit": "b944ba7b815f0c6fec21049e42e7d16efb2da565",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 7672,
+    "pushed_at": "2026-11-18T14:11:54Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean 6-phase research and synthesis skill (SKILL.md only); zero scripts, zero preflight findings, no network/secret risks."
+  },
+  "file_sha256": {
+    "LICENSE": "83ef2e3caa22ff257740df8684627ef8c4e21102986cf943e3fdd31ca7b430d5",
+    "SKILL.md": "92c82660b3aa238e49fa48b3cd3b0b518b03f558fac4db6d96da4dc5279b44c4"
+  }
+}

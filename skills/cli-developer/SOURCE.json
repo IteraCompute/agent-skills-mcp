@@ -1,0 +1,56 @@
+{
+  "id": "cli-developer",
+  "name": "CLI Developer",
+  "kind": "skill",
+  "category": "cli-terminal-tooling",
+  "summary": "Build cross-platform CLI tools with argument parsing, interactive prompts, progress bars, and shell completions in Node.js, Python, and Go.",
+  "i18n": {
+    "zh-CN": {
+      "name": "CLI 开发专家",
+      "summary": "基于 Node.js、Python 与 Go 构建跨平台命令行工具，涵盖参数解析、交互提示、进度条及 Shell 自动补全。"
+    },
+    "ja": {
+      "name": "CLI デベロッパー",
+      "summary": "Node.js、Python、Go で引数解析、対話プロンプト、プログレスバー、シェル補完を備えたクロスプラットフォーム CLI ツールを構築します。"
+    },
+    "ko": {
+      "name": "CLI 개발자",
+      "summary": "Node.js, Python, Go 환경에서 인자 파싱, 대화형 프롬프트, 진행률 표시줄, 셸 자동 완성을 갖춘 크로스 플랫폼 CLI 도구를 개발합니다."
+    }
+  },
+  "tags": [
+    "cli",
+    "terminal",
+    "commander",
+    "typer",
+    "cobra"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/cli-developer",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/cli-developer",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean CLI development reference skill for Node.js, Python, and Go; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/design-patterns.md": "5bc272f8eac73856a4ad4eb7baf0e0151227908cceeab871bd161f896e831fc7",
+    "references/go-cli.md": "19f1ca6e66a92c4f25fb22d2a597a74c6a53ca8f6684ae03771fb2f70667524f",
+    "references/node-cli.md": "2a3d45cdca05c7a7ff9f072c5a9506b1ff3f092020a3bb59a67ceaca026f3a39",
+    "references/python-cli.md": "8d743189666a01b8a490bba84d6c02e265ff6d07e29441ab2c15a8dc86355dd3",
+    "references/ux-patterns.md": "5c57db089d4e4bb3d8a503e76122cdfce8aac49fb2bd10d675ca281bcb778a25",
+    "SKILL.md": "af8e4b67197d6ee0955cfa1ab26f33c3497c966c02b9ec01777b6dce44ad2421"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "trader-budget",
+  "name": "Trader Budget",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "Sizes long day-trade bracket orders or portfolio splits against max-loss, position-cap, and cash-buffer rules without placing orders.",
+  "i18n": {
+    "zh-CN": {
+      "name": "交易预算与仓位计算器",
+      "summary": "依据单笔最大亏损、持仓上限和现金缓冲规则计算日内交易或组合配比股数，仅生成订单提案而不直接下单。"
+    },
+    "ja": {
+      "name": "トレーダー予算・ポジションサイズ管理",
+      "summary": "1回あたりの最大損失・保有比率上限・現金バッファ規則に基づき、発注せずに株式ブラケット注文や配分比率の株数を算出します。"
+    },
+    "ko": {
+      "name": "트레이더 예산 및 포지션 사이징",
+      "summary": "주문 실행 없이 거래당 최대 손실, 포지션 한도, 현금 버퍼 규칙에 따라 데이 트레이딩 브래킷 주문 수량과 비중을 계산합니다."
+    }
+  },
+  "tags": [
+    "trading",
+    "position-sizing",
+    "risk-budget",
+    "equities",
+    "alpaca-format"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/day-trader-skill/tree/main/trader-budget",
+  "upstream_repo": "Jakeschincariol/day-trader-skill",
+  "upstream_path": "trader-budget",
+  "pinned_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10531,
+    "pushed_at": "2026-10-20T14:18:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Python stdlib position-sizing CLI; no network calls, no credential access, 0 preflight findings."
+  },
+  "file_sha256": {
+    "config.example.json": "a889c0283ab24d30f16707b71e1a2e242ad97312a83731061255087f96697008",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "size.py": "2dcb2ef604a92fb022ca210eb67a9b28ef82fefe5f7a2382ce2592461a6d3cba",
+    "SKILL.md": "ce404e7877013eccbcc757c9db6926a4974d40ed3471696b929e253a27b81112",
+    "targets.example.json": "901df8a605f79a064a770a3a21a915e4852bb7a64eaca90a5df5c8e0fec3a6b8"
+  }
+}

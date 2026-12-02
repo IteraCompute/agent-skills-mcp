@@ -1,0 +1,62 @@
+{
+  "id": "cold-email",
+  "name": "Cold Email & B2B Outbound",
+  "kind": "skill",
+  "category": "marketing-growth",
+  "summary": "Write human-sounding B2B cold outbound emails, follow-up sequences, and reply handling with deliverability, DNS warmup, and compliance guidance.",
+  "i18n": {
+    "zh-CN": {
+      "name": "B2B 冷启动开发信与外联邮件",
+      "summary": "撰写自然真实的 B2B 冷启动开发信、跟进序列及回复处理流程，涵盖发信域名预热、送达率优化与合规检查。"
+    },
+    "ja": {
+      "name": "コールドメール営業・アウトバウンド作成",
+      "summary": "到達率やDNSウォームアップ、法令順守に配慮しつつ、自然なB2Bコールドメールやフォローアップ、返信対応を作成するスキル。"
+    },
+    "ko": {
+      "name": "콜드 이메일 및 아웃바운드 작성",
+      "summary": "도달률, DNS 웜업, 규정 준수를 고려해 자연스러운 B2B 콜드 이메일, 후속 시퀀스, 답장 대응을 작성하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "cold-email",
+    "outbound",
+    "b2b-sales",
+    "deliverability",
+    "copywriting"
+  ],
+  "upstream_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email",
+  "upstream_repo": "coreyhaines31/marketingskills",
+  "upstream_path": "skills/cold-email",
+  "pinned_commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63864,
+    "pushed_at": "2026-12-01T19:23:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed markdown skill with evals and reference guides; zero scripts or preflight findings. Notes optional `.agents/product-marketing.md` context read and external SaaS tool links."
+  },
+  "file_sha256": {
+    "evals/evals.json": "f6c28969b333377b2ee24aa122ed91455d52df893ee17e0f203fd0cb72b165d0",
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "references/benchmarks.md": "97591ba8256dd0486f494ef22c580f08445dda3d9deb58395d89c1b6435ae95d",
+    "references/deliverability.md": "539d55150c8be7b9cc893701d4f8c91837a471ab4d21fc3bd721f77bc2fc5edc",
+    "references/follow-up-sequences.md": "a72408232976f7af74a3ea4bc03f93bf34e7dc44fb7dabd2f1f56a24b8a3f664",
+    "references/frameworks.md": "15f24de52a2be96fc051fa867ce2a626e79a4433a111a894e68e9f4cf1e9fb3b",
+    "references/linkedin-outreach.md": "c95ba4c785bafccfffd98c6d850c20ea674cac1b18fa817d3f4dce23ed159ba5",
+    "references/multichannel-cadence.md": "3189071b3afb7dfbd480d2e5c9835867e757fa1cad783b2e7c3f63da3ffe1e76",
+    "references/outbound-plays.md": "d48f43c90b811b1124f2cd23447854a62196c9fce45248662eaede722542f44f",
+    "references/personalization.md": "9d5368645025aa632316b3c7de999762e2f8743fb54aae0b59adfa011b212c5a",
+    "references/reply-handling.md": "fa2a5e020a0206ffba29093b54bd7977ebe6d3e34a6ae323b34ce86ce1604da4",
+    "references/subject-lines.md": "f71f31b1151d972bb19ff03791ffb9d24941a8ccea8b913e5a5c7aca439b45ce",
+    "SKILL.md": "329849d503883f364dbc94c5ce9d46683b335d4c3599d8cffa89be2d5dad594a"
+  }
+}

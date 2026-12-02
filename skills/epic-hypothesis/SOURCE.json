@@ -1,0 +1,47 @@
+{
+  "id": "epic-hypothesis",
+  "name": "Epic Hypothesis",
+  "kind": "skill",
+  "category": "product-management-discovery",
+  "summary": "Frame product epics as falsifiable If/Then hypotheses with lightweight discovery experiments and measurable validation criteria.",
+  "i18n": {
+    "zh-CN": {
+      "name": "史诗假设框架",
+      "summary": "将产品史诗转化为可证伪的 If/Then 假设，并设计轻量探索实验与可量化验证指标。"
+    },
+    "ja": {
+      "name": "エピック仮説フレームワーク",
+      "summary": "エピックを検証可能なIf/Then仮説として定義し、軽量な探索実験と定量・定性の検証基準を設計するスキル。"
+    },
+    "ko": {
+      "name": "에픽 가설 프레임워크",
+      "summary": "에픽을 검증 가능한 If/Then 가설로 구조화하고 경량 탐색 실험과 측정 가능한 검증 지표를 설계하는 스킬."
+    }
+  },
+  "tags": [
+    "product-management",
+    "hypothesis-testing",
+    "lean-ux",
+    "epic-planning",
+    "discovery"
+  ],
+  "upstream_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/plugins/pm-define/skills/epic-hypothesis",
+  "upstream_repo": "deanpeters/Product-Manager-Skills",
+  "upstream_path": "plugins/pm-define/skills/epic-hypothesis",
+  "pinned_commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8220,
+    "pushed_at": "2026-11-13T15:19:58Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill with 0 preflight issues; note CC BY-NC-SA 4.0 non-commercial license and sibling skill references."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "architect",
+  "name": "Architect",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Pre-implementation software architecture skill for tracing touched systems, sketching competing module designs, and selecting single-owner state shapes.",
+  "i18n": {
+    "zh-CN": {
+      "name": "架构设计",
+      "summary": "编码前先梳理受影响系统并对比两套类型与模块边界方案，确保状态单一归属与最小调用方认知负担的架构设计技能。"
+    },
+    "ja": {
+      "name": "アーキテクチャ設計",
+      "summary": "実装前に影響範囲を把握し、型・シグネチャ・モジュール境界の2案を比較して単一責任の状態設計を選ぶ設計スキル。"
+    },
+    "ko": {
+      "name": "아키텍처 설계",
+      "summary": "구현 전 영향 시스템을 추적하고 두 가지 타입·모듈 구조를 스케치해 단일 소유자 상태 모델을 선택하도록 돕는 설계 스킬입니다."
+    }
+  },
+  "tags": [
+    "architecture",
+    "system-design",
+    "module-boundaries",
+    "pstack"
+  ],
+  "upstream_url": "https://github.com/backnotprop/pstack/tree/main/skills/architect",
+  "upstream_repo": "backnotprop/pstack",
+  "upstream_path": "skills/architect",
+  "pinned_commit": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5673,
+    "pushed_at": "2026-12-02T05:02:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Concise pre-coding architecture design skill with explicit invocation policy and zero preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "SKILL.md": "aea83d7aa109eb73402182701b14c289844663ad9c8f959fedbef2df66787ce0"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "airbnb-search-listing",
+  "name": "Airbnb Search Listing Extraction",
+  "kind": "skill",
+  "category": "web-search-scraping",
+  "summary": "Extract Airbnb search listings, coordinates, ratings, prices, photos, and pagination cursors from SSR page data via browser-act.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Airbnb 搜索列表提取",
+      "summary": "通过 browser-act 从 Airbnb 搜索页面的 SSR 数据中提取房源列表、坐标、价格、评分、图片及分页游标。"
+    },
+    "ja": {
+      "name": "Airbnb 検索結果抽出",
+      "summary": "browser-act 経由で Airbnb 検索ページの SSR データから宿泊施設一覧、座標、価格、評価、写真、ページネーションカーソルを抽出します。"
+    },
+    "ko": {
+      "name": "Airbnb 검색 결과 추출",
+      "summary": "browser-act를 통해 Airbnb 검색 페이지의 SSR 데이터에서 숙소 목록, 좌표, 가격, 평점, 사진 및 페이지네이션 커서를 추출합니다."
+    }
+  },
+  "tags": [
+    "airbnb",
+    "web-scraping",
+    "browser-act",
+    "listings",
+    "real-estate"
+  ],
+  "upstream_url": "https://github.com/browser-act/skills/tree/main/solutions/ecommerce/airbnb-search-listing",
+  "upstream_repo": "browser-act/skills",
+  "upstream_path": "solutions/ecommerce/airbnb-search-listing",
+  "pinned_commit": "593316aa0f8ccd88bdf745c92b24a50641701973",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6454,
+    "pushed_at": "2026-11-04T10:27:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed DOM/SSR scraper skill using browser-act; no network calls or secret access in script."
+  },
+  "file_sha256": {
+    "LICENSE": "ea8eaae0fd525d840d432430af5133224cb363703cc0e3b265988d34c7601906",
+    "scripts/search-listing.py": "e0d28a347f9767c013d61c1f25f8349f11f73e888c29dcecdbb6dfae24d65167",
+    "SKILL.md": "93cf9ccb8e765fb14cfce97835d402a8ac835e13b95c438b6fb497446f52685f"
+  }
+}

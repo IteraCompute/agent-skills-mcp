@@ -1,0 +1,52 @@
+{
+  "id": "replica-architect",
+  "name": "Replica Architect",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Plans the tech stack, PostgreSQL schema with RLS, API route tables, edge-case checks, and vertical-slice build order from app recon outputs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Replica 架构与数据模型规划",
+      "summary": "基于应用调研产出规划技术栈、带 RLS 访问控制的 PostgreSQL 表结构、API 路由清单、边界问题与垂直切片构建顺序。"
+    },
+    "ja": {
+      "name": "Replica アーキテクチャ設計スキル",
+      "summary": "調査結果をもとに技術スタック、RLS 付き PostgreSQL スキーマ、API ルート表、エッジケース検証、垂直スライス構築順を設計するスキル。"
+    },
+    "ko": {
+      "name": "Replica 아키텍처 설계 스킬",
+      "summary": "앱 분석 결과를 바탕으로 기술 스택, RLS 기반 PostgreSQL 스키마, API 라우트 표, 예외 케이스 및 수직 슬라이스 구현 순서를 설계하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "architecture",
+    "database-schema",
+    "postgresql",
+    "api-design",
+    "system-design"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/replica-skill/tree/main/replica-architect",
+  "upstream_repo": "Jakeschincariol/replica-skill",
+  "upstream_path": "replica-architect",
+  "pinned_commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11165,
+    "pushed_at": "2026-10-03T12:07:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean architecture-planning skill and template; zero preflight findings, enforces official APIs only and strict data access rules."
+  },
+  "file_sha256": {
+    "architecture.md": "3e45dc5523f00448d78853ece7d0c5240c1a35f2300c0d9511001b24d9e61460",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "411c429c9b3e6858d85e0c57b1378b235dd622fd565e9cc0af677ab7ccc2992f"
+  }
+}

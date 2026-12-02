@@ -1,0 +1,58 @@
+{
+  "id": "story",
+  "name": "Story Toolkit Router & Dashboard",
+  "kind": "skill",
+  "category": "creative-writing-fiction",
+  "summary": "Main router for the oh-story web-novel writing suite with project detection, subagent delegation, and a local loopback Markdown dashboard.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Story 网文写作工具箱主入口",
+      "summary": "网络小说创作主路由与本地工作台服务，自动分发长短篇写作、扫榜拆文、去AI味、审稿与封面任务，并提供环回Web编辑器。"
+    },
+    "ja": {
+      "name": "Story（Web小説執筆ツールキット・ルーター）",
+      "summary": "長編・短編小説の執筆、プロット分析、AI臭除去、表紙作成などを各専用スキルへルーティングし、ローカル執筆ダッシュボードも起動できる中核スキル。"
+    },
+    "ko": {
+      "name": "Story (웹소설 창작 툴킷 라우터)",
+      "summary": "장·단편 소설 집필, 작품 분석, AI 문체 제거, 표지 생성 등 하위 스킬로 라우팅하고 로컬 대시보드 편집기를 실행하는 메인 스킬입니다."
+    }
+  },
+  "tags": [
+    "web-novel",
+    "creative-writing",
+    "dashboard",
+    "router",
+    "markdown-editor"
+  ],
+  "upstream_url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story",
+  "upstream_repo": "zenstory-ai/oh-story-claudecode",
+  "upstream_path": "skills/story",
+  "pinned_commit": "7f2eb1c11d61bc23c2ded5d2ee6ebf00dccb2cdf",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 9064,
+    "pushed_at": "2026-11-29T03:25:37Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean web-novel toolkit router & hardened loopback dashboard server; single medium spawn finding is benign browser launch for --open."
+  },
+  "file_sha256": {
+    "assets/app.js": "52c8efc3d2e91c573ed15cf64a9874dabf5910abd978a37f25c3c9e2445b7f97",
+    "assets/index.html": "d13c1bb4caf566dbadfd811e716be1d6cf445e998d2df5e473f6920528e89343",
+    "assets/styles.css": "d2cff5ce8fdd3aa98dbd810d39c0ce5803dfc818ea5fcf03579286f28233d820",
+    "assets/tokens.css": "f9cc2730785142753e443502608042d11ff97e55ea5a03779757b0c64794b17c",
+    "LICENSE": "52c71355258924a967927780245f70677b38ff7d073c03f9096df33888f34653",
+    "references/dashboard-and-update.md": "111139d4c1429a8829f48ff9aca4bd966fd215ec8cd736f09fe9dfbdad24f520",
+    "scripts/dashboard-server.mjs": "ef1901be8c216ee605bda212d1c3b6f4aa043b89273b84255a902cd75a4373b4",
+    "SKILL.md": "899943bda4b1630d8f57a5ac95b4c78502383ac0431ae34c9f580648b56d19a2",
+    "VERSION": "d84c9e596c7d6a94e5f74579ef8d8912a807b0d28582474900ad35dfb3edfcf4"
+  }
+}

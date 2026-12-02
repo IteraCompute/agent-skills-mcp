@@ -1,0 +1,52 @@
+{
+  "id": "multi-reviewer-patterns",
+  "name": "Multi-Reviewer Code Review Patterns",
+  "kind": "skill",
+  "category": "code-review-refactoring",
+  "summary": "Coordinate parallel multi-dimensional code reviews with dimension checklists, finding deduplication, severity calibration, and consolidated reporting.",
+  "i18n": {
+    "zh-CN": {
+      "name": "多评审员并行代码审查模式",
+      "summary": "通过多维度审查清单、问题去重规则、严重程度校准和汇总报告模板，协调并行多维度代码审查。"
+    },
+    "ja": {
+      "name": "マルチレビュアー・コードレビューパターン",
+      "summary": "各観点のチェックリスト、指摘事項の重複排除、重大度キャリブレーション、統合レポートを用いて並列コードレビューを調整します。"
+    },
+    "ko": {
+      "name": "다중 리뷰어 코드 리뷰 패턴",
+      "summary": "차원별 체크리스트, 중복 지적 병합, 심각도 보정 및 통합 리포트 템플릿으로 병렬 다차원 코드 리뷰를 조율합니다."
+    }
+  },
+  "tags": [
+    "code-review",
+    "multi-agent",
+    "severity-calibration",
+    "security-checklist",
+    "quality-assurance"
+  ],
+  "upstream_url": "https://github.com/wshobson/agents/tree/main/plugins/agent-teams/skills/multi-reviewer-patterns",
+  "upstream_repo": "wshobson/agents",
+  "upstream_path": "plugins/agent-teams/skills/multi-reviewer-patterns",
+  "pinned_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 43128,
+    "pushed_at": "2026-11-30T01:08:36Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed Markdown skill for multi-dimensional parallel code reviews and finding deduplication; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746",
+    "references/review-dimensions.md": "88b8f4eac2cdfeea9a4686aa07eff5ddaed40ecaee0a96b48db2a495cefda45e",
+    "SKILL.md": "30a8e067af085d6ddbf4f3775b212b0b24137ecc431a3e8570e3d6a09823a62a"
+  }
+}

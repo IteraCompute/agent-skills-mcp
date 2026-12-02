@@ -1,0 +1,53 @@
+{
+  "id": "story-cover",
+  "name": "Story Cover Generator",
+  "kind": "skill",
+  "category": "image-generation-design",
+  "summary": "Design genre-matched Chinese web-novel cover prompts and generate/resize platform-ready cover images via built-in imagegen or GPT-Image API fallback.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Story Cover 小说封面生成",
+      "summary": "根据书名、笔名、题材与目标平台规格构建网文封面提示词，支持纯提示词输出、宿主内置生图及 GPT-Image API 回退生成与裁切。"
+    },
+    "ja": {
+      "name": "Story Cover（小説表紙デザイン＆生成）",
+      "summary": "小説のタイトル・著者名・ジャンルに合わせてプラットフォーム規格の表紙プロンプトを作成し、内蔵生成またはAPI経由で表紙画像を出力するスキル。"
+    },
+    "ko": {
+      "name": "Story Cover (소설 표지 디자인 및 생성)",
+      "summary": "소설 제목·필명·장르에 맞춰 연재 플랫폼 규격의 표지 프롬프트를 설계하고 내장 이미지 생성기 또는 API로 표지를 제작합니다."
+    }
+  },
+  "tags": [
+    "book-cover",
+    "image-generation",
+    "prompt-design",
+    "web-novel",
+    "gpt-image"
+  ],
+  "upstream_url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story-cover",
+  "upstream_repo": "zenstory-ai/oh-story-claudecode",
+  "upstream_path": "skills/story-cover",
+  "pinned_commit": "7f2eb1c11d61bc23c2ded5d2ee6ebf00dccb2cdf",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 9064,
+    "pushed_at": "2026-11-29T03:25:37Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Prompt-building and cover-generation workflow with built-in imagegen priority and clean curl/jq API fallback; zero preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "52c71355258924a967927780245f70677b38ff7d073c03f9096df33888f34653",
+    "references/api-fallback.md": "b85688703849aa0fc6e51a07608efbc97927827b59d64066e0bc0d7fa2298042",
+    "references/cover-styles.md": "60d13c2f9adbea77198c3d55d0f184bd885b5032b2058b6bef60eaa780b91ae2",
+    "SKILL.md": "f3f90ae9be8a4887d6a64e895d130dad1e2c0fd69b1f5464204285fe4abe8098"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "microsoft-skillopt-sleep-codex",
+  "name": "SkillOpt-Sleep for Codex",
+  "kind": "skill",
+  "category": "agent-skill-authoring",
+  "summary": "Validation-gated sleep cycle for Codex that mines archived sessions to propose bounded edits to target skills and memory.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SkillOpt-Sleep (Codex 版)",
+      "summary": "从Codex本地历史会话挖掘高频任务，经保留集门禁验证后分阶段优化目标SKILL.md与项目记忆的技能。"
+    },
+    "ja": {
+      "name": "SkillOpt-Sleep (Codex用)",
+      "summary": "Codexの過去セッションから反復タスクを抽出し、ホールドアウト検証付きでスキルとメモリを最適化するスキル。"
+    },
+    "ko": {
+      "name": "SkillOpt-Sleep (Codex용)",
+      "summary": "Codex 과거 세션에서 반복 작업을 추출해 홀드아웃 검증 게이트로 스킬과 메모리를 개선하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "skill-optimization",
+    "codex",
+    "memory-consolidation",
+    "evaluation-gate",
+    "self-improvement"
+  ],
+  "upstream_url": "https://github.com/microsoft/SkillOpt/tree/main/plugins/dsh/skills/skillopt-sleep",
+  "upstream_repo": "microsoft/SkillOpt",
+  "upstream_path": "plugins/dsh/skills/skillopt-sleep",
+  "pinned_commit": "9a4b84873939f1ccbbc90471b37b53861077d81f",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 19495,
+    "pushed_at": "2026-12-01T11:03:16Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Official Microsoft SkillOpt Codex skill; 0 preflight findings; requires external SkillOpt engine and explicit review before non-mock replay."
+  },
+  "file_sha256": {
+    "LICENSE": "9515a04280cf50ce154eb3ab8fa375c7cc5e6b45ea5cb23b7ff3830737020c15",
+    "SKILL.md": "8e7e0829aa73eb2c4eea70ac347e6a2cafe65ddbe28d4aba3cfd3048edc5565c"
+  }
+}

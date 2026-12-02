@@ -1,0 +1,51 @@
+{
+  "id": "skill-inspector",
+  "name": "Skill Inspector",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Audit AI agent skills before installation by combining NVIDIA SkillSpector static scans with read-only semantic source review and pinned-artifact verification.",
+  "i18n": {
+    "zh-CN": {
+      "name": "AI 智能体技能安全审查指南",
+      "summary": "结合 NVIDIA SkillSpector 静态扫描、只读语义源码审计与固定版本产物核验，在安装前评估 AI 智能体技能的安全性与权限合理性。"
+    },
+    "ja": {
+      "name": "AIエージェントスキル安全検査ガイド",
+      "summary": "NVIDIA SkillSpectorによる静的スキャンと読み取り専用の意味的ソースレビュー、ピン留め済み成果物の検証を組み合わせ、AIスキルの安全性を導入前に監査します。"
+    },
+    "ko": {
+      "name": "AI 에이전트 스킬 보안 검사기",
+      "summary": "NVIDIA SkillSpector 정적 스캔과 읽기 전용 시맨틱 소스 검토, 고정된 아티팩트 검증을 결합하여 AI 에이전트 스킬 설치 전 안전성을 감사하는 가이드입니다."
+    }
+  },
+  "tags": [
+    "security",
+    "skill-audit",
+    "supply-chain",
+    "static-analysis",
+    "skillspector"
+  ],
+  "upstream_url": "https://github.com/NVIDIA/SkillSpector/tree/main/skills/skill-inspector",
+  "upstream_repo": "NVIDIA/SkillSpector",
+  "upstream_path": "skills/skill-inspector",
+  "pinned_commit": "6fbea4d5f2500435ae0cd66ee9ca794d89afe927",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 28488,
+    "pushed_at": "2026-12-02T04:45:33Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Defensive NVIDIA skill security review guide; 0 preflight findings; Apache-2.0 licensed."
+  },
+  "file_sha256": {
+    "LICENSE": "9f8785b47596b2993a17a3fa8d747ae63126a2c5e80a9e77195a907273d71839",
+    "SKILL.md": "c6101d8ea3303be32ec7efcb59de7821e6aec838cb34d117b931d93c37f34f38"
+  }
+}

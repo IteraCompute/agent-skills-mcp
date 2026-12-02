@@ -1,0 +1,51 @@
+{
+  "id": "job-stories",
+  "name": "Job Stories",
+  "kind": "skill",
+  "category": "product-management",
+  "summary": "Write JTBD-style job stories in 'When [situation], I want to [motivation], so I can [outcome]' format paired with measurable acceptance criteria.",
+  "i18n": {
+    "zh-CN": {
+      "name": "JTBD 任务故事编写",
+      "summary": "按照“当[情境]时，我希望[动机]，以便[结果]”格式编写 JTBD 任务故事，并配套可衡量的验收标准。"
+    },
+    "ja": {
+      "name": "ジョブストーリー作成",
+      "summary": "「When [状況], I want to [動機], so I can [成果]」形式の JTBD ジョブストーリーと測定可能な受け入れ基準を作成します。"
+    },
+    "ko": {
+      "name": "잡 스토리(Job Stories) 작성",
+      "summary": "'When [상황], I want to [동기], so I can [결과]' 형식의 JTBD 잡 스토리와 측정 가능한 인수 조건을 작성합니다."
+    }
+  },
+  "tags": [
+    "jtbd",
+    "job-stories",
+    "backlog",
+    "acceptance-criteria",
+    "product-management"
+  ],
+  "upstream_url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/job-stories",
+  "upstream_repo": "phuryn/pm-skills",
+  "upstream_path": "pm-execution/skills/job-stories",
+  "pinned_commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 28445,
+    "pushed_at": "2026-11-08T23:10:04Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown JTBD job-stories skill; 0 preflight findings, no scripts or external risks."
+  },
+  "file_sha256": {
+    "LICENSE": "a2c922f9b81b4f40347ddfa79c38eda0f1278b5a6d108bd4099b4da254c774ee",
+    "SKILL.md": "69f75264b311418a1ebaf06c9872ed1271203cfc6316466fcb99cc948ade800b"
+  }
+}

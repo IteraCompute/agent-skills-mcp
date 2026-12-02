@@ -1,0 +1,53 @@
+{
+  "id": "replica-recon",
+  "name": "Replica Recon",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Clean-room app reconnaissance skill producing screen inventories, user flows, component lists, inferred data models, and feature matrices.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Replica Recon（应用侦察测绘）",
+      "summary": "基于公开资料与用户自有界面，以净室方式梳理应用页面清单、用户流程、组件列表、推断数据模型及功能矩阵。"
+    },
+    "ja": {
+      "name": "Replica Recon（アプリ構成調査）",
+      "summary": "公開情報やユーザー自身の画面から画面一覧・ユーザーフロー・UI部品・推定データモデル・機能マトリクスを作成するクリーンルーム調査スキル。"
+    },
+    "ko": {
+      "name": "Replica Recon (앱 구조 분석)",
+      "summary": "공개 페이지와 사용자 화면을 바탕으로 화면 목록, 사용자 흐름, UI 컴포넌트, 추정 데이터 모델 및 기능 매트릭스를 정리하는 클린룸 분석 스킬."
+    }
+  },
+  "tags": [
+    "product-discovery",
+    "ux-research",
+    "reverse-engineering",
+    "planning",
+    "app-cloning"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/replica-skill/tree/main/replica-recon",
+  "upstream_repo": "Jakeschincariol/replica-skill",
+  "upstream_path": "replica-recon",
+  "pinned_commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11165,
+    "pushed_at": "2026-10-03T12:07:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean markdown skill and templates; enforces clean-room rules with zero preflight findings."
+  },
+  "file_sha256": {
+    "features.csv": "7903cc4887fc8f8a3b5d47de5d038b3fd05e79f2d990527b9d3b6123c3985ab0",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "recon-map.md": "5864395958d147ef8a9b96019591fdd3943a230e7ee4d977e7a7b053728b4d3e",
+    "SKILL.md": "b1fd6a60cf0bcd481f6828453da24b9d9f0935ec6e883741e5f620259f13ff40"
+  }
+}

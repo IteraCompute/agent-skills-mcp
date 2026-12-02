@@ -1,0 +1,54 @@
+{
+  "id": "replica-test",
+  "name": "Replica Test",
+  "kind": "skill",
+  "category": "debugging-testing",
+  "summary": "QA and E2E testing skill generating test plans, Playwright + axe-core specs, and structured bug reports for app clones.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Replica Test（端到端与QA测试）",
+      "summary": "针对本地克隆应用生成测试计划、Playwright 与 axe-core 无障碍端到端测试及分级缺陷报告的 QA 技能。"
+    },
+    "ja": {
+      "name": "Replica Test（E2E・QAテスト）",
+      "summary": "構築したクローンアプリ向けにテスト計画、Playwright＋axe-coreによるE2Eテスト、再現手順付きバグ報告を作成するQAスキル。"
+    },
+    "ko": {
+      "name": "Replica Test (E2E·QA 테스트)",
+      "summary": "구현된 클론 앱을 대상으로 테스트 계획, Playwright 및 axe-core 기반 E2E 테스트, 심각도별 버그 리포트를 작성하는 QA 스킬."
+    }
+  },
+  "tags": [
+    "qa",
+    "e2e-testing",
+    "playwright",
+    "accessibility",
+    "bug-reporting"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/replica-skill/tree/main/replica-test",
+  "upstream_repo": "Jakeschincariol/replica-skill",
+  "upstream_path": "replica-test",
+  "pinned_commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11165,
+    "pushed_at": "2026-10-03T12:07:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean QA skill with Playwright/axe-core example spec; explicitly forbids testing the original app."
+  },
+  "file_sha256": {
+    "bug-report.md": "53572b3a7b09914644903f982f8206fb667be41095601507e26238f59d9e25c3",
+    "e2e.example.spec.ts": "20f2c1778027d0c5d42bf6017392701e0e6ce628c170dad1fc14599c99c5ac6c",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "dd27a6fe4d95ea1267c80dbecd05848f13ea837fe15277dcd7ac44e88bede81f",
+    "test-plan.md": "284ff8b60ebc86c3ab0e797c628cb5d0f870ca1e4bdba02ba53853d83b32dc26"
+  }
+}

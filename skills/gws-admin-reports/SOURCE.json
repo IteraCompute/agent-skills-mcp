@@ -1,0 +1,51 @@
+{
+  "id": "gws-admin-reports",
+  "name": "Google Workspace Admin Reports (gws)",
+  "kind": "skill",
+  "category": "monitoring-observability",
+  "summary": "Google Workspace Admin SDK CLI skill for querying audit activity logs, user/customer usage reports, and notification watch channels.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Google Workspace 管理审计报告 (gws)",
+      "summary": "通过 gws CLI 调用 Google Workspace Admin SDK 查询活动审计日志、用量报告及管理推送通道的技能。"
+    },
+    "ja": {
+      "name": "Google Workspace 管理レポート (gws)",
+      "summary": "gws CLI 経由で Google Workspace Admin SDK の監査ログ、利用状況レポート、通知チャンネルを操作するスキル。"
+    },
+    "ko": {
+      "name": "Google Workspace 관리 보고서 (gws)",
+      "summary": "gws CLI로 Google Workspace Admin SDK 감사 로그, 사용량 보고서 및 알림 채널을 조회·관리하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "google-workspace",
+    "admin-sdk",
+    "audit-logs",
+    "usage-reports",
+    "gws-cli"
+  ],
+  "upstream_url": "https://github.com/googleworkspace/cli/tree/main/skills/gws-admin-reports",
+  "upstream_repo": "googleworkspace/cli",
+  "upstream_path": "skills/gws-admin-reports",
+  "pinned_commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32600,
+    "pushed_at": "2026-11-24T22:05:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Valid Google Workspace CLI skill for Admin SDK reports; requires external gws binary and gws-shared prerequisite."
+  },
+  "file_sha256": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "SKILL.md": "b82efadbb3f9086dc9ad427d02ad4884ddd4f5d7b314c82d567d91acdd5263e3"
+  }
+}

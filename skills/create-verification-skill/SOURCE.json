@@ -1,0 +1,55 @@
+{
+  "id": "create-verification-skill",
+  "name": "Create Verification Skill",
+  "kind": "skill",
+  "category": "agent-skill-authoring",
+  "summary": "Interview a repo and generate an executable project-local verification skill with a user-POV feature map and end-to-end proof capture.",
+  "i18n": {
+    "zh-CN": {
+      "name": "应用验证技能生成器",
+      "summary": "分析代码库并生成包含启动、探活、驱动、取证与清理的项目级验证技能及功能地图，完成后端到端实测交付。"
+    },
+    "ja": {
+      "name": "E2E検証スキル生成",
+      "summary": "リポジトリを調査して起動・疎通・操作・証跡取得・片付けを備えたプロジェクト固有の検証スキルと機能マップを生成・実証します。"
+    },
+    "ko": {
+      "name": "E2E 검증 스킬 생성기",
+      "summary": "저장소를 분석해 실행·점검·조작·증적 수집·정리 절차와 기능 맵을 갖춘 프로젝트 로컬 검증 스킬을 생성하고 실행 검증합니다."
+    }
+  },
+  "tags": [
+    "e2e-testing",
+    "skill-authoring",
+    "verification",
+    "feature-map",
+    "pstack"
+  ],
+  "upstream_url": "https://github.com/backnotprop/pstack/tree/main/skills/create-verification-skill",
+  "upstream_repo": "backnotprop/pstack",
+  "upstream_path": "skills/create-verification-skill",
+  "pinned_commit": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5673,
+    "pushed_at": "2026-12-02T05:02:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed E2E verification skill generator with complete reference examples; zero preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "references/feature-map-example/create-note.md": "644a44c74f35d38c2feb7cd05a0121fdebbb623e8dc376c185b565a581d1ccf7",
+    "references/feature-map-example/README.md": "cb7bd782cf89968a4ba3d58a5151db837430db92d19a6f52a906973b77b516ba",
+    "references/feature-map-example/search.md": "6e87b9e7f2791a7776ba1bb83f371cd285c306c67f19d245cc4dd6ca3015c823",
+    "SKILL.md": "bba612e8b81a02df0f49e6f6911f3b543c8c7d9f1f3c13ae6c0e2d58cc8c3ad3"
+  }
+}

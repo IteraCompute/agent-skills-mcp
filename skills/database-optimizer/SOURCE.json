@@ -1,0 +1,57 @@
+{
+  "id": "database-optimizer",
+  "name": "Database Optimizer",
+  "kind": "skill",
+  "category": "database-storage",
+  "summary": "Optimizes PostgreSQL and MySQL performance through EXPLAIN ANALYZE plan analysis, covering/partial indexes, query rewrites, and server tuning.",
+  "i18n": {
+    "zh-CN": {
+      "name": "数据库优化专家",
+      "summary": "通过 EXPLAIN ANALYZE 执行计划分析、覆盖与部分索引设计、SQL 改写及参数调优，全面提升 PostgreSQL 与 MySQL 性能。"
+    },
+    "ja": {
+      "name": "データベース最適化エキスパート",
+      "summary": "EXPLAIN ANALYZE による実行計画分析、カバリング/部分インデックス設計、クエリ書き換え、PostgreSQL/MySQL チューニングを行います。"
+    },
+    "ko": {
+      "name": "데이터베이스 최적화 전문가",
+      "summary": "EXPLAIN ANALYZE 실행 계획 분석, 커버링/부분 인덱스 설계, 쿼리 재작성 및 PostgreSQL/MySQL 성능 튜닝을 수행합니다."
+    }
+  },
+  "tags": [
+    "postgresql",
+    "mysql",
+    "sql",
+    "query-optimization",
+    "indexing",
+    "performance"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/database-optimizer",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/database-optimizer",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed markdown skill for PostgreSQL/MySQL query and index optimization; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/index-strategies.md": "05f5e3f4e603ca6994016260996b3cfb6c28cf6d87ebd0b7f33621ca266840f4",
+    "references/monitoring-analysis.md": "95fb6e97985cb6fd5cd01739117cb4df6e286d64b94c39b2033d4b5f390b4c93",
+    "references/mysql-tuning.md": "62dc54ae06a2936cb9d3497a0a9f51eace78b83bf3673364e33c81fae237dedc",
+    "references/postgresql-tuning.md": "197da2b922e1f5d22cf824de8645f645e064d52b9745b125a36abee89e34da3a",
+    "references/query-optimization.md": "dce3acf3b12dee597dcdbc73d2ba26b20d53f72f3718fad9ddb4b62f56a25e6e",
+    "SKILL.md": "f36ebc7a53b1d786a8599ee63e35e142577592a6393a9953f54278ed6cab01fc"
+  }
+}

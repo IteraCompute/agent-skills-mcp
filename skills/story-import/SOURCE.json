@@ -1,0 +1,63 @@
+{
+  "id": "story-import",
+  "name": "Story Import (Novel Reverse-Engineering)",
+  "kind": "skill",
+  "category": "creative-writing-fiction",
+  "summary": "Reverse-engineer existing complete or in-progress novels into structured oh-story writing projects with outlines, settings, and tracking state.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Story Import 逆向导入已有小说",
+      "summary": "将已写好的半成品或完本小说反向解析为标准长/短篇写作工程，生成设定、卷纲细纲与伏笔追踪状态以便无缝续写。"
+    },
+    "ja": {
+      "name": "Story Import（既存小説の逆解析インポート）",
+      "summary": "執筆済み・連載中の小説テキストを逆解析し、設定・プロット・本文・伏線追跡を備えた続筆可能なプロジェクト構造へ変換するスキル。"
+    },
+    "ko": {
+      "name": "Story Import (기존 소설 역분석 가져오기)",
+      "summary": "완결 또는 연재 중인 기존 소설 원고를 역분석해 설정·줄거리·본문·복선 추적 구조를 갖춘 이어쓰기 프로젝트로 변환합니다."
+    }
+  },
+  "tags": [
+    "web-novel",
+    "story-import",
+    "outline-generation",
+    "continuity-tracking",
+    "creative-writing"
+  ],
+  "upstream_url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story-import",
+  "upstream_repo": "zenstory-ai/oh-story-claudecode",
+  "upstream_path": "skills/story-import",
+  "pinned_commit": "7f2eb1c11d61bc23c2ded5d2ee6ebf00dccb2cdf",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 9064,
+    "pushed_at": "2026-11-29T03:25:37Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Local Node.js scripts for reverse-engineering existing novels into structured writing projects and atomic tracking state; zero preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "52c71355258924a967927780245f70677b38ff7d073c03f9096df33888f34653",
+    "references/deep-analysis.md": "f4833fd259cc7ee44da00090572fc6bd2b32d60fd0d6d7aed3d1a665cac84ad9",
+    "references/import-report.md": "bed36c911f9f9cc0b47d787756c7effa4f75530d346ba1f28bb61dd8e964ae35",
+    "references/import-tracking.md": "c777361019e82d95a646c117613e2cacbf020645960a8fb2d1da9a2cbf7dcec7",
+    "references/outline-reverse-rules.md": "86ee7f4ca8c3f3acfad4fdf527d3e222fe05b958aec3dfb171edcdc64012bb46",
+    "references/outline-reverse.md": "3d2f1ab161b2cd14a2b06cc1c1706ae76b3d538d42a1470332a730f94db8a359",
+    "references/structure-mapping-long.md": "6e7da994a26b6e3702c2b05378375af433b2202317b49d52d547d59f77961033",
+    "references/structure-mapping-short.md": "63f05728e2fe39033275c10f9ad6afffcdbb6d93d5e74d3a9ff18803a393eb57",
+    "scripts/build_outline_brief.js": "a5185b81714a9617693fa1e6f88347d6706e307fc7724368234ae9f95af90ac1",
+    "scripts/check-outline-contract.js": "158e849cbe299496a341997f8b0a749e87c88150efb1795a3087feeb12f45ad8",
+    "scripts/outline_view.js": "95fedf697d6804b791abf42c988c12af5bd44e62a825a1ab4ee152ab6fbac305",
+    "scripts/tracking_commit.js": "5a33e6d7001842d17dd351c5bf497ef0d22a64a77f4cbc3afa68e1357703fa2f",
+    "scripts/wordcount_core.js": "4879d05ba1b517a91e33259ecee83e79274928fd4933aa3380a95117edbf6bf2",
+    "SKILL.md": "02d0ba39a014a2854363a193844f3b8bfad29867534c0bd02dec4535f157e4c6"
+  }
+}

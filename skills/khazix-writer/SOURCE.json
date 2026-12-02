@@ -1,0 +1,54 @@
+{
+  "id": "khazix-writer",
+  "name": "Khazix Long-Form Writer",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Chinese long-form WeChat article writing skill featuring HKR topic checks, narrative archetypes, and anti-AI-slop style rules.",
+  "i18n": {
+    "zh-CN": {
+      "name": "卡兹克公众号长文写作",
+      "summary": "借鉴数字生命卡兹克文风撰写公众号长文的写作技能，内置HKR选题质检、五种文章原型与去AI味规则。"
+    },
+    "ja": {
+      "name": "Khazix 長文ライティング (WeChat)",
+      "summary": "人間味のある会話調とHKR企画チェックでWeChat向けの長文記事を執筆する中国語ライティングスキル。"
+    },
+    "ko": {
+      "name": "Khazix 장문 글쓰기 (WeChat)",
+      "summary": "구어체 리듬, HKR 주제 검증, AI 투 배제 규칙을 적용해 위챗 장문 아티클을 작성하는 중국어 글쓰기 스킬입니다."
+    }
+  },
+  "tags": [
+    "writing",
+    "wechat",
+    "chinese",
+    "editorial",
+    "content-creation"
+  ],
+  "upstream_url": "https://github.com/KKKKhazix/khazix-skills/tree/main/khazix-writer",
+  "upstream_repo": "KKKKhazix/khazix-skills",
+  "upstream_path": "khazix-writer",
+  "pinned_commit": "76fc0f8e8245b40a809d8eed89b27f04cbcf81bb",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 22746,
+    "pushed_at": "2026-11-18T12:51:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Prompt-only Chinese WeChat long-form writing skill (4 Markdown files); 0 preflight findings; no scripts, exfiltration, or injection."
+  },
+  "file_sha256": {
+    "LICENSE": "b7f53d07ea4ae2eef26a4f8b28cb7d4df95586e2aa713df408f1ffde9f5a0fea",
+    "references/content_methodology.md": "e9d12c563c04a8795cb1513b222c275df0ecfbc885149d02da2bc817a10bdcd2",
+    "references/quality-check.md": "c229aae08f8632a35073918766758e20fca23345a7a881339a1ac4be1ee7c9ac",
+    "references/style_examples.md": "3d5bd5f7215ca03efceb29e30797bf175d88ba7a4e623ecc427e0d3871021ece",
+    "SKILL.md": "8bc493fc098224827d5e694def6a25e3bac9647f74bdcd5b8937d1611de7e0d2"
+  }
+}

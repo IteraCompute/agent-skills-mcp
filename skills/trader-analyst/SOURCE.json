@@ -1,0 +1,53 @@
+{
+  "id": "trader-analyst",
+  "name": "Trader Analyst",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "SEC EDGAR XBRL earnings analyzer that pulls quarterly 10-Q/10-K financials, margins, YoY growth, TTM totals, and 8-K item 2.02 press release links.",
+  "i18n": {
+    "zh-CN": {
+      "name": "交易财报分析师",
+      "summary": "直接读取 SEC EDGAR XBRL 财报事实与 10-Q/10-K/8-K 公告，汇总季度营收、利润率、稀释 EPS、同比增长及 TTM 核心财务指标。"
+    },
+    "ja": {
+      "name": "トレーダー決算アナリスト",
+      "summary": "SEC EDGARのXBRL企業データと10-Q/10-K/8-K決算資料から、四半期ごとの売上・利益率・EPS・前年同期比成長率・TTM指標を抽出する分析スキル。"
+    },
+    "ko": {
+      "name": "트레이더 실적 애널리스트",
+      "summary": "SEC EDGAR XBRL 공시 데이터와 10-Q/10-K/8-K 보고서를 조회해 분기별 매출, 이익률, 희석 EPS, 전년 동기 대비 성장률 및 TTM 지표를 요약합니다."
+    }
+  },
+  "tags": [
+    "sec-edgar",
+    "earnings-analysis",
+    "xbrl",
+    "financial-filings",
+    "fundamental-analysis"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/day-trader-skill/tree/main/trader-analyst",
+  "upstream_repo": "Jakeschincariol/day-trader-skill",
+  "upstream_path": "trader-analyst",
+  "pinned_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10531,
+    "pushed_at": "2026-10-20T14:18:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean stdlib Python CLI reading official SEC EDGAR XBRL facts and 8-K/10-Q/10-K filings; requires SEC_USER_AGENT."
+  },
+  "file_sha256": {
+    "facts.py": "6cd7e24588e7389268cd6af6315768bd9c292032773fe1a7364e07696d7ac6b9",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "metrics.example.json": "e7929dd849a072cf444a085f26a7c32aaa99dcf23beac6ef8c81d39335767c7d",
+    "SKILL.md": "884edfcfcfe0c8c3392093e5eb25da5f37a3fed89ec15f8a968e3c782c8eb8d3"
+  }
+}

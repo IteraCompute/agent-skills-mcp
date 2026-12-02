@@ -1,0 +1,54 @@
+{
+  "id": "obsidian-markdown",
+  "name": "Obsidian Markdown",
+  "kind": "skill",
+  "category": "knowledge-base-notes",
+  "summary": "Author valid Obsidian Flavored Markdown using wikilinks, block IDs, embeds, callouts, YAML frontmatter properties, tags, math, and Mermaid.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Obsidian Markdown",
+      "summary": "编写规范的 Obsidian 风格 Markdown，支持双链、块引用、嵌入、标注框、YAML 属性、标签、数学公式与 Mermaid 图表。"
+    },
+    "ja": {
+      "name": "Obsidian Markdown",
+      "summary": "ウィキリンク、ブロックID、埋め込み、コールアウト、YAMLフロントマター、タグ、数式、Mermaidを用いたObsidian向けMarkdownを記述します。"
+    },
+    "ko": {
+      "name": "Obsidian Markdown",
+      "summary": "위키링크, 블록 ID, 임베드, 콜아웃, YAML 프론트매터 속성, 태그, 수식 및 Mermaid를 사용해 Obsidian Markdown을 작성합니다."
+    }
+  },
+  "tags": [
+    "obsidian",
+    "markdown",
+    "wikilinks",
+    "frontmatter",
+    "knowledge-base"
+  ],
+  "upstream_url": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-markdown",
+  "upstream_repo": "obsidianmd/obsidian-skills",
+  "upstream_path": "plugins/obsidian/skills/obsidian-markdown",
+  "pinned_commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 55691,
+    "pushed_at": "2026-11-26T17:50:16Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Obsidian Flavored Markdown syntax and reference skill; 0 preflight findings across 4 inspected files."
+  },
+  "file_sha256": {
+    "LICENSE": "64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567",
+    "references/CALLOUTS.md": "9912ec2e3f8711f65b8ceb82cc19cbffc5e6f8ccf2ab627e18926c522c383d8b",
+    "references/EMBEDS.md": "63b6205507e28fb58cf200bc348a2b139e50ae739743e2e6316732148973cb7a",
+    "references/PROPERTIES.md": "f2d01b096a1c981a675e86b6a8c46bab271b278497646d465467b8120043b87c",
+    "SKILL.md": "f1c4ff5257d3f9743af797d755cabeef129f553704d5ff67ebf1239f9569f081"
+  }
+}

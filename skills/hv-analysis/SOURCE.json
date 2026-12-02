@@ -1,0 +1,52 @@
+{
+  "id": "hv-analysis",
+  "name": "Horizontal-Vertical Deep Research",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Conducts structured longitudinal and competitive research on products, companies, concepts, or people, exporting Markdown, HTML, and PDF reports.",
+  "i18n": {
+    "zh-CN": {
+      "name": "横纵分析法深度研究",
+      "summary": "基于时间纵轴与竞争横轴系统研究产品、公司、概念或人物，并生成带出处的 Markdown、HTML 或 PDF 深度报告。"
+    },
+    "ja": {
+      "name": "横縦分析ディープリサーチ",
+      "summary": "製品・企業・概念・人物について時系列と競合比較の二軸で体系的に調査し、Markdown・HTML・PDF レポートを作成します。"
+    },
+    "ko": {
+      "name": "횡종 분석 심층 리서치",
+      "summary": "제품, 기업, 개념 또는 인물을 시간축과 경쟁 구도 양축으로 체계적으로 심층 조사하여 Markdown, HTML, PDF 보고서를 생성합니다."
+    }
+  },
+  "tags": [
+    "deep-research",
+    "competitive-analysis",
+    "report-generation",
+    "pdf-export"
+  ],
+  "upstream_url": "https://github.com/KKKKhazix/khazix-skills/tree/main/hv-analysis",
+  "upstream_repo": "KKKKhazix/khazix-skills",
+  "upstream_path": "hv-analysis",
+  "pinned_commit": "76fc0f8e8245b40a809d8eed89b27f04cbcf81bb",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 22746,
+    "pushed_at": "2026-11-18T12:51:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT deep-research skill and safe local HTML/PDF converter; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "b7f53d07ea4ae2eef26a4f8b28cb7d4df95586e2aa713df408f1ffde9f5a0fea",
+    "references/schema.json": "50cfc7cf37d9c55a3bdd8801669292ef09490a0be0475cef3037b9aaaa178fdc",
+    "scripts/md_to_pdf.py": "c36200d0cd948d062183af95bafdd93a4220302aa38b74bfe2016fe08ff35647",
+    "SKILL.md": "1a55a5b4a9d9a1e9f3e7c3563a66b7063ab0fe9d91186dd941f17aef64459601"
+  }
+}

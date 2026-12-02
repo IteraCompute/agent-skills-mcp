@@ -1,0 +1,55 @@
+{
+  "id": "linkedin-reply-handler",
+  "name": "LinkedIn Reply Handler",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Draft LinkedIn comment replies or sweep entire threads with 2-level parentComment URN flattening, low-value filtering, and approval-gated publishing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "LinkedIn 评论回复助手",
+      "summary": "支持单条评论回复与整帖评论串批量处理，自动适配 LinkedIn 两级折叠 URN、过滤低价值评论并在人工确认后发布。"
+    },
+    "ja": {
+      "name": "LinkedIn 返信ハンドラー",
+      "summary": "LinkedIn の2階層スレッド構造に対応し、個別コメントへの返信や投稿全体のコメント一括返信案をフィルタリング付きで作成するスキル。"
+    },
+    "ko": {
+      "name": "LinkedIn 댓글 답글 핸들러",
+      "summary": "LinkedIn의 2단계 댓글 스레드 구조를 정확히 처리하며, 저품질 댓글 필터링과 사용자 승인 기반 일괄 답글 초안을 생성합니다."
+    }
+  },
+  "tags": [
+    "linkedin",
+    "community-management",
+    "comment-replies",
+    "engagement",
+    "social-media"
+  ],
+  "upstream_url": "https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-reply-handler",
+  "upstream_repo": "sergebulaev/linkedin-skills",
+  "upstream_path": "skills/linkedin-reply-handler",
+  "pinned_commit": "c6a9c4183d6d9d3136e7b887e485361f0406a27b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6346,
+    "pushed_at": "2026-12-01T18:13:26Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed reply drafting skill with 0 preflight findings and strong prompt-injection guards for fetched comments; references parent bundle helpers and optional Apify/Publora APIs."
+  },
+  "file_sha256": {
+    "LICENSE": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+    "references/examples.md": "6cfc52ab82628d6b0840fd0854ad4592fa1d270bc591ae7c083c0b8bd20d6b34",
+    "references/filtering-rules.md": "06238bd00828b4fddbb24e859015d8de8b982e88489f0188bf980991e7ecda38",
+    "references/reply-templates.md": "6892fbd90ab2b5ff15e18f49587cc64aab347cb12328abc23bb5996063911ab7",
+    "references/threading-rules.md": "f4fd5974a5e9639bbd31bbc1af5e067aa24fc40f71441e2d325b50eefba504cf",
+    "SKILL.md": "ec7100a9c93a50daf3f1f9b03f6d3a0c527fae7487519b0744dc8baca52c81fa"
+  }
+}

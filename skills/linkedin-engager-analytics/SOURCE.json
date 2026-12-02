@@ -1,0 +1,52 @@
+{
+  "id": "linkedin-engager-analytics",
+  "name": "LinkedIn Engager Analytics",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Fetch LinkedIn post likers and commenters via Apify, segment them by ICP fit, and generate prioritized follow-up and outreach lists.",
+  "i18n": {
+    "zh-CN": {
+      "name": "LinkedIn 互动受众分析技能",
+      "summary": "通过 Apify 拉取帖子点赞和评论用户，按 ICP 匹配度分层并生成跟进与触达行动清单。"
+    },
+    "ja": {
+      "name": "LinkedInエンゲージャー分析スキル",
+      "summary": "Apify経由で投稿へのいいね・コメント実行者を取得し、ICP適合度で分類して優先フォロー・アウトリーチリストを生成します。"
+    },
+    "ko": {
+      "name": "LinkedIn 참여자 분석 스킬",
+      "summary": "Apify로 게시물 좋아요·댓글 참여자를 수집해 ICP 적합도별로 분류하고 우선순위 팔로우업 및 아웃리치 목록을 생성합니다."
+    }
+  },
+  "tags": [
+    "linkedin",
+    "audience-analytics",
+    "icp-segmentation",
+    "apify",
+    "social-media"
+  ],
+  "upstream_url": "https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-engager-analytics",
+  "upstream_repo": "sergebulaev/linkedin-skills",
+  "upstream_path": "skills/linkedin-engager-analytics",
+  "pinned_commit": "c6a9c4183d6d9d3136e7b887e485361f0406a27b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6346,
+    "pushed_at": "2026-12-01T18:13:26Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Read-side ICP engager segmentation skill using Apify or pasted lists; enforces untrusted-content safeguards."
+  },
+  "file_sha256": {
+    "LICENSE": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+    "references/output-spec.md": "56ed0c7e6397576fab79c25da871cc93ed99adf82d696d0a6b8e628e87ee1f95",
+    "SKILL.md": "b7bbd3ec1c153212127f154d12454c5bc0800104e1579cc413a9297abbe1df0a"
+  }
+}

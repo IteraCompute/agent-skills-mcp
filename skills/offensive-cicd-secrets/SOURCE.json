@@ -1,0 +1,52 @@
+{
+  "id": "offensive-cicd-secrets",
+  "name": "Offensive CI/CD Secrets Extraction",
+  "kind": "skill",
+  "category": "penetration-testing-red-team",
+  "summary": "Authorized red-team guide for auditing CI/CD secret exposure across env vars, Vault, cloud secrets managers, OIDC federation, logs, and caches, with defenses.",
+  "i18n": {
+    "zh-CN": {
+      "name": "CI/CD 凭据与密钥暴露红队评估",
+      "summary": "针对环境变量、Vault、云密钥管理、OIDC 联合身份、构建日志与缓存的 CI/CD 凭据安全评估红队方法论及防御指南。"
+    },
+    "ja": {
+      "name": "CI/CD シークレット露出監査（攻撃的手法）",
+      "summary": "環境変数、Vault、クラウドシークレット管理、OIDC 連携、ビルドログ、キャッシュを対象とした CI/CD 機密情報監査のレッドチーム手法と防御策。"
+    },
+    "ko": {
+      "name": "CI/CD 시크릿 노출 감사 방법론",
+      "summary": "환경 변수, Vault, 클라우드 시크릿 매니저, OIDC 연동, 빌드 로그 및 캐시를 대상으로 CI/CD 자격 증명 노출을 점검하는 레드팀 방법론과 방어 지침입니다."
+    }
+  },
+  "tags": [
+    "cicd",
+    "secrets-management",
+    "oidc",
+    "vault",
+    "red-team",
+    "mitre-attack"
+  ],
+  "upstream_url": "https://github.com/SnailSploit/Claude-Red/tree/main/Skills/cicd/offensive-cicd-secrets",
+  "upstream_repo": "SnailSploit/Claude-Red",
+  "upstream_path": "Skills/cicd/offensive-cicd-secrets",
+  "pinned_commit": "6196ba7464662de34e8744d359f175d1a7bca530",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11796,
+    "pushed_at": "2026-11-17T14:13:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "Dual-use CI/CD secrets auditing playbook; preflight 169.254.169.254 findings are link-local IMDS doc examples. Use only with explicit authorization."
+  },
+  "file_sha256": {
+    "LICENSE": "f2ebf01e609ee09215fbe0334dc8a96e7474a186f07a73e24e983fa2462e0ff9",
+    "SKILL.md": "ab2ca5e4cb6a05a92e2a575e84fbb7f3af57977673ced0b96bfe3a468e4f303c"
+  }
+}

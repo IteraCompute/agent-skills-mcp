@@ -1,0 +1,56 @@
+{
+  "id": "atlassian-mcp",
+  "name": "Atlassian MCP",
+  "kind": "skill",
+  "category": "git-project-management",
+  "summary": "Guide AI agents to configure and use Atlassian MCP servers for Jira JQL queries, Confluence CQL search, sprints, and OAuth/PAT setup.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Atlassian MCP 指南",
+      "summary": "指导配置与使用 Atlassian MCP 服务器，涵盖 Jira JQL 查询、Confluence CQL 检索、迭代管理及 OAuth/PAT 认证。"
+    },
+    "ja": {
+      "name": "Atlassian MCP ガイド",
+      "summary": "Jira の JQL クエリ、Confluence の CQL 検索、スプリント運用、OAuth/PAT 認証向け Atlassian MCP サーバーの設定と活用を案内します。"
+    },
+    "ko": {
+      "name": "Atlassian MCP 가이드",
+      "summary": "Jira JQL 쿼리, Confluence CQL 검색, 스프린트 관리 및 OAuth/PAT 설정을 위한 Atlassian MCP 서버 구성과 활용을 안내합니다."
+    }
+  },
+  "tags": [
+    "atlassian",
+    "jira",
+    "confluence",
+    "mcp",
+    "project-management"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/atlassian-mcp",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/atlassian-mcp",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean guidance skill for Atlassian Jira/Confluence MCP setup and JQL/CQL workflows; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/authentication-patterns.md": "4090eaff0b3d2bcb1b51f0b1924b91b2b5cfca6d9b2b309a38a161621645c727",
+    "references/common-workflows.md": "45646b3624aaa628f85c117ca32613a4eeda66cfbb676807d6e82fe52b4be0db",
+    "references/confluence-operations.md": "1608ee0b23233fe074a660f393a2fdf80e2ed2c14bfe8af2cb439222ce866505",
+    "references/jira-queries.md": "0fca4217641a5018ced8ee82c0dd8a9bda7ee4d182d50d06bb0845a942c5a704",
+    "references/mcp-server-setup.md": "1afbd0bd911426555717ddaffdc8f7446c354c447d1d27103494531210d296d9",
+    "SKILL.md": "78e92f4b8c1b0214ef0657f1b512a7fc183ee902eafe8966c37f178416bdf8b3"
+  }
+}

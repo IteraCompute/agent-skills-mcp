@@ -1,0 +1,52 @@
+{
+  "id": "hunt-ato",
+  "name": "Hunt ATO",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Authorized account-takeover testing taxonomy across 11 paths including reset poisoning, token leaks, email-change re-auth gaps, JWT flaws, and OAuth redirect issues.",
+  "i18n": {
+    "zh-CN": {
+      "name": "账号接管（ATO）安全测试指南",
+      "summary": "面向授权安全测试的 11 类账号接管（ATO）路径分类与验证方法，涵盖重置链接投毒、令牌泄露、无重认证改邮、JWT 缺陷与 OAuth 重定向问题。"
+    },
+    "ja": {
+      "name": "アカウント乗っ取り(ATO)脆弱性診断",
+      "summary": "パスワードリセット汚染、トークン漏洩、再認証なしのメール変更、JWT不備、OAuthリダイレクト問題など11のアカウント乗っ取り(ATO)経路を検証する認可診断ガイド。"
+    },
+    "ko": {
+      "name": "계정 탈취(ATO) 취약점 점검",
+      "summary": "비밀번호 재설정 오염, 토큰 유출, 재인증 없는 이메일 변경, JWT 조작, OAuth 리다이렉트 문제 등 11가지 계정 탈취 경로를 다루는 인가 보안 테스트 가이드입니다."
+    }
+  },
+  "tags": [
+    "security",
+    "account-takeover",
+    "authentication",
+    "oauth",
+    "jwt",
+    "pentesting"
+  ],
+  "upstream_url": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/hunt-ato",
+  "upstream_repo": "elementalsouls/Claude-BugHunter",
+  "upstream_path": "skills/hunt-ato",
+  "pinned_commit": "9fe0cb8964200088444562b40e57e8b020387df4",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32109,
+    "pushed_at": "2026-12-02T06:52:31Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown ATO testing taxonomy; 0 preflight findings; strict authorized-target caveat."
+  },
+  "file_sha256": {
+    "LICENSE": "177adb7c8613539a985a98b4c6d51ba09a2d3f435eb396d25cc45f4e0bf8cb45",
+    "SKILL.md": "f2afcab5682c117c77259b1ead3eb746aeefaa70c07c019b581b79ede09c7596"
+  }
+}

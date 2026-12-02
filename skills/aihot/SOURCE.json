@@ -1,0 +1,55 @@
+{
+  "id": "aihot",
+  "name": "AIHOT AI News",
+  "kind": "skill",
+  "category": "web-search-scraping",
+  "summary": "Queries real-time Chinese AI news, daily/weekly digests, hot events, and topic searches from aihot.news without an API key.",
+  "i18n": {
+    "zh-CN": {
+      "name": "AIHOT AI 资讯查询",
+      "summary": "无需 API Key，实时查询 aihot.news 的中文 AI 资讯、热点事件、AI 日报周报与关键词动态。"
+    },
+    "ja": {
+      "name": "AIHOT 中国語 AI ニュース検索",
+      "summary": "API キー不要で aihot.news から最新の中国語 AI ニュース、日次・週次ダイジェスト、注目トピックをリアルタイム検索します。"
+    },
+    "ko": {
+      "name": "AIHOT 중국어 AI 뉴스 조회",
+      "summary": "API 키 없이 aihot.news에서 최신 중국어 AI 뉴스, 일간·주간 다이제스트, 핫 토픽 및 키워드 동향을 실시간으로 조회합니다."
+    }
+  },
+  "tags": [
+    "ai-news",
+    "chinese",
+    "realtime-search",
+    "digest"
+  ],
+  "upstream_url": "https://github.com/KKKKhazix/khazix-skills/tree/main/aihot",
+  "upstream_repo": "KKKKhazix/khazix-skills",
+  "upstream_path": "aihot",
+  "pinned_commit": "76fc0f8e8245b40a809d8eed89b27f04cbcf81bb",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 22746,
+    "pushed_at": "2026-11-18T12:51:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Read-only AI news skill with injection guardrails; note unpinned curl-bash in README and ToS limits."
+  },
+  "file_sha256": {
+    ".gitignore": "ca588da7f3bbd11984023e8bbabf24f795ef4c36d2015eca71401d7d84f28458",
+    "agents/openai.yaml": "a97af9c1f363c97ef4adced3d475516c3c9c98224d31b121f10ccb113fd7fa76",
+    "install.sh": "85f658634c2a898e295fea55a08593347a435f5c63367701e1ba62861365430a",
+    "LICENSE": "0fa36ff9f01aaa76bce32e5ebe7aa131efb315d1505822e7c11010855f218658",
+    "manifest.sha256": "6f2281b002464fff8035987b424e6430283896913445561882f45d830f76b8a7",
+    "README.md": "02ec0da05faf94cd020d035b3a3b3a13c2fa7563ec6971d808f02a240dda4d0d",
+    "SKILL.md": "dfa82adb48d5f1959485b41eeb7b3be0a2d5c7217c9cc815349353932b629630"
+  }
+}

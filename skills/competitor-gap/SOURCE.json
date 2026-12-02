@@ -1,0 +1,51 @@
+{
+  "id": "competitor-gap",
+  "name": "Competitor Gap",
+  "kind": "skill",
+  "category": "seo-search-marketing",
+  "summary": "Discover SEO keyword gaps by comparing competitor organic rankings from DataForSEO, Ahrefs, or Semrush against real Google Search Console data.",
+  "i18n": {
+    "zh-CN": {
+      "name": "竞品关键词差距分析",
+      "summary": "将 DataForSEO、Ahrefs 或 Semrush 的竞品自然排名数据与自有 Google Search Console 数据对比，挖掘高价值内容缺口。"
+    },
+    "ja": {
+      "name": "競合キーワードギャップ分析",
+      "summary": "DataForSEO等の競合順位データと自サイトのGSC実データを比較し、未獲得・劣位キーワードを優先順位付けするSEOスキル。"
+    },
+    "ko": {
+      "name": "경쟁사 키워드 갭 분석",
+      "summary": "DataForSEO·Ahrefs·Semrush의 경쟁사 순위 추정치와 Google Search Console 실제 데이터를 비교해 키워드 공백을 발굴하는 SEO 스킬."
+    }
+  },
+  "tags": [
+    "seo",
+    "keyword-research",
+    "competitor-analysis",
+    "search-console",
+    "content-gap"
+  ],
+  "upstream_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/tree/main/skills/competitor-gap",
+  "upstream_repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "upstream_path": "skills/competitor-gap",
+  "pinned_commit": "f587b0a69dc1ed92b65cdb241e4f14985b1031fd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10768,
+    "pushed_at": "2026-10-27T08:57:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean SKILL.md; depends on external Ryze MCP connector with GSC and DataForSEO/Ahrefs/Semrush access."
+  },
+  "file_sha256": {
+    "LICENSE": "2df13980592521711925f0cf7acccc27167f6b825e774f19bbe07fae0c9f9436",
+    "SKILL.md": "e2c5e5c531c8036f00a28b42bcb303213d090002a12777d577b39b4d14d155cc"
+  }
+}

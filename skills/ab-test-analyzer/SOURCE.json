@@ -1,0 +1,47 @@
+{
+  "id": "ab-test-analyzer",
+  "name": "A/B Test Analyzer",
+  "kind": "skill",
+  "category": "digital-marketing-ads",
+  "summary": "Calculates A/B test sample sizes and statistical significance (Z-score, p-value, confidence intervals) with validity checks and segment breakdowns.",
+  "i18n": {
+    "zh-CN": {
+      "name": "A/B 测试统计分析器",
+      "summary": "提供 A/B 测试样本量计算、Z 值/p 值/置信区间显著性检验、实验有效性核查与人群细分分析。"
+    },
+    "ja": {
+      "name": "A/Bテスト統計アナライザー",
+      "summary": "サンプルサイズ算出、Zスコア・p値・信頼区間による統計的有意性検定、妥当性チェック、セグメント分析を行うA/Bテスト評価スキルです。"
+    },
+    "ko": {
+      "name": "A/B 테스트 통계 분석기",
+      "summary": "표본 크기 계산, Z-점수·p-값·신뢰구간 기반 통계적 유의성 검증, 타당성 점검 및 세그먼트 분석을 수행하는 A/B 테스트 분석 스킬입니다."
+    }
+  },
+  "tags": [
+    "ab-testing",
+    "statistics",
+    "google-ads",
+    "meta-ads",
+    "marketing-analytics"
+  ],
+  "upstream_url": "https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/ab-test-analyzer",
+  "upstream_repo": "irinabuht12-oss/marketing-skills",
+  "upstream_path": "skills/ab-test-analyzer",
+  "pinned_commit": "b3bdcd618a61034509f66e48ac0bb588f8defceb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8560,
+    "pushed_at": "2026-10-27T08:57:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean pure-Markdown A/B testing skill (0 preflight findings). Note SPDX NOASSERTION (README claims MIT) and optional third-party Ryze MCP URL."
+  }
+}

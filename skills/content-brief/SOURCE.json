@@ -1,0 +1,51 @@
+{
+  "id": "content-brief",
+  "name": "Content Brief",
+  "kind": "skill",
+  "category": "seo-search-marketing",
+  "summary": "Generate SERP-grounded SEO content briefs using live top-ranking pages, Google Ads keyword metrics, and Google Search Console internal-link data.",
+  "i18n": {
+    "zh-CN": {
+      "name": "基于 SERP 的 SEO 内容大纲生成",
+      "summary": "结合实时 Google 搜索首页结构、Google Ads 关键词热度与 Search Console 已有页面数据，生成可落地的 SEO 内容大纲。"
+    },
+    "ja": {
+      "name": "SERP準拠SEOコンテンツブリーフ作成",
+      "summary": "実際のGoogle上位記事・Google広告キーワード指標・GSC内部リンクデータを基に、構成案とメタ情報を生成するSEOブリーフスキル。"
+    },
+    "ko": {
+      "name": "SERP 기반 SEO 콘텐츠 브리프",
+      "summary": "실제 Google 상위 노출 페이지, Google Ads 키워드 지표, Search Console 내부 링크 데이터를 바탕으로 SEO 글 개요를 작성하는 스킬."
+    }
+  },
+  "tags": [
+    "seo",
+    "content-brief",
+    "serp-analysis",
+    "keyword-research",
+    "copywriting"
+  ],
+  "upstream_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/tree/main/skills/content-brief",
+  "upstream_repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "upstream_path": "skills/content-brief",
+  "pinned_commit": "f587b0a69dc1ed92b65cdb241e4f14985b1031fd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10768,
+    "pushed_at": "2026-10-27T08:57:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean SKILL.md; requires external Ryze MCP connector and Google Ads/GSC/DataForSEO integrations."
+  },
+  "file_sha256": {
+    "LICENSE": "2df13980592521711925f0cf7acccc27167f6b825e774f19bbe07fae0c9f9436",
+    "SKILL.md": "26874c7da45b8b421f415bb019631a0210abefa5986be651f200eff87d019379"
+  }
+}

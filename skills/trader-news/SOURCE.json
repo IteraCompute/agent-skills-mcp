@@ -1,0 +1,52 @@
+{
+  "id": "trader-news",
+  "name": "Trader News",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "Tracks new Yahoo Finance headlines, SEC EDGAR 8-K filings, and daily price moves for watchlist and portfolio tickers.",
+  "i18n": {
+    "zh-CN": {
+      "name": "交易新闻与 8-K 公告监控器",
+      "summary": "跟踪自选股与持仓标的的雅虎财经最新资讯、SEC EDGAR 8-K 公告及当日涨跌幅。"
+    },
+    "ja": {
+      "name": "トレーダー・ニュース＆8-K監視ツール",
+      "summary": "ウォッチリストや保有銘柄について、Yahoo Financeの最新見出し・SEC EDGARの8-K提出書類・前日比変動率を追跡します。"
+    },
+    "ko": {
+      "name": "트레이더 뉴스 및 8-K 모니터",
+      "summary": "관심 종목과 보유 종목의 최신 Yahoo Finance 뉴스 헤드라인, SEC EDGAR 8-K 공시, 일간 가격 변동을 추적합니다."
+    }
+  },
+  "tags": [
+    "trading",
+    "sec-edgar",
+    "financial-news",
+    "8-k-filings",
+    "equities"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/day-trader-skill/tree/main/trader-news",
+  "upstream_repo": "Jakeschincariol/day-trader-skill",
+  "upstream_path": "trader-news",
+  "pinned_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10531,
+    "pushed_at": "2026-10-20T14:18:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Stdlib Python Yahoo RSS & SEC EDGAR 8-K news monitor; disclosed SEC_USER_AGENT header only, 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "news.py": "bf9e12a9c5962de3f661bf334e76f4df417a39879ff067426b338b7a063c71f3",
+    "SKILL.md": "6a26283452c15ac9001c8f41633cab829abd2e6d6c7ccc95d7d26af39ec6319b"
+  }
+}

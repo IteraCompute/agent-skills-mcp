@@ -1,0 +1,64 @@
+{
+  "id": "ad-creative",
+  "name": "Ad Creative",
+  "kind": "skill",
+  "category": "marketing-advertising",
+  "summary": "Performance ad creative skill for Google, Meta, LinkedIn, and TikTok with grounded copy workflows, static/video specs, and a self-contained HTML review page.",
+  "i18n": {
+    "zh-CN": {
+      "name": "广告创意策划与制作（Ad Creative）",
+      "summary": "面向 Google、Meta、LinkedIn 与 TikTok 的效果广告创意技能，提供基于真实素材的文案工作流、图文/短视频规格及离线 HTML 审核页模板。"
+    },
+    "ja": {
+      "name": "広告クリエイティブ制作（Ad Creative）",
+      "summary": "Google・Meta・LinkedIn・TikTok 向けの広告コピー、静止画・動画フォーマット、フック設計、自己完結型 HTML レビューページ生成を体系化したパフォーマンス広告スキル。"
+    },
+    "ko": {
+      "name": "광고 크리에이티브 제작 (Ad Creative)",
+      "summary": "Google·Meta·LinkedIn·TikTok용 광고 카피, 이미지·숏폼 영상 포맷, 훅 시스템 및 오프라인 HTML 승인 리뷰 페이지 제작을 지원하는 퍼포먼스 광고 스킬입니다."
+    }
+  },
+  "tags": [
+    "advertising",
+    "ad-creative",
+    "performance-marketing",
+    "copywriting",
+    "social-ads"
+  ],
+  "upstream_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative",
+  "upstream_repo": "coreyhaines31/marketingskills",
+  "upstream_path": "skills/ad-creative",
+  "pinned_commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63864,
+    "pushed_at": "2026-12-01T19:23:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean skill with safe offline HTML review template; references external parent-repo CLIs and paid generative APIs."
+  },
+  "file_sha256": {
+    "assets/creative-review-template.html": "0ca7cce4fa809235aee776606205925d8dc01bde8a8325e2af7197d86394d3b7",
+    "evals/evals.json": "a688328a32f7ff3ffd975a2e4a31b5bc2a2c5dae86af0656f8b0ec61e9f8c916",
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "references/awareness-headlines.md": "0f9b2408e402ad03956ff84bf31e5c594371dd3e2974c5390c42af4e3c60ed4d",
+    "references/creative-review-page.md": "03518911b1648bce12a3d579c5979b97442af50de24ff74809a43ba3395dcb3a",
+    "references/creative-roadmap.md": "a0be737841d8a73f0cf02094c9ed1e3f7c050e1c6f867794b1fa8b64dbf3b50e",
+    "references/generative-tools.md": "4b9de6f12d1dec258711a979431b979902d6d0076173e7a27d70754d8c5c7dca",
+    "references/hook-system.md": "2967ecbf32423bbb70ca9587b0af8d257466c852106fe909f6447bbab9a18002",
+    "references/imessage-video-ads.md": "99627f4a43f9ee8394be49c95bb865496037cf9901dfcdc1d1b0af9d86396aec",
+    "references/meta-creative-formats.md": "46f6261b368f720f960367f7c164bf9ac23520504331d3b325215d100edccbdf",
+    "references/motion-video-ads.md": "05908657e1c587a19382f50901666acc722d8f48425fc59c2b8cd777d83ed139",
+    "references/platform-specs.md": "de69753161071a8d3e4d244280562810a6c4d6ae2696c5a21940f983abd0aa8e",
+    "references/short-form-video-specs.md": "1aa1cc498e350ed00ec4783b60d2eddee5bc98f25750761f6086742d0758f953",
+    "references/static-ad-templates.md": "0f09a356486c906a0d7f1ea87473e1c782b5f6c50ec44dc6756cd719d4de0217",
+    "SKILL.md": "3bbdaafe85e7be03eb8501919eafbc804dbf6052c1597d3afff7756c1d72667f"
+  }
+}

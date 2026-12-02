@@ -1,0 +1,56 @@
+{
+  "id": "attribution",
+  "name": "Attribution",
+  "kind": "skill",
+  "category": "marketing-analytics",
+  "summary": "Choose and reconcile marketing attribution models, MMM, incrementality tests, self-reported surveys, and first-party identity stitching.",
+  "i18n": {
+    "zh-CN": {
+      "name": "营销归因分析 (Attribution)",
+      "summary": "对比多触点归因模型、MMM 与增量实验，结合自报归因与一方身份串联，厘清各渠道真实收入贡献。"
+    },
+    "ja": {
+      "name": "マーケティング帰属分析 (Attribution)",
+      "summary": "マルチタッチ帰属モデル、MMM、インクリメンタリティ検証、自己申告調査、ファーストパーティID統合による収益貢献分析を支援。"
+    },
+    "ko": {
+      "name": "마케팅 어트리뷰션 (Attribution)",
+      "summary": "기여 모델 비교, MMM·증분 테스트, 자가 보고 설문 및 퍼스트파티 ID 병합으로 채널별 실제 매출 기여도를 분석합니다."
+    }
+  },
+  "tags": [
+    "attribution",
+    "mmm",
+    "incrementality",
+    "posthog",
+    "marketing-analytics"
+  ],
+  "upstream_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/attribution",
+  "upstream_repo": "coreyhaines31/marketingskills",
+  "upstream_path": "skills/attribution",
+  "pinned_commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63864,
+    "pushed_at": "2026-12-01T19:23:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill + evals under MIT; 0 preflight findings; includes fail-closed PII anonymity guard for first-party ID stitching."
+  },
+  "file_sha256": {
+    "evals/evals.json": "795a908eacac5cd2213d03d635fd92d94a6d7d66544b68273a0dbdcc2609607b",
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "references/attribution-models.md": "503c61bf2f38d54755398fc5b1bb0d190e989c59494b097407652ae65bf474af",
+    "references/by-business-type.md": "224a937e09842dbd7a8e00fb67f060cd1ac50f58f9f576be8d015a7c800c9de4",
+    "references/first-party-tracking.md": "a8e12b00d3d049d4b32e3a2785e504936ee7ae33a523a2a1717c338bd4140b6c",
+    "references/measurement-paradigms.md": "5efca610abaa3a80a31cd6be5e835e4449d54462c5314e97b055b86413dee5b2",
+    "SKILL.md": "b8db5580db926f92b64a6d4d3ae5f17eb375249bf238a11c7a0809c84c58795e"
+  }
+}

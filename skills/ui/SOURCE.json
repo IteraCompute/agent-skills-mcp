@@ -1,0 +1,58 @@
+{
+  "id": "ui",
+  "name": "UI",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Produces distinctive production UIs, component systems, and screenshot-grounded visual polish with strict typography, motion, and accessibility baselines.",
+  "i18n": {
+    "zh-CN": {
+      "name": "UI（界面设计与视觉打磨）",
+      "summary": "构建具有鲜明设计主张的生产级 UI，并基于截图进行视觉精修，涵盖组件复用、排版色彩、微交互、数据看板及可访问性基线。"
+    },
+    "ja": {
+      "name": "UI（プロダクションUI・ビジュアル設計）",
+      "summary": "独自の視点を持ったプロダクション品質のUI構築やスクリーンショットに基づく視覚改善を行うスキル。デザインシステム、モーション、タイポグラフィ、アクセシビリティ基準を徹底します。"
+    },
+    "ko": {
+      "name": "UI (프로덕션 UI 및 시각적 완성도)",
+      "summary": "독창적인 방향성을 갖춘 프로덕션 UI 설계와 스크린샷 기반 시각적 다듬기를 수행합니다. 디자인 토큰, 모션, 타이포그래피 및 접근성 기준을 준수합니다."
+    }
+  },
+  "tags": [
+    "ui-design",
+    "frontend",
+    "design-system",
+    "typography",
+    "accessibility"
+  ],
+  "upstream_url": "https://github.com/tw93/Waza/tree/main/plugins/waza/skills/ui",
+  "upstream_repo": "tw93/Waza",
+  "upstream_path": "plugins/waza/skills/ui",
+  "pinned_commit": "b944ba7b815f0c6fec21049e42e7d16efb2da565",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 7672,
+    "pushed_at": "2026-11-18T14:11:54Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean frontend UI design and screenshot-grounded visual polish skill (SKILL.md + 7 reference files); no scripts or findings."
+  },
+  "file_sha256": {
+    "LICENSE": "83ef2e3caa22ff257740df8684627ef8c4e21102986cf943e3fdd31ca7b430d5",
+    "references/design-data-viz.md": "6638faed0e9dec52ed84e1e4b7ae3bc08ae6081f048442d3c31d05f6f2330f38",
+    "references/design-native-motion.md": "75486e75bf27d9ea43ca57f81a5e5ce3b0e3a1802c2789f18eb10b10f58c70a6",
+    "references/design-reference.md": "32ada22dd461c3200f7ddbc6175aeb689ee79e747512608d8398c3ec105d5686",
+    "references/durable-context.md": "c2308bdca7cd0d3f587d70c91cbc24b0574f235ea714b5098ccd31d450115bfc",
+    "references/mode-generated-asset.md": "a3936b992a066540110e706c218c3744e59f31e16ef04b6eef7f7b49da42b7ae",
+    "references/mode-quick-fix.md": "18ac9a149deb02fae5ac097a26618d4c2cc0ccf7f3c493ee4bb4a1b8d362f2cc",
+    "references/mode-screenshot-iteration.md": "9f97acea0b8e9d6fbc8baac6893c7cdf6aecd01ac935776f761e1de4f20dd6f0",
+    "SKILL.md": "76f6a56e14f791b507fecfa593e40ddbdd7a99eb89349655138241a5beaa33a5"
+  }
+}

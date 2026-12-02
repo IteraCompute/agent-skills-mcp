@@ -1,0 +1,51 @@
+{
+  "id": "bugcrowd-reporting",
+  "name": "Bugcrowd Reporting Tactics",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Bugcrowd-specific vulnerability reporting playbook covering VRT taxonomy selection, severity justification, OOS rebuttals, chaining, and tester hygiene.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Bugcrowd 漏洞报告策略",
+      "summary": "面向 Bugcrowd 的漏洞报告指南，涵盖 VRT 分类选择、严重性复核申请、OOS 申诉模板、漏洞链关联及测试卫生规范。"
+    },
+    "ja": {
+      "name": "Bugcrowd レポート作成戦術",
+      "summary": "Bugcrowd 向けの VRT 分類選択、重大度変更申請、スコープ外反論テンプレート、チェーン報告、テスター衛生管理をまとめたガイド。"
+    },
+    "ko": {
+      "name": "Bugcrowd 리포팅 전략",
+      "summary": "Bugcrowd 제출을 위한 VRT 분류 선택, 심각도 재평가 요청, 범위 제외 반박 템플릿, 체인 교차 참조 및 연구원 위생 수칙을 다룹니다."
+    }
+  },
+  "tags": [
+    "bugcrowd",
+    "vulnerability-reporting",
+    "vrt",
+    "triage",
+    "responsible-disclosure"
+  ],
+  "upstream_url": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/bugcrowd-reporting",
+  "upstream_repo": "elementalsouls/Claude-BugHunter",
+  "upstream_path": "skills/bugcrowd-reporting",
+  "pinned_commit": "9fe0cb8964200088444562b40e57e8b020387df4",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32109,
+    "pushed_at": "2026-12-02T06:52:31Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Ethical Bugcrowd submission and triage playbook; zero preflight findings and promotes responsible disclosure and session rotation hygiene."
+  },
+  "file_sha256": {
+    "LICENSE": "177adb7c8613539a985a98b4c6d51ba09a2d3f435eb396d25cc45f4e0bf8cb45",
+    "SKILL.md": "6ae4f7c8cd611c40590c559336ab4fc7729f039d9efc2135aa434990972c82f5"
+  }
+}

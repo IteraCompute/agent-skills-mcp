@@ -1,0 +1,51 @@
+{
+  "id": "ai-visibility",
+  "name": "AI Visibility",
+  "kind": "skill",
+  "category": "seo-search-marketing",
+  "summary": "Measure real referral traffic and cited landing pages from ChatGPT, Perplexity, Claude, and Gemini using GA4 and Search Console data.",
+  "i18n": {
+    "zh-CN": {
+      "name": "AI 搜索可见度分析（GEO/AEO）",
+      "summary": "基于 GA4 真实引荐流量与 GSC 数据，分析来自 ChatGPT、Perplexity、Claude 和 Gemini 的访问趋势与被引用页面。"
+    },
+    "ja": {
+      "name": "AI検索可視性分析（GEO/AEO）",
+      "summary": "GA4のリファラーデータとGSCを用いて、ChatGPT・Perplexity・Claude・Geminiからの実流入と引用ページを分析するSEO/GEOスキル。"
+    },
+    "ko": {
+      "name": "AI 검색 가시성 분석 (GEO/AEO)",
+      "summary": "GA4 유입 데이터와 Search Console을 활용해 ChatGPT, Perplexity, Claude, Gemini의 실제 트래픽과 인용 페이지를 진단하는 SEO/GEO 스킬."
+    }
+  },
+  "tags": [
+    "seo",
+    "geo",
+    "ai-search",
+    "google-analytics",
+    "search-console"
+  ],
+  "upstream_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/tree/main/skills/ai-visibility",
+  "upstream_repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "upstream_path": "skills/ai-visibility",
+  "pinned_commit": "f587b0a69dc1ed92b65cdb241e4f14985b1031fd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10768,
+    "pushed_at": "2026-10-27T08:57:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean SKILL.md; requires connecting external hosted Ryze MCP server with GA4/GSC access."
+  },
+  "file_sha256": {
+    "LICENSE": "2df13980592521711925f0cf7acccc27167f6b825e774f19bbe07fae0c9f9436",
+    "SKILL.md": "0dbc6eb9cbd0fa2dacc31a767b86b9fa12644bcfa75aa068999c290be3302185"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "avoid-ai-writing",
+  "name": "Avoid AI Writing",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Audit and rewrite prose to remove machine-generated writing tells, clichés, and repetitive rhythms while preserving author voice.",
+  "i18n": {
+    "zh-CN": {
+      "name": "去 AI 味写作审计与润色",
+      "summary": "检测并改写机械化表达、高频 AI 套话与单一句式节奏，在保留作者原声的前提下提升文本自然度。"
+    },
+    "ja": {
+      "name": "AI 感の排除ライティング監査",
+      "summary": "AI 特有の言い回しや定型リズムを検出し、筆者の文体を保ったまま自然な文章へ書き直す編集スキル。"
+    },
+    "ko": {
+      "name": "AI 문체 제거 글쓰기 감사",
+      "summary": "기계적인 문체와 상투적 표현, 단조로운 리듬을 탐지하고 저자의 어조를 유지하며 자연스럽게 다듬는 글쓰기 스킬입니다."
+    }
+  },
+  "tags": [
+    "writing",
+    "editing",
+    "prose",
+    "style-guide",
+    "copywriting",
+    "documentation"
+  ],
+  "upstream_url": "https://github.com/wshobson/agents/tree/main/plugins/avoid-ai-writing/skills/avoid-ai-writing",
+  "upstream_repo": "wshobson/agents",
+  "upstream_path": "plugins/avoid-ai-writing/skills/avoid-ai-writing",
+  "pinned_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 43128,
+    "pushed_at": "2026-11-30T01:08:36Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown editorial skill with explicit prompt-injection resistance for audited text; zero preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746",
+    "references/pattern-catalog.md": "e085c85213c5e903e370d2c97831e1829dffead8346d202267d1a54298fb9595",
+    "references/profiles.md": "701afb02c9788cdfa60696c0e3f7cb37485c5174cc269f7fb1f234daf5c6b810",
+    "references/word-tiers.md": "8a693aa10f61c55ce3f92945cdf1472079a6b8a07bc0ff906bd38315681362e4",
+    "SKILL.md": "3b0940b0014a64aaff405f367e44241095c96856cabcd0a01adf0ec33bbc1a66"
+  }
+}

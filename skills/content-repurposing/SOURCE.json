@@ -1,0 +1,51 @@
+{
+  "id": "content-repurposing",
+  "name": "Content Repurposing",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Turn social videos, transcripts, and creator research into LinkedIn posts, X threads, short-form scripts, newsletters, and content calendars.",
+  "i18n": {
+    "zh-CN": {
+      "name": "社媒内容二次创作与改写",
+      "summary": "将社媒视频、逐字稿与账号调研提炼为 LinkedIn 帖文、X 长推文、短视频脚本、新闻通讯及内容排期表。"
+    },
+    "ja": {
+      "name": "コンテンツリパーパス",
+      "summary": "SNS動画・文字起こし・クリエイター調査から、LinkedIn投稿、Xスレッド、ショート動画台本、ニュースレターやコンテンツカレンダーを再構成します。"
+    },
+    "ko": {
+      "name": "콘텐츠 리퍼포징",
+      "summary": "소셜 영상, 스크립트, 크리에이터 리서치 자료를 LinkedIn 포스트, X 스레드, 숏폼 대본, 뉴스레터 및 콘텐츠 캘린더로 재가공합니다."
+    }
+  },
+  "tags": [
+    "social-media",
+    "content-repurposing",
+    "copywriting",
+    "content-marketing",
+    "scrapecreators"
+  ],
+  "upstream_url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/content-repurposing",
+  "upstream_repo": "ScrapeCreators/social-media-research-skills",
+  "upstream_path": "skills/content-repurposing",
+  "pinned_commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 8549,
+    "pushed_at": "2026-08-26T17:26:01Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown skill; declares SCRAPECREATORS_API_KEY and broad allowed-tools despite primarily editorial workflow."
+  },
+  "file_sha256": {
+    "LICENSE": "37a2301a00eef329530cc65ddb9f1c1085a2fbfb1bb748adb9eb6fa05bde4f9b",
+    "SKILL.md": "894468df8b2491f1d36556a8e9045975c03e37f2c928ce028712ff864a28f3d2"
+  }
+}

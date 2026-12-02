@@ -1,0 +1,47 @@
+{
+  "id": "pol-probe",
+  "name": "Proof of Life Probe",
+  "kind": "skill",
+  "category": "product-management-discovery",
+  "summary": "Document lightweight, disposable Proof of Life (PoL) probes to test risky product hypotheses before building an MVP.",
+  "i18n": {
+    "zh-CN": {
+      "name": "生命力探针 (PoL Probe)",
+      "summary": "在构建 MVP 之前设计轻量、可弃置的 Proof of Life (PoL) 探针实验，低成本证伪高风险产品假设。"
+    },
+    "ja": {
+      "name": "Proof of Life (PoL) プローブ",
+      "summary": "MVP開発前に危険な仮説を低コストで検証・破棄するためのProof of Life (PoL) プローブ設計テンプレートと実践ガイド。"
+    },
+    "ko": {
+      "name": "Proof of Life (PoL) 프로브",
+      "summary": "MVP 개발 전 핵심 가설을 빠르고 저렴하게 검증한 뒤 폐기하는 Proof of Life(PoL) 프로브 설계 템플릿."
+    }
+  },
+  "tags": [
+    "product-management",
+    "prototyping",
+    "validation",
+    "hypothesis-testing",
+    "product-discovery"
+  ],
+  "upstream_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/plugins/pm-define/skills/pol-probe",
+  "upstream_repo": "deanpeters/Product-Manager-Skills",
+  "upstream_path": "plugins/pm-define/skills/pol-probe",
+  "pinned_commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8220,
+    "pushed_at": "2026-11-13T15:19:58Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill with 0 preflight issues; note CC BY-NC-SA 4.0 non-commercial license and sibling skill references."
+  }
+}

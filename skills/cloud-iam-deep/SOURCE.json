@@ -1,0 +1,51 @@
+{
+  "id": "cloud-iam-deep",
+  "name": "Cloud IAM Deep Assessment",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Authorized cloud IAM security assessment playbook for AWS, Azure, GCP, and Kubernetes covering credential validation, IMDS checks, and privesc paths.",
+  "i18n": {
+    "zh-CN": {
+      "name": "云 IAM 深度安全评估",
+      "summary": "面向 AWS、Azure、GCP 与 Kubernetes 的授权云 IAM 安全评估指南，覆盖凭证只读验证、IMDS 排查及权限提升路径分析。"
+    },
+    "ja": {
+      "name": "クラウド IAM セキュリティ深層評価",
+      "summary": "AWS・Azure・GCP・Kubernetes を対象に、認証情報の検証、IMDS チェック、権限昇格パス分析を行う認可済みクラウド IAM 評価手順。"
+    },
+    "ko": {
+      "name": "클라우드 IAM 심층 보안 평가",
+      "summary": "AWS·Azure·GCP·Kubernetes 환경에서 자격 증명 검증, IMDS 점검, 권한 상승 경로를 분석하는 인가된 클라우드 IAM 평가 가이드입니다."
+    }
+  },
+  "tags": [
+    "cloud-security",
+    "iam",
+    "aws-azure-gcp",
+    "kubernetes",
+    "red-team"
+  ],
+  "upstream_url": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/cloud-iam-deep",
+  "upstream_repo": "elementalsouls/Claude-BugHunter",
+  "upstream_path": "skills/cloud-iam-deep",
+  "pinned_commit": "9fe0cb8964200088444562b40e57e8b020387df4",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32109,
+    "pushed_at": "2026-12-02T06:52:31Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 8,
+    "notes": "8 preflight raw-public-ip-url findings are benign 169.254.169.254 IMDS documentation examples; requires explicit engagement authorization and SOW compliance."
+  },
+  "file_sha256": {
+    "LICENSE": "177adb7c8613539a985a98b4c6d51ba09a2d3f435eb396d25cc45f4e0bf8cb45",
+    "SKILL.md": "d495d06f40392ac410fadd40e35b0a3acbe921aba99a0a9946ed5b26abc64ea9"
+  }
+}

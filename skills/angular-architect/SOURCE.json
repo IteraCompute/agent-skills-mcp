@@ -1,0 +1,57 @@
+{
+  "id": "angular-architect",
+  "name": "Angular Architect",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Angular 21+ architecture skill covering standalone components, signals, RxJS, NgRx state, routing, and TestBed testing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Angular 架构师",
+      "summary": "面向 Angular 21+ 的企业级架构技能，涵盖独立组件、Signals、RxJS、NgRx、路由与单元测试。"
+    },
+    "ja": {
+      "name": "Angular アーキテクト",
+      "summary": "Standalone コンポーネント、Signals、RxJS、NgRx、ルーティング、テストを網羅した Angular 21+ 設計スキル。"
+    },
+    "ko": {
+      "name": "Angular 아키텍트",
+      "summary": "Standalone 컴포넌트, Signals, RxJS, NgRx, 라우팅 및 테스트를 다루는 Angular 21+ 아키텍처 스킬."
+    }
+  },
+  "tags": [
+    "angular",
+    "typescript",
+    "signals",
+    "ngrx",
+    "rxjs",
+    "frontend"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/angular-architect",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/angular-architect",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Pure Markdown Angular 21+ architecture skill with 6 inspected docs, 0 preflight issues, and no scripts or secrets."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/components.md": "1a8e2d7f8cb7abd3d51f33c543445e5537fd6dd2f16c8f61023224b969827fb3",
+    "references/ngrx.md": "3b81a9550fc6785cfc684f157bc63c00214b308c07f0294dcc8e21661b42bdf8",
+    "references/routing.md": "b9a575facd1b4ed0000e0e95cfb4a98598d604ef5b300a5e4db6f0ad30439034",
+    "references/rxjs.md": "0ebfe06a88201f8f3407837e3d77be293db3834f2d893fca3a01d32ccb39dfaa",
+    "references/testing.md": "a31618659951f09135b18f2085a9c5e1014da3077453295a6d085b43c57227c1",
+    "SKILL.md": "98bff98378fe096500d33c7d7ab8284e99d2b6f46326f57d9825dfb9d7cae3ad"
+  }
+}

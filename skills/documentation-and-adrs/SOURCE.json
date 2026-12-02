@@ -1,0 +1,51 @@
+{
+  "id": "documentation-and-adrs",
+  "name": "Documentation and ADRs",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Technical documentation skill for Architecture Decision Records (ADRs), API docs, changelogs, inline rationale comments, and git-based doc drift checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "技术文档与架构决策记录（ADR）",
+      "summary": "面向架构决策记录（ADR）、API 文档、变更日志、意图注释与基于 Git 的文档漂移检测的技术写作规范。"
+    },
+    "ja": {
+      "name": "ドキュメント作成と ADR",
+      "summary": "アーキテクチャ決定記録（ADR）、API 仕様書、変更履歴、理由重視のインラインコメント、および Git を用いたドキュメント乖離検知を扱う技術文書スキル。"
+    },
+    "ko": {
+      "name": "문서화 및 ADR 작성",
+      "summary": "아키텍처 결정 기록(ADR), API 문서, 변경 로그, 의도 중심 인라인 주석 및 Git 기반 문서 드리프트 탐지를 다루는 기술 문서 작성 스킬입니다."
+    }
+  },
+  "tags": [
+    "documentation",
+    "adr",
+    "technical-writing",
+    "openapi",
+    "changelog"
+  ],
+  "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/documentation-and-adrs",
+  "upstream_repo": "addyosmani/agent-skills",
+  "upstream_path": "skills/documentation-and-adrs",
+  "pinned_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 121920,
+    "pushed_at": "2026-11-24T07:11:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown ADR & technical docs skill; 0 preflight findings; benign git drift snippet."
+  },
+  "file_sha256": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "a55e540b4544237c2d76873965869e2e6add1e7eee935324f194411eee11e096"
+  }
+}

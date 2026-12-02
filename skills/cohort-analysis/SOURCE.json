@@ -1,0 +1,50 @@
+{
+  "id": "cohort-analysis",
+  "name": "Cohort Analysis",
+  "kind": "skill",
+  "category": "data-analysis-visualization",
+  "summary": "Perform user cohort and retention analysis, generate retention heatmaps and adoption curves, and recommend follow-up research.",
+  "i18n": {
+    "zh-CN": {
+      "name": "队列分析与留存探索",
+      "summary": "基于用户参与度数据开展队列分析，生成留存曲线、功能采用趋势、流失洞察及后续调研建议。"
+    },
+    "ja": {
+      "name": "コホート分析・リテンション探索",
+      "summary": "ユーザーエンゲージメントデータからコホート別の継続率、機能定着トレンド、離脱パターンを分析・可視化するスキル。"
+    },
+    "ko": {
+      "name": "코호트 분석 및 리텐션 탐색",
+      "summary": "사용자 참여 데이터를 바탕으로 코호트별 리텐션 곡선, 기능 채택 추세, 이탈 패턴을 분석하고 시각화하는 스킬."
+    }
+  },
+  "tags": [
+    "cohort-analysis",
+    "retention",
+    "product-analytics",
+    "data-visualization"
+  ],
+  "upstream_url": "https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/cohort-analysis",
+  "upstream_repo": "phuryn/pm-skills",
+  "upstream_path": "pm-data-analytics/skills/cohort-analysis",
+  "pinned_commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 28445,
+    "pushed_at": "2026-11-08T23:10:04Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean instructional skill for user cohort and retention analysis with no scripts, network calls, or security risks."
+  },
+  "file_sha256": {
+    "LICENSE": "a2c922f9b81b4f40347ddfa79c38eda0f1278b5a6d108bd4099b4da254c774ee",
+    "SKILL.md": "bd721a429e58c71a1a488ac1e89ba2bcbb9e179cb9c0b5eac44a3c3b3e9fdb15"
+  }
+}

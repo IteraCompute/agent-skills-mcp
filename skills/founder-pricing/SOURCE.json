@@ -1,0 +1,52 @@
+{
+  "id": "founder-pricing",
+  "name": "Founder Pricing",
+  "kind": "skill",
+  "category": "business-strategy-ops",
+  "summary": "Determines launch pricing using Van Westendorp price-sensitivity analysis, competitor benchmarks, unit economics, and good/better/best tiers.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Founder Pricing（定价策略分析）",
+      "summary": "结合 Van Westendorp 价格敏感度分析、竞品定价对标与单位经济效益测算，制定合理价格带、分级方案与上线测试优惠。"
+    },
+    "ja": {
+      "name": "Founder Pricing（価格戦略分析）",
+      "summary": "Van Westendorp価格感度分析、競合価格比較、限界利益検証を組み合わせ、適正価格帯・段階プラン・テスト用オファーを策定します。"
+    },
+    "ko": {
+      "name": "Founder Pricing (가격 전략 분석)",
+      "summary": "반 베스텐도르프 가격 민감도 분석, 경쟁사 가격 비교 및 단위 경제성 검증을 통해 적정 가격대, 티어 구조 및 테스트 오퍼를 도출합니다."
+    }
+  },
+  "tags": [
+    "pricing-strategy",
+    "van-westendorp",
+    "unit-economics",
+    "startup",
+    "python"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/founder-skill/tree/main/skills/founder-pricing",
+  "upstream_repo": "Jakeschincariol/founder-skill",
+  "upstream_path": "skills/founder-pricing",
+  "pinned_commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5664,
+    "pushed_at": "2026-10-07T01:07:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean stdlib-only Van Westendorp pricing script and Markdown guide; no security issues found."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "d3ed84d9141c4117820bd372a44148d9e483259a7cbe24b5849d026d333bd59b",
+    "van_westendorp.py": "5915a505a8e54c479eaba12009ba988e38926c14e00adbbf9f37b61e5b112870"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "i-have-adhd",
+  "name": "I Have ADHD (Action-First Output)",
+  "kind": "skill",
+  "category": "personal-productivity",
+  "summary": "Format agent responses for ADHD readers with action-first openings, numbered steps, concrete time estimates, state tracking, and zero fluff.",
+  "i18n": {
+    "zh-CN": {
+      "name": "ADHD 友好型行动优先输出模式",
+      "summary": "针对 ADHD 阅读者优化回复结构：首行直给下一步行动、分步编号、具体耗时估算、每轮重申进度并剔除客套废话。"
+    },
+    "ja": {
+      "name": "ADHD向けアクション優先出力モード",
+      "summary": "最初の一手・番号付き手順・具体的な所要時間・進捗の再提示・5件上限リストで、ADHDの読み手が即行動しやすい形式で出力するスキル。"
+    },
+    "ko": {
+      "name": "ADHD 친화적 실행 중심 출력 모드",
+      "summary": "다음 행동 우선 제시, 번호 매긴 단계, 구체적 시간 추정, 매 턴 상태 재확인으로 ADHD 독자가 바로 실행할 수 있게 응답을 구성합니다."
+    }
+  },
+  "tags": [
+    "adhd",
+    "accessibility",
+    "productivity",
+    "output-style",
+    "formatting"
+  ],
+  "upstream_url": "https://github.com/ayghri/i-have-adhd/tree/main/skills/i-have-adhd",
+  "upstream_repo": "ayghri/i-have-adhd",
+  "upstream_path": "skills/i-have-adhd",
+  "pinned_commit": "08ef2113990e2578f5f3097763211f0d53dc0f87",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63401,
+    "pushed_at": "2026-12-01T16:31:24Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed output-formatting skill for ADHD readers; explicitly subordinates to harness system prompts and destructive-action confirmations."
+  },
+  "file_sha256": {
+    "agents/gemini.toml": "5108a6123beb9df24846e0dd3f902c652d18522dfbc56e5762032ea383041c62",
+    "agents/openai.yaml": "2c51291283dcefdca43ca6b0c08172f225c7c26a9783ec444d6bdfa51ca96f8f",
+    "LICENSE": "8acbb618089b738404f76ac60fca1aaa995d9a87995eddf95f0b777acd7f7d2c",
+    "SKILL.md": "88955c019bbb1419ff4b49dbb1f80a867467de6233d7865af2e06a7d7b76c7d3"
+  }
+}

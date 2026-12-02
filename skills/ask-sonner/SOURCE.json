@@ -1,0 +1,52 @@
+{
+  "id": "ask-sonner",
+  "name": "Ask Sonner",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Setup, usage, styling, troubleshooting, and full API reference guide for the Sonner React toast notification library.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Sonner Toast 使用与 API 指南",
+      "summary": "React 轻量提示库 Sonner 的安装配置、调用模式、样式定制、常见问题排查与完整 API 参数参考。"
+    },
+    "ja": {
+      "name": "Sonner トースト実装・APIガイド",
+      "summary": "React用トースト通知ライブラリ「Sonner」の導入、カスタマイズ、トラブルシューティング、APIリファレンスをまとめたガイド。"
+    },
+    "ko": {
+      "name": "Sonner 토스트 구현 및 API 가이드",
+      "summary": "React 토스트 알림 라이브러리 Sonner의 설치, 사용 패턴, 스타일링, 트러블슈팅 및 전체 API 레퍼런스 가이드입니다."
+    }
+  },
+  "tags": [
+    "sonner",
+    "react",
+    "toast",
+    "ui-components",
+    "frontend"
+  ],
+  "upstream_url": "https://github.com/emilkowalski/skills/tree/main/skills/ask-sonner",
+  "upstream_repo": "emilkowalski/skills",
+  "upstream_path": "skills/ask-sonner",
+  "pinned_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 61969,
+    "pushed_at": "2026-11-29T17:58:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown Sonner toast guide and API reference; no scripts or preflight findings."
+  },
+  "file_sha256": {
+    "API.md": "0e0c44a4a28c5f2ceaefc5fb215bf75febe29166066dd502fc7a47ef390c0593",
+    "LICENSE": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "SKILL.md": "4350ebfef0437875de80cc989059900b21ad621ea09f4709cc2917e7dee82d46"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "wcag-audit-patterns",
+  "name": "WCAG 2.2 Accessibility Audit Patterns",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Conduct WCAG 2.2 accessibility audits with POUR checklists, axe-core/Playwright automation examples, and HTML/CSS/ARIA remediation patterns.",
+  "i18n": {
+    "zh-CN": {
+      "name": "WCAG 2.2 无障碍审计模式",
+      "summary": "提供 WCAG 2.2 无障碍审计指南，涵盖 POUR 检查清单、axe-core/Playwright 自动化示例及 HTML/CSS/ARIA 修复模式。"
+    },
+    "ja": {
+      "name": "WCAG 2.2 アクセシビリティ監査パターン",
+      "summary": "POURチェックリスト、axe-core/Playwright自動テスト例、HTML/CSS/ARIA修正パターンを用いてWCAG 2.2アクセシビリティ監査を実施します。"
+    },
+    "ko": {
+      "name": "WCAG 2.2 접근성 감사 패턴",
+      "summary": "POUR 체크리스트, axe-core/Playwright 자동화 예제, HTML/CSS/ARIA 수정 패턴으로 WCAG 2.2 웹 접근성 감사를 수행합니다."
+    }
+  },
+  "tags": [
+    "accessibility",
+    "wcag",
+    "a11y",
+    "aria",
+    "axe-core",
+    "frontend-audit"
+  ],
+  "upstream_url": "https://github.com/wshobson/agents/tree/main/plugins/accessibility-compliance/skills/wcag-audit-patterns",
+  "upstream_repo": "wshobson/agents",
+  "upstream_path": "plugins/accessibility-compliance/skills/wcag-audit-patterns",
+  "pinned_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 43128,
+    "pushed_at": "2026-11-30T01:08:36Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed Markdown skill covering WCAG 2.2 audits, axe-core examples, and ARIA/CSS fixes; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746",
+    "references/details.md": "0a61237ccb4e1b2cba4291f83e0747ad64ac9ba81b37427ee0e648537c9c78d6",
+    "SKILL.md": "db263a3405deb95a63175f33da4a9d82d8595599fbee4a81979059b35a7cec40"
+  }
+}

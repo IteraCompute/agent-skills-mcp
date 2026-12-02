@@ -1,0 +1,55 @@
+{
+  "id": "screen-reader-testing",
+  "name": "Screen Reader Testing",
+  "kind": "skill",
+  "category": "debugging-testing",
+  "summary": "Test web application accessibility using VoiceOver, NVDA, JAWS, and TalkBack with ARIA test scenarios, shortcuts, and QA checklists.",
+  "i18n": {
+    "zh-CN": {
+      "name": "屏幕阅读器测试",
+      "summary": "使用 VoiceOver、NVDA、JAWS 和 TalkBack 测试 Web 应用无障碍兼容性，提供 ARIA 测试场景、快捷键与 QA 检查清单。"
+    },
+    "ja": {
+      "name": "スクリーンリーダーテスト",
+      "summary": "VoiceOver、NVDA、JAWS、TalkBackを用いたWebアプリのアクセシビリティ検証に向け、ARIAテストシナリオや操作手順、チェックリストを提供します。"
+    },
+    "ko": {
+      "name": "스크린 리더 테스팅",
+      "summary": "VoiceOver, NVDA, JAWS, TalkBack을 활용한 웹 접근성 검증을 위해 ARIA 테스트 시나리오, 단축키 및 QA 체크리스트를 제공합니다."
+    }
+  },
+  "tags": [
+    "accessibility",
+    "screen-reader",
+    "aria",
+    "qa-testing",
+    "a11y"
+  ],
+  "upstream_url": "https://github.com/wshobson/agents/tree/main/plugins/accessibility-compliance/skills/screen-reader-testing",
+  "upstream_repo": "wshobson/agents",
+  "upstream_path": "plugins/accessibility-compliance/skills/screen-reader-testing",
+  "pinned_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 43128,
+    "pushed_at": "2026-11-30T01:08:36Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean accessibility QA guide for screen reader testing; 0 preflight findings across 5 inspected files."
+  },
+  "file_sha256": {
+    "LICENSE": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746",
+    "references/jaws-talkback.md": "86b18b0d04eff50edb36c33fb6eb0269f9f6f0f87a36997b6b4f15837b1972c4",
+    "references/nvda.md": "ff4d8d308fd61d64d2ad0f412294edbd430822c83edb7139922fe436e097c00b",
+    "references/voiceover-ios.md": "719751258a709df4c05dc71bb186a15cd6f0dc4a62b4a6caf3ef10a35d4a9886",
+    "references/voiceover.md": "b573c0ec462565493072edd6d7a77742b638a92ce762532ef4d3cce1ef0a1763",
+    "SKILL.md": "d7a4190a8869fcd60e38e1dc0d92d62573d025e46afb3a03eba140e841d7185d"
+  }
+}

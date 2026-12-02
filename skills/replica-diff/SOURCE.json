@@ -1,0 +1,53 @@
+{
+  "id": "replica-diff",
+  "name": "Replica Diff",
+  "kind": "skill",
+  "category": "debugging-testing",
+  "summary": "Measures app clone feature parity from CSV matrices and compares layout structure across screenshots using standard-library Python tools.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Replica Diff（功能对等与布局对比）",
+      "summary": "通过功能矩阵 CSV 评估核心功能覆盖率，并使用纯标准库图像边缘结构对比工具检查界面布局差异（自动忽略品牌换色）。"
+    },
+    "ja": {
+      "name": "Replica Diff（機能パリティ・レイアウト差分検証）",
+      "summary": "CSV機能マトリクスによるパリティ採点と、配色変更を除外したエッジ密度ベースのスクリーンショット比較ツールで完成度を検証します。"
+    },
+    "ko": {
+      "name": "Replica Diff (기능 패리티·레이아웃 비교)",
+      "summary": "CSV 기능 매트릭스 기반 패리티 점수와 색상 변경을 배제한 엣지 밀도 스크린샷 레이아웃 비교 도구로 완성도를 검증합니다."
+    }
+  },
+  "tags": [
+    "qa-testing",
+    "visual-diff",
+    "feature-parity",
+    "regression-testing",
+    "screenshot-diff"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/replica-skill/tree/main/replica-diff",
+  "upstream_repo": "Jakeschincariol/replica-skill",
+  "upstream_path": "replica-diff",
+  "pinned_commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11165,
+    "pushed_at": "2026-10-03T12:07:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT parity and PNG layout-diff tools using Python stdlib only; no security issues."
+  },
+  "file_sha256": {
+    "imgdiff.py": "ee939cddf30c8fb95eb32461131c7cb4eeb58806e3f86a44d1a872ad84eb6a26",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "parity.py": "208a2bd1d4168da24ddc1c29d5d011a8a22a90587cb0d430bd442165fe3c9c28",
+    "SKILL.md": "bd9fc956c347233fb17698fd5ed22caabfc0a35a210b90b9eea874f033ef1c30"
+  }
+}
