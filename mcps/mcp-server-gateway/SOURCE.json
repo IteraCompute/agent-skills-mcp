@@ -1,0 +1,48 @@
+{
+  "id": "mcp-server-gateway",
+  "name": "MCP Server Gateway",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "Enterprise MCP gateway and OAuth-secured MCP server stack with Redis sessions, PII/secret guardrails, and Docker Compose quick start.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP 服务网关",
+      "summary": "企业级 MCP 网关与 OAuth 认证参考栈，内置 Redis 会话、PII 敏感信息防护及 Artifactory/GitHub/Drive 示例服务端。"
+    },
+    "ja": {
+      "name": "MCP Server Gateway",
+      "summary": "OAuth 認証、Redis セッション、PII ガード、Artifactory/GitHub/Drive バックエンドを備えた Docker 対応 MCP ゲートウェイ。"
+    },
+    "ko": {
+      "name": "MCP Server Gateway",
+      "summary": "OAuth 인증, Redis 세션 관리, PII 가드 및 Artifactory/GitHub/Drive 백엔드를 제공하는 Docker 기반 MCP 게이트웨이입니다."
+    }
+  },
+  "tags": [
+    "mcp-gateway",
+    "oauth",
+    "docker-compose",
+    "pii-guard",
+    "enterprise-agents"
+  ],
+  "upstream_url": "https://github.com/harish-gaggar/mcp-server-gateway",
+  "upstream_repo": "harish-gaggar/mcp-server-gateway",
+  "upstream_path": ".",
+  "pinned_commit": "f9698059ef79a4e06681b16e7430e175d7f39792",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 584,
+    "pushed_at": "2026-10-03T22:57:08Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.1.6"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Enterprise MCP Gateway & OAuth reference stack; secret findings are test fixtures in agent-safety-kit and CI fluxcd scripts."
+  }
+}

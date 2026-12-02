@@ -1,0 +1,48 @@
+{
+  "id": "data-go-mcp-servers",
+  "name": "Korea Data.go.kr MCP Servers",
+  "kind": "mcp",
+  "category": "government-public-data",
+  "summary": "Collection of Korean public data portal (data.go.kr) MCP servers for business registry, procurement, corporate financials, speeches, and MSDS.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Korea Data.go.kr MCP Servers",
+      "summary": "面向韩国公共数据门户（data.go.kr）的 MCP 服务器集合，涵盖企业工商养老金查询、政府采购、企业财报、总统演讲及 MSDS 化学品信息。"
+    },
+    "ja": {
+      "name": "Korea Data.go.kr MCP Servers",
+      "summary": "韓国公共データポータル（data.go.kr）の事業者登録・公共調達・企業財務・大統領演説・MSDS 化学物質情報を提供する MCP サーバー群。"
+    },
+    "ko": {
+      "name": "Korea Data.go.kr MCP Servers",
+      "summary": "한국 공공데이터포털(data.go.kr)의 사업자 정보, 나라장터 조달, 기업 재무, 대통령 연설문, MSDS 화학물질 API를 제공하는 MCP 서버 모음입니다."
+    }
+  },
+  "tags": [
+    "korea",
+    "open-data",
+    "government-api",
+    "business-verification",
+    "financial-data"
+  ],
+  "upstream_url": "https://github.com/Koomook/data-go-mcp-servers",
+  "upstream_repo": "Koomook/data-go-mcp-servers",
+  "upstream_path": ".",
+  "pinned_commit": "dd27f99490400b31fa14f96045a138fa217580a4",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 402,
+    "pushed_at": "2025-09-16T22:32:34Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.2.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Monorepo of 6 runnable data.go.kr FastMCP servers; preflight hits are only in docs and `scripts/create_mcp_server.py`. Requires `API_KEY`."
+  }
+}

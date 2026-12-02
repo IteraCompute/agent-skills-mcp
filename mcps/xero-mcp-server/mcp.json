@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "xero": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@xeroapi/xero-mcp-server@0.0.18"
+      ],
+      "env": {
+        "XERO_CLIENT_ID": "your_xero_client_id_here",
+        "XERO_CLIENT_SECRET": "your_xero_client_secret_here"
+      }
+    }
+  }
+}

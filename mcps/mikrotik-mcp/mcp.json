@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "mikrotik": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-mikrotik==0.14.1.0"
+      ],
+      "env": {
+        "MIKROTIK_HOST": "192.168.88.1",
+        "MIKROTIK_USERNAME": "<ssh-username>",
+        "MIKROTIK_PASSWORD": "<ssh-password>",
+        "MIKROTIK_READ_ONLY": "true"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "anki-mcp-server",
+  "name": "Anki MCP Server",
+  "kind": "mcp",
+  "category": "education-learning-guides",
+  "summary": "MCP server for Anki flashcards via AnkiConnect with 53 tools for spaced-repetition review, deck management, note editing, and media handling.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Anki MCP 服务器",
+      "summary": "通过 AnkiConnect 连接 Anki 的 MCP 服务器，提供 53 个工具用于间隔重复复习、笔记编辑与牌组管理。"
+    },
+    "ja": {
+      "name": "Anki MCP Server",
+      "summary": "AnkiConnect 経由で Anki のデッキ、カード復習、ノート作成、メディア管理を行う 53 種類のツールを備えた MCP サーバー。"
+    },
+    "ko": {
+      "name": "Anki MCP Server",
+      "summary": "AnkiConnect를 통해 Anki 덱, 카드 복습, 노트 편집, 미디어 관리를 지원하는 53개 도구의 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "anki",
+    "flashcards",
+    "spaced-repetition",
+    "education",
+    "ankiconnect"
+  ],
+  "upstream_url": "https://github.com/ankimcp/anki-mcp-server",
+  "upstream_repo": "ankimcp/anki-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "cba16a6dccbc31647d21f765d7da4480be242f32",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 587,
+    "pushed_at": "2026-11-29T18:31:51Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.28.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 21,
+    "notes": "Verified NestJS Anki MCP server; preflight findings are docs snippets (llms-full.txt), husky prepare hook, and SSRF/path-traversal unit tests."
+  }
+}

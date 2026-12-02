@@ -1,0 +1,49 @@
+{
+  "id": "reddit-mcp-server",
+  "name": "Reddit MCP Server",
+  "kind": "mcp",
+  "category": "social-media-marketing",
+  "summary": "Reddit MCP server supporting keyless reads via RSS and Arctic Shift plus OAuth-authenticated browsing, search, and rate-limited posting with bot-disclosure safeguards.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Reddit MCP 服务器",
+      "summary": "支持无密钥 RSS/Arctic Shift 浏览与检索，以及 OAuth 认证发帖、评论、防刷屏安全模式和机器人声明的 Reddit MCP 服务器。"
+    },
+    "ja": {
+      "name": "Reddit MCP サーバー",
+      "summary": "RSS・Arctic Shift によるキーレス閲覧と、OAuth 認証による投稿・検索・レート制限付き書き込み・ボット明示機能を備えた Reddit MCP サーバー。"
+    },
+    "ko": {
+      "name": "Reddit MCP 서버",
+      "summary": "RSS 및 Arctic Shift 기반 키리스 조회와 OAuth 인증 검색·스팸 방지 글 작성·봇 표시 기능을 지원하는 Reddit MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "reddit",
+    "social-media",
+    "community",
+    "oauth",
+    "arctic-shift"
+  ],
+  "upstream_url": "https://github.com/jordanburke/reddit-mcp-server",
+  "upstream_repo": "jordanburke/reddit-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "2d898ab3f6e2df1ad03c76ed1ff4957e55dcb683",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 352,
+    "pushed_at": "2026-11-27T00:51:41Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.3"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Clean TypeScript Reddit MCP; medium finding is an 18.6MB mcp-publisher binary in git root (excluded from npm dist). Note Reddit API/RSS sunset timelines."
+  }
+}

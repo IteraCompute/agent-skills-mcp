@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "spotify": {
+      "command": "node",
+      "args": [
+        "/path/to/spotify-mcp-server/build/index.js"
+      ]
+    }
+  }
+}

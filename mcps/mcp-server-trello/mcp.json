@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "trello": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@delorenj/mcp-server-trello@2.0.0-beta.0"
+      ],
+      "env": {
+        "TRELLO_API_KEY": "<YOUR_TRELLO_API_KEY>",
+        "TRELLO_TOKEN": "<YOUR_TRELLO_TOKEN>",
+        "TRELLO_BOARD_ID": "<OPTIONAL_DEFAULT_BOARD_ID>",
+        "TRELLO_ALLOWED_WORKSPACES": "<OPTIONAL_COMMA_SEPARATED_WORKSPACE_IDS>"
+      }
+    }
+  }
+}

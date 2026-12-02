@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "photoshop": {
+      "command": "uvx",
+      "args": [
+        "photoshop-mcp-server==0.1.14"
+      ],
+      "env": {
+        "PS_VERSION": "2024"
+      }
+    }
+  }
+}

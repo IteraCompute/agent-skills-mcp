@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "ssh-manager": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-ssh-manager@4.4.5"
+      ],
+      "env": {
+        "SSH_CONFIG_PATH": "/path/to/ssh-config.toml",
+        "SSH_ENV_PATH": "/path/to/.env"
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "outlook-mcp",
+  "name": "Outlook / M365 MCP Server",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "MCP server connecting AI assistants to Microsoft 365 (Outlook email/calendar, folders, rules, OneDrive, and Power Automate) via Graph API.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Outlook / M365 MCP 服务器",
+      "summary": "通过 Microsoft Graph API 连接 Outlook 邮件、日历、文件夹、规则、OneDrive 与 Power Automate 的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Outlook / M365 MCP サーバー",
+      "summary": "Microsoft Graph API経由でOutlookのメール・予定表・フォルダ・ルール、OneDrive、Power Automateを操作するMCPサーバー。"
+    },
+    "ko": {
+      "name": "Outlook / M365 MCP 서버",
+      "summary": "Microsoft Graph API를 통해 Outlook 메일, 일정, 폴더, 규칙, OneDrive 및 Power Automate에 접근하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "outlook",
+    "microsoft-365",
+    "microsoft-graph",
+    "email",
+    "calendar",
+    "onedrive"
+  ],
+  "upstream_url": "https://github.com/ryaker/outlook-mcp",
+  "upstream_repo": "ryaker/outlook-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "95d6ff2d248903c086f17782c2de28e16016e6aa",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 461,
+    "pushed_at": "2026-03-30T19:25:20Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Legitimate M365 Graph API MCP server; all 6 critical preflight alerts are false positives inside defensive HTML sanitizer unit tests. Note dual env var names across auth server and MCP runtime."
+  }
+}

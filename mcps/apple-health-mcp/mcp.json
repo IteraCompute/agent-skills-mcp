@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "apple-health": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@neiltron/apple-health-mcp@1.4.5"
+      ],
+      "env": {
+        "HEALTH_DATA_DIR": "/path/to/your/unzipped/health-export"
+      }
+    }
+  }
+}

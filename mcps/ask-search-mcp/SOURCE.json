@@ -1,0 +1,49 @@
+{
+  "id": "ask-search-mcp",
+  "name": "ask-search MCP Server",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Self-hosted web and news search MCP server and CLI wrapping SearxNG with optional Tavily API fallback, requiring no paid search key by default.",
+  "i18n": {
+    "zh-CN": {
+      "name": "ask-search MCP 服务器",
+      "summary": "封装自托管 SearxNG 并可选接入 Tavily 的联网与新闻搜索 MCP 服务器及 CLI，默认无需付费搜索 API Key。"
+    },
+    "ja": {
+      "name": "ask-search MCP サーバー",
+      "summary": "SearxNG をラップしオプションで Tavily にも対応するセルフホスト型 Web・ニュース検索 MCP サーバー／CLI。標準では有料 API キー不要です。"
+    },
+    "ko": {
+      "name": "ask-search MCP 서버",
+      "summary": "SearxNG를 래핑하고 선택적으로 Tavily를 지원하는 셀프호스팅 웹·뉴스 검색 MCP 서버 및 CLI로, 기본 사용 시 유료 검색 키가 필요 없습니다."
+    }
+  },
+  "tags": [
+    "web-search",
+    "searxng",
+    "tavily",
+    "self-hosted",
+    "fastmcp",
+    "python"
+  ],
+  "upstream_url": "https://github.com/ythx-101/ask-search",
+  "upstream_repo": "ythx-101/ask-search",
+  "upstream_path": ".",
+  "pinned_commit": "901c1ec1f80704a0b0556c9281826d8b047ac581",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 539,
+    "pushed_at": "2026-11-12T18:58:47Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Python FastMCP wrapper for self-hosted SearxNG (and optional Tavily) with zero preflight findings."
+  }
+}

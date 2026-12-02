@@ -1,0 +1,49 @@
+{
+  "id": "airtable-mcp-server",
+  "name": "Airtable MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "MCP server providing schema inspection and read/write access to Airtable bases, tables, fields, records, and comments.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Airtable MCP 服务器",
+      "summary": "支持查看 Airtable 数据库结构并读写数据表、字段、记录和评论的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Airtable MCP サーバー",
+      "summary": "Airtableのベース、テーブル、フィールド、レコード、コメントの参照・作成・更新・削除を行うMCPサーバー。"
+    },
+    "ko": {
+      "name": "Airtable MCP 서버",
+      "summary": "Airtable 베이스, 테이블, 필드, 레코드 및 댓글의 스키마 조회와 읽기/쓰기를 제공하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "airtable",
+    "database",
+    "crud",
+    "schema",
+    "typescript",
+    "mcp-registry"
+  ],
+  "upstream_url": "https://github.com/domdomegg/airtable-mcp-server",
+  "upstream_repo": "domdomegg/airtable-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "4a1a29c86907d46d6185c5a5eea3b9af692e12f7",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 455,
+    "pushed_at": "2026-11-13T00:31:10Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.14.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean, well-structured Airtable MCP server; all 7 medium shell-exec findings are restricted to src/e2e.test.ts build/test commands."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "quickbooks": {
+      "command": "node",
+      "args": [
+        "/path/to/quickbooks-online-mcp-server/dist/index.js"
+      ],
+      "env": {
+        "QUICKBOOKS_CLIENT_ID": "<YOUR_QUICKBOOKS_CLIENT_ID>",
+        "QUICKBOOKS_CLIENT_SECRET": "<YOUR_QUICKBOOKS_CLIENT_SECRET>",
+        "QUICKBOOKS_REFRESH_TOKEN": "<YOUR_QUICKBOOKS_REFRESH_TOKEN>",
+        "QUICKBOOKS_REALM_ID": "<YOUR_QUICKBOOKS_REALM_ID>",
+        "QUICKBOOKS_ENVIRONMENT": "sandbox",
+        "QUICKBOOKS_DISABLE_WRITE": "false",
+        "QUICKBOOKS_DISABLE_UPDATE": "false",
+        "QUICKBOOKS_DISABLE_DELETE": "false"
+      }
+    }
+  }
+}

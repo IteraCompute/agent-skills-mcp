@@ -1,0 +1,49 @@
+{
+  "id": "mcp-server-spec-driven-development",
+  "name": "Spec-Driven Development MCP Server",
+  "kind": "mcp",
+  "category": "architecture-planning",
+  "summary": "MCP server providing structured prompts for spec-driven development workflows: EARS requirements, technical design, and code generation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "规范驱动开发 MCP 服务器",
+      "summary": "提供 EARS 格式需求文档、技术设计与代码生成结构化提示词的规范驱动开发 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Spec-Driven Development MCP サーバー",
+      "summary": "EARS形式の要件定義、設計書生成、コード生成の仕様駆動開発プロンプトを提供するMCPサーバー。"
+    },
+    "ko": {
+      "name": "Spec-Driven Development MCP 서버",
+      "summary": "EARS 형식 요구사항, 설계 문서, 코드 생성으로 이어지는 스펙 기반 개발 프롬프트를 제공하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "spec-driven-development",
+    "ears",
+    "requirements",
+    "software-design",
+    "architecture",
+    "prompts"
+  ],
+  "upstream_url": "https://github.com/formulahendry/mcp-server-spec-driven-development",
+  "upstream_repo": "formulahendry/mcp-server-spec-driven-development",
+  "upstream_path": ".",
+  "pinned_commit": "8a0532a2eb1519f4f5e0514896c89ae12af734e4",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 440,
+    "pushed_at": "2025-09-26T06:50:18Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean, lightweight prompt-based MCP server with zero preflight findings, no external network calls, and no required credentials."
+  }
+}

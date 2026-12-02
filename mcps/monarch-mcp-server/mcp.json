@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "monarch-money": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/robcerda/monarch-mcp-server.git@565fd0405b27443230983dfb9c6f37f39e4cb44c",
+        "monarch-mcp-server"
+      ],
+      "env": {
+        "MONARCH_MCP_READ_ONLY": "1"
+      }
+    }
+  }
+}

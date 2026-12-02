@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "mcp-documentation-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@andrea9293/mcp-documentation-server@1.15.3"
+      ],
+      "env": {
+        "MCP_BASE_DIR": "/path/to/knowledge-base",
+        "MCP_EMBEDDING_MODEL": "Xenova/all-MiniLM-L6-v2",
+        "GEMINI_API_KEY": "your-gemini-api-key-optional",
+        "START_WEB_UI": "true",
+        "WEB_HOST": "127.0.0.1",
+        "WEB_PORT": "3080"
+      }
+    }
+  }
+}

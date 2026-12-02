@@ -1,0 +1,48 @@
+{
+  "id": "evm-mcp-server",
+  "name": "EVM MCP Server",
+  "kind": "mcp",
+  "category": "blockchain-web3",
+  "summary": "MCP server for 60+ EVM blockchains supporting RPC queries, ENS resolution, Etherscan ABI lookup, contract calls, and signing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EVM MCP Server",
+      "summary": "支持 60+ EVM 网络的 MCP 服务器，提供链上查询、ENS 解析、ABI 获取、合约交互与签名转账工具。"
+    },
+    "ja": {
+      "name": "EVM MCP Server",
+      "summary": "60 以上の EVM ネットワークで残高照会、ENS 解決、ABI 取得、コントラクト実行、署名を行える MCP サーバー。"
+    },
+    "ko": {
+      "name": "EVM MCP Server",
+      "summary": "60개 이상의 EVM 네트워크에서 잔액 조회, ENS 해석, ABI 조회, 컨트랙트 실행 및 서명을 지원하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "ethereum",
+    "evm",
+    "web3",
+    "smart-contracts",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/mcpdotdirect/evm-mcp-server",
+  "upstream_repo": "mcpdotdirect/evm-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "128ac3d4b1ea96084d55a9578306d017006e709d",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 381,
+    "pushed_at": "2026-10-03T16:56:41Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.4"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Multi-chain EVM MCP server (60+ chains). bin/cli.js spawn uses shell: false. Read ops need no keys; write/signing ops use EVM_PRIVATE_KEY or EVM_MNEMONIC. HTTP mode has no auth."
+  }
+}

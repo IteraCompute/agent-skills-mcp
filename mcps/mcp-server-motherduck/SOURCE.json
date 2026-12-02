@@ -1,0 +1,49 @@
+{
+  "id": "mcp-server-motherduck",
+  "name": "MotherDuck & DuckDB MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Official local MCP server for DuckDB and MotherDuck enabling SQL querying, catalog inspection, S3 attachment, and database switching.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MotherDuck / DuckDB MCP 服务器",
+      "summary": "DuckDB 与 MotherDuck 官方本地 MCP 服务器，支持 SQL 查询、目录浏览、S3 挂载与多数据库切换。"
+    },
+    "ja": {
+      "name": "MotherDuck / DuckDB MCP サーバー",
+      "summary": "DuckDB と MotherDuck 向けの公式ローカル MCP サーバー。SQL クエリ実行、カタログ参照、S3 接続、DB 切り替えに対応します。"
+    },
+    "ko": {
+      "name": "MotherDuck / DuckDB MCP 서버",
+      "summary": "SQL 쿼리 실행, 카탈로그 탐색, S3 연결 및 데이터베이스 전환을 지원하는 DuckDB·MotherDuck 공식 로컬 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "duckdb",
+    "motherduck",
+    "sql",
+    "analytics",
+    "s3",
+    "fastmcp"
+  ],
+  "upstream_url": "https://github.com/motherduckdb/mcp-server-motherduck",
+  "upstream_repo": "motherduckdb/mcp-server-motherduck",
+  "upstream_path": ".",
+  "pinned_commit": "181ad176d09993b10d6aa6073810a30fe12623db",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 546,
+    "pushed_at": "2026-11-14T04:51:26Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.1.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Clean official MotherDuck/DuckDB FastMCP server; single preflight finding is a benign .pypirc entry in .gitignore."
+  }
+}

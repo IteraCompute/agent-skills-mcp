@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "clawdcursor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "clawdcursor@2.3.0",
+        "mcp",
+        "--compact"
+      ],
+      "env": {
+        "CLAWD_TELEMETRY": "0"
+      }
+    }
+  }
+}

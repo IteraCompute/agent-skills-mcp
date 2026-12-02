@@ -1,0 +1,48 @@
+{
+  "id": "mcp-email-server",
+  "name": "Email (IMAP/SMTP) MCP Server",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "Cross-platform multi-account MCP email server to read, search, organize, and send email via IMAP and SMTP.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Email (IMAP/SMTP) MCP 服务器",
+      "summary": "跨平台多账户邮件 MCP 服务器，支持通过 IMAP 与 SMTP 阅读、搜索、整理及发送电子邮件。"
+    },
+    "ja": {
+      "name": "Email (IMAP/SMTP) MCP サーバー",
+      "summary": "IMAP/SMTP 経由で複数メールアカウントの閲覧・検索・整理・送信を行うクロスプラットフォーム MCP サーバー。"
+    },
+    "ko": {
+      "name": "Email (IMAP/SMTP) MCP 서버",
+      "summary": "IMAP 및 SMTP를 통해 다중 이메일 계정의 읽기, 검색, 정리, 발송을 지원하는 크로스플랫폼 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "email",
+    "imap",
+    "smtp",
+    "multi-account"
+  ],
+  "upstream_url": "https://github.com/Wh1isper/mcp-email-server",
+  "upstream_repo": "Wh1isper/mcp-email-server",
+  "upstream_path": ".",
+  "pinned_commit": "84936b3ca3487013087b8d1453cf870b96af26e7",
+  "license_spdx": "BSD-3-Clause",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 416,
+    "pushed_at": "2026-12-02T04:56:41Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.0.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean IMAP/SMTP email MCP server; single medium finding is Playwright E2E test spawning local test UI."
+  }
+}

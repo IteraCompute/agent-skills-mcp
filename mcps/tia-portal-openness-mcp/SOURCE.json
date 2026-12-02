@@ -1,0 +1,49 @@
+{
+  "id": "tia-portal-openness-mcp",
+  "name": "TIA Portal Openness MCP Server",
+  "kind": "mcp",
+  "category": "industrial-automation-plc",
+  "summary": "Windows MCP server and CLI driving Siemens TIA Portal V20/V21 (STEP 7, WinCC Unified) for PLC/HMI project generation, compilation, diagnostics, and read-only monitoring.",
+  "i18n": {
+    "zh-CN": {
+      "name": "西门子 TIA Portal Openness MCP 服务器",
+      "summary": "面向 Windows 的西门子博途 TIA Portal V20/V21 MCP 服务器与 CLI，支持自动创建工程、生成 PLC/WinCC Unified 画面、编译诊断与只读在线监控。"
+    },
+    "ja": {
+      "name": "TIA Portal Openness MCP サーバー",
+      "summary": "Siemens TIA Portal V20/V21 (STEP 7・WinCC Unified) を操作し、PLC/HMI プロジェクト生成・コンパイル・診断を行う Windows 向け MCP サーバー。"
+    },
+    "ko": {
+      "name": "TIA Portal Openness MCP 서버",
+      "summary": "Siemens TIA Portal V20/V21(STEP 7, WinCC Unified)을 제어하여 PLC/HMI 프로젝트 생성, 컴파일 및 진단을 수행하는 Windows용 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "siemens",
+    "tia-portal",
+    "plc",
+    "wincc",
+    "industrial-automation",
+    "scada"
+  ],
+  "upstream_url": "https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP",
+  "upstream_repo": "bulaofen0036-coder/TIA_Portal_Openness_MCP",
+  "upstream_path": ".",
+  "pinned_commit": "70764a118bc74eb11adc39e0936d0181882acfa3",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 465,
+    "pushed_at": "2026-11-14T01:28:25Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.7.11"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 61,
+    "notes": "Full C# source (.NET 4.8) is included alongside prebuilt runtime/v21 binaries (61 compiled-binary-file hits); rebuild from source if preferred and test with --read-only first."
+  }
+}

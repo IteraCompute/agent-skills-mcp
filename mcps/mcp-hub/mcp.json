@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mcp-hub": {
+      "url": "http://localhost:37373/mcp"
+    }
+  }
+}

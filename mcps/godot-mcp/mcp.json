@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "godot": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@tugcantopaloglu/godot-mcp@3.2.1"
+      ],
+      "env": {
+        "GODOT_PATH": "/path/to/godot",
+        "GODOT_MCP_ALLOWED_DIRS": "/path/to/godot-projects",
+        "DEBUG": "false"
+      }
+    }
+  }
+}

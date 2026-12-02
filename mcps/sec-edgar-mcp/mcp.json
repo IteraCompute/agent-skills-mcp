@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "sec-edgar-mcp": {
+      "command": "uvx",
+      "args": [
+        "sec-edgar-mcp==1.1.0"
+      ],
+      "env": {
+        "SEC_EDGAR_USER_AGENT": "Your Name (your@email.com)"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "xero-mcp-server",
+  "name": "Xero MCP Server",
+  "kind": "mcp",
+  "category": "accounting-bookkeeping",
+  "summary": "Official Xero MCP server for managing accounting contacts, chart of accounts, invoices, payments, bank transactions, and payroll via OAuth2.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Xero MCP 服务器",
+      "summary": "官方 Xero MCP 服务器，支持通过 OAuth2 管理会计往来单位、会计科目表、发票、付款、银行交易与薪酬数据。"
+    },
+    "ja": {
+      "name": "Xero MCP サーバー",
+      "summary": "OAuth2 経由で会計連絡先、勘定科目表、請求書、支払い、銀行取引、給与計算を管理する公式 Xero MCP サーバーです。"
+    },
+    "ko": {
+      "name": "Xero MCP 서버",
+      "summary": "OAuth2를 통해 회계 연락처, 계정과목표, 청구서, 결제, 은행 거래 및 급여를 관리하는 공식 Xero MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "xero",
+    "accounting",
+    "bookkeeping",
+    "invoicing",
+    "oauth2"
+  ],
+  "upstream_url": "https://github.com/XeroAPI/xero-mcp-server",
+  "upstream_repo": "XeroAPI/xero-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "fb4a4bb88e7095e99830314a517adae6bc58ffc2",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 398,
+    "pushed_at": "2026-11-10T01:23:24Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.0.18"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Official Xero MCP server v0.0.18; single preflight hit is benign npm prepare build script (tsc)."
+  }
+}

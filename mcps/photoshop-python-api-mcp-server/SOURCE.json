@@ -1,0 +1,49 @@
+{
+  "id": "photoshop-python-api-mcp-server",
+  "name": "Photoshop MCP Server",
+  "kind": "mcp",
+  "category": "image-generation-design",
+  "summary": "Windows-only MCP server controlling Adobe Photoshop via COM APIs for document, layer, adjustment, and JSX script automation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Photoshop Python API MCP 服务器",
+      "summary": "基于 Windows COM 接口控制 Adobe Photoshop 的 MCP 服务器，支持文档、图层操作与 JSX 脚本自动化。"
+    },
+    "ja": {
+      "name": "Photoshop Python API MCP サーバー",
+      "summary": "WindowsのCOMインターフェース経由でAdobe Photoshopを操作し、ドキュメント・レイヤー編集やJSXスクリプト実行を行うMCPサーバー。"
+    },
+    "ko": {
+      "name": "Photoshop Python API MCP 서버",
+      "summary": "Windows COM 인터페이스를 통해 Adobe Photoshop 문서·레이어 조작 및 JSX 스크립트 자동화를 지원하는 Windows 전용 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "photoshop",
+    "image-editing",
+    "windows",
+    "automation",
+    "com"
+  ],
+  "upstream_url": "https://github.com/loonghao/photoshop-python-api-mcp-server",
+  "upstream_repo": "loonghao/photoshop-python-api-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "058c11ee6954c2049609d0a820fa728567b42308",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 363,
+    "pushed_at": "2026-10-17T22:24:01Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.14"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Clean Python/FastMCP Windows COM server for Adobe Photoshop; preflight hits are CI emoji and test fixtures. Windows-only and includes execute_jsx tool."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "atlas-mcp-server",
+  "name": "ATLAS MCP Server",
+  "kind": "mcp",
+  "category": "agent-memory-context",
+  "summary": "Neo4j-backed MCP server implementing a three-tier Projects, Tasks, and Knowledge graph architecture for LLM agent workflow and context management.",
+  "i18n": {
+    "zh-CN": {
+      "name": "ATLAS MCP 服务器",
+      "summary": "基于 Neo4j 图数据库的 LLM 智能体任务与知识管理 MCP 服务器，采用项目、任务、知识三层架构。"
+    },
+    "ja": {
+      "name": "ATLAS MCP サーバー",
+      "summary": "Neo4j グラフ DB を基盤とし、プロジェクト・タスク・知識の 3 層構造で LLM エージェントのワークフローを管理する MCP サーバー。"
+    },
+    "ko": {
+      "name": "ATLAS MCP 서버",
+      "summary": "Neo4j 그래프 데이터베이스를 기반으로 프로젝트, 작업, 지식의 3계층 구조로 LLM 에이전트 워크플로우를 관리하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "neo4j",
+    "knowledge-graph",
+    "task-management",
+    "project-management",
+    "agent-memory"
+  ],
+  "upstream_url": "https://github.com/cyanheads/atlas-mcp-server",
+  "upstream_repo": "cyanheads/atlas-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "5a0bfdc08f9d0d106e69432bcaa606cc414340f1",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 481,
+    "pushed_at": "2025-07-22T05:17:41Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.8.15"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Zero preflight findings; clean TypeScript MCP server backed by Neo4j for managing LLM agent projects, tasks, and knowledge graphs."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mcp-git-ingest",
+  "name": "MCP Git Ingest",
+  "kind": "mcp",
+  "category": "git-project-management",
+  "summary": "MCP server that clones Git repositories to inspect directory trees and read repository files with symlink-escape and host-allowlist hardening.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP Git Ingest",
+      "summary": "通过克隆 Git 仓库来读取目录树与关键文件内容的 MCP 服务器，具备路径防逃逸与主机白名单限制。"
+    },
+    "ja": {
+      "name": "MCP Git Ingest",
+      "summary": "Git リポジトリをクローンしてディレクトリ構造や主要ファイルを取得する MCP サーバー（シンボリックリンク脱出対策およびホスト許可リスト対応）。"
+    },
+    "ko": {
+      "name": "MCP Git Ingest",
+      "summary": "Git 저장소를 클론하여 디렉터리 구조와 주요 파일을 읽어오는 MCP 서버로, 심볼릭 링크 탈출 차단 및 호스트 허용 목록 기능을 지원합니다."
+    }
+  },
+  "tags": [
+    "git",
+    "github",
+    "repository-analysis",
+    "fastmcp",
+    "code-ingestion"
+  ],
+  "upstream_url": "https://github.com/adhikasp/mcp-git-ingest",
+  "upstream_repo": "adhikasp/mcp-git-ingest",
+  "upstream_path": ".",
+  "pinned_commit": "f57343ff29f7166ac296887d56aa8f837a54025e",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 315,
+    "pushed_at": "2026-11-10T00:11:26Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "PASS_WITH_NOTES: Genuine FastMCP server; README SSH path finding is a false positive, but git_directory_structure skips validate_repo_url."
+  }
+}

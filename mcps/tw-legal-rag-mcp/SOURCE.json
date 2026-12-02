@@ -1,0 +1,49 @@
+{
+  "id": "tw-legal-rag-mcp",
+  "name": "Taiwan Legal RAG MCP Server",
+  "kind": "mcp",
+  "category": "legal-research-law",
+  "summary": "Hosted Taiwan legal RAG MCP server and CLI for searching 22M+ court judgments, statutes, and agency rulings with citation checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "台湾法律检索 RAG MCP 服务器",
+      "summary": "连接法律侦探远程服务的台湾法律 MCP 服务器与 CLI，支持语义检索 2285 万余份裁判文书、法条与函释并附引用核查。"
+    },
+    "ja": {
+      "name": "Taiwan Legal RAG MCP サーバー",
+      "summary": "2,285万件以上の台湾裁判例・現行法条・行政解釈をセマンティック検索し、引用検証を提供するホスト型台灣法律MCPサーバー＆CLI。"
+    },
+    "ko": {
+      "name": "Taiwan Legal RAG MCP 서버",
+      "summary": "2,285만 건 이상의 대만 판례, 현행 법령, 행정 해석을 검색하고 인용 검증을 제공하는 호스팅 대만 법률 MCP 서버 및 CLI입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "legal-research",
+    "taiwan-law",
+    "rag",
+    "citations",
+    "streamable-http"
+  ],
+  "upstream_url": "https://github.com/aa0101181514/tw-legal-rag",
+  "upstream_repo": "aa0101181514/tw-legal-rag",
+  "upstream_path": ".",
+  "pinned_commit": "55092e24b17bcde5b9a51d0b9325000b645da1d6",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 360,
+    "pushed_at": "2026-12-02T05:29:34Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.3.4"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Legitimate hosted Taiwan legal RAG MCP server (Streamable HTTP + OAuth) and CLI; preflight zero-width hit is benign text normalization. Proprietary server backend, Elastic-2.0 client."
+  }
+}

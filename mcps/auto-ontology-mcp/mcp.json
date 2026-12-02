@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "auto-ontology": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/gogoymh/auto-ontology-mcp@f647efa3214a8d6ac930086b0e5d21a01cea21fe",
+        "auto-ontology-mcp"
+      ]
+    }
+  }
+}

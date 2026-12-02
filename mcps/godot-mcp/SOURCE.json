@@ -1,0 +1,48 @@
+{
+  "id": "godot-mcp",
+  "name": "Godot MCP Server",
+  "kind": "mcp",
+  "category": "game-engine-3d-dev",
+  "summary": "Comprehensive Godot 4.x MCP server with 159 tools for scene editing, GDScript/C# validation, headless builds, and runtime debug.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Godot MCP 服务器",
+      "summary": "支持 Godot 4.x 的全功能 MCP 服务器，提供 159 个场景编辑、GDScript/C# 校验、无头导出与运行时调试工具。"
+    },
+    "ja": {
+      "name": "Godot MCP サーバー",
+      "summary": "シーン編集、GDScript/C# 検証、ヘッドレスエクスポート、ランタイムデバッグ用の159ツールを備えた Godot 4.x 対応 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Godot MCP 서버",
+      "summary": "씬 편집, GDScript/C# 검증, 헤드리스 빌드 및 런타임 디버깅을 위한 159개 도구를 제공하는 Godot 4.x MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "godot",
+    "game-dev",
+    "gdscript",
+    "3d-engine",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/tugcantopaloglu/godot-mcp",
+  "upstream_repo": "tugcantopaloglu/godot-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "48ab61c7804eb86e681d0ee49695cced5932f7e4",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 549,
+    "pushed_at": "2026-11-28T09:49:30Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "3.2.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Clean MIT-licensed Godot 4.x MCP server (v3.2.1). Benign prepare build script, bounded Godot process spawning, and explicit path-confinement checks."
+  }
+}

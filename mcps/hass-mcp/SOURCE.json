@@ -1,0 +1,49 @@
+{
+  "id": "hass-mcp",
+  "name": "Hass-MCP (Home Assistant)",
+  "kind": "mcp",
+  "category": "smart-home-iot",
+  "summary": "Home Assistant MCP server to query device states, control smart home entities, troubleshoot automations, inspect recorder statistics, and edit Lovelace dashboards.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Hass-MCP 智能家居助手",
+      "summary": "用于查询设备状态、控制智能家居实体、排查自动化故障、查看统计数据并支持实时编辑 Lovelace 仪表盘的 Home Assistant MCP 服务器。"
+    },
+    "ja": {
+      "name": "Hass-MCP (Home Assistant MCP)",
+      "summary": "デバイス状態の照会、スマートホーム機器の制御、自動化の診断、統計確認、Lovelace ダッシュボード編集が行える Home Assistant 用 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Hass-MCP (Home Assistant MCP)",
+      "summary": "기기 상태 조회, 스마트홈 제어, 자동화 문제 해결, 통계 확인 및 Lovelace 대시보드 편집을 지원하는 Home Assistant MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "home-assistant",
+    "smart-home",
+    "iot",
+    "lovelace",
+    "automation"
+  ],
+  "upstream_url": "https://github.com/voska/hass-mcp",
+  "upstream_repo": "voska/hass-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "583ccdaa14c6b950936b2344b29ccad00083dbe5",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 353,
+    "pushed_at": "2026-11-20T14:39:06Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.6.2"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Clean Python Home Assistant MCP server with zero preflight findings, identifier validation, and dashboard backup protections."
+  }
+}

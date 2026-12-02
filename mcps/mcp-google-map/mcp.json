@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "google-maps": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cablate/mcp-google-map@0.0.69",
+        "--stdio"
+      ],
+      "env": {
+        "GOOGLE_MAPS_API_KEY": "your-google-maps-api-key"
+      }
+    }
+  }
+}

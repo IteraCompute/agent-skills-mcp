@@ -1,0 +1,49 @@
+{
+  "id": "mcp-ical",
+  "name": "MCP iCal Server",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "macOS Calendar MCP server built with PyObjC EventKit for listing calendars, searching schedules, and creating or updating calendar events.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP iCal 服务器",
+      "summary": "基于 PyObjC EventKit 的 macOS 日历 MCP 服务器，支持列出日历、查询日程以及创建和更新日历事件。"
+    },
+    "ja": {
+      "name": "MCP iCal サーバー",
+      "summary": "PyObjC EventKit を使用して macOS カレンダーの一覧取得、予定検索、イベントの作成・更新を行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "MCP iCal 서버",
+      "summary": "PyObjC EventKit을 통해 macOS 캘린더 목록 조회, 일정 검색 및 이벤트 생성·수정을 지원하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "macos",
+    "calendar",
+    "ical",
+    "eventkit",
+    "scheduling",
+    "python"
+  ],
+  "upstream_url": "https://github.com/Omar-V2/mcp-ical",
+  "upstream_repo": "Omar-V2/mcp-ical",
+  "upstream_path": ".",
+  "pinned_commit": "6746f872e8c26ec4f404a2af7a5dc897603d541d",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 335,
+    "pushed_at": "2025-04-21T16:18:24Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Python EventKit MCP server for macOS Calendar; macOS-only and requires Calendar privacy permission."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mcp-neovim-server",
+  "name": "Neovim MCP Server",
+  "kind": "mcp",
+  "category": "ide-editor-automation",
+  "summary": "MCP server connecting LLMs to Neovim via socket for buffer editing, regex search/replace, tabs, and Vim commands.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Neovim MCP Server",
+      "summary": "通过套接字连接 Neovim 会话的 MCP 服务器，支持缓冲区读写、正则替换、窗口管理与 Vim 命令执行。"
+    },
+    "ja": {
+      "name": "Neovim MCP Server",
+      "summary": "ソケット経由で Neovim セッションに接続し、バッファ編集・検索置換・Vim コマンド実行を行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "Neovim MCP Server",
+      "summary": "소켓을 통해 Neovim 세션에 연결하여 버퍼 편집, 검색·치환, Vim 명령 실행을 지원하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "neovim",
+    "vim",
+    "editor",
+    "ide",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/bigcodegen/mcp-neovim-server",
+  "upstream_repo": "bigcodegen/mcp-neovim-server",
+  "upstream_path": ".",
+  "pinned_commit": "9076bbb34a08f44a743ad66c78638ef22da58ab0",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 324,
+    "pushed_at": "2025-10-11T22:10:01Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.5.5"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "PASS_WITH_NOTES: Legitimate TypeScript MCP server for Neovim (v0.5.5); prepare hook runs tsc build and optional ALLOW_SHELL_COMMANDS enables ! shell execution."
+  }
+}

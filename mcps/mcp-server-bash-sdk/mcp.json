@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "bash-mcp-server": {
+      "command": "/path/to/mcp-server-bash-sdk/moviemcpserver.sh",
+      "args": [],
+      "env": {
+        "MCP_LOG_STDERR": "0"
+      }
+    }
+  }
+}

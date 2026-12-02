@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "airtable": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "airtable-mcp-server@1.14.0"
+      ],
+      "env": {
+        "AIRTABLE_API_KEY": "<YOUR_AIRTABLE_API_KEY>"
+      }
+    }
+  }
+}

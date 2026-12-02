@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "autocad-mcp": {
+      "command": "uvx",
+      "args": [
+        "autocad-mcp-pro==1.8.0"
+      ],
+      "env": {
+        "AUTOCAD_MCP_BACKEND": "auto",
+        "ALLOWED_PATHS": "/path/to/your/drawings",
+        "TOOL_PROFILE": "full",
+        "DISCOVERY_MODE": "search"
+      }
+    }
+  }
+}

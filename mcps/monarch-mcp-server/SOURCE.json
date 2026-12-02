@@ -1,0 +1,48 @@
+{
+  "id": "monarch-mcp-server",
+  "name": "Monarch Money MCP Server",
+  "kind": "mcp",
+  "category": "personal-finance-budgeting",
+  "summary": "MCP server for Monarch Money personal finance: accounts, transactions, budgets, and net worth.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Monarch Money MCP 服务器",
+      "summary": "用于对接 Monarch Money 个人理财平台的 MCP 服务器，支持账户、交易、预算与净资产管理。"
+    },
+    "ja": {
+      "name": "Monarch Money MCP サーバー",
+      "summary": "Monarch Money の口座・取引・予算・純資産を管理できる個人財務向け MCP サーバー。"
+    },
+    "ko": {
+      "name": "Monarch Money MCP 서버",
+      "summary": "계좌, 거래 내역, 예산, 순자산 관리를 지원하는 Monarch Money 개인 재무 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "monarch-money",
+    "personal-finance",
+    "budgeting",
+    "python"
+  ],
+  "upstream_url": "https://github.com/robcerda/monarch-mcp-server",
+  "upstream_repo": "robcerda/monarch-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "565fd0405b27443230983dfb9c6f37f39e4cb44c",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 438,
+    "pushed_at": "2026-11-23T11:23:02Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Strong keyring/DPAPI session handling and read-only mode; note plaintext Linux file fallback and write tools."
+  }
+}

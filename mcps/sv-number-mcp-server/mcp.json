@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "sv-number": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "sv-number-mcp@1.0.3"
+      ],
+      "env": {
+        "SVN_API_KEY": "your_svn_api_key_here",
+        "SVN_LANG": "en"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "mcp-omnisearch": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-omnisearch@0.3.0"
+      ],
+      "env": {
+        "TAVILY_API_KEY": "your-tavily-api-key",
+        "BRAVE_API_KEY": "your-brave-api-key",
+        "EXA_API_KEY": "your-exa-api-key",
+        "KAGI_API_KEY": "your-kagi-api-key",
+        "GITHUB_API_KEY": "your-github-token",
+        "LINKUP_API_KEY": "your-linkup-api-key",
+        "FIRECRAWL_API_KEY": "your-firecrawl-api-key",
+        "OMNISEARCH_LARGE_RESULT_MODE": "inline"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mcp-database-server",
+  "name": "MCP Database Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Multi-database MCP server supporting SQLite, SQL Server, PostgreSQL, and MySQL with query, schema, CSV/JSON export, and insight memo tools.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP Database Server",
+      "summary": "支持 SQLite、SQL Server、PostgreSQL 与 MySQL 的多数据库 MCP 服务器，提供查询、表结构管理、CSV/JSON 导出与洞察备忘工具。"
+    },
+    "ja": {
+      "name": "MCP Database Server",
+      "summary": "SQLite、SQL Server、PostgreSQL、MySQL に対応し、クエリ実行・スキーマ操作・CSV/JSON エクスポートを提供するマルチデータベース MCP サーバー。"
+    },
+    "ko": {
+      "name": "MCP Database Server",
+      "summary": "SQLite, SQL Server, PostgreSQL, MySQL을 지원하며 쿼리 실행, 스키마 관리, CSV/JSON 내보내기 도구를 제공하는 멀티 DB MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "database",
+    "sqlite",
+    "postgresql",
+    "mysql",
+    "sql-server"
+  ],
+  "upstream_url": "https://github.com/executeautomation/mcp-database-server",
+  "upstream_repo": "executeautomation/mcp-database-server",
+  "upstream_path": ".",
+  "pinned_commit": "d6afa4be08eb05343195635fa9462746a6be3a59",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 409,
+    "pushed_at": "2025-08-27T01:22:21Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "PASS_WITH_NOTES: Genuine multi-DB MCP server; `prepare` build script is benign, but write/DDL tools and naive `read_query` prefix check require least-privilege DB credentials."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "erickwendel-contributions-mcp",
+  "name": "Erick Wendel Contributions MCP Server",
+  "kind": "mcp",
+  "category": "education-learning-guides",
+  "summary": "MCP server querying Erick Wendel's public GraphQL API for conference talks, blog posts, videos, and speaker activity summaries.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Erick Wendel Contributions MCP Server",
+      "summary": "通过公开 GraphQL API 查询 Erick Wendel 的技术演讲、博客文章、视频及年度活动统计的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Erick Wendel Contributions MCP Server",
+      "summary": "Erick Wendel 氏の公開 GraphQL API を照会し、技術講演・ブログ記事・動画・活動サマリーを取得する MCP サーバー。"
+    },
+    "ko": {
+      "name": "Erick Wendel Contributions MCP Server",
+      "summary": "Erick Wendel의 공개 GraphQL API를 조회하여 컨퍼런스 강연, 블로그 글, 영상 및 활동 요약을 제공하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "graphql",
+    "talks",
+    "developer-advocacy",
+    "javascript",
+    "nodejs"
+  ],
+  "upstream_url": "https://github.com/ErickWendel/erickwendel-contributions-mcp",
+  "upstream_repo": "ErickWendel/erickwendel-contributions-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "3716a45de655dfc8a034e71dc4c4104ea14d4824",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 404,
+    "pushed_at": "2026-01-08T00:41:38Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.1.4"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Zero preflight findings and clean stdio MCP implementation; queries a single public creator GraphQL API and requires Node >= 20/23+."
+  }
+}

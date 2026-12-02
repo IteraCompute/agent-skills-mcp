@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "burpmcp-ultra": {
+      "type": "sse",
+      "url": "http://127.0.0.1:9876/",
+      "headers": {
+        "Authorization": "Bearer <PASTE_TOKEN_FROM_BURP_SERVER_TAB>"
+      }
+    }
+  }
+}

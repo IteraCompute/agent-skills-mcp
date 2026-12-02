@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "kite": {
+      "command": "go",
+      "args": [
+        "run",
+        "github.com/zerodha/kite-mcp-server@5e044dc11c0846794af1a3f1e74bf50701cf44e3"
+      ],
+      "env": {
+        "APP_MODE": "stdio",
+        "KITE_API_KEY": "your_kite_api_key",
+        "KITE_API_SECRET": "your_kite_api_secret"
+      }
+    }
+  }
+}

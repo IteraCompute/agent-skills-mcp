@@ -1,0 +1,48 @@
+{
+  "id": "mssql-mcp-server",
+  "name": "Microsoft SQL Server MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Microsoft SQL Server MCP server with fail-closed T-SQL read-only AST validation by default, optional write mode, and table resource browsing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Microsoft SQL Server MCP Server",
+      "summary": "默认启用 T-SQL AST 失败关闭只读校验的 Microsoft SQL Server MCP 服务器，支持可选写入模式与表资源浏览。"
+    },
+    "ja": {
+      "name": "Microsoft SQL Server MCP Server",
+      "summary": "デフォルトで T-SQL AST による読み取り専用検証を行い、オプションの書き込みモードやテーブルリソース参照を備えた MSSQL 用 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Microsoft SQL Server MCP Server",
+      "summary": "기본 T-SQL AST 기반 읽기 전용 검증, 선택적 쓰기 모드 및 테이블 리소스 탐색을 제공하는 Microsoft SQL Server MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mssql",
+    "sql-server",
+    "database",
+    "tsql",
+    "read-only"
+  ],
+  "upstream_url": "https://github.com/RichardHan/mssql_mcp_server",
+  "upstream_repo": "RichardHan/mssql_mcp_server",
+  "upstream_path": ".",
+  "pinned_commit": "ac8d7faf8a0e7fba9c63d7e2341abf0d93d047de",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 406,
+    "pushed_at": "2026-11-06T12:28:34Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Zero preflight findings, genuine MCP server with fail-closed T-SQL AST read-only validation by default and error credential redaction."
+  }
+}

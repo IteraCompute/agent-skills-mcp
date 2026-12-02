@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tw-legal-rag": {
+      "type": "streamable-http",
+      "url": "https://tlr.dr-legal.com.tw/mcp"
+    }
+  }
+}

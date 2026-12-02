@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "funplay-unity-mcp": {
+      "type": "http",
+      "url": "http://127.0.0.1:20000/mcp/project/YOUR_PROJECT_ID/",
+      "env": {}
+    }
+  }
+}

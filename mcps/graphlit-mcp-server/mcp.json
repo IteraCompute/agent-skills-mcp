@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "graphlit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "graphlit-mcp-server@1.0.1"
+      ],
+      "env": {
+        "GRAPHLIT_ORGANIZATION_ID": "<your-organization-id>",
+        "GRAPHLIT_ENVIRONMENT_ID": "<your-environment-id>",
+        "GRAPHLIT_JWT_SECRET": "<your-jwt-secret>"
+      }
+    }
+  }
+}

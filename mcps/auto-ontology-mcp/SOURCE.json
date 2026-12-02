@@ -1,0 +1,48 @@
+{
+  "id": "auto-ontology-mcp",
+  "name": "Auto Ontology MCP",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Semantic layer for SQL databases and local SQLite/FTS5 personal knowledge base with Obsidian export—no external LLM API key required.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Auto Ontology MCP 服务器",
+      "summary": "将 NVIDIA Auto Ontology 语义层与个人知识库引入 MCP 客户端的服务器，支持只读 SQL 校验、概念图谱与 Obsidian 导出。"
+    },
+    "ja": {
+      "name": "Auto Ontology MCP",
+      "summary": "SQL データベースの意味層構築・SQL 検証と、Obsidian 連携可能な個人ナレッジベースを提供する MCP サーバー。"
+    },
+    "ko": {
+      "name": "Auto Ontology MCP",
+      "summary": "SQL 데이터베이스 시맨틱 레이어·SQL 검증 및 Obsidian 내보내기를 지원하는 개인 지식 베이스 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "ontology",
+    "semantic-layer",
+    "text-to-sql",
+    "knowledge-base",
+    "sqlite"
+  ],
+  "upstream_url": "https://github.com/gogoymh/auto-ontology-mcp",
+  "upstream_repo": "gogoymh/auto-ontology-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "f647efa3214a8d6ac930086b0e5d21a01cea21fe",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 572,
+    "pushed_at": "2026-12-02T00:01:35Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.7.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean FastMCP semantic-layer and SQLite/FTS5 knowledge-base server; env copy in test_grading_folder.py is only for pytest subprocess overrides."
+  }
+}

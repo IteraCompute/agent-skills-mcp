@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "nextcloud": {
+      "command": "uvx",
+      "args": [
+        "nextcloud-mcp-server==0.235.0",
+        "run",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "NEXTCLOUD_HOST": "https://your.nextcloud.instance.com",
+        "NEXTCLOUD_USERNAME": "your-nextcloud-username",
+        "NEXTCLOUD_PASSWORD": "your-nextcloud-app-password"
+      }
+    }
+  }
+}

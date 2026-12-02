@@ -1,0 +1,49 @@
+{
+  "id": "spotify-mcp-server",
+  "name": "Spotify MCP Server",
+  "kind": "mcp",
+  "category": "audio-speech-music",
+  "summary": "Lightweight MCP server for controlling Spotify playback, searching tracks, and managing albums and playlists over stdio or HTTP.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Spotify MCP 服务器",
+      "summary": "支持 Spotify 播放控制、音乐搜索、曲库管理及歌单编辑的轻量级 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Spotify MCP サーバー",
+      "summary": "Spotifyの再生制御、楽曲検索、ライブラリ管理、プレイリスト編集をstdioおよびHTTPで行う軽量MCPサーバー。"
+    },
+    "ko": {
+      "name": "Spotify MCP 서버",
+      "summary": "Spotify 재생 제어, 음악 검색, 보관함 조회 및 플레이리스트 관리를 지원하는 경량 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "spotify",
+    "music",
+    "playback",
+    "playlists",
+    "oauth",
+    "mcp-server"
+  ],
+  "upstream_url": "https://github.com/marcelmarais/spotify-mcp-server",
+  "upstream_repo": "marcelmarais/spotify-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "8c772fe5628bb63df41ed1358f6d84d20422e49a",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 527,
+    "pushed_at": "2026-11-16T11:34:25Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean TypeScript Spotify MCP server with OAuth/config-file support; single medium finding is test-only child_process spawn."
+  }
+}

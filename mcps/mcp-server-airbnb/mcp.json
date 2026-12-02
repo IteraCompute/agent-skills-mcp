@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "airbnb": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@openbnb/mcp-server-airbnb@0.3.0"
+      ],
+      "env": {
+        "IGNORE_ROBOTS_TXT": "false",
+        "DISABLE_GEOCODING": "false"
+      }
+    }
+  }
+}

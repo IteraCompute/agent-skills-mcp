@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "seomonster": {
+      "command": "uvx",
+      "args": [
+        "seo-monster==0.11.2"
+      ],
+      "env": {
+        "SEO_MCP_GOOGLE_OAUTH_CLIENT": "/path/to/client_secret.json",
+        "SEO_MCP_GOOGLE_TOKEN": "/path/to/token.json",
+        "SEO_MCP_GSC_DEFAULT_SITE": "sc-domain:example.com",
+        "SEO_MCP_GA4_PROPERTY_ID": "properties/123456789",
+        "PSI_API_KEY": "YOUR_PAGESPEED_API_KEY",
+        "CF_API_TOKEN": "YOUR_CLOUDFLARE_API_TOKEN"
+      }
+    }
+  }
+}

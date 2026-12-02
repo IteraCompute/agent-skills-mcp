@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mcp-server-tauri": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@hypothesi/tauri-mcp-server@0.13.2"
+      ]
+    }
+  }
+}

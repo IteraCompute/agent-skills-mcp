@@ -1,0 +1,49 @@
+{
+  "id": "mcp-servers-for-revit",
+  "name": "MCP Server for Revit",
+  "kind": "mcp",
+  "category": "3d-modeling-cad",
+  "summary": "MCP server and C# Revit add-in bridge enabling AI assistants to inspect, create, modify, and analyze BIM elements in Autodesk Revit 2020-2026.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Autodesk Revit MCP 服务器",
+      "summary": "通过 WebSocket 桥接 C# 插件与 Autodesk Revit 的 MCP 服务器，支持读取、创建、修改与删除 BIM 模型构件及分析工程量。"
+    },
+    "ja": {
+      "name": "Autodesk Revit 用 MCP サーバー",
+      "summary": "WebSocket 経由で C# Revit アドインと連携し、Autodesk Revit プロジェクトの要素の読み取り・作成・編集・削除を行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "Autodesk Revit용 MCP 서버",
+      "summary": "WebSocket으로 C# Revit 애드인과 연결되어 Autodesk Revit 프로젝트 요소를 조회, 생성, 수정 및 삭제할 수 있는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "revit",
+    "autodesk",
+    "bim",
+    "cad",
+    "3d-modeling",
+    "architecture"
+  ],
+  "upstream_url": "https://github.com/mcp-servers-for-revit/mcp-servers-for-revit",
+  "upstream_repo": "mcp-servers-for-revit/mcp-servers-for-revit",
+  "upstream_path": ".",
+  "pinned_commit": "86cf7057785f2423fc0d0892c9a5d9c93deb1aa3",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 480,
+    "pushed_at": "2026-04-05T06:47:22Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Zero preflight findings; genuine TypeScript stdio MCP server bridging AI clients via WebSocket to a C# Autodesk Revit add-in."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "pg-mcp-server",
+  "name": "PostgreSQL MCP Server (pg-mcp)",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Read-only PostgreSQL MCP server over SSE supporting multi-database connection IDs, schema/data resources, query plans, and PostGIS/pgvector context.",
+  "i18n": {
+    "zh-CN": {
+      "name": "PostgreSQL MCP 服务器 (pg-mcp)",
+      "summary": "基于 SSE 的只读 PostgreSQL MCP 服务器，支持多库连接 ID、表结构与数据资源、执行计划分析及 PostGIS/pgvector 上下文。"
+    },
+    "ja": {
+      "name": "PostgreSQL MCP サーバー (pg-mcp)",
+      "summary": "マルチ DB 接続 ID、スキーマ・データリソース、実行計画分析、PostGIS/pgvector コンテキストを備えた読み取り専用 PostgreSQL SSE MCP サーバー。"
+    },
+    "ko": {
+      "name": "PostgreSQL MCP 서버 (pg-mcp)",
+      "summary": "다중 DB 연결 ID, 스키마/데이터 리소스, 실행 계획 분석 및 PostGIS/pgvector 컨텍스트를 제공하는 읽기 전용 PostgreSQL SSE MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "postgresql",
+    "postgres",
+    "sql",
+    "postgis",
+    "pgvector",
+    "sse"
+  ],
+  "upstream_url": "https://github.com/stuzero/pg-mcp-server",
+  "upstream_repo": "stuzero/pg-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "d693c43b3df7fdbaf8a5e4505f9fcafa6c577119",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 542,
+    "pushed_at": "2025-09-10T13:01:05Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Genuine read-only PostgreSQL SSE MCP server with zero preflight findings; binds 0.0.0.0:8000 unauthenticated and Dockerfile fetches unpinned uv installer."
+  }
+}

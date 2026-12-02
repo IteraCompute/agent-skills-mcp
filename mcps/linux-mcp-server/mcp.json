@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "linux-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "linux-mcp-server==1.9.0"
+      ],
+      "env": {
+        "LINUX_MCP_USER": "your-ssh-username",
+        "LINUX_MCP_SSH_KEY_PATH": "/path/to/.ssh/id_ed25519",
+        "LINUX_MCP_ALLOWED_LOG_PATHS": "/var/log/messages,/var/log/secure"
+      }
+    }
+  }
+}

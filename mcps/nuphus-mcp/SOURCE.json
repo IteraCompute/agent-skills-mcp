@@ -1,0 +1,49 @@
+{
+  "id": "nuphus-mcp",
+  "name": "Nuphus MCP",
+  "kind": "mcp",
+  "category": "desktop-computer-use",
+  "summary": "Rust stdio MCP server for computer use with 45 tools covering desktop windows, mouse/keyboard, UIA/AX accessibility, local OCR, BYOK vision, and Chrome CDP automation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Nuphus MCP 桌面自动化服务器",
+      "summary": "基于 Rust 的 stdio 桌面与浏览器自动化 MCP 服务器，提供 45 个工具实现屏幕截图、窗口与键鼠控制、UIA/AX 语义操作、本地 OCR 及 Chrome CDP 控制。"
+    },
+    "ja": {
+      "name": "Nuphus MCP",
+      "summary": "画面・ウィンドウ・マウス/キーボード操作（UIA/AX・ローカル OCR 対応）と Chrome CDP 自動化（45 ツール）を提供する Rust 製 stdio デスクトップ自動化 MCP サーバーです。"
+    },
+    "ko": {
+      "name": "Nuphus MCP",
+      "summary": "화면·창·마우스/키보드 제어(UIA/AX 및 로컬 OCR 지원)와 Chrome CDP 자동화(45개 도구)를 제공하는 Rust 기반 stdio 데스크톱 자동화 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "desktop-automation",
+    "computer-use",
+    "browser-automation",
+    "ocr",
+    "rust"
+  ],
+  "upstream_url": "https://github.com/mrpulor-gh/nuphus-mcp",
+  "upstream_repo": "mrpulor-gh/nuphus-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "7b688e9bed41e9bdfda3c7d892cefc0064efabf6",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 338,
+    "pushed_at": "2026-11-12T02:08:50Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.3.4"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "Genuine Rust stdio desktop & Chrome CDP automation MCP server (v0.3.4); preflight findings are SSRF unit tests, platform-binary check postinstall, and Chromium process management."
+  }
+}

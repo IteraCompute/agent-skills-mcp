@@ -1,0 +1,48 @@
+{
+  "id": "mcp-server-apple-shortcuts",
+  "name": "Apple Shortcuts MCP Server",
+  "kind": "mcp",
+  "category": "desktop-os-automation",
+  "summary": "macOS MCP server for listing and executing Apple Shortcuts automations by name with optional input parameters via the local shortcuts CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Apple Shortcuts MCP 服务器",
+      "summary": "基于 macOS 本地 shortcuts CLI 按名称列出并执行 Apple 快捷指令自动化的 MCP 服务器，支持可选输入参数。"
+    },
+    "ja": {
+      "name": "Apple Shortcuts MCP サーバー",
+      "summary": "ローカルの shortcuts CLI を使い、名前指定と任意の入力パラメーターで Apple Shortcuts の一覧取得と実行を行える macOS 向け MCP サーバー。"
+    },
+    "ko": {
+      "name": "Apple Shortcuts MCP 서버",
+      "summary": "로컬 shortcuts CLI를 통해 이름과 선택적 입력 매개변수로 Apple Shortcuts 자동화를 조회하고 실행할 수 있는 macOS용 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "macos",
+    "apple-shortcuts",
+    "automation",
+    "desktop"
+  ],
+  "upstream_url": "https://github.com/recursechat/mcp-server-apple-shortcuts",
+  "upstream_repo": "recursechat/mcp-server-apple-shortcuts",
+  "upstream_path": ".",
+  "pinned_commit": "910a56d4965c1a39d4afb9890f21580f02f3f71d",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 358,
+    "pushed_at": "2024-12-22T03:27:15Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "PASS_WITH_NOTES: Legitimate macOS Apple Shortcuts MCP; run_shortcut uses execSync string interpolation without shell-escaping args.name or args.input."
+  }
+}
