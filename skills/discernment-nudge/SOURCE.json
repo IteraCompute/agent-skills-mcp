@@ -1,0 +1,47 @@
+{
+  "id": "discernment-nudge",
+  "name": "Discernment Nudge",
+  "kind": "skill",
+  "category": "critical-thinking-verification",
+  "summary": "Appends 2-3 targeted follow-up questions after substantive AI advice or analysis to help users verify facts, probe assumptions, and spot missing context.",
+  "i18n": {
+    "zh-CN": {
+      "name": "审慎核查提示 (Discernment Nudge)",
+      "summary": "在给出实质性建议或分析后附带 2-3 个具体追问，引导用户核查关键事实、审视推理假设并补充缺失上下文。"
+    },
+    "ja": {
+      "name": "批判的検証ナッジ (Discernment Nudge)",
+      "summary": "実質的な助言や分析の末尾に2〜3個の具体的な確認質問を添え、利用者が事実確認・前提検証・文脈不足に気づけるよう支援します。"
+    },
+    "ko": {
+      "name": "비판적 검토 넛지 (Discernment Nudge)",
+      "summary": "실질적인 조언이나 분석 끝에 2~3개의 구체적 후속 질문을 덧붙여 사용자가 사실 확인, 가정 점검 및 누락된 맥락을 파악하도록 돕습니다."
+    }
+  },
+  "tags": [
+    "fact-checking",
+    "critical-thinking",
+    "ai-fluency",
+    "verification",
+    "anthropic"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/discernment-nudge",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/discernment-nudge",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Zero preflight findings; pure instruction skill promoting critical fact-checking and assumption reflection with no scripts or external calls."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "react-best-practices",
+  "name": "Vercel React Best Practices",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Vercel Engineering performance guide with 70 React and Next.js rules covering waterfalls, bundles, SSR/RSC, and rendering.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Vercel React 最佳实践",
+      "summary": "包含 70 条规则的 React 与 Next.js 性能优化指南，涵盖消除请求瀑布、包体积优化、服务端渲染与重渲染优化。"
+    },
+    "ja": {
+      "name": "Vercel React ベストプラクティス",
+      "summary": "ウォーターフォール解消、バンドル最適化、SSR/RSC、再レンダリング対策など 70 項目の React / Next.js 最適化ガイド。"
+    },
+    "ko": {
+      "name": "Vercel React 모범 사례",
+      "summary": "워터폴 제거, 번들 최적화, SSR/RSC 및 리렌더링 개선 등 70개 규칙을 담은 React/Next.js 성능 가이드."
+    }
+  },
+  "tags": [
+    "react",
+    "nextjs",
+    "performance",
+    "rsc",
+    "bundle-optimization"
+  ],
+  "upstream_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+  "upstream_repo": "vercel-labs/agent-skills",
+  "upstream_path": "skills/react-best-practices",
+  "pinned_commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 35322,
+    "pushed_at": "2026-11-20T19:20:13Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown React/Next.js performance rules; safe code examples, notes repo-level NOASSERTION license."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "expo-design-system",
+  "name": "Expo Design System",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Create and audit Expo app design systems with semantic tokens, typography ramps, reusable primitives, and native anti-pattern checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 设计系统",
+      "summary": "使用语义化令牌、排版规范、可复用组件约定及原生反模式审计来构建与维护 Expo 应用设计系统。"
+    },
+    "ja": {
+      "name": "Expo デザインシステム",
+      "summary": "セマンティックトークン、タイポグラフィ、再利用可能なコンポーネント規約、ネイティブUIアンチパターン監査を用いてExpoアプリのデザインシステムを構築・維持します。"
+    },
+    "ko": {
+      "name": "Expo 디자인 시스템",
+      "summary": "시맨틱 토큰, 타이포그래피, 재사용 컴포넌트 규칙 및 네이티브 안티패턴 감사를 통해 Expo 앱 디자인 시스템을 구축하고 관리합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "react-native",
+    "design-system",
+    "design-tokens",
+    "ui",
+    "mobile"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-design-system",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-design-system",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean documentation-only Expo design system skill (MIT license, 0 preflight findings)."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "16d7f7f1bb47bc02fa2a816280403bfaccd24e436672cd1503670fcc2a42fd26",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/audit.md": "a0ead76ab904c119a1353d8d91b9138144a97da43fdff683f291f2d45d868915",
+    "references/native-slop.md": "5662bd04ac2d6367fc4ca3ae355ec1b970752dcd8693a099a5e0792227eb09c1",
+    "SKILL.md": "102e7d2cee193dc4e1dd06796a142106c7d5cc5a435791a031e3036e8200e635"
+  }
+}

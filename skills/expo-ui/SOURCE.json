@@ -1,0 +1,57 @@
+{
+  "id": "expo-ui",
+  "name": "Expo UI",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Build native SwiftUI and Jetpack Compose UIs with @expo/ui universal components, platform layers, and drop-in community replacements.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo UI 原生界面组件",
+      "summary": "使用 @expo/ui 构建 iOS SwiftUI 与 Android Jetpack Compose 原生界面的指南，包含跨平台通用组件及本地组件列表脚本。"
+    },
+    "ja": {
+      "name": "Expo UI (@expo/ui)",
+      "summary": "@expo/ui を用いた SwiftUI / Jetpack Compose ネイティブ UI 構築ガイド。ユニバーサルコンポーネントと型定義検査スクリプトを提供します。"
+    },
+    "ko": {
+      "name": "Expo UI (@expo/ui)",
+      "summary": "@expo/ui로 SwiftUI 및 Jetpack Compose 기반 네이티브 UI를 구현하는 가이드입니다. 범용 컴포넌트와 로컬 타입 조회 스크립트를 제공합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "expo-ui",
+    "swiftui",
+    "jetpack-compose",
+    "native-ui"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-ui",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-ui",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean @expo/ui skill with read-only local TypeScript definition parser script; zero preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "abe551630c5975e13cd06a55a698a880b0663b63436966abdd50053fcccafe5a",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/drop-in-replacements.md": "0929fb52954dd0a359a2925a23c392f650d0976f25d93bca190e5b9ff200373f",
+    "references/jetpack-compose.md": "7322bb663fa260b3521c092f425e5d27589bd87e6a6a653e8864bd6f5f9ad749",
+    "references/swift-ui.md": "9b2727190bd49dd5ddd495ce702745f9490bd7ed9a42d9bd9c7cb75219084f8e",
+    "references/universal.md": "9b015890560b41c535f44cf65528acee6bd1a98485e43e240aa4cd89da714d59",
+    "scripts/list-components.js": "cbc16cdbb2b924a3d73898e1baa3f9c5c634f513383d1a531b2d9ff6f2171f4c",
+    "SKILL.md": "c859c225a553ea16adb5d42146db405983adf01325c8164f03686679931d79ab"
+  }
+}

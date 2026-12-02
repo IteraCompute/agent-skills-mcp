@@ -1,0 +1,48 @@
+{
+  "id": "canvas-design",
+  "name": "Canvas Design",
+  "kind": "skill",
+  "category": "image-generation-design",
+  "summary": "Crafts original museum-grade posters and static visual compositions in PNG/PDF using visual design philosophy and 81 bundled OFL font assets.",
+  "i18n": {
+    "zh-CN": {
+      "name": "画布视觉设计",
+      "summary": "结合视觉设计哲学与内置 81 个 OFL 开源字体资产，创作高水准的 PNG 与 PDF 海报及静态视觉艺术作品。"
+    },
+    "ja": {
+      "name": "キャンバスデザイン",
+      "summary": "視覚デザイン哲学と同梱の 81 個の OFL フォント資産を活用し、PNG・PDF 形式のオリジナルポスターやアート作品を制作します。"
+    },
+    "ko": {
+      "name": "캔버스 디자인",
+      "summary": "시각 디자인 철학과 번들된 81개 OFL 폰트 에셋을 활용해 고품격 PNG 및 PDF 포스터·아트워크를 제작합니다."
+    }
+  },
+  "tags": [
+    "graphic-design",
+    "poster",
+    "pdf",
+    "png",
+    "typography",
+    "visual-art"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/canvas-design",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Zero preflight findings; contains SKILL.md visual design guide and 81 OFL-licensed .ttf/.txt font assets with no executable code."
+  }
+}

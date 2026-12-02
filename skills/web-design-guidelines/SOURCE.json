@@ -1,0 +1,47 @@
+{
+  "id": "web-design-guidelines",
+  "name": "Web Design Guidelines",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Review UI code for compliance with bundled Vercel Web Interface Guidelines covering accessibility, focus, forms, motion, performance, and i18n.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Web 界面设计规范评审",
+      "summary": "依据本地内置的 Vercel Web Interface Guidelines，审查 UI 代码在无障碍、焦点、表单、动效、性能与国际化方面的合规性。"
+    },
+    "ja": {
+      "name": "Web デザインガイドライン監査",
+      "summary": "バンドル済みの Vercel Web Interface Guidelines に基づき、アクセシビリティ・フォーカス・フォーム・性能・i18n をレビューするスキル。"
+    },
+    "ko": {
+      "name": "웹 디자인 가이드라인 감사",
+      "summary": "번들된 Vercel Web Interface Guidelines를 기준으로 접근성, 포커스, 폼, 모션, 성능 및 i18n 준수 여부를 검토하는 스킬."
+    }
+  },
+  "tags": [
+    "web-design",
+    "accessibility",
+    "ui-review",
+    "ux",
+    "vercel"
+  ],
+  "upstream_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+  "upstream_repo": "vercel-labs/agent-skills",
+  "upstream_path": "skills/web-design-guidelines",
+  "pinned_commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 35322,
+    "pushed_at": "2026-11-20T19:20:13Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean UI/accessibility audit skill with locally bundled, SHA-256 pinned ruleset and 0 preflight findings."
+  }
+}

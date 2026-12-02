@@ -1,0 +1,53 @@
+{
+  "id": "eas-update",
+  "name": "EAS Update",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Configure, publish, test, and debug over-the-air JavaScript and asset updates using expo-updates and EAS CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EAS Update (热更新)",
+      "summary": "使用 expo-updates 和 EAS CLI 配置、发布、测试并排查 OTA JavaScript 与资源热更新。"
+    },
+    "ja": {
+      "name": "EAS Update (OTA 更新)",
+      "summary": "expo-updates と EAS CLI を用いて OTA JavaScript/アセット更新の設定・配信・テスト・デバッグを行います。"
+    },
+    "ko": {
+      "name": "EAS Update (OTA 업데이트)",
+      "summary": "expo-updates와 EAS CLI로 OTA JavaScript 및 에셋 업데이트를 구성·배포·테스트·디버깅합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "eas",
+    "ota",
+    "expo-updates",
+    "react-native",
+    "mobile"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-update",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/eas-update",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official MIT-licensed Expo OTA update skill with explicit production-publish confirmation guardrails; 0 preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "48f0ee3e4944d2ce2fa29ddfb574671772c8db14d039f478e7c95b98949e82fb",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "SKILL.md": "297471543f5c68c0dd22f6f70d457e12c9fb4c46ebe6575399d0d36c4f24cfab"
+  }
+}

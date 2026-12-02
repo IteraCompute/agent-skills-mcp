@@ -1,0 +1,60 @@
+{
+  "id": "expo-mascot",
+  "name": "Expo Mascot",
+  "kind": "skill",
+  "category": "image-generation-design",
+  "summary": "Design, rig, and animate customizable 2D mascots for Expo apps with concept sheets, transparent WebP assets, Rive outfits, and React Native integration.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 吉祥物设计与 Rive 动画",
+      "summary": "为 Expo 应用创建可定制 2D 吉祥物，涵盖概念九宫格、透明 WebP 素材、Rive 骨骼绑定、换装及 React Native 集成。"
+    },
+    "ja": {
+      "name": "Expo マスコット設計・Rive アニメーション",
+      "summary": "コンセプトシート、透過 WebP 素材、Rive リグと衣装バインド、React Native 組み込みまで Expo 用 2D マスコット制作を支援します。"
+    },
+    "ko": {
+      "name": "Expo 마스코트 디자인 및 Rive 애니메이션",
+      "summary": "콘셉트 시트, 투명 WebP 에셋, Rive 리깅과 의상 바인딩, React Native 화면 연동까지 Expo 앱용 2D 마스코트 제작을 안내합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "rive",
+    "mascot",
+    "2d-animation",
+    "webp",
+    "react-native"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo-experiments/skills/expo-mascot",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo-experiments/skills/expo-mascot",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean official Expo skill for 2D mascot generation, Rive rigging/animation, and React Native integration; 0 preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "69b98536c02c1b254c7c24375ba77b76f17d2ddea40ae8d3d5bdeb1615041ed6",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/add-mascot-idle-motion.md": "902f0c4c8d41d6a45814b8da10a7bad1e6d1b8c84d362d7306e29ace1a226bd4",
+    "references/add-to-expo-screen.md": "43c9587c2f3b1f65a710735a6f455078c24c7afca08c15c23cdbdadbf7e1aca7",
+    "references/bind-rive-outfit.md": "1ae8279810a16c828d60e4c6eefd0dd0cb9c2dec89af3f1578130a130cbaf2db",
+    "references/create-base-image.md": "c3b5409766a3e286f54f35a936cde56ce42e37ef0cdcfc5e4d76932c5188dda5",
+    "references/create-outfit-image.md": "0050372de146e58d0d8442f6a953f5cdb2278aa05624dfa551a1d965ca9fef5c",
+    "references/mascot-image-sheet.md": "c177a2d939b6b75bd03c2757f7f7df2596f419c32175e4e9d43269dd2eefe9aa",
+    "references/set-up-rive-project.md": "3f00bc8be5d9664df6beb58f3b5747101034b352865caf1c1fb02433d7560878",
+    "SKILL.md": "34f87a2dbf099b7fb8eccdef62416deb74aa85b370e48295d371f1163e780528"
+  }
+}

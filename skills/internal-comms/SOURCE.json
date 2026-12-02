@@ -1,0 +1,47 @@
+{
+  "id": "internal-comms",
+  "name": "Internal Communications",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Templates and guidelines for drafting company internal communications including 3P status updates, newsletters, leadership FAQs, and general announcements.",
+  "i18n": {
+    "zh-CN": {
+      "name": "企业内部沟通撰写指南",
+      "summary": "用于撰写公司内部沟通内容（3P 周报、全员简报、常见问题解答及常规公告）的格式规范与示例模板。"
+    },
+    "ja": {
+      "name": "社内コミュニケーション作成支援",
+      "summary": "3P 週報、全社ニュースレター、社内 FAQ、一般アナウンスを作成するための社内広報フォーマット・執筆ガイド。"
+    },
+    "ko": {
+      "name": "사내 커뮤니케이션 작성 지원",
+      "summary": "3P 주간 보고, 사내 뉴스레터, FAQ 답변 및 일반 사내 공지를 일관된 형식으로 작성하기 위한 가이드와 템플릿."
+    }
+  },
+  "tags": [
+    "internal-comms",
+    "newsletter",
+    "3p-update",
+    "faq",
+    "templates"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/internal-comms",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 internal communications templates; no scripts or secrets."
+  }
+}

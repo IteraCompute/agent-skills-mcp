@@ -1,0 +1,47 @@
+{
+  "id": "pdf",
+  "name": "PDF Processing & Forms",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Comprehensive PDF toolkit for text/table extraction, merging, splitting, OCR, creation, and fillable or annotated PDF form filling via Python and CLI tools.",
+  "i18n": {
+    "zh-CN": {
+      "name": "PDF 处理与表单填写工具集",
+      "summary": "基于 Python 与命令行工具的全面 PDF 处理方案，涵盖文本/表格提取、合并拆分、OCR 识别、生成及可填/批注表单填写。"
+    },
+    "ja": {
+      "name": "PDF 処理・フォーム入力ガイド",
+      "summary": "Python と CLI ツールを用いて PDF の抽出、結合・分割、OCR、作成、入力可能/注釈フォーム記入を行う包括的スキル。"
+    },
+    "ko": {
+      "name": "PDF 처리 및 양식 작성 도구",
+      "summary": "Python과 CLI 도구를 사용해 PDF 텍스트·표 추출, 병합·분할, OCR, 생성 및 입력/주석 양식 작성을 수행하는 종합 가이드."
+    }
+  },
+  "tags": [
+    "pdf",
+    "pypdf",
+    "pdfplumber",
+    "ocr",
+    "pdf-forms"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/pdf",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 PDF processing & form-filling skill; local Python/CLI operations only."
+  }
+}

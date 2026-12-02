@@ -1,0 +1,58 @@
+{
+  "id": "eas-observe",
+  "name": "EAS Observe",
+  "kind": "skill",
+  "category": "monitoring-observability",
+  "summary": "Instrument Expo apps with expo-observe and query startup, navigation, event, crash, and trace telemetry via EAS CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EAS Observe 可观测性",
+      "summary": "为 Expo 项目接入 expo-observe，并通过 EAS CLI 查询启动、路由、自定义事件、报错与网络链路追踪数据。"
+    },
+    "ja": {
+      "name": "EAS Observe 監視・計測",
+      "summary": "expo-observe を導入し、EAS CLI で起動・画面遷移・イベント・エラー・ネットワークトレースを調査します。"
+    },
+    "ko": {
+      "name": "EAS Observe 모니터링",
+      "summary": "expo-observe를 설정하고 EAS CLI로 앱 시작, 라우트, 커스텀 이벤트, 오류 및 네트워크 트레이스를 조회합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "eas",
+    "observability",
+    "telemetry",
+    "performance",
+    "error-tracking"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-observe",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/eas-observe",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official MIT-licensed Expo observability skill; documents PII filtering and redaction practices; 0 preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "edbff7468c2857b944a831ffec6848d9f97d24120cc66110a4e012f9eea94b6d",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/library-integrations.md": "485566d30ab1299b7f9684f25ec0e5defa0084294532a9eb9412ff8fab063f60",
+    "references/metrics.md": "a9520d68dc62ccf804f40ce87176084b2d911299acb8b18800406ff1a0907e3f",
+    "references/queries.md": "654b11436b2e2bbb7f62267fa52c8212d5e600bff8538269876489d3fed020cb",
+    "references/setup.md": "38e29b01aad6457c0ffc11cacdeb1f7480aa2e1baa4278f566ca0f4532656972",
+    "references/third-party.md": "aab3d4f4290189efdee87148f0566ceb411062549e87cf5b5582eb7166fcdc05",
+    "SKILL.md": "5ebf59f90e7e680f32c6272c8c2f286b691ea170873d0aaba3c5da05ebff425f"
+  }
+}

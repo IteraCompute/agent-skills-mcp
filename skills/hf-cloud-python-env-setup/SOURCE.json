@@ -1,0 +1,55 @@
+{
+  "id": "hf-cloud-python-env-setup",
+  "name": "SageMaker Python Environment Setup",
+  "kind": "skill",
+  "category": "devops-cloud-infra",
+  "summary": "Set up an isolated Python 3.10-3.12 virtualenv with uv or venv and latest boto3/awscli for AWS SageMaker workflows.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SageMaker Python 隔离环境配置",
+      "summary": "使用 uv 或 venv 为 AWS SageMaker 工作流创建隔离的 Python 3.10–3.12 虚拟环境，并安装最新 boto3 与 awscli。"
+    },
+    "ja": {
+      "name": "SageMaker 用 Python 環境セットアップ",
+      "summary": "uv または venv を使って SageMaker / AWS 向けの隔離された Python 3.10–3.12 環境と最新の boto3・awscli を構築します。"
+    },
+    "ko": {
+      "name": "SageMaker용 Python 환경 설정",
+      "summary": "uv 또는 venv를 사용해 SageMaker/AWS 작업용 격리된 Python 3.10–3.12 가상 환경과 최신 boto3·awscli를 구성합니다."
+    }
+  },
+  "tags": [
+    "aws",
+    "sagemaker",
+    "python",
+    "virtualenv",
+    "uv",
+    "boto3"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/hf-cloud-python-env-setup",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/hf-cloud-python-env-setup",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 skill from huggingface/skills; 0 preflight findings. Intentionally installs unpinned boto3/awscli into an isolated .venv."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "requirements.txt": "61b04600d76456637412f3c6abf2f18250fed32399031d46985d17164e8ad617",
+    "scripts/check_versions.py": "60e5c0cdd8443d2be1e09adb2cd0b02bef19c68748535793e1e632ac7c53ca48",
+    "scripts/setup_env.py": "2656f04db77e1f755e5b14ee44f925606be5a42bc4bfe353c5eb7989b0d9f682",
+    "SKILL.md": "c5d108b134dc5237ec63fbbb3200717853f2c5281ab33b7a2f1576b46a4d0fe8"
+  }
+}

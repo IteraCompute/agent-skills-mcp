@@ -1,0 +1,50 @@
+{
+  "id": "stripe-docs",
+  "name": "Stripe Docs Lookup",
+  "kind": "skill",
+  "category": "payment-ecommerce",
+  "summary": "Read and search Stripe documentation and API references directly from the terminal via the Stripe CLI, including gated docs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Stripe 文档查询",
+      "summary": "通过 Stripe CLI 直接在终端检索和阅读 Stripe 官方文档与 API 参考（含权限受限文档）。"
+    },
+    "ja": {
+      "name": "Stripe ドキュメント検索",
+      "summary": "Stripe CLIの `stripe docs` を使って、制限付きドキュメントを含むStripe公式文書やAPIリファレンスを端末から検索・閲覧します。"
+    },
+    "ko": {
+      "name": "Stripe 문서 조회",
+      "summary": "Stripe CLI를 통해 제한된 문서를 포함한 Stripe 공식 문서와 API 레퍼런스를 터미널에서 검색하고 조회합니다."
+    }
+  },
+  "tags": [
+    "stripe",
+    "documentation",
+    "cli",
+    "api-reference"
+  ],
+  "upstream_url": "https://github.com/stripe/ai/tree/main/providers/agent-plugins/plugin/skills/stripe-docs",
+  "upstream_repo": "stripe/ai",
+  "upstream_path": "providers/agent-plugins/plugin/skills/stripe-docs",
+  "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 2107,
+    "pushed_at": "2026-12-01T22:07:02Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean minimal skill wrapping read-only `stripe docs` CLI commands with explicit allowed-tools scope."
+  },
+  "file_sha256": {
+    "LICENSE": "04460ff88cf26c5801e062b9b2847bfebd3f08c1432f97dc0124edfbbb6d671b",
+    "SKILL.md": "af38e784edcdb2f1b273825705c749c1fb3a2614a25875d0705abde02eaa603f"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "expo-native-ui",
+  "name": "Expo Native UI",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Design native-feeling Expo screens following Apple HIG and Material 3 with semantic colors, SF Symbols, media, storage, and visual effects.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 原生界面",
+      "summary": "遵循 Apple HIG 与 Material 3 规范，使用语义化颜色、SF Symbols、原生控件、媒体能力与视觉效果构建原生感 Expo 界面。"
+    },
+    "ja": {
+      "name": "Expo ネイティブUI",
+      "summary": "Apple HIGやMaterial 3に準拠し、セマンティックカラーやSF Symbols、ネイティブ操作部品、メディア、視覚効果を備えたExpo画面を構築します。"
+    },
+    "ko": {
+      "name": "Expo 네이티브 UI",
+      "summary": "Apple HIG와 Material 3에 맞춰 시맨틱 컬러, SF Symbols, 네이티브 컨트롤, 미디어 및 시각 효과를 갖춘 Expo 화면을 구현합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "react-native",
+    "native-ui",
+    "ios-hig",
+    "material-design",
+    "mobile-ui"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-native-ui",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-native-ui",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Expo native UI guidelines skill (MIT license, 0 preflight findings)."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "90bf5d66b1038913fea37bd6d57292eb6ecd0e0ee3b2bc3e283facc033f4b2b0",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/controls.md": "6ec427731a65ffd66b745733665bb2c00992750c7d3710893d1bbf70b427d541",
+    "references/gradients.md": "63ced0392f67c41bf90e726613d139a389db609799bfcb91124e6e69b9a66e70",
+    "references/icons.md": "2c0622d8a3f61626a72fa7829d3044f3391cbd8ca91806f4752926cf4e66be59",
+    "references/media.md": "c964182dfbcaa5eef00b947e0425f5a39ee2cfc1b2a4e251ba51fc823e87b0dc",
+    "references/storage.md": "265e8bc21adcd698062f18fa442e0e07e99e67868576f18aac2112e5381ffbf1",
+    "references/visual-effects.md": "dcdcaa5e0bf5c20341455e39d91312ca5f3034391908f77eb2e577044283adcc",
+    "references/webgpu-three.md": "449ef32f223b52bb2a028f031ddf167653432d47a518001852b7544e7d707a06",
+    "SKILL.md": "7250962e166a8f4f7e36a359ff020bc852aeda5dd46679d5e261c6edc5fbb97e"
+  }
+}

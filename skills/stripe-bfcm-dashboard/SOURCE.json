@@ -1,0 +1,54 @@
+{
+  "id": "stripe-bfcm-dashboard",
+  "name": "Stripe BFCM Dashboard",
+  "kind": "skill",
+  "category": "data-analysis-visualization",
+  "summary": "Build a 2026 BFCM payments, customer, and recurring revenue dashboard via Stripe MCP Analytics and Query Runs APIs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Stripe BFCM 销售看板",
+      "summary": "通过 Stripe MCP 的 Analytics 与 Query Runs API 构建 2026 黑五网一支付、客户与订阅收入可视化看板。"
+    },
+    "ja": {
+      "name": "Stripe BFCM ダッシュボード",
+      "summary": "Stripe MCPのAnalyticsとQuery Runs APIを使い、2026年BFCM期間の決済・顧客・継続収益ダッシュボードを構築します。"
+    },
+    "ko": {
+      "name": "Stripe BFCM 대시보드",
+      "summary": "Stripe MCP Analytics 및 Query Runs API를 활용해 2026 BFCM 시즌 결제·고객·반복 매출 대시보드를 생성합니다."
+    }
+  },
+  "tags": [
+    "stripe",
+    "dashboard",
+    "analytics",
+    "bfcm",
+    "visualization"
+  ],
+  "upstream_url": "https://github.com/stripe/ai/tree/main/providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard",
+  "upstream_repo": "stripe/ai",
+  "upstream_path": "providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard",
+  "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 2107,
+    "pushed_at": "2026-12-01T22:07:02Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean read-only Stripe MCP BI dashboard skill; note 2026 BFCM scope and optional @stripe/charts CDN fallback."
+  },
+  "file_sha256": {
+    "LICENSE": "04460ff88cf26c5801e062b9b2847bfebd3f08c1432f97dc0124edfbbb6d671b",
+    "references/dashboard-design.md": "721633920d7745755ac796c3a8388b37a8feb742a5ceb3170a08c1d2b6f15547",
+    "references/dashboard-output.md": "37f75bc9a71df03b98874e5be2a200c11630a378d71576bc5571be390541383d",
+    "references/queries.md": "55d75613abecbe569814bd875684d4c1840fa401443874e651279b947654eec0",
+    "SKILL.md": "b5c9dd7535dcb160abb19cf8a4ecd5174f122ee8132b4c7f50680d58c5d7c338"
+  }
+}

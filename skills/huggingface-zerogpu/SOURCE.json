@@ -1,0 +1,56 @@
+{
+  "id": "huggingface-zerogpu",
+  "name": "Hugging Face ZeroGPU",
+  "kind": "skill",
+  "category": "ai-ml-model-ops",
+  "summary": "Best practices for Gradio ML demos on Hugging Face Spaces ZeroGPU, covering @spaces.GPU, quotas, pickle isolation, concurrency, and CUDA wheels.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Hugging Face ZeroGPU 开发指南",
+      "summary": "面向 Hugging Face Spaces ZeroGPU Gradio 演示的工程指南，涵盖 @spaces.GPU、配额控制、Pickle 进程隔离、并发安全与 CUDA 依赖约束。"
+    },
+    "ja": {
+      "name": "Hugging Face ZeroGPU 開発ガイド",
+      "summary": "Hugging Face Spaces ZeroGPU上のGradio MLデモ向けに、@spaces.GPU、クォータ管理、Pickleプロセス分離、並行性、CUDAホイール制約を解説します。"
+    },
+    "ko": {
+      "name": "Hugging Face ZeroGPU 개발 가이드",
+      "summary": "Hugging Face Spaces ZeroGPU 기반 Gradio ML 데모를 위한 @spaces.GPU, 할당량, Pickle 프로세스 격리, 동시성 및 CUDA 휠 제약을 안내합니다."
+    }
+  },
+  "tags": [
+    "huggingface",
+    "zerogpu",
+    "gradio",
+    "spaces",
+    "cuda",
+    "gpu-inference"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-zerogpu",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/huggingface-zerogpu",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Official HF ZeroGPU documentation skill (Apache-2.0) with 0 preflight findings. Safe architectural guidance for @spaces.GPU Gradio Spaces."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "references/concurrency.md": "b53d9ee64596730dc7879ffe7b1d37ce2759345092ad711b33ad921b67d27c22",
+    "references/cuda-and-deps.md": "8a0461e7d46dd5b89bb66e34c7785f4279ba65a6e5a8dddbaba7bf6beb4d51c7",
+    "references/how-quota-works.md": "0d87d16e65cb2246fc1b1ef77f313f08356ed41526db73d2aaf4df0bd7338591",
+    "references/how-zerogpu-works.md": "649e2bfa6752d794452e76dfe9ce5a0127f8413e98eda80e9f70519443d7a7d0",
+    "SKILL.md": "829659aec34224970fe7ed619729fdc7849fc5dd696e2000256c3ee0b517eff7"
+  }
+}

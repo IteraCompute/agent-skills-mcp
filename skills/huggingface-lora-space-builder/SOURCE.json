@@ -1,0 +1,58 @@
+{
+  "id": "huggingface-lora-space-builder",
+  "name": "Hugging Face LoRA Space Builder",
+  "kind": "skill",
+  "category": "ai-ml-model-ops",
+  "summary": "Design, build, publish, and smoke-test tailored ZeroGPU Gradio Spaces for Hugging Face LoRA models across image and video diffusion pipelines.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Hugging Face LoRA Space 构建器",
+      "summary": "为图像与视频扩散模型 LoRA 权重定制设计、编写、发布并冒烟测试 ZeroGPU Gradio Space 演示应用。"
+    },
+    "ja": {
+      "name": "Hugging Face LoRA Space ビルダー",
+      "summary": "画像・動画拡散パイプライン向けの Hugging Face LoRA モデルに合わせた ZeroGPU Gradio Space を設計・生成・公開・スモークテストします。"
+    },
+    "ko": {
+      "name": "Hugging Face LoRA Space 빌더",
+      "summary": "이미지 및 비디오 디퓨전 파이프라인용 Hugging Face LoRA 모델에 맞춘 ZeroGPU Gradio Space를 설계·작성·배포하고 스모크 테스트합니다."
+    }
+  },
+  "tags": [
+    "huggingface",
+    "lora",
+    "gradio",
+    "zerogpu",
+    "diffusers"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-lora-space-builder",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/huggingface-lora-space-builder",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean instruction-only LoRA Space builder with safe token handling, private-by-default Spaces, and batched user approval."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "references/adapting-to-the-lora.md": "57baf45d4551ca2ba454b1e3bb5230f58ebf43558d61da848213cb9bb4f44f2b",
+    "references/base-models/krea-2.md": "aa53bb8abbbd954dc30cc8855ed09d36a36f739d9b1383be85a6e331eadf1ae4",
+    "references/base-models/ltx.md": "d6098a1cd094a62d2fb7e30cb034c24e2efe480cf8524a8d041b3f162bec9a8d",
+    "references/base-models/qwen-image.md": "47191d568572ce9118b57b40f4d5086a2d51429bc231eabd12ca14413ecab0c2",
+    "references/creative-mode.md": "860384cadd377ec54ceb782931cbb43edae67567e8b8c3dc84035725cb4e1119",
+    "references/tasks.md": "536d92b873d4af78eb9e68af227d933e5e261468600df9767aae996abe49e529",
+    "references/zerogpu-and-publishing.md": "816d948fadcb0591f81714ae029198b5440633c00281240a2d7ef4ab0afc248d",
+    "SKILL.md": "7192d4a44172609eb073334e0410aff1d3b9134f82b94f1329435ca7fcfa0ad2"
+  }
+}

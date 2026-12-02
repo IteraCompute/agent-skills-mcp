@@ -1,0 +1,55 @@
+{
+  "id": "supabase",
+  "name": "Supabase",
+  "kind": "skill",
+  "category": "database-storage",
+  "summary": "Official Supabase skill covering Postgres, Auth, RLS security, Edge Functions, Storage, CLI workflows, schema migrations, and MCP troubleshooting.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Supabase 全栈开发与排错指南",
+      "summary": "Supabase 官方技能，涵盖 Postgres、Auth、RLS 安全审计、Edge Functions、Storage、CLI 迁移及 MCP 排查。"
+    },
+    "ja": {
+      "name": "Supabase 開発・運用ガイド",
+      "summary": "Postgres、Auth、RLS セキュリティ、Edge Functions、Storage、CLI マイグレーション、MCP 接続トラブルシューティングを網羅する公式 Supabase スキル。"
+    },
+    "ko": {
+      "name": "Supabase 개발 및 운영 가이드",
+      "summary": "Postgres, Auth, RLS 보안, Edge Functions, Storage, CLI 마이그레이션 및 MCP 연결 문제 해결을 다루는 공식 Supabase 스킬입니다."
+    }
+  },
+  "tags": [
+    "supabase",
+    "postgresql",
+    "rls",
+    "auth",
+    "migrations",
+    "edge-functions"
+  ],
+  "upstream_url": "https://github.com/supabase/agent-skills/tree/main/skills/supabase",
+  "upstream_repo": "supabase/agent-skills",
+  "upstream_path": "skills/supabase",
+  "pinned_commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 3178,
+    "pushed_at": "2026-11-12T15:32:31Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official Supabase skill with strong RLS/token security guardrails; 0 preflight findings."
+  },
+  "file_sha256": {
+    "assets/feedback-issue-template.md": "ea211aa174c5a096fe76461f25143b8bc23f3bde3adc9e727cda38218cc8c282",
+    "CHANGELOG.md": "4b9c9387871d7888f18e9c97a7d5691ea38e333401ccdcb0161d2140cb16b2d8",
+    "LICENSE": "b65e575eb4f04a13c187d64e958321298e2ab84d67aa8428819f362056ba292c",
+    "references/skill-feedback.md": "09ad94c0291735dfc04c92557c8734fa259ec39e1d56bf2bd5c6a6529d838717",
+    "SKILL.md": "697e0e949f97621c6fc1784169eb3ccbf673747d6bb8299a52962d3d84d93dc6"
+  }
+}

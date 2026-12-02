@@ -1,0 +1,52 @@
+{
+  "id": "expo-project-structure",
+  "name": "Expo Project Structure",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Recommended folder layout and file conventions for scaffolding new Expo Router apps, separating routes, screens, components, and server helpers.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 项目目录结构",
+      "summary": "新建 Expo Router 应用的目录结构规范，涵盖纯路由 src/app、页面 screens、组件、服务端代码与平台文件组织。"
+    },
+    "ja": {
+      "name": "Expo プロジェクト構成",
+      "summary": "新規 Expo Router アプリ向けの推奨ディレクトリ構成ガイド。routes 専用の src/app、screens、components、サーバーコード分離を定義します。"
+    },
+    "ko": {
+      "name": "Expo 프로젝트 구조",
+      "summary": "신규 Expo Router 앱을 위한 권장 폴더 구조 가이드입니다. 라우트 전용 src/app, screens, components, 서버 코드 분리를 다룹니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "expo-router",
+    "project-structure",
+    "react-native",
+    "architecture"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-project-structure",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-project-structure",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure documentation skill for new Expo Router folder layout; zero preflight findings or scripts."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "cd7a9387766af254f9d8f691c332606e71273b8dd1c99c949f0934ed693878e0",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "SKILL.md": "f94db4be6c28381e36156e60d4a30d6d729f77de9cf786365d79c3b8cfaec023"
+  }
+}

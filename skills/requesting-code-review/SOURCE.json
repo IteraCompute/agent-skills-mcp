@@ -1,0 +1,52 @@
+{
+  "id": "requesting-code-review",
+  "name": "Requesting Code Review",
+  "kind": "skill",
+  "category": "code-review-refactoring",
+  "summary": "Skill and read-only reviewer prompt template for dispatching subagents to audit Git diff ranges against specs and quality standards.",
+  "i18n": {
+    "zh-CN": {
+      "name": "发起代码评审",
+      "summary": "在任务完成或合并前，使用标准化只读评审模板向子智能体分派精确 Git 变更范围与需求进行代码审查。"
+    },
+    "ja": {
+      "name": "コードレビュー依頼とテンプレート",
+      "summary": "実装完了やマージ前に専用の読み取り専用レビュアーサブエージェントへ正確な Git 差分範囲と要件を渡して品質検証するスキル。"
+    },
+    "ko": {
+      "name": "코드 리뷰 요청 및 템플릿",
+      "summary": "작업 완료나 병합 전에 읽기 전용 리뷰어 서브에이전트에게 정확한 Git 범위와 요구사항을 전달해 코드 품질을 검증하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "code-review",
+    "subagents",
+    "git-diff",
+    "quality-gate",
+    "superpowers"
+  ],
+  "upstream_url": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review",
+  "upstream_repo": "obra/superpowers",
+  "upstream_path": "skills/requesting-code-review",
+  "pinned_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 330792,
+    "pushed_at": "2026-11-28T05:13:56Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean code review request skill and read-only reviewer subagent prompt template; no scripts or security issues."
+  },
+  "file_sha256": {
+    "code-reviewer.md": "82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb",
+    "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "SKILL.md": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc"
+  }
+}

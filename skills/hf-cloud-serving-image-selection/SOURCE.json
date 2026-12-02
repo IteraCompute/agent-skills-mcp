@@ -1,0 +1,54 @@
+{
+  "id": "hf-cloud-serving-image-selection",
+  "name": "SageMaker Serving Image Selection",
+  "kind": "skill",
+  "category": "ai-ml-model-ops",
+  "summary": "Select HuggingFace or AWS Deep Learning Container URIs, CUDA AMIs, and serving configs for SageMaker LLM, embedding, and reranker deployments.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SageMaker 推理镜像选择",
+      "summary": "为 SageMaker 上的 LLM、嵌入、重排和扩散模型选择 AWS Deep Learning Container 镜像 URI、CUDA AMI 与配置。"
+    },
+    "ja": {
+      "name": "SageMaker 推論コンテナイメージ選定",
+      "summary": "LLM・埋め込み・リランカー・画像生成向けに最適な AWS DLC イメージ URI、CUDA AMI、環境変数設定を選定・ミラーリングします。"
+    },
+    "ko": {
+      "name": "SageMaker 서빙 컨테이너 이미지 선택",
+      "summary": "LLM, 임베딩, 리랭커, 확산 모델 배포를 위한 최적의 AWS DLC 이미지 URI, CUDA AMI, 환경 설정을 선택하고 미러링합니다."
+    }
+  },
+  "tags": [
+    "aws",
+    "sagemaker",
+    "ecr",
+    "vllm",
+    "tei",
+    "docker"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/hf-cloud-serving-image-selection",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/hf-cloud-serving-image-selection",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 skill from huggingface/skills; 0 preflight findings. Selects AWS DLC images and mirrors public ECR images to private ECR."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "references/model-to-image.md": "49ab6db136a53c6336ded2b92619d8057eb7ed85e6baa9bb1cde8eb2f592318d",
+    "scripts/mirror_image.py": "994fb2ed93243114baa2c33ba4805565e1a4fda15d3d6b800e28f018bcb411de",
+    "SKILL.md": "6af6adfe1cdcf7bcc061ee11e1e2cf88bae9fbb08bf79d16945ce748839c1d76"
+  }
+}

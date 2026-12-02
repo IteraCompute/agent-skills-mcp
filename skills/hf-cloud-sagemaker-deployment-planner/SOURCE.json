@@ -1,0 +1,52 @@
+{
+  "id": "hf-cloud-sagemaker-deployment-planner",
+  "name": "SageMaker Deployment Planner",
+  "kind": "skill",
+  "category": "ai-ml-model-ops",
+  "summary": "Plan Amazon SageMaker model deployments by selecting real-time, scale-to-zero, or async pathways and checking GPU quotas.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SageMaker 部署规划器",
+      "summary": "为 Amazon SageMaker 模型部署规划推理模式（实时、缩容至零、异步等），并检查 GPU 实例配额。"
+    },
+    "ja": {
+      "name": "SageMaker デプロイプランナー",
+      "summary": "リアルタイム・ゼロスケール・非同期など Amazon SageMaker の最適な推論構成を選択し、GPU クォータを確認してデプロイを計画します。"
+    },
+    "ko": {
+      "name": "SageMaker 배포 플래너",
+      "summary": "실시간, 스케일 투 제로, 비동기 등 Amazon SageMaker 모델 배포 경로를 선택하고 GPU 할당량을 확인해 배포를 계획합니다."
+    }
+  },
+  "tags": [
+    "aws",
+    "sagemaker",
+    "llm-serving",
+    "deployment-planning",
+    "huggingface",
+    "mlops"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/hf-cloud-sagemaker-deployment-planner",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/hf-cloud-sagemaker-deployment-planner",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean documentation-only Apache-2.0 skill from huggingface/skills; 0 preflight findings. Advises read-only quota check and user cost confirmation."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "SKILL.md": "2538e5f705466ef2912c07eb4311befc29940f026dfd17720242e4c976a8d8e9"
+  }
+}

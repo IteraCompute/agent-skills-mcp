@@ -1,0 +1,59 @@
+{
+  "id": "expo-module",
+  "name": "Expo Module",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Build and scaffold Expo native modules, views, lifecycle hooks, autolinking configs, and config plugins in Swift, Kotlin, and TypeScript.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 原生模块",
+      "summary": "使用 Swift、Kotlin 和 TypeScript 基于 Expo Modules API 编写与脚手架生成原生模块、原生视图、生命周期钩子及配置插件。"
+    },
+    "ja": {
+      "name": "Expo ネイティブモジュール",
+      "summary": "Swift・Kotlin・TypeScriptを用いたExpo Modules APIでネイティブモジュールやビュー、ライフサイクルフック、Config Pluginを開発します。"
+    },
+    "ko": {
+      "name": "Expo 네이티브 모듈",
+      "summary": "Swift, Kotlin, TypeScript 기반 Expo Modules API로 네이티브 모듈, 뷰, 라이프사이클 훅 및 Config Plugin을 작성합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "native-module",
+    "swift",
+    "kotlin",
+    "config-plugin",
+    "mobile"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-module",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-module",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Expo Modules API reference and scaffolding skill (MIT license, 0 preflight findings)."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "cb7a56ee8e8a36e5ed35c49dba249e70056a17c195163ba2cb9cf369e4be6d84",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/config-plugin.md": "444b8229c79cb58c4cca9ef7f01a19e0b3627e63433317d1dad676dea9fe7f4a",
+    "references/create-expo-module.md": "d292f0cd51238c2f6e1b660e16cb6a87c1fac22864759aa5fc44d298084a5bfe",
+    "references/lifecycle.md": "b54a9c6e3d2e78f5535aba936efa92cb59dc25a525e8b3b4f821d441432166bf",
+    "references/module-config.md": "de6eba495e200dc38053bfeabd8cddab2cfc3c5e88bda1a0ec6a078ec9925156",
+    "references/native-module.md": "69c7cb2cc0044f15c11a594f495aef108c227ce24134aef5f57f59712ccdffe1",
+    "references/native-view.md": "cde788f4dfad2b56be9395d76939527b43e35216fc2ed970adb24b4000a7a9f4",
+    "SKILL.md": "20c65c08d83e1aa788929ca5ffca4fa469f1279f22c2a00eb9999d11435c3d57"
+  }
+}

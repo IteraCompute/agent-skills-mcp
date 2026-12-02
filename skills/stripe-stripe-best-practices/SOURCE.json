@@ -1,0 +1,57 @@
+{
+  "id": "stripe-stripe-best-practices",
+  "name": "Stripe Integration Best Practices",
+  "kind": "skill",
+  "category": "payment-ecommerce",
+  "summary": "Guides Stripe integration architecture across Checkout Sessions, PaymentIntents, Connect v2, Billing, Tax, Treasury, and API key/webhook security.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Stripe 集成最佳实践",
+      "summary": "指导 Stripe 支付集成架构选型，涵盖 Checkout Sessions、PaymentIntents、Connect v2、Billing、税务、Treasury 与密钥/Webhook 安全规范。"
+    },
+    "ja": {
+      "name": "Stripe 統合ベストプラクティス",
+      "summary": "Checkout Sessions、PaymentIntents、Connect v2、Billing、Tax、Treasury、API キーや Webhook のセキュリティベストプラクティスを案内します。"
+    },
+    "ko": {
+      "name": "Stripe 통합 모범 사례",
+      "summary": "Checkout Sessions, PaymentIntents, Connect v2, Billing, Tax, Treasury 및 API 키·웹훅 보안 모범 사례를 안내합니다."
+    }
+  },
+  "tags": [
+    "stripe",
+    "payments",
+    "checkout",
+    "billing",
+    "security"
+  ],
+  "upstream_url": "https://github.com/stripe/ai/tree/main/providers/antigravity/plugin/skills/stripe-best-practices",
+  "upstream_repo": "stripe/ai",
+  "upstream_path": "providers/antigravity/plugin/skills/stripe-best-practices",
+  "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 2107,
+    "pushed_at": "2026-12-01T22:07:02Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed official Stripe integration best-practices skill; enforces RAKs, vaults, webhook verification, and sandboxes."
+  },
+  "file_sha256": {
+    "LICENSE": "04460ff88cf26c5801e062b9b2847bfebd3f08c1432f97dc0124edfbbb6d671b",
+    "references/billing.md": "f70be3bd4b29cce746d8cfcb037d722efd7ba29f6513f28979da6316766ad7e9",
+    "references/connect.md": "05b081c1272091e21aec92c1c7d09ac904d9b691e4a2210cab2a3b039ed4a6d6",
+    "references/payments.md": "5797b68695e6a542b17f92efd086dda970d64336ad910100c811e8415ef21586",
+    "references/security.md": "45d31cbb73b8eb0812c35354c56c6cf23440c5d5538db657268cb5873f76bec2",
+    "references/tax.md": "4d2ef3ead58ffe571c9afb13d6ca8d6694bacf24d7704b25b07e1cf73646d2f9",
+    "references/treasury.md": "ccd38ef29a654b2c59bde4d56e5537af6a89f10a7297ed0b87c3b9e9f2bb8ffa",
+    "SKILL.md": "a0e6381030507318e4e7d8063b22209e4a91f14beef7128d7c7247f283c6b773"
+  }
+}

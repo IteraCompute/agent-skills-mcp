@@ -1,0 +1,59 @@
+{
+  "id": "expo-upgrade",
+  "name": "Expo Upgrade",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Step-by-step playbook for upgrading Expo SDK versions, resolving peer dependencies, and migrating away from deprecated packages.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo SDK 升级指南",
+      "summary": "Expo SDK 版本升级与依赖修复指南，覆盖 React 19、新架构、React Compiler 适配及废弃包迁移步骤。"
+    },
+    "ja": {
+      "name": "Expo SDK アップグレード",
+      "summary": "Expo SDK のアップグレード、依存関係の修復、React 19 / React Compiler 対応、非推奨パッケージ移行のための手順ガイドです。"
+    },
+    "ko": {
+      "name": "Expo SDK 업그레이드",
+      "summary": "Expo SDK 업그레이드, 의존성 충돌 해결, React 19 및 React Compiler 적용, 지원 중단 패키지 마이그레이션 가이드입니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "sdk-upgrade",
+    "migration",
+    "react-native",
+    "dependencies"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-upgrade",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-upgrade",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Expo SDK upgrade runbook; zero preflight findings or scripts, standard local CLI commands."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "c0695e6a721f721e4d27c44df7b5adbf7602bf798862c6674ee3002c993edc20",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/expo-av-to-audio.md": "b66df7e8722339e2b0ae5e22da225e313794744eb0648303ad6cfc43632cc6a1",
+    "references/expo-av-to-video.md": "e222bf0e767baee721f7e42ce68d2c26a8b844d723e830d81cdfecac805564a2",
+    "references/native-tabs.md": "bf945b38a970a556769d1c406f8089d8ece34b5f204fe32a0e10fbedc24fff83",
+    "references/new-architecture.md": "36f823fdfec6b9e39d433fc02bdee72b1be64eab33b671de521178011ca116a3",
+    "references/react-19.md": "bf600571e38dd7d114b58e0f6ace5a560792624dcfdc49c421134cd1669a0d77",
+    "references/react-compiler.md": "ea83da7b67586798a55a792bc38e59d99e0f969389861089cbd4ee877f727568",
+    "references/react-navigation-to-expo-router.md": "089004814da29f759143eaeb9d352f35f80a6331f2b3ee0ece409dbf2f548c7a",
+    "SKILL.md": "32a77b18bba35cc155f047bdc24804dcd1890c847acf369358da2d28166ccfe0"
+  }
+}

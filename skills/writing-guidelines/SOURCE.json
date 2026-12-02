@@ -1,0 +1,47 @@
+{
+  "id": "writing-guidelines",
+  "name": "Writing Guidelines",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Review documentation and prose for Writing Guidelines compliance by fetching rules from Vercel's writing-guidelines repository.",
+  "i18n": {
+    "zh-CN": {
+      "name": "写作规范文档审查",
+      "summary": "从 Vercel writing-guidelines 仓库获取规则，审查文档和文案是否符合写作规范与语气要求。"
+    },
+    "ja": {
+      "name": "Writing Guidelines 文書レビュー",
+      "summary": "Vercel の writing-guidelines リポジトリから最新ルールを取得し、ドキュメントや文章の文体・表記準拠をレビューするスキル。"
+    },
+    "ko": {
+      "name": "Writing Guidelines 문서 검토",
+      "summary": "Vercel의 writing-guidelines 저장소에서 규칙을 가져와 문서와 산문의 문체 및 작성 가이드라인 준수 여부를 검토하는 스킬."
+    }
+  },
+  "tags": [
+    "documentation",
+    "technical-writing",
+    "prose-review",
+    "style-guide",
+    "vercel"
+  ],
+  "upstream_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/writing-guidelines",
+  "upstream_repo": "vercel-labs/agent-skills",
+  "upstream_path": "skills/writing-guidelines",
+  "pinned_commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 35322,
+    "pushed_at": "2026-11-20T19:20:13Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "No malicious code or preflight findings, but relies on unpinned runtime WebFetch from upstream main branch instead of bundled rules."
+  }
+}

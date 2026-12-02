@@ -1,0 +1,53 @@
+{
+  "id": "expo-app-clip",
+  "name": "Expo App Clip",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Add an iOS App Clip target to an Expo app with associated domains, AASA hosting, Smart App Banner, and TestFlight submission.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo App Clip 集成",
+      "summary": "为 Expo 应用添加 iOS App Clip 目标，涵盖关联域名、AASA 文件托管、智能应用横幅、元数据配置与 TestFlight 分发。"
+    },
+    "ja": {
+      "name": "Expo App Clip",
+      "summary": "Expo アプリに iOS App Clip ターゲットを追加し、AASA 設定、関連ドメイン、Smart App Banner、TestFlight 配布までを構成します。"
+    },
+    "ko": {
+      "name": "Expo App Clip",
+      "summary": "Expo 앱에 iOS App Clip 타깃을 추가하고 AASA, 연결 도메인, 스마트 앱 배너 및 TestFlight 배포를 구성합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "ios",
+    "app-clip",
+    "aasa",
+    "testflight"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-app-clip",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-app-clip",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean official Expo skill with 0 preflight findings; relies on external CLI commands (`bunx setup-safari`/`testflight`, `npx --yes ...@latest`) and Apple Developer credentials."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "81917b1829b124110741985fa32168637efcd026de504d98382ba28c582489b1",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/native-module.md": "d7c9514529016e63bba6c860d3035fcdaa16a47ec16ef94bf16ba0c691bb8f98",
+    "SKILL.md": "858e08921e470addd46c34b49abcf6eb8b042b54aec81613a779d38309e2b783"
+  }
+}

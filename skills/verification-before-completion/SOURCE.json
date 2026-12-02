@@ -1,0 +1,51 @@
+{
+  "id": "verification-before-completion",
+  "name": "Verification Before Completion",
+  "kind": "skill",
+  "category": "debugging-testing",
+  "summary": "Require fresh verification command execution and full output inspection before claiming any task, test, build, or bugfix is complete or passing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "完成前验证门禁",
+      "summary": "要求在声明任务、测试、构建或缺陷修复完成前，必须重新运行验证命令并核对完整输出。"
+    },
+    "ja": {
+      "name": "完了前検証ゲート",
+      "summary": "タスク・テスト・ビルド・バグ修正の完了を主張する前に、最新の検証コマンド実行と全出力確認を義務付けるスキル。"
+    },
+    "ko": {
+      "name": "완료 전 검증 게이트",
+      "summary": "작업, 테스트, 빌드 또는 버그 수정 완료를 보고하기 전에 최신 검증 명령 실행과 전체 출력 확인을 요구하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "verification",
+    "qa",
+    "testing",
+    "evidence-based",
+    "superpowers"
+  ],
+  "upstream_url": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion",
+  "upstream_repo": "obra/superpowers",
+  "upstream_path": "skills/verification-before-completion",
+  "pinned_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 330792,
+    "pushed_at": "2026-11-28T05:13:56Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure markdown QA verification gate requiring fresh command output before completion claims; no scripts or security issues."
+  },
+  "file_sha256": {
+    "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+  }
+}

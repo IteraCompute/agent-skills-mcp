@@ -1,0 +1,54 @@
+{
+  "id": "eas-workflows",
+  "name": "EAS Workflows",
+  "kind": "skill",
+  "category": "devops-cloud-infra",
+  "summary": "Write, edit, and validate EAS CI/CD workflow YAML files for Expo projects using official workflow schemas and syntax docs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EAS 工作流",
+      "summary": "基于官方 Schema 与文档，帮助编写、编辑和校验 Expo 项目的 EAS CI/CD 工作流 YAML 配置文件。"
+    },
+    "ja": {
+      "name": "EAS ワークフロー",
+      "summary": "Expo プロジェクト向けの EAS CI/CD ワークフロー YAML の作成・編集・検証を支援し、公式スキーマと構文ドキュメントを参照します。"
+    },
+    "ko": {
+      "name": "EAS 워크플로우",
+      "summary": "공식 스키마와 문서를 기반으로 Expo 프로젝트용 EAS CI/CD 워크플로우 YAML 작성, 편집 및 검증을 지원합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "eas-workflows",
+    "ci-cd",
+    "yaml",
+    "deployment"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-workflows",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/eas-workflows",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean official Expo skill with 0 preflight findings; `scripts/fetch.js` caches official Expo docs/schemas and `SKILL.md` uses `npx --yes ...@latest`."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "a52ee10c638c270771b8a87f4208ec3ceaee984fea64b70cfd51c72a59a70dea",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "scripts/fetch.js": "6e00c6fa7277c429c18ae211d1b6515caf2fdf500136cf297921c05d27447483",
+    "scripts/package.json": "4445d509a3dcd6a57ce4da9bfc99589659235c1354e4559c62957cb54fd6260c",
+    "SKILL.md": "9b4242b651e19808512bf2f14643233e298e3b1656cc1d7f0805ae3435197e6a"
+  }
+}

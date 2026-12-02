@@ -1,0 +1,47 @@
+{
+  "id": "vercel-cli-with-tokens",
+  "name": "Vercel CLI with Tokens",
+  "kind": "skill",
+  "category": "devops-cloud-infra",
+  "summary": "Deploy and manage Vercel projects, environment variables, domains, and logs via Vercel CLI using token-based `VERCEL_TOKEN` authentication.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Vercel CLI（令牌认证）",
+      "summary": "使用基于 `VERCEL_TOKEN` 的令牌认证通过 Vercel CLI 部署和管理项目、环境变量、域名与日志。"
+    },
+    "ja": {
+      "name": "Vercel CLI（トークン認証）",
+      "summary": "`VERCEL_TOKEN` を用いたトークン認証で Vercel CLI からデプロイ、環境変数、ドメイン、ログを管理するスキル。"
+    },
+    "ko": {
+      "name": "Vercel CLI(토큰 인증)",
+      "summary": "`VERCEL_TOKEN` 기반 토큰 인증으로 Vercel CLI를 통해 프로젝트 배포, 환경 변수, 도메인 및 로그를 관리하는 스킬."
+    }
+  },
+  "tags": [
+    "vercel",
+    "vercel-cli",
+    "deployment",
+    "devops",
+    "ci-cd"
+  ],
+  "upstream_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-cli-with-tokens",
+  "upstream_repo": "vercel-labs/agent-skills",
+  "upstream_path": "skills/vercel-cli-with-tokens",
+  "pinned_commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 35322,
+    "pushed_at": "2026-11-20T19:20:13Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean CLI deployment guide with 0 preflight findings; notes required for reading local .env tokens and executing deployment/billing CLI commands."
+  }
+}

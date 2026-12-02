@@ -1,0 +1,51 @@
+{
+  "id": "stripe-stripe-pay",
+  "name": "Stripe Pay",
+  "kind": "skill",
+  "category": "payment-ecommerce",
+  "summary": "Look up Stripe business profiles and send transfers or share payment links via `stripe pay` with dry-run and confirmation safeguards.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Stripe Pay 企业付款",
+      "summary": "通过官方 Stripe CLI（`stripe directory` 与 `stripe pay`）在严格预演与人工确认下向其他 Stripe 企业商户发起转账付款。"
+    },
+    "ja": {
+      "name": "Stripe Pay 送金ワークフロー",
+      "summary": "公式 Stripe CLI（`stripe directory` / `stripe pay`）を使い、事前確認とドライランを徹底した上で他の Stripe 事業者へ送金するスキル。"
+    },
+    "ko": {
+      "name": "Stripe Pay 송금 워크플로우",
+      "summary": "공식 Stripe CLI(`stripe directory` / `stripe pay`)로 수신자를 확인하고 드라이런 및 사용자 승인 후 다른 Stripe 비즈니스에 송금하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "stripe",
+    "payments",
+    "payouts",
+    "b2b-transfers",
+    "cli"
+  ],
+  "upstream_url": "https://github.com/stripe/ai/tree/main/providers/antigravity/plugin/skills/stripe-pay",
+  "upstream_repo": "stripe/ai",
+  "upstream_path": "providers/antigravity/plugin/skills/stripe-pay",
+  "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 2107,
+    "pushed_at": "2026-12-01T22:07:02Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official Stripe B2B payment skill (PASS_WITH_NOTES). Clean SKILL.md with strict confirmation/dry-run guardrails, but invokes real-money transfer commands (`stripe pay`)."
+  },
+  "file_sha256": {
+    "LICENSE": "04460ff88cf26c5801e062b9b2847bfebd3f08c1432f97dc0124edfbbb6d671b",
+    "SKILL.md": "9a5694730f8ca7b6e8a782110041ec4c4d6867e335863a6b47e9dd90a4aea482"
+  }
+}

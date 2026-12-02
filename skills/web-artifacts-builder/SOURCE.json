@@ -1,0 +1,48 @@
+{
+  "id": "web-artifacts-builder",
+  "name": "Web Artifacts Builder",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Scaffold and bundle multi-component React, TypeScript, Tailwind CSS, and shadcn/ui web apps into self-contained single-file HTML artifacts.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Web Artifacts 构建器（React + shadcn/ui）",
+      "summary": "基于 React、TypeScript、Tailwind CSS 与 shadcn/ui 初始化多组件前端应用，并将其打包为单文件 HTML 产物。"
+    },
+    "ja": {
+      "name": "Web アーティファクトビルダー（React + shadcn/ui）",
+      "summary": "React、TypeScript、Tailwind CSS、shadcn/ui を用いたマルチコンポーネント Web アプリを初期化し、単一 HTML ファイルへバンドルするスキル。"
+    },
+    "ko": {
+      "name": "Web 아티팩트 빌더 (React + shadcn/ui)",
+      "summary": "React, TypeScript, Tailwind CSS 및 shadcn/ui 기반의 다중 컴포넌트 웹 앱을 스캐폴딩하고 단일 HTML 파일로 번들링합니다."
+    }
+  },
+  "tags": [
+    "react",
+    "tailwindcss",
+    "shadcn-ui",
+    "vite",
+    "parcel",
+    "html-artifacts"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/web-artifacts-builder",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 React/shadcn artifact scaffolding skill from anthropics/skills; preflight 0 findings. Note: init script installs npm/pnpm packages at runtime."
+  }
+}

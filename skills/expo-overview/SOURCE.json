@@ -1,0 +1,53 @@
+{
+  "id": "expo-overview",
+  "name": "Expo Overview",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Entry-point router and shared setup rules for Expo and EAS tasks, detecting SDK versions and dispatching to specialized Expo skills.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 概览与任务路由",
+      "summary": "Expo 与 EAS 任务的入口路由技能，负责识别目标、检测 SDK 版本、应用通用环境规则并分发至对应子技能。"
+    },
+    "ja": {
+      "name": "Expo 概要・タスクルーター",
+      "summary": "Expo および EAS タスクのエントリーポイント。SDK バージョン判定、共通セットアップ規則適用、適切な leaf スキルへの振り分けを行います。"
+    },
+    "ko": {
+      "name": "Expo 개요 및 작업 라우터",
+      "summary": "Expo 및 EAS 작업의 진입점 스킬입니다. 프로젝트 SDK 버전 확인, 공통 설정 규칙 적용, 적합한 세부 스킬 라우팅을 안내합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "eas",
+    "react-native",
+    "mobile",
+    "router"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-overview",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-overview",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed Expo/EAS router skill; zero preflight findings, user-gated CLI setup and feedback."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "a488fa6e5659f702b5e27d4bcc1ab601cc64c0fc001404d64fcdef1627f81494",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/launch-without-dev-menu.md": "959c8d1397e843a0548cb9e850cca45efd24934054d85171f640754fe2be71a2",
+    "SKILL.md": "514d4f8df9187d94b3d68545397a0b51a8ef2bdec7d23ae3b051aa52ad32125b"
+  }
+}

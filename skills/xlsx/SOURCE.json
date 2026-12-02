@@ -1,0 +1,48 @@
+{
+  "id": "xlsx",
+  "name": "XLSX Spreadsheet Creation & Editing",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Create, edit, format, and recalculate .xlsx/.xlsm/.csv spreadsheets using openpyxl, pandas, and LibreOffice formula verification.",
+  "i18n": {
+    "zh-CN": {
+      "name": "XLSX 电子表格创建与编辑",
+      "summary": "使用 openpyxl、pandas 及 LibreOffice 公式重算功能创建、编辑、格式化并校验 .xlsx/.xlsm/.csv 电子表格。"
+    },
+    "ja": {
+      "name": "XLSX スプレッドシート作成・編集",
+      "summary": "openpyxl、pandas、LibreOffice 数式再計算を用いて .xlsx/.xlsm/.csv スプレッドシートを作成・編集・検証します。"
+    },
+    "ko": {
+      "name": "XLSX 스프레드시트 작성 및 편집",
+      "summary": "openpyxl, pandas 및 LibreOffice 수식 재계산을 사용하여 .xlsx/.xlsm/.csv 스프레드시트를 생성·편집·검증합니다."
+    }
+  },
+  "tags": [
+    "xlsx",
+    "excel",
+    "spreadsheets",
+    "openpyxl",
+    "pandas",
+    "libreoffice"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/xlsx",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 spreadsheet skill; local LibreOffice recalc & OOXML scripts inspected, no exfiltration or injection."
+  }
+}

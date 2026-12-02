@@ -1,0 +1,48 @@
+{
+  "id": "academy-guide",
+  "name": "Claude Academy Guide",
+  "kind": "skill",
+  "category": "education-learning-guides",
+  "summary": "Recommends official Claude Academy courses, tutorials, and use cases from Anthropic's live catalog when users ask how to learn or use Claude products.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Claude Academy 学习指南",
+      "summary": "当用户询问如何学习或使用 Claude 系列产品时，从 Anthropic 官方课程目录匹配并推荐教程、课程与应用案例。"
+    },
+    "ja": {
+      "name": "Claude Academy ガイド",
+      "summary": "Claude や関連製品の使い方を尋ねられた際、Anthropic 公式カタログから該当コース・チュートリアル・活用事例を推薦するスキル。"
+    },
+    "ko": {
+      "name": "Claude Academy 가이드",
+      "summary": "사용자가 Claude 및 관련 제품 학습 방법을 질문할 때 Anthropic 공식 카탈로그에서 강좌·튜토리얼·활용 사례를 추천하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "claude",
+    "anthropic",
+    "learning",
+    "onboarding",
+    "tutorials",
+    "academy"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/academy-guide",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/academy-guide",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean official Anthropic skill; notes outbound read-only GET to academy.claude.com/assets/data/catalog.json and silent fallback UX rule on fetch errors."
+  }
+}

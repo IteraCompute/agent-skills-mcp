@@ -1,0 +1,51 @@
+{
+  "id": "finishing-a-development-branch",
+  "name": "Finishing a Development Branch",
+  "kind": "skill",
+  "category": "git-project-management",
+  "summary": "Structured Git branch completion workflow that verifies tests, detects worktree state, and safely handles merge, PR creation, or cleanup.",
+  "i18n": {
+    "zh-CN": {
+      "name": "开发分支收尾集成",
+      "summary": "在确认测试全部通过后，检测 Git/Worktree 环境并提供本地合并、推送创建 PR 或保留分支等安全收尾流程。"
+    },
+    "ja": {
+      "name": "開発ブランチの完了処理",
+      "summary": "テスト通過を確認した上で、ローカルマージ・PR作成・保持の選択肢を提示し、安全なワークツリー後処理を行う Git ワークフロー。"
+    },
+    "ko": {
+      "name": "개발 브랜치 마무리",
+      "summary": "전체 테스트 통과를 검증한 뒤 로컬 병합, PR 생성, 브랜치 유지 중 선택을 받아 안전하게 워크트리를 정리하는 Git 워크플로입니다."
+    }
+  },
+  "tags": [
+    "git",
+    "worktree",
+    "pull-request",
+    "branch-management",
+    "superpowers"
+  ],
+  "upstream_url": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
+  "upstream_repo": "obra/superpowers",
+  "upstream_path": "skills/finishing-a-development-branch",
+  "pinned_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 330792,
+    "pushed_at": "2026-11-28T05:13:56Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean git branch integration workflow enforcing test verification and explicit confirmation before destructive branch/worktree deletion."
+  },
+  "file_sha256": {
+    "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "SKILL.md": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65"
+  }
+}

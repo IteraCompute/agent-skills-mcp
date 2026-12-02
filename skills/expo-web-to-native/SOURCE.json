@@ -1,0 +1,56 @@
+{
+  "id": "expo-web-to-native",
+  "name": "Expo Web to Native",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "End-to-end strangler-fig playbook to migrate web React apps into native iOS and Android Expo apps with @expo/ui and Expo Router.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Web React 迁移至 Expo 原生应用",
+      "summary": "将 Next.js/Vite/CRA 等 Web React 应用渐进式迁移并重构为 Expo 原生 iOS/Android 应用的全流程指南。"
+    },
+    "ja": {
+      "name": "Web から Expo ネイティブ移行",
+      "summary": "Next.js・Vite などの Web React アプリを段階的に Expo ネイティブ iOS/Android アプリへ移行・再設計する実践ガイドです。"
+    },
+    "ko": {
+      "name": "웹에서 Expo 네이티브로 마이그레이션",
+      "summary": "Next.js·Vite 등 웹 React 앱을 단계적으로 Expo 네이티브 iOS/Android 앱으로 전환·재설계하는 마이그레이션 가이드입니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "migration",
+    "web-to-native",
+    "react-native",
+    "expo-router"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-web-to-native",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-web-to-native",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean web-to-native Expo migration playbook; zero preflight findings, user-gated CLI tool checks."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "94f4c4510b2f5655046887b4a31dcee99c453519c4caee82864630d5982083bd",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/false-friends.md": "a6e526bee7e26651ac505e515f3be0aa87a9f71b1f8fb4ccba770fd708d1829a",
+    "references/native-patterns.md": "ca222d56944858c7608b941a4b4623ab537abfd4f6a3b9473fd15e8e96bf80a3",
+    "references/run-as-goal.md": "f565f2fd5ca10573990b42acaf0379202c6bc79fb574930d6bc4be5d24d6a944",
+    "references/verify-on-device.md": "628802f4c0e6d70c28384ee68cf3e3f38b8dd4dd1076e8045e75471ee293b28b",
+    "SKILL.md": "aab0eec3ae17cf9292f128f6c847b5abd1c75f34981125982e02d61078347a60"
+  }
+}

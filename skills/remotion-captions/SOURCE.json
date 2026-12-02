@@ -1,0 +1,48 @@
+{
+  "id": "remotion-captions",
+  "name": "Remotion Captions",
+  "kind": "skill",
+  "category": "video-creation",
+  "summary": "Official Remotion skill for transcribing audio with Whisper WebGPU, importing SRT files, and displaying or animating editable captions.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Remotion 字幕与转录",
+      "summary": "官方 Remotion 技能，用于通过 Whisper WebGPU 转录音频、导入 SRT 字幕以及在视频中展示和制作可编辑字幕动画。"
+    },
+    "ja": {
+      "name": "Remotion 字幕・文字起こし",
+      "summary": "Whisper WebGPUによる音声文字起こし、SRT取り込み、Studio編集可能な字幕表示・アニメーションを行う公式Remotionスキル。"
+    },
+    "ko": {
+      "name": "Remotion 자막 및 전사",
+      "summary": "Whisper WebGPU 오디오 전사, SRT 가져오기 및 편집 가능한 자막 표시·애니메이션을 지원하는 공식 Remotion 스킬입니다."
+    }
+  },
+  "tags": [
+    "remotion",
+    "captions",
+    "subtitles",
+    "whisper",
+    "srt",
+    "video-creation"
+  ],
+  "upstream_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-captions",
+  "upstream_repo": "remotion-dev/skills",
+  "upstream_path": "skills/remotion-captions",
+  "pinned_commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8577,
+    "pushed_at": "2026-11-30T15:04:44Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean official Remotion skill; note NOASSERTION repo license and Whisper model/package downloads."
+  }
+}
