@@ -1,0 +1,50 @@
+{
+  "id": "ab-test-analysis",
+  "name": "A/B Test Analysis",
+  "kind": "skill",
+  "category": "data-analysis-visualization",
+  "summary": "Analyze A/B test results using statistical significance, sample size validation, confidence intervals, guardrails, and ship/stop recommendations.",
+  "i18n": {
+    "zh-CN": {
+      "name": "A/B 测试分析",
+      "summary": "通过统计显著性检验、样本量校验、置信区间与护栏指标评估 A/B 测试结果，并给出上线、延长或停止建议。"
+    },
+    "ja": {
+      "name": "A/B テスト分析",
+      "summary": "統計的有意性検定、サンプルサイズ検証、信頼区間、ガードレール指標を用いて A/B テスト結果を評価し意思決定を支援するスキル。"
+    },
+    "ko": {
+      "name": "A/B 테스트 분석",
+      "summary": "통계적 유의성, 표본 크기 검증, 신뢰구간, 가드레일 지표를 기반으로 A/B 테스트 결과를 평가하고 출시 여부를 권고하는 스킬."
+    }
+  },
+  "tags": [
+    "ab-testing",
+    "statistics",
+    "experimentation",
+    "product-analytics"
+  ],
+  "upstream_url": "https://github.com/phuryn/pm-skills/tree/main/pm-data-analytics/skills/ab-test-analysis",
+  "upstream_repo": "phuryn/pm-skills",
+  "upstream_path": "pm-data-analytics/skills/ab-test-analysis",
+  "pinned_commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 28445,
+    "pushed_at": "2026-11-08T23:10:04Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean instructional skill for statistical A/B test evaluation with no scripts, network calls, or security risks."
+  },
+  "file_sha256": {
+    "LICENSE": "a2c922f9b81b4f40347ddfa79c38eda0f1278b5a6d108bd4099b4da254c774ee",
+    "SKILL.md": "9956966671d6d19d42acb6150307fd7954d16d1d150e8fd8277f99eec9a949e0"
+  }
+}

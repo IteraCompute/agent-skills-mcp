@@ -1,0 +1,56 @@
+{
+  "id": "egm-draft",
+  "name": "EGM Draft",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Section-by-section technical design doc drafting skill using plain English, explicit architecture choice gates, and brief reconciliation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EGM Draft（技术设计文档起草）",
+      "summary": "基于前置构想简报逐节起草纯正简明的技术设计文档，强制架构决策由作者拍板并自动核对前后矛盾。"
+    },
+    "ja": {
+      "name": "EGM Draft",
+      "summary": "平易な英語と明示的なアーキテクチャ選択ゲート、ブリーフ整合性チェックを用いて技術設計書をセクションごとに作成します。"
+    },
+    "ko": {
+      "name": "EGM Draft",
+      "summary": "명확한 아키텍처 선택 게이트와 사전 브리프 정합성 검증을 거쳐 기술 설계 문서를 섹션별로 작성합니다."
+    }
+  },
+  "tags": [
+    "technical-design",
+    "architecture-planning",
+    "design-doc",
+    "egm",
+    "specification"
+  ],
+  "upstream_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-draft",
+  "upstream_repo": "google/elephant-goldfish-model",
+  "upstream_path": "skills/egm-draft",
+  "pinned_commit": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 24448,
+    "pushed_at": "2026-12-02T01:28:34Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 design-doc drafting skill by Google with no scripts or hidden behavior; notes dependency on parent plugin execution_instructions.md and docs/codex.md or docs/claude.md."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "eafc643897b5a4ea7a849bd4211acaf8f3bc31a079f199ef5d04d08b410705b7",
+    "assets/icon.svg": "0cca32ed85b4198fdf3566198f92a17c943ee3d9a72d38c2898132b67130aebd",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "references/design_doc.md": "309246562d1ffd801b3a2cd81f5cbc767d36f7530046f6ac681b6db40c6c7965",
+    "SKILL.md": "4e8dbe707a1dccbbb73c9d4a7d3e93548a8569fa3b2b09f3d59b5699d10364bc",
+    "TEST.md": "700b94b10584290280662e43caafa06363272d2711c131151c8fdbe6951adc0e",
+    "test_scenarios.yaml": "6558ddf2c4567bb26ea233bcff8eb1ec704d511a9497410d4041383d28ed57b3"
+  }
+}

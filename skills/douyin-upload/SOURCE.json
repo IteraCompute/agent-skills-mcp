@@ -1,0 +1,57 @@
+{
+  "id": "douyin-upload",
+  "name": "Douyin Video & Note Upload",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Log in to Douyin (抖音), validate cookies, and publish videos or multi-image notes via the sau CLI with headless/headed browser and scheduling support.",
+  "i18n": {
+    "zh-CN": {
+      "name": "抖音视频与图文发布",
+      "summary": "调用 sau douyin CLI 完成抖音扫码登录、Cookie 校验以及视频和图文（最多 35 张图）的立即或定时发布。"
+    },
+    "ja": {
+      "name": "Douyin（抖音）動画・画像ノート投稿",
+      "summary": "sau douyin CLI を用いてログイン・Cookie確認・動画または複数画像ノートの投稿（ヘッドレス・予約対応）を行うスキル。"
+    },
+    "ko": {
+      "name": "더우인(Douyin) 동영상·이미지 게시물 업로드",
+      "summary": "sau douyin CLI로 더우인 로그인, 쿠키 검증 및 동영상·다중 이미지 노트 업로드를 예약·헤드리스 옵션과 함께 수행하는 스킬."
+    }
+  },
+  "tags": [
+    "douyin",
+    "video-upload",
+    "image-note",
+    "social-media",
+    "sau-cli"
+  ],
+  "upstream_url": "https://github.com/dreammis/social-auto-upload/tree/main/skills/douyin-upload",
+  "upstream_repo": "dreammis/social-auto-upload",
+  "upstream_path": "skills/douyin-upload",
+  "pinned_commit": "ea113097bd14956975129f0008ecccd221d02218",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 17180,
+    "pushed_at": "2026-11-27T03:07:43Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT/MIT-0 CLI skill wrapping `sau douyin` for video and multi-image note uploads. Enforces publish-vs-fill-only intent confirmation and QR image sharing for login."
+  },
+  "file_sha256": {
+    "LICENSE": "8fd1171ac198090942b3e7f15887ec682cf010227e7afe74ee97f57351fd9f36",
+    "references/cli-contract.md": "46dd60c89b3ed0eee82ed05a261f8fb3df056e1b6bea7a41df9ad666799da542",
+    "references/runtime-requirements.md": "c7f9a250c44c52819bee5169de428ee60404b1bd61c35b3256ddfac277465c71",
+    "references/troubleshooting.md": "590f1ce72b347014bfaf5986e6ff6e936a2424e2d1df43d818cfc8897408ae53",
+    "scripts/examples/douyin_cli_template.py": "e67bedf9e9e8c26eb71f2481b5ab2c07f2f7a62e5dbf618da078a85e1d61c7e2",
+    "scripts/examples/douyin_commands.ps1": "d306a052f3faf85ca42243f71c17d9214c8b605ee4527a8f22d60459dd201c3f",
+    "scripts/examples/douyin_commands.sh": "3aece396876130d4c532349c8647998b3a8d66a095e6ce5284c54f5ed9bc7550",
+    "SKILL.md": "1eb28160ad86bcb1672cc352ada7bb65a476149e027dbd1f13dd96f1260efa4d"
+  }
+}

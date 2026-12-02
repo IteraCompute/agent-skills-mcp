@@ -1,0 +1,56 @@
+{
+  "id": "linkedin-profile-optimizer",
+  "name": "LinkedIn Profile Optimizer",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Audit and rewrite all nine LinkedIn profile sections—headline, About, Featured, Experience, Skills, and visuals—to improve conversion and inbound leads.",
+  "i18n": {
+    "zh-CN": {
+      "name": "LinkedIn 主页优化助手",
+      "summary": "按 9 项标准全面审计并重写 LinkedIn 个人主页的头衔、简介、精选区、经历与技能，提升访客转化率与邀约效果。"
+    },
+    "ja": {
+      "name": "LinkedIn プロフィール最適化",
+      "summary": "LinkedIn プロフィールの見出し・自己紹介・注目欄・職歴・スキルなど9項目を診断し、コンバージョン向上向けに書き直すスキル。"
+    },
+    "ko": {
+      "name": "LinkedIn 프로필 최적화",
+      "summary": "헤드라인, 소개, 추천 항목, 경력, 기술 등 LinkedIn 프로필의 9가지 핵심 요소를 진단하고 전환율을 높이도록 재작성합니다."
+    }
+  },
+  "tags": [
+    "linkedin",
+    "profile-optimization",
+    "personal-branding",
+    "copywriting",
+    "social-media"
+  ],
+  "upstream_url": "https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-profile-optimizer",
+  "upstream_repo": "sergebulaev/linkedin-skills",
+  "upstream_path": "skills/linkedin-profile-optimizer",
+  "pinned_commit": "c6a9c4183d6d9d3136e7b887e485361f0406a27b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6346,
+    "pushed_at": "2026-12-01T18:13:26Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed profile audit/rewrite skill with 0 preflight findings and no scripts or external network calls; references parent bundle voice/operating rules."
+  },
+  "file_sha256": {
+    "LICENSE": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+    "references/about-section-templates.md": "61d20273275e75409652ffc7f13affe6c572eee400a2c5298605c1b0a7c6aa0c",
+    "references/banner-photo-specs.md": "918c60044be5f3ac555fb411e052f389738cbab8623c20ca39bf23275e0b07ea",
+    "references/experience-skills-rules.md": "9dd685a08f59e306fa1ec58b68d2f727407fe6f42f36aab2bd45ff5cb4210282",
+    "references/featured-section-playbook.md": "ef3209ad7177bab98b497b877297dcc988a01351ab021f4d4bbc656168d68976",
+    "references/profile-headline-formulas.md": "8307154ec1c8a5b8eeb9dddd367a3e6d98711a3d9c8a095621dc21dfd5781e3d",
+    "SKILL.md": "2f38bb61549f194ecd27fd02aca1cb9176bf2de1bb388e514aad37fe61b1a8ea"
+  }
+}

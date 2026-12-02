@@ -1,0 +1,51 @@
+{
+  "id": "outlier-post-finder",
+  "name": "Outlier Post Finder",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Find social media posts that outperform creator baselines across TikTok, Instagram, YouTube, X, and LinkedIn, and extract repeatable hooks and formats.",
+  "i18n": {
+    "zh-CN": {
+      "name": "爆款异常帖挖掘助手",
+      "summary": "跨 TikTok、Instagram、YouTube、X 和 LinkedIn 识别大幅超越账号基线的爆款内容，并提炼可复用的钩子与内容模式。"
+    },
+    "ja": {
+      "name": "アウトライヤー投稿ファインダー",
+      "summary": "TikTokやInstagram、YouTube、X、LinkedInで基準値を大きく上回るSNS投稿を特定し、再現可能なフックや構成を抽出します。"
+    },
+    "ko": {
+      "name": "아웃라이어 게시물 파인더",
+      "summary": "TikTok, Instagram, YouTube, X, LinkedIn에서 평균 성과를 크게 웃도는 소셜 게시물을 찾아 반복 가능한 후크와 포맷을 추출합니다."
+    }
+  },
+  "tags": [
+    "social-media",
+    "content-research",
+    "outlier-analysis",
+    "viral-hooks",
+    "scrapecreators"
+  ],
+  "upstream_url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/outlier-post-finder",
+  "upstream_repo": "ScrapeCreators/social-media-research-skills",
+  "upstream_path": "skills/outlier-post-finder",
+  "pinned_commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 8549,
+    "pushed_at": "2026-08-26T17:26:01Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT skill (0 preflight findings). Requires SCRAPECREATORS_API_KEY and Bash/WebFetch to query ScrapeCreators REST API; no hidden instructions or exfiltration."
+  },
+  "file_sha256": {
+    "LICENSE": "37a2301a00eef329530cc65ddb9f1c1085a2fbfb1bb748adb9eb6fa05bde4f9b",
+    "SKILL.md": "c648fbe9dda692cc7c034ca8b193e3b129ba4db45f8ff992f463206610d80bfa"
+  }
+}

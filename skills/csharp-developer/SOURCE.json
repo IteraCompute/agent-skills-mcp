@@ -1,0 +1,57 @@
+{
+  "id": "csharp-developer",
+  "name": "C# Developer",
+  "kind": "skill",
+  "category": "backend-api-development",
+  "summary": "Builds .NET 10+ applications using ASP.NET Core minimal APIs, Entity Framework Core, Blazor components, async cancellation, and Span<T> tuning.",
+  "i18n": {
+    "zh-CN": {
+      "name": "C# 开发工程师",
+      "summary": "使用 .NET 10+ 构建 ASP.NET Core Minimal API、Entity Framework Core、Blazor 应用，落实异步取消与 Span<T> 性能优化。"
+    },
+    "ja": {
+      "name": "C# 開発者",
+      "summary": "ASP.NET Core Minimal API、Entity Framework Core、Blazor、非同期キャンセル制御、Span<T> 最適化を用いた .NET 10+ 開発を支援します。"
+    },
+    "ko": {
+      "name": "C# 개발자",
+      "summary": "ASP.NET Core Minimal API, Entity Framework Core, Blazor, 비동기 취소 토큰 및 Span<T> 성능 튜닝 기반의 .NET 10+ 개발을 지원합니다."
+    }
+  },
+  "tags": [
+    "csharp",
+    "dotnet",
+    "aspnet-core",
+    "ef-core",
+    "blazor",
+    "backend"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/csharp-developer",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/csharp-developer",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed markdown skill for .NET 10+/C# backend and Blazor development; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/aspnet-core.md": "18ac48c42eda9dbb96f28ec9dfbcfa51e1df5836376f8235b514f8908e9e14c2",
+    "references/blazor.md": "ad157f9d1c3c648ef8eedea60c1756374a0dbeff9a60b8efd25d4f88407ffb10",
+    "references/entity-framework.md": "4968dc8fa13438be577301f1a0ca144e505d245bda9f61f44d61e05b3fcdc4c3",
+    "references/modern-csharp.md": "ea6526a6932f07c45ef2bd02aba17ffff6801757c670b337c147505fa76240aa",
+    "references/performance.md": "185b571daa962f342133ad6bc9289b447bf24eda7217bb02f61b082029ce3c8d",
+    "SKILL.md": "f49119df1760eeb882cb8603402722b0f9a9e4044a7891f1ba4bcb29b9d9b804"
+  }
+}

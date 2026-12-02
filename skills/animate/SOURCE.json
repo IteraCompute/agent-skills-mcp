@@ -1,0 +1,52 @@
+{
+  "id": "animate",
+  "name": "Animate (Web UI Motion)",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Build intentional web UI animations using CSS transitions, WAAPI, or Motion with frequency gating, compositor-only properties, curves, and reduced motion.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Web UI 动效设计与实现",
+      "summary": "按触发频率门禁、动效目的、CSS/WAAPI/Motion 选型、合成器属性、缓动曲线与减弱动态效果规范构建 Web UI 动效。"
+    },
+    "ja": {
+      "name": "Web UIアニメーション設計・実装",
+      "summary": "頻度ゲート、目的定義、CSS/WAAPI/Motion選定、コンポジタ専用プロパティ、イージングとreduced-motion対応を組み込んだWebアニメーション実装スキル。"
+    },
+    "ko": {
+      "name": "웹 UI 애니메이션 설계 및 구현",
+      "summary": "빈도 게이트, 목적 정의, CSS/WAAPI/Motion 선택, 합성기 전용 속성, 커브 및 reduced-motion 대응을 반영해 웹 애니메이션을 구현합니다."
+    }
+  },
+  "tags": [
+    "animation",
+    "css",
+    "motion",
+    "waapi",
+    "ui-design"
+  ],
+  "upstream_url": "https://github.com/emilkowalski/skills/tree/main/skills/animate",
+  "upstream_repo": "emilkowalski/skills",
+  "upstream_path": "skills/animate",
+  "pinned_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 61969,
+    "pushed_at": "2026-11-29T17:58:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed web UI animation skill and recipes; zero scripts or preflight findings. References optional sibling skills."
+  },
+  "file_sha256": {
+    "LICENSE": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "RECIPES.md": "129cddcba35dedacd307ef2de7f2c71e6d23efd9c1756dde44168241207581f9",
+    "SKILL.md": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585"
+  }
+}

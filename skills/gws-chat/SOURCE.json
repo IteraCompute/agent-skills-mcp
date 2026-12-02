@@ -1,0 +1,52 @@
+{
+  "id": "gws-chat",
+  "name": "Google Chat",
+  "kind": "skill",
+  "category": "knowledge-base-notes",
+  "summary": "Manage Google Chat spaces, memberships, messages, media attachments, and custom emojis via the gws CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Google Chat 管理",
+      "summary": "通过 gws CLI 管理 Google Chat 聊天空间、成员、消息、媒体附件及自定义表情。"
+    },
+    "ja": {
+      "name": "Google Chat 管理",
+      "summary": "gws CLI を使って Google Chat のスペース、メンバー、メッセージ、メディア添付ファイル、カスタム絵文字を管理します。"
+    },
+    "ko": {
+      "name": "Google Chat 관리",
+      "summary": "gws CLI를 통해 Google Chat 스페이스, 멤버십, 메시지, 미디어 첨부 파일 및 맞춤 이모지를 관리합니다."
+    }
+  },
+  "tags": [
+    "google-workspace",
+    "google-chat",
+    "gws",
+    "messaging",
+    "spaces",
+    "collaboration"
+  ],
+  "upstream_url": "https://github.com/googleworkspace/cli/tree/main/skills/gws-chat",
+  "upstream_repo": "googleworkspace/cli",
+  "upstream_path": "skills/gws-chat",
+  "pinned_commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32600,
+    "pushed_at": "2026-11-24T22:05:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean gws CLI skill (0 preflight findings). Requires `gws` binary, Google Chat OAuth/service account auth, and `../gws-shared/SKILL.md`."
+  },
+  "file_sha256": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "SKILL.md": "66338cc7104df3b9192f92fea75084b764b3b0e03b65e4f66094eead92baf83e"
+  }
+}

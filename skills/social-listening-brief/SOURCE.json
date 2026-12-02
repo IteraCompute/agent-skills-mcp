@@ -1,0 +1,51 @@
+{
+  "id": "social-listening-brief",
+  "name": "Social Listening Brief",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Generate multi-platform social listening briefs tracking brand mentions, sentiment caveats, recurring themes, and notable posts across Reddit, TikTok, YouTube, and LinkedIn.",
+  "i18n": {
+    "zh-CN": {
+      "name": "社媒舆情监听简报",
+      "summary": "跨 Reddit、TikTok、YouTube 与 LinkedIn 收集公开社媒讨论，生成包含主题聚类、情绪 caveats 与重点帖子的舆情简报。"
+    },
+    "ja": {
+      "name": "ソーシャルリスニング・ブリーフ",
+      "summary": "Reddit、TikTok、YouTube、LinkedInなど複数SNSの公開投稿からブランド言及、センチメントの注意点、主要テーマをまとめたレポートを作成します。"
+    },
+    "ko": {
+      "name": "소셜 리스닝 브리프",
+      "summary": "Reddit, TikTok, YouTube, LinkedIn 등 다양한 소셜 플랫폼의 공개 대화를 바탕으로 브랜드 언급, 감성 유의사항, 핵심 주제를 정리합니다."
+    }
+  },
+  "tags": [
+    "social-listening",
+    "brand-monitoring",
+    "sentiment-analysis",
+    "social-media",
+    "market-research"
+  ],
+  "upstream_url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/social-listening-brief",
+  "upstream_repo": "ScrapeCreators/social-media-research-skills",
+  "upstream_path": "skills/social-listening-brief",
+  "pinned_commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 8549,
+    "pushed_at": "2026-08-26T17:26:01Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT skill (0 preflight findings). Requires SCRAPECREATORS_API_KEY and Bash/WebFetch to gather public social listening signals; no security issues."
+  },
+  "file_sha256": {
+    "LICENSE": "37a2301a00eef329530cc65ddb9f1c1085a2fbfb1bb748adb9eb6fa05bde4f9b",
+    "SKILL.md": "c41b897c1b5bf6ac86aee5350e3a833da74d9928a8d31fb62a4f694daf72c64e"
+  }
+}

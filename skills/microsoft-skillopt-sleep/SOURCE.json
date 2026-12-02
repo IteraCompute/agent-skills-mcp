@@ -1,0 +1,51 @@
+{
+  "id": "microsoft-skillopt-sleep",
+  "name": "SkillOpt-Sleep (DSH)",
+  "kind": "skill",
+  "category": "agent-skill-authoring",
+  "summary": "Offline self-evolution skill driving SkillOpt-Sleep to harvest sessions, replay tasks, and gate validated SKILL.md and AGENTS.md edits behind held-out checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SkillOpt-Sleep 离线自进化 (DSH)",
+      "summary": "驱动 SkillOpt-Sleep 引擎收集历史会话、回放任务，并在保留集验证门控后安全整合 SKILL.md 与 AGENTS.md 改进提案。"
+    },
+    "ja": {
+      "name": "SkillOpt-Sleep (DSH)",
+      "summary": "過去セッションを収集・リプレイし、ホールドアウト検証ゲート付きでSKILL.mdやAGENTS.mdを安全に自己改善するSkillOpt-Sleep連携スキル。"
+    },
+    "ko": {
+      "name": "SkillOpt-Sleep (DSH)",
+      "summary": "과거 세션을 수집·재실행하고 홀드아웃 검증 게이트를 거쳐 SKILL.md와 AGENTS.md 개선안을 스테이징하는 SkillOpt-Sleep 연동 스킬."
+    }
+  },
+  "tags": [
+    "skill-optimization",
+    "self-evolution",
+    "memory-consolidation",
+    "evaluation-gate",
+    "microsoft"
+  ],
+  "upstream_url": "https://github.com/microsoft/SkillOpt/tree/main/plugins/dsh/skills/skillopt-sleep",
+  "upstream_repo": "microsoft/SkillOpt",
+  "upstream_path": "plugins/dsh/skills/skillopt-sleep",
+  "pinned_commit": "9a4b84873939f1ccbbc90471b37b53861077d81f",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 19495,
+    "pushed_at": "2026-12-01T11:03:16Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT skill from microsoft/SkillOpt driving 7 dsh-skillopt tools. Uses read-only session harvest, mock default backend, redaction gate for unreviewed task files, and explicit adopt backup boundary."
+  },
+  "file_sha256": {
+    "LICENSE": "9515a04280cf50ce154eb3ab8fa375c7cc5e6b45ea5cb23b7ff3830737020c15",
+    "SKILL.md": "8e7e0829aa73eb2c4eea70ac347e6a2cafe65ddbe28d4aba3cfd3048edc5565c"
+  }
+}

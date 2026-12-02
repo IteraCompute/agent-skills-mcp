@@ -1,0 +1,51 @@
+{
+  "id": "seo-audit",
+  "name": "SEO Audit",
+  "kind": "skill",
+  "category": "seo-growth-marketing",
+  "summary": "Run a site SEO audit from real Google Search Console and GA4 data to surface indexation issues, decaying pages, CTR anomalies, and cannibalization.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SEO 站点审计",
+      "summary": "基于 Google Search Console 与 GA4 真实数据开展全站 SEO 审计，定位索引异常、流量衰退页面、低点击率及关键词内耗问题。"
+    },
+    "ja": {
+      "name": "SEOサイト監査",
+      "summary": "Google Search ConsoleとGA4の実データを分析し、インデックス状況、トラフィック減少ページ、CTR異常、カニバリゼーションを診断するSEO監査スキル。"
+    },
+    "ko": {
+      "name": "SEO 사이트 감사",
+      "summary": "Google Search Console과 GA4 실제 데이터를 기반으로 색인 상태, 트래픽 하락 페이지, CTR 이상, 키워드 잠식 문제를 진단하는 SEO 감사 워크플로우입니다."
+    }
+  },
+  "tags": [
+    "seo",
+    "seo-audit",
+    "google-search-console",
+    "ga4",
+    "technical-seo"
+  ],
+  "upstream_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/tree/main/skills/seo-audit",
+  "upstream_repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "upstream_path": "skills/seo-audit",
+  "pinned_commit": "f587b0a69dc1ed92b65cdb241e4f14985b1031fd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10768,
+    "pushed_at": "2026-10-27T08:57:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean instruction-only SEO audit skill; requires external Ryze HTTP MCP connector with GSC and GA4 access."
+  },
+  "file_sha256": {
+    "LICENSE": "2df13980592521711925f0cf7acccc27167f6b825e774f19bbe07fae0c9f9436",
+    "SKILL.md": "d0361e667b639b8972582ad723fa14743bec96136a5fad4ac400b8c9f46d927f"
+  }
+}

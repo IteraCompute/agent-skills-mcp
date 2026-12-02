@@ -1,0 +1,56 @@
+{
+  "id": "architecture-designer",
+  "name": "Architecture Designer",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Design scalable system architectures, write Architecture Decision Records (ADRs), evaluate trade-offs, and plan distributed components.",
+  "i18n": {
+    "zh-CN": {
+      "name": "系统架构设计师",
+      "summary": "设计可扩展系统架构、编写架构决策记录（ADR）、评估技术权衡并规划分布式组件交互。"
+    },
+    "ja": {
+      "name": "アーキテクチャデザイナー",
+      "summary": "スケーラブルなシステムアーキテクチャの設計、ADR の作成、技術トレードオフの評価、分散コンポーネントの計画を行います。"
+    },
+    "ko": {
+      "name": "아키텍처 디자이너",
+      "summary": "확장 가능한 시스템 아키텍처 설계, 아키텍처 결정 기록(ADR) 작성, 기술 트레이드오프 평가 및 분산 컴포넌트 계획을 지원합니다."
+    }
+  },
+  "tags": [
+    "architecture",
+    "system-design",
+    "adr",
+    "scalability",
+    "microservices"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/architecture-designer",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/architecture-designer",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean documentation-only skill for system architecture, ADRs, and scalability planning; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/adr-template.md": "cada2aa2f8fa039ba63ab95499cbe653a28110f9f406040a06966552026fea4b",
+    "references/architecture-patterns.md": "954bde741cffe6dec00acb63840bbb79654d2647ca8f7c9a8f99f5888b94c5f9",
+    "references/database-selection.md": "6439a36138654947acb808eeff1fff5862894ef94a7210e8fd540bb2641c5a80",
+    "references/nfr-checklist.md": "37b9b0f083bd224acccb04eec86edc09a494c693a4ad0ec32ea24f472c122d70",
+    "references/system-design.md": "b33ff621c6461eb321d18fc9923c4bba689776e1cd0f0c00945584c2698319a1",
+    "SKILL.md": "d8f3d98c54bbf35ad07e068c7ae4c9b570a3e0e51041d7669e91e8593a7655c7"
+  }
+}

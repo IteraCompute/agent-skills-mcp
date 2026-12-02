@@ -1,0 +1,47 @@
+{
+  "id": "brand-answer-monitoring",
+  "name": "Brand Answer Monitoring",
+  "kind": "skill",
+  "category": "digital-marketing-ads",
+  "summary": "Monitor how AI assistants describe your brand over time, diffing weekly runs to catch outdated claims, trace source pages, and draft correction plans.",
+  "i18n": {
+    "zh-CN": {
+      "name": "AI 品牌回答监控",
+      "summary": "持续追踪 AI 助手对品牌的描述变化，对比每周结果以发现过时或错误表述，溯源出处并起草修正方案。"
+    },
+    "ja": {
+      "name": "AIブランド回答モニタリング",
+      "summary": "AIアシスタントの自社ブランド説明を定期比較し、古い情報や誤認を検出して出典特定と修正計画を作成するスキル。"
+    },
+    "ko": {
+      "name": "AI 브랜드 답변 모니터링",
+      "summary": "AI 어시스턴트가 브랜드를 설명하는 방식을 주기적으로 비교해 오류·구형 정보를 포착하고 출처 추적 및 정정 계획을 수립합니다."
+    }
+  },
+  "tags": [
+    "marketing",
+    "ai-visibility",
+    "brand-monitoring",
+    "geo",
+    "aeo"
+  ],
+  "upstream_url": "https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/brand-answer-monitoring",
+  "upstream_repo": "irinabuht12-oss/marketing-skills",
+  "upstream_path": "skills/brand-answer-monitoring",
+  "pinned_commit": "b3bdcd618a61034509f66e48ac0bb588f8defceb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8560,
+    "pushed_at": "2026-10-27T08:57:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Static markdown playbook with zero preflight findings; notes NOASSERTION license and optional third-party Ryze MCP connector."
+  }
+}

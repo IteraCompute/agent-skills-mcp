@@ -1,0 +1,52 @@
+{
+  "id": "evidence-hygiene",
+  "name": "Evidence Hygiene",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Capture and redact bug-bounty PoC evidence safely: mask session cookies, black-bar victim PII, sanitize HAR/PCAP/Burp exports, and rotate test credentials.",
+  "i18n": {
+    "zh-CN": {
+      "name": "漏洞赏金取证脱敏规范",
+      "summary": "指导漏洞赏金 PoC 取证与脱敏：遮蔽会话 Cookie、涂黑他人 PII、清洗 HAR/PCAP/Burp 导出文件，并在提交后轮换测试账号凭据。"
+    },
+    "ja": {
+      "name": "バグバウンティ証拠サニタイズ手順",
+      "summary": "バグバウンティのPoC証拠を安全に取得・墨消しするための手順。Cookieのマスク、PIIの黒塗り、HAR/PCAP/Burp出力のサニタイズ、テスト認証情報のローテーションを解説。"
+    },
+    "ko": {
+      "name": "버그 바운티 증거 정제 가이드",
+      "summary": "버그 바운티 PoC 증거를 안전하게 수집·마스킹하는 규율. 세션 쿠키 가리기, 타인 PII 블라인드 처리, HAR/PCAP/Burp 내보내기 정제, 테스트 자격 증명 교체를 안내합니다."
+    }
+  },
+  "tags": [
+    "security",
+    "bug-bounty",
+    "redaction",
+    "pii",
+    "triaging",
+    "har-sanitization"
+  ],
+  "upstream_url": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/evidence-hygiene",
+  "upstream_repo": "elementalsouls/Claude-BugHunter",
+  "upstream_path": "skills/evidence-hygiene",
+  "pinned_commit": "9fe0cb8964200088444562b40e57e8b020387df4",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32109,
+    "pushed_at": "2026-12-02T06:52:31Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown bug-bounty evidence redaction guide; 0 preflight findings; MIT licensed."
+  },
+  "file_sha256": {
+    "LICENSE": "177adb7c8613539a985a98b4c6d51ba09a2d3f435eb396d25cc45f4e0bf8cb45",
+    "SKILL.md": "1168696cf744212a5165060e89bf1ba5f0b8eafdca882366ca5624059fd595eb"
+  }
+}

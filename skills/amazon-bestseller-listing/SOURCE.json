@@ -1,0 +1,52 @@
+{
+  "id": "amazon-bestseller-listing",
+  "name": "Amazon Best Sellers Listing Scraper",
+  "kind": "skill",
+  "category": "web-search-scraping",
+  "summary": "Scrape ranked product cards, ASINs, prices, ratings, and pagination metadata from Amazon Best Sellers category pages via browser-act.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Amazon 畅销榜列表提取",
+      "summary": "通过 browser-act 从 Amazon 畅销榜分类页面抓取排名商品卡片、ASIN、价格、评分及分页元数据。"
+    },
+    "ja": {
+      "name": "Amazon ベストセラーランキング抽出",
+      "summary": "browser-act 経由で Amazon ベストセラーカテゴリページからランキング順位、ASIN、価格、評価、ページネーション情報を抽出します。"
+    },
+    "ko": {
+      "name": "Amazon 베스트셀러 목록 추출",
+      "summary": "browser-act를 통해 Amazon 베스트셀러 카테고리 페이지에서 순위, ASIN, 가격, 평점 및 페이지네이션 메타데이터를 스크래핑합니다."
+    }
+  },
+  "tags": [
+    "amazon",
+    "bestsellers",
+    "web-scraping",
+    "browser-act",
+    "ecommerce"
+  ],
+  "upstream_url": "https://github.com/browser-act/skills/tree/main/solutions/ecommerce/amazon-bestseller-listing",
+  "upstream_repo": "browser-act/skills",
+  "upstream_path": "solutions/ecommerce/amazon-bestseller-listing",
+  "pinned_commit": "593316aa0f8ccd88bdf745c92b24a50641701973",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6454,
+    "pushed_at": "2026-11-04T10:27:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed DOM scraper for Amazon Best Sellers pages via browser-act; no network calls or secret access."
+  },
+  "file_sha256": {
+    "LICENSE": "ea8eaae0fd525d840d432430af5133224cb363703cc0e3b265988d34c7601906",
+    "scripts/extract-bestseller.py": "36e610de6d5797373169b6580bf41b90310e1c08d5054ea0934d1663724442e0",
+    "SKILL.md": "677b3ff51cfe5f4e6f933b453aabddab289f3020e3791b88cdf1db4ef1e6936f"
+  }
+}

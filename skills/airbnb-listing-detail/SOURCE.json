@@ -1,0 +1,52 @@
+{
+  "id": "airbnb-listing-detail",
+  "name": "Airbnb Listing Detail",
+  "kind": "skill",
+  "category": "web-search-scraping",
+  "summary": "Fetches structured Airbnb listing details, amenities, photos, ratings, and house rules via internal GraphQL APIs inside browser-act.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Airbnb 房源详情获取",
+      "summary": "借助 browser-act 在浏览器上下文调用 Airbnb 内部 GraphQL 接口，获取房源详情、设施、照片、入住规则及评分。"
+    },
+    "ja": {
+      "name": "Airbnb リスティング詳細取得",
+      "summary": "browser-act 内の内部 GraphQL API を使って Airbnb 物件の詳細情報、設備、写真、ハウスルール、評価を取得するスキル。"
+    },
+    "ko": {
+      "name": "Airbnb 숙소 상세 정보 추출",
+      "summary": "browser-act 브라우저 컨텍스트 내 내부 GraphQL API를 통해 Airbnb 숙소의 상세 정보, 편의시설, 사진, 규칙, 평점을 수집하는 스킬."
+    }
+  },
+  "tags": [
+    "airbnb",
+    "real-estate",
+    "graphql",
+    "web-scraping",
+    "browser-act"
+  ],
+  "upstream_url": "https://github.com/browser-act/skills/tree/main/solutions/ecommerce/airbnb-listing-detail",
+  "upstream_repo": "browser-act/skills",
+  "upstream_path": "solutions/ecommerce/airbnb-listing-detail",
+  "pinned_commit": "593316aa0f8ccd88bdf745c92b24a50641701973",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6454,
+    "pushed_at": "2026-11-04T10:27:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Functional Airbnb listing detail extractor via browser-act; note unescaped JS parameter interpolation and hardcoded public GraphQL query hash."
+  },
+  "file_sha256": {
+    "LICENSE": "ea8eaae0fd525d840d432430af5133224cb363703cc0e3b265988d34c7601906",
+    "scripts/listing-detail.py": "fb1c3cd817d81153fb6d15ff0e07d7929269cd67c3dce38d3d47963f4260855c",
+    "SKILL.md": "a61f302eca8a7693fee4b81e034f796253fedfb658e1813e66a6bc50e4dbfda6"
+  }
+}

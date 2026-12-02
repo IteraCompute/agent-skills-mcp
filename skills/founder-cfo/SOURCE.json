@@ -1,0 +1,53 @@
+{
+  "id": "founder-cfo",
+  "name": "Founder CFO",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "Model startup unit economics, break-even volume, Year-1 monthly cash flow, payback period, and price/volume sensitivity from traceable cost inputs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Founder CFO（单位经济模型与财务测算）",
+      "summary": "基于可溯源的成本输入，测算单笔边际贡献、日盈亏平衡点、首年月度现金流、回本周期及价格与销量敏感性分析。"
+    },
+    "ja": {
+      "name": "Founder CFO（ユニットエコノミクス分析）",
+      "summary": "追跡可能なコスト入力に基づき、ユニットエコノミクス、損益分岐点、初年度月次キャッシュフロー、回収期間、価格・販売数感度分析を算出します。"
+    },
+    "ko": {
+      "name": "Founder CFO (단위 경제성 분석)",
+      "summary": "추적 가능한 비용 입력값을 바탕으로 단위 경제성, 손익분기점, 1년 차 월별 현금흐름, 투자 회수 기간 및 가격·판매량 민감도를 모델링합니다."
+    }
+  },
+  "tags": [
+    "unit-economics",
+    "financial-modeling",
+    "cfo",
+    "cash-flow",
+    "startup"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/founder-skill/tree/main/skills/founder-cfo",
+  "upstream_repo": "Jakeschincariol/founder-skill",
+  "upstream_path": "skills/founder-cfo",
+  "pinned_commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5664,
+    "pushed_at": "2026-10-07T01:07:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Python stdlib unit-economics calculator and skill prompt; no network, eval, or env access. Requires local file I/O and Python 3."
+  },
+  "file_sha256": {
+    "example.json": "e0a44bdec2dde6c7929a7540f012bfa5e07d4b3357787ef9a33aa2d9cfcafc96",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "38cc75b484758bff0fb333f7703d0658a0969349d10bd664539f7a06e96917ce",
+    "unit_economics.py": "2df2cf18e87c992859f04bfb671827e76c4695b780023b56e75019c24a395ffc"
+  }
+}

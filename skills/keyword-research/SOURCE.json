@@ -1,0 +1,51 @@
+{
+  "id": "keyword-research",
+  "name": "Keyword Research",
+  "kind": "skill",
+  "category": "seo-growth-marketing",
+  "summary": "Keyword research workflow using Google Ads volume/CPC data, Search Console rankings, and DataForSEO intent/difficulty to build prioritized content clusters.",
+  "i18n": {
+    "zh-CN": {
+      "name": "关键词研究",
+      "summary": "结合 Google Ads 搜索量与 CPC、Search Console 现有排名及 DataForSEO 搜索意图数据，构建高优先级内容集群的关键词研究工作流。"
+    },
+    "ja": {
+      "name": "キーワードリサーチ",
+      "summary": "Google広告の検索ボリューム・CPC、Search Consoleの順位、DataForSEOの検索意図データを用いて、優先度付きのコンテンツクラスターを作成するキーワード調査スキル。"
+    },
+    "ko": {
+      "name": "키워드 리서치",
+      "summary": "Google Ads 검색량/CPC, Search Console 순위, DataForSEO 검색 의도·난이도 데이터를 결합해 우선순위가 정리된 콘텐츠 클러스터를 구축하는 키워드 리서치 워크플로우입니다."
+    }
+  },
+  "tags": [
+    "seo",
+    "keyword-research",
+    "google-ads",
+    "google-search-console",
+    "content-strategy"
+  ],
+  "upstream_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/tree/main/skills/keyword-research",
+  "upstream_repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "upstream_path": "skills/keyword-research",
+  "pinned_commit": "f587b0a69dc1ed92b65cdb241e4f14985b1031fd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10768,
+    "pushed_at": "2026-10-27T08:57:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean instruction-only SEO skill; requires external Ryze HTTP MCP connector and Google Ads/GSC access."
+  },
+  "file_sha256": {
+    "LICENSE": "2df13980592521711925f0cf7acccc27167f6b825e774f19bbe07fae0c9f9436",
+    "SKILL.md": "b7686d9a5b468e86ea37fcb5477c4888d3c9ff6900fe1853457ac38063911b35"
+  }
+}

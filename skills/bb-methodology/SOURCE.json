@@ -1,0 +1,51 @@
+{
+  "id": "bb-methodology",
+  "name": "Bug Bounty Methodology",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Structured 5-phase bug bounty and security assessment methodology with critical-thinking models, tool routing, and false-positive prevention gates.",
+  "i18n": {
+    "zh-CN": {
+      "name": "漏洞赏金方法论与验证规范",
+      "summary": "提供五阶段非线性漏洞挖掘与安全评估流程、思维框架、工具路由及防误报验证门禁。"
+    },
+    "ja": {
+      "name": "バグバウンティ手法と検証規律",
+      "summary": "5段階の非線形バグバウンティ・セキュリティ評価ワークフロー、思考フレームワーク、誤検知防止ゲートを提供するガイド。"
+    },
+    "ko": {
+      "name": "버그 바운티 방법론 및 검증 규율",
+      "summary": "5단계 비선형 버그 바운티·보안 평가 워크플로, 분석 프레임워크, 오탐 방지 검증 게이트를 제공하는 방법론 가이드입니다."
+    }
+  },
+  "tags": [
+    "bug-bounty",
+    "security-methodology",
+    "vulnerability-triage",
+    "pentesting",
+    "validation"
+  ],
+  "upstream_url": "https://github.com/elementalsouls/Claude-BugHunter/tree/main/skills/bb-methodology",
+  "upstream_repo": "elementalsouls/Claude-BugHunter",
+  "upstream_path": "skills/bb-methodology",
+  "pinned_commit": "9fe0cb8964200088444562b40e57e8b020387df4",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32109,
+    "pushed_at": "2026-12-02T06:52:31Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Structured bug-bounty methodology and false-positive prevention guide; zero preflight findings and strong validation discipline."
+  },
+  "file_sha256": {
+    "LICENSE": "177adb7c8613539a985a98b4c6d51ba09a2d3f435eb396d25cc45f4e0bf8cb45",
+    "SKILL.md": "687af8873d8300652b7563320f45f7337138b5359eb77318f2031a0cbcce138c"
+  }
+}

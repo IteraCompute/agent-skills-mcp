@@ -1,0 +1,51 @@
+{
+  "id": "humanize-scan",
+  "name": "Humanize Scan",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Quickly scans Korean text against 6 empirically validated AI-tell signals to decide whether full humanize-korean rewriting is worthwhile.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Humanize Scan（韩语AI痕迹快筛）",
+      "summary": "依据6项实证判别力最高的AI表达信号快速检测韩语文本，判断是否需要调用完整润色流程。"
+    },
+    "ja": {
+      "name": "Humanize Scan（韓国語AI文章診断）",
+      "summary": "実証的に判別力の高い6つのAI特有の表現シグナルで韓国語テキストを簡易診断し、全面的なリライトの必要性を判定するスキル。"
+    },
+    "ko": {
+      "name": "Humanize Scan (한국어 AI 티 정찰)",
+      "summary": "실측 판별력이 검증된 상위 6개 AI 신호만으로 한국어 글의 AI 티를 빠르게 진단하고 전수 윤문 필요 여부를 판단하는 정찰 스킬."
+    }
+  },
+  "tags": [
+    "korean",
+    "writing",
+    "ai-detection",
+    "humanize",
+    "diagnostics"
+  ],
+  "upstream_url": "https://github.com/epoko77-ai/im-not-ai/tree/main/skills/humanize-scan",
+  "upstream_repo": "epoko77-ai/im-not-ai",
+  "upstream_path": "skills/humanize-scan",
+  "pinned_commit": "e9793d75a584169108906ee5f7332b27898efef4",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6882,
+    "pushed_at": "2026-11-23T14:47:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean self-contained Korean AI-tell scanner with explicit prompt-injection guard for pasted text."
+  },
+  "file_sha256": {
+    "LICENSE": "4cc7e8c439fe42f09d98457599c129ea6df9e5d0e622750d75952b441a38343f",
+    "SKILL.md": "ad4dc6041ce90ccfdac3149f6f5923ec6c6a02213a3cd618509ee030375ae0d2"
+  }
+}

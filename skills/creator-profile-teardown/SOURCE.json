@@ -1,0 +1,51 @@
+{
+  "id": "creator-profile-teardown",
+  "name": "Creator Profile Teardown",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Dissect a creator or brand social account to uncover positioning, content pillars, outlier posts, repeatable hooks, formats, and testable ideas.",
+  "i18n": {
+    "zh-CN": {
+      "name": "创作者主页深度拆解",
+      "summary": "拆解创作者或品牌社媒账号的定位、内容支柱、爆款帖子、开头钩子与形式套路，提炼可复用的测试方案。"
+    },
+    "ja": {
+      "name": "クリエイターアカウント分解分析",
+      "summary": "クリエイターやブランドSNSのポジショニング、コンテンツの柱、ヒット投稿、フック、フォーマットを分解し、再現可能なテスト施策を整理します。"
+    },
+    "ko": {
+      "name": "크리에이터 프로필 분석",
+      "summary": "크리에이터나 브랜드 계정의 포지셔닝, 콘텐츠 축, 아웃라이어 게시물, 반복되는 훅과 포맷을 분해하여 벤치마킹 포인트를 도출합니다."
+    }
+  },
+  "tags": [
+    "social-media",
+    "creator-analysis",
+    "content-pillars",
+    "hooks",
+    "scrapecreators"
+  ],
+  "upstream_url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/creator-profile-teardown",
+  "upstream_repo": "ScrapeCreators/social-media-research-skills",
+  "upstream_path": "skills/creator-profile-teardown",
+  "pinned_commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 8549,
+    "pushed_at": "2026-08-26T17:26:01Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown skill; requires SCRAPECREATORS_API_KEY and broad tool permissions (Bash, Read, Write, WebFetch)."
+  },
+  "file_sha256": {
+    "LICENSE": "37a2301a00eef329530cc65ddb9f1c1085a2fbfb1bb748adb9eb6fa05bde4f9b",
+    "SKILL.md": "8bb24dbb8ae59fd4017a6dd78f399caead9c62a205a343e9b4b4706fb4869914"
+  }
+}

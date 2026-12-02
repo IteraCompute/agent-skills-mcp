@@ -1,0 +1,57 @@
+{
+  "id": "bilibili-upload",
+  "name": "Bilibili Video Upload",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Authenticate Bilibili accounts and upload scheduled or immediate videos with zone IDs and tags via sau bilibili CLI (auto-manages biliup binary).",
+  "i18n": {
+    "zh-CN": {
+      "name": "Bilibili 视频发布",
+      "summary": "通过 sau bilibili CLI 完成哔哩哔哩账号校验与视频上传（支持分区、标签及定时发布），运行时由 CLI 自动准备 biliup。"
+    },
+    "ja": {
+      "name": "Bilibili 動画投稿",
+      "summary": "sau bilibili CLI を通じてアカウント確認と動画投稿（カテゴリID・タグ・予約対応）を行うスキル。初回実行時は biliup を自動取得します。"
+    },
+    "ko": {
+      "name": "비리비리(Bilibili) 동영상 업로드",
+      "summary": "sau bilibili CLI로 계정 상태 확인 및 카테고리·태그·예약 설정을 포함한 동영상을 업로드하는 스킬(실행 시 biliup 자동 준비)."
+    }
+  },
+  "tags": [
+    "bilibili",
+    "biliup",
+    "video-upload",
+    "social-media",
+    "sau-cli"
+  ],
+  "upstream_url": "https://github.com/dreammis/social-auto-upload/tree/main/skills/bilibili-upload",
+  "upstream_repo": "dreammis/social-auto-upload",
+  "upstream_path": "skills/bilibili-upload",
+  "pinned_commit": "ea113097bd14956975129f0008ecccd221d02218",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 17180,
+    "pushed_at": "2026-11-27T03:07:43Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean skill files, PASS_WITH_NOTES due to documented runtime behavior in `sau bilibili` that automatically downloads/updates the external `biliup` binary from GitHub Releases (and mentions optional gh-proxy diagnostic URLs)."
+  },
+  "file_sha256": {
+    "LICENSE": "8fd1171ac198090942b3e7f15887ec682cf010227e7afe74ee97f57351fd9f36",
+    "references/cli-contract.md": "b93d693185c280b5de8c1e9dba6a667660b4d406e2bb7257a40ee09183cb0fe5",
+    "references/runtime-requirements.md": "6786e1e08f9d35c8da63f33245a04af6176060a11f05c9b9da55b1da23614f76",
+    "references/troubleshooting.md": "74e060c906851ecaee9dc86c638ff8d14e283357f6d59c2d9d212557570d298a",
+    "scripts/examples/bilibili_cli_template.py": "e366f678f94d31a132eff9d44106b37315f0ea542316661b7f4152915370a903",
+    "scripts/examples/bilibili_commands.ps1": "fbf2515c48ceeefbf9438891715989cbb5466e0a29d4ffd4bbe077637c193bbd",
+    "scripts/examples/bilibili_commands.sh": "d4e6ee71982c714bebb2229c22c11c9b7eb34e70c67d4db1ef7e1a64a4566ecf",
+    "SKILL.md": "5bf0f93ac68d0a3020aa2755cb3d65ed9511fa4ac384fb4270ef60f17225184f"
+  }
+}

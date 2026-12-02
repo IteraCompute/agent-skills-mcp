@@ -1,0 +1,57 @@
+{
+  "id": "api-design-principles",
+  "name": "API Design Principles",
+  "kind": "skill",
+  "category": "backend-api-development",
+  "summary": "REST and GraphQL API design principles covering resource modeling, pagination, DataLoaders, versioning, error handling, and FastAPI templates.",
+  "i18n": {
+    "zh-CN": {
+      "name": "API 设计原则（REST 与 GraphQL）",
+      "summary": "涵盖资源建模、分页过滤、DataLoader、版本演进、错误处理及 FastAPI 模板的 REST 与 GraphQL API 设计指南。"
+    },
+    "ja": {
+      "name": "API 設計原則 (REST & GraphQL)",
+      "summary": "リソース設計、ページネーション、DataLoader、バージョニング、エラー処理、FastAPI テンプレートを網羅した REST/GraphQL 設計ガイド。"
+    },
+    "ko": {
+      "name": "API 설계 원칙 (REST & GraphQL)",
+      "summary": "리소스 모델링, 페이지네이션, DataLoader, 버전 관리, 오류 처리 및 FastAPI 템플릿을 다루는 REST/GraphQL 설계 가이드입니다."
+    }
+  },
+  "tags": [
+    "api-design",
+    "rest",
+    "graphql",
+    "openapi",
+    "fastapi",
+    "backend"
+  ],
+  "upstream_url": "https://github.com/wshobson/agents/tree/main/plugins/backend-development/skills/api-design-principles",
+  "upstream_repo": "wshobson/agents",
+  "upstream_path": "plugins/backend-development/skills/api-design-principles",
+  "pinned_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 43128,
+    "pushed_at": "2026-11-30T01:08:36Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean REST/GraphQL API design docs and FastAPI template code; zero preflight findings."
+  },
+  "file_sha256": {
+    "assets/api-design-checklist.md": "ef98cb8910cdc555514198df7becc6de8b04e1a98e2291b1440bc62e14cd07e5",
+    "assets/rest-api-template.py": "ff594a173b353fd359a6d7e391a6e15324434a5754cc51ae9a90a2e3625dd0c9",
+    "LICENSE": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746",
+    "references/details.md": "e8b19b192ab1e1e99a5d7fed285670c2cfc0f23877338efe68da56eeaeaf1649",
+    "references/graphql-schema-design.md": "918937ba5341e589458874f2c48a8a188af61741d5ee19977fcf029dfe160a67",
+    "references/rest-best-practices.md": "675fbafdd5a6d5ac2c17ab97e17c90aa0a10c2a5608860128a8be14764130fae",
+    "SKILL.md": "1f6166c23c0a0f32d703c19d84b3c30c2873daefb9e8732339a009934fa17013"
+  }
+}

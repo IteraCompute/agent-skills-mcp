@@ -1,0 +1,71 @@
+{
+  "id": "story-review",
+  "name": "Story Review",
+  "kind": "skill",
+  "category": "creative-writing-fiction",
+  "summary": "Multi-perspective adversarial review for web-novel drafts with platform rubrics and deterministic AI-pattern, degeneration, and punctuation checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "小说多视角审查 (story-review)",
+      "summary": "对网文原稿进行多视角对抗式审查，结合平台标准与确定性脚本检测AI腔、文本退化与标点问题。"
+    },
+    "ja": {
+      "name": "小説多視点レビュー (story-review)",
+      "summary": "長編・短編小説の原稿を多視点で批評し、AI文体・退化表現・句読点・プラットフォーム適合性を検査するスキル。"
+    },
+    "ko": {
+      "name": "소설 다중 관점 리뷰 (story-review)",
+      "summary": "장·단편 웹소설 원고를 다중 관점으로 검토하고 AI 문체, 문장 퇴화, 문장부호 및 플랫폼 기준을 점검하는 스킬."
+    }
+  },
+  "tags": [
+    "creative-writing",
+    "web-novels",
+    "editorial-review",
+    "prose-linting",
+    "quality-assurance"
+  ],
+  "upstream_url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story-review",
+  "upstream_repo": "zenstory-ai/oh-story-claudecode",
+  "upstream_path": "skills/story-review",
+  "pinned_commit": "7f2eb1c11d61bc23c2ded5d2ee6ebf00dccb2cdf",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 9064,
+    "pushed_at": "2026-11-29T03:25:37Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed multi-perspective fiction review skill with 0 preflight findings and read-only deterministic precheck scripts."
+  },
+  "file_sha256": {
+    "LICENSE": "52c71355258924a967927780245f70677b38ff7d073c03f9096df33888f34653",
+    "references/agent-prompts.md": "75f4bbdb6351ad19ee9cf4ae928c24751e3d4971cdfc5b73bba32992f3bb3d6a",
+    "references/banned-words.md": "964d1700e7428c16c524dd5c6870a02821e4cfdd34a5e756b30cdd861940b905",
+    "references/batch-review.md": "09dd0cd6dfd6fe7a84e09adb96ac26e939f6f78e581d75342bf78f35d499ec91",
+    "references/deslop-guide.md": "9f186f44470728fd606922a4ad996fddd2a06846eb6d2af5e5c28f0b3256b264",
+    "references/quality-rubric.md": "abd0e5a34142a7603aca29a946aa19d3a2eb74a031670fa5eaa45fabb5c850cb",
+    "references/review-tracking.md": "e8e109ad7e0f0e7044b3e7df50b7369e0ce9f33e729fc06ccdc454b0a40cd2f6",
+    "references/rubrics/fanqie.md": "b287fbab0129b2a2acca5b3bb5a6232b0dbb72700166e8c8e63069a60b2eaa6c",
+    "references/rubrics/female.md": "f525f68476153d098a28dce255c8119f93892a95bb57608de1386a494263fc02",
+    "references/rubrics/qidian.md": "0237908ef03026b53d4633f77b56bf6f0ae372bffdbcff8f29e74f84921bd958",
+    "references/rubrics/short-shuang.md": "f79d3703746a0d8567177017dd1618819dccc7e76a75fbd3451288dfc35b10ba",
+    "references/rubrics/zhihu.md": "ef432bf8b3c52e20c89d28c9b31c79811da455598c1875bd52a2ad5e0ab6188c",
+    "references/short-deslop.md": "c527b712bb7fc936916a038434c72c81b08ce6a0774b622c297d9bc802d1163c",
+    "references/solo.md": "a836ed8f06a2d4c7a3570ca7cbe3a89484a42674a87c0c26959a8b91bae8b877",
+    "references/style-resolution.md": "466b6d66756c0cce6c94887262d8c8f9c457fbc74871d7207493509e36d48315",
+    "scripts/check-ai-patterns.js": "ad82a95586f97c01d0772c6c138dc31c85dd15668ba3aef56fe3440a53e5bbca",
+    "scripts/check-degeneration.js": "a0d193ddfb32bb5b2f27a60fe9e0304f3806530cb40d29117b637a39d915a4a4",
+    "scripts/normalize-punctuation.js": "7878501392482365f385f279889b9e75b5934ad889cfdf37166a8873c0900db7",
+    "scripts/style-whitelist.js": "b8c24d80976c97be71cd219457bd6e7e7cae770fc3aec51db77bb747b8eb197a",
+    "scripts/tracking_commit.js": "5a33e6d7001842d17dd351c5bf497ef0d22a64a77f4cbc3afa68e1357703fa2f",
+    "scripts/wordcount_core.js": "4879d05ba1b517a91e33259ecee83e79274928fd4933aa3380a95117edbf6bf2",
+    "SKILL.md": "b3fda6632dc399cf594442b667c3d2c92267d9c1fea521d591909de38426733d"
+  }
+}

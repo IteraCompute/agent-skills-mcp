@@ -1,0 +1,51 @@
+{
+  "id": "product-demand-research",
+  "name": "Product Demand Research",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Mine Reddit, TikTok, and YouTube posts, comments, and transcripts to validate product ideas, uncover buyer pain points, and capture voice-of-customer language.",
+  "i18n": {
+    "zh-CN": {
+      "name": "产品需求与痛点调研",
+      "summary": "挖掘 Reddit、TikTok 和 YouTube 的帖子、评论与视频字幕，验证产品创意、梳理用户痛点与异议，并提炼真实客户原声。"
+    },
+    "ja": {
+      "name": "製品需要・ペインポイント調査",
+      "summary": "RedditやTikTok、YouTubeの投稿・コメント・文字起こしを分析し、製品アイデアの検証や課題、顧客の生の声を抽出します。"
+    },
+    "ko": {
+      "name": "제품 수요 및 페인포인트 리서치",
+      "summary": "Reddit, TikTok, YouTube의 게시물, 댓글, 자막을 분석해 제품 아이디어를 검증하고 고객의 불편 사항과 실제 언어를 발굴합니다."
+    }
+  },
+  "tags": [
+    "product-research",
+    "voice-of-customer",
+    "demand-validation",
+    "social-media",
+    "reddit"
+  ],
+  "upstream_url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/product-demand-research",
+  "upstream_repo": "ScrapeCreators/social-media-research-skills",
+  "upstream_path": "skills/product-demand-research",
+  "pinned_commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 8549,
+    "pushed_at": "2026-08-26T17:26:01Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT skill (0 preflight findings). Requires SCRAPECREATORS_API_KEY and Bash/WebFetch to query ScrapeCreators API; no scripts or security red flags."
+  },
+  "file_sha256": {
+    "LICENSE": "37a2301a00eef329530cc65ddb9f1c1085a2fbfb1bb748adb9eb6fa05bde4f9b",
+    "SKILL.md": "88d57b03fa5200686bd436d5658847f776d33edc365442d36260f8a8be109eaf"
+  }
+}

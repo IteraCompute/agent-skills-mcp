@@ -1,0 +1,56 @@
+{
+  "id": "appllama-app-design-skill",
+  "name": "Appllama App Design Skill",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Build native-quality Expo and React Native mobile UIs with Apple HIG fidelity, semantic tokens, Reanimated motion, anti-slop checks, and simulator verification.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Appllama 移动应用界面设计技能",
+      "summary": "指导构建原生质感的 Expo / React Native 移动应用界面，涵盖 Apple HIG 规范、语义化配色、Reanimated 动效与模拟器全流程录制验收。"
+    },
+    "ja": {
+      "name": "Appllama モバイルアプリ設計スキル",
+      "summary": "Apple HIG 準拠、セマンティックカラー、Reanimated モーション、シミュレーター動画検証を備えた Expo / React Native 画面実装ガイド。"
+    },
+    "ko": {
+      "name": "Appllama 모바일 앱 디자인 스킬",
+      "summary": "Apple HIG 준수, 시맨틱 컬러, Reanimated 모션, 시뮬레이터 전체 플로우 검증을 포함한 Expo / React Native 화면 구현 가이드입니다."
+    }
+  },
+  "tags": [
+    "react-native",
+    "expo",
+    "ios",
+    "mobile-ui",
+    "apple-hig"
+  ],
+  "upstream_url": "https://github.com/Appllama/appllama-skills/tree/main/skills/appllama-app-design-skill",
+  "upstream_repo": "Appllama/appllama-skills",
+  "upstream_path": "skills/appllama-app-design-skill",
+  "pinned_commit": "7682d2c38224e35366029dfac57e22d64d17f9f8",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5747,
+    "pushed_at": "2026-11-21T04:50:38Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed Expo/React Native mobile UI engineering skill with 0 preflight findings and no scripts; optionally pairs with Appllama MCP."
+  },
+  "file_sha256": {
+    "LICENSE": "14cffee850f5c761273dfc49798cddc96786b4520c23f3ed1da727c334f07476",
+    "references/image-assets.md": "0ad789823718da7410f42a5c4ed3ff14ad4e0af7014f18181e7d5da0349908b8",
+    "references/motion.md": "2b611d67fa3afdf3aa61c259bcb4a604ac099af285eb0057fa9959ca14ab8cc5",
+    "references/native-controls.md": "9d6fd934738e86aba29411511b8e5b20b0ff928d717e9b67245586c7ba2aa302",
+    "references/performance.md": "c6591482adb86e059742a595dafab0f2833da89c0f3e7e16d7ae1c17d16a784b",
+    "references/simulator-loop.md": "65962c40204c946924137c8c4c7cc41f519cccc333ac9413ea926a21750f8f9c",
+    "SKILL.md": "be47c957ad097be96916a088a803281c933513fd98a71aedca7cef25a967d7a5"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "offensive-oauth",
+  "name": "Offensive OAuth Testing",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "OAuth 2.0 and OIDC security testing checklist covering redirect_uri bypass, CSRF/state flaws, PKCE, scope escalation, token replay, and OAuth 2.1 hardening.",
+  "i18n": {
+    "zh-CN": {
+      "name": "进攻性 OAuth 安全测试",
+      "summary": "涵盖 redirect_uri 绕过、CSRF/state 缺陷、PKCE、作用域提权、令牌重放及 OAuth 2.1 加固建议的 OAuth 2.0/OIDC 安全测试清单。"
+    },
+    "ja": {
+      "name": "オフェンシブ OAuth セキュリティテスト",
+      "summary": "redirect_uri バイパス、CSRF/state 不備、PKCE、スコープ昇格、トークンリプレイ、OAuth 2.1 強化策を網羅した OAuth 2.0/OIDC セキュリティ診断チェックリスト。"
+    },
+    "ko": {
+      "name": "공격적 OAuth 보안 테스트",
+      "summary": "redirect_uri 우회, CSRF/state 취약점, PKCE, 권한 범위 상승, 토큰 재사용 및 OAuth 2.1 보안 강화를 다루는 OAuth 2.0/OIDC 보안 테스트 체크리스트입니다."
+    }
+  },
+  "tags": [
+    "oauth2",
+    "oidc",
+    "authentication",
+    "pentesting",
+    "pkce",
+    "security-audit"
+  ],
+  "upstream_url": "https://github.com/SnailSploit/Claude-Red/tree/main/Skills/auth/offensive-oauth",
+  "upstream_repo": "SnailSploit/Claude-Red",
+  "upstream_path": "Skills/auth/offensive-oauth",
+  "pinned_commit": "6196ba7464662de34e8744d359f175d1a7bca530",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11796,
+    "pushed_at": "2026-11-17T14:13:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Clean markdown OAuth 2.0/OIDC security testing and OAuth 2.1 hardening methodology; 0 preflight findings. For authorized testing only."
+  },
+  "file_sha256": {
+    "LICENSE": "f2ebf01e609ee09215fbe0334dc8a96e7474a186f07a73e24e983fa2462e0ff9",
+    "SKILL.md": "6a8d13649365f25c14d275717c7e1b83abe04ac04f3b874024b202e887d9bbb7"
+  }
+}

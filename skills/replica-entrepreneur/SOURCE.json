@@ -1,0 +1,53 @@
+{
+  "id": "replica-entrepreneur",
+  "name": "Replica Entrepreneur",
+  "kind": "skill",
+  "category": "product-marketing-launch",
+  "summary": "Analyzes real user reviews to rank complaints, missing features, and positioning angles with verbatim linked quotes and no fabrication.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Replica Entrepreneur（用户评价洞察与定位）",
+      "summary": "基于带真实链接的公开用户评价进行主题加权排序，提炼痛点、缺失功能与差异化定位方案，严禁编造评价或违规爬虫。"
+    },
+    "ja": {
+      "name": "Replica Entrepreneur（ユーザーレビュー分析・差別化企画）",
+      "summary": "公開レビューを根拠リンク付きで集計・重み付けし、ユーザーの不満や要望、差別化ポジションと改善ロードマップを導き出します。"
+    },
+    "ko": {
+      "name": "Replica Entrepreneur (리뷰 분석·차별화 기획)",
+      "summary": "실제 공개 리뷰를 출처 링크와 함께 분류·가중치 분석하여 사용자 불만, 누락 기능, 차별화 포지셔닝과 개선 계획을 도출합니다."
+    }
+  },
+  "tags": [
+    "user-research",
+    "product-positioning",
+    "review-analysis",
+    "product-strategy",
+    "roadmap"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/replica-skill/tree/main/replica-entrepreneur",
+  "upstream_repo": "Jakeschincariol/replica-skill",
+  "upstream_path": "replica-entrepreneur",
+  "pinned_commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11165,
+    "pushed_at": "2026-10-03T12:07:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT review-analysis skill and stdlib script with explicit anti-fabrication and no-scraping rules."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "reviews.py": "4e48d770727d6229ebdc398824bb947b919b5e267c5fcc23a11ab1be63995beb",
+    "SKILL.md": "041724878b4c40b1a92e9d077cb31c5f551b85ca7beb3db99b03fe8c772a7d9b",
+    "themes.json": "008d337c9dd3c33adb1aad24bb4c35feed776c5370b6b295cd67f306aaa3d754"
+  }
+}

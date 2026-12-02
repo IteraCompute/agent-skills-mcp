@@ -1,0 +1,52 @@
+{
+  "id": "ci-cd-and-automation",
+  "name": "CI/CD and Automation",
+  "kind": "skill",
+  "category": "devops-cloud-infra",
+  "summary": "Sets up CI/CD quality gate pipelines, GitHub Actions workflows, staged rollouts, feature flags, and safe rollback procedures.",
+  "i18n": {
+    "zh-CN": {
+      "name": "CI/CD 与自动化流程",
+      "summary": "规范 CI/CD 质量门禁流水线、GitHub Actions 工作流、灰度发布、特性开关及安全回滚方案。"
+    },
+    "ja": {
+      "name": "CI/CD と自動化",
+      "summary": "品質ゲート付きCI/CDパイプライン、GitHub Actionsワークフロー、段階的ロールアウト、機能フラグ、安全なロールバック手順を設計。"
+    },
+    "ko": {
+      "name": "CI/CD 및 자동화",
+      "summary": "품질 게이트가 포함된 CI/CD 파이프라인, GitHub Actions 워크플로, 단계적 배포, 피처 플래그 및 안전한 롤백 절차를 구성합니다."
+    }
+  },
+  "tags": [
+    "ci-cd",
+    "github-actions",
+    "automation",
+    "deployment",
+    "quality-gates",
+    "devops"
+  ],
+  "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/ci-cd-and-automation",
+  "upstream_repo": "addyosmani/agent-skills",
+  "upstream_path": "skills/ci-cd-and-automation",
+  "pinned_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 121920,
+    "pushed_at": "2026-11-24T07:11:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown CI/CD guide with 0 preflight findings and sound secret/shell-injection hygiene."
+  },
+  "file_sha256": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "db0d56d0c442442cc63bf7bc746ec71229535537e1c836309dfe5ece7c273b36"
+  }
+}

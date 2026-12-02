@@ -1,0 +1,52 @@
+{
+  "id": "linkedin-interviewer",
+  "name": "LinkedIn Interviewer",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Interview users to build a persistent LinkedIn Story Bank of real numbers, turning points, and positions, or extract a 5-line post spine for drafting.",
+  "i18n": {
+    "zh-CN": {
+      "name": "LinkedIn 素材访谈助手",
+      "summary": "通过结构化访谈沉淀真实数据、转折点与核心观点至个人故事库，或提炼单篇 LinkedIn 帖子骨架供写作复用。"
+    },
+    "ja": {
+      "name": "LinkedIn インタビュアー",
+      "summary": "ユーザーへのインタビューを通じて具体的な数値・転機・主張をまとめたストーリーバンクを構築し、投稿骨子を作成するスキル。"
+    },
+    "ko": {
+      "name": "LinkedIn 인터뷰어",
+      "summary": "사용자 인터뷰를 통해 구체적인 수치, 전환점, 관점을 담은 스토리 뱅크를 구축하거나 게시물 뼈대를 생성하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "linkedin",
+    "interview",
+    "storytelling",
+    "content-strategy",
+    "social-media"
+  ],
+  "upstream_url": "https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-interviewer",
+  "upstream_repo": "sergebulaev/linkedin-skills",
+  "upstream_path": "skills/linkedin-interviewer",
+  "pinned_commit": "c6a9c4183d6d9d3136e7b887e485361f0406a27b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6346,
+    "pushed_at": "2026-12-01T18:13:26Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed interview skill with 0 preflight findings and no scripts inside the skill directory; references parent bundle files (../../references, ../../scripts/memory.py)."
+  },
+  "file_sha256": {
+    "LICENSE": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+    "references/question-bank.md": "eebde9772408326129a1cc98b8431034292bb58bd451ab494c58dad5c465ef9b",
+    "SKILL.md": "3d00afd3a32e76e7d8bf9949836fce8b595c65863ec5a0595129b196e0e303cb"
+  }
+}

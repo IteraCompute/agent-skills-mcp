@@ -1,0 +1,54 @@
+{
+  "id": "linkedin-comment-drafter",
+  "name": "LinkedIn Comment Drafter",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Draft voice-matched LinkedIn comments and reshares from post URLs using 7 engagement templates, with humanizer checks and approval gating.",
+  "i18n": {
+    "zh-CN": {
+      "name": "LinkedIn 评论与转发草稿技能",
+      "summary": "根据帖子 URL 使用 7 套互动模板与去 AI 味规则起草符合个人语气的 LinkedIn 评论和转发文案，并在人工确认后发布。"
+    },
+    "ja": {
+      "name": "LinkedInコメント・リシェア下書きスキル",
+      "summary": "投稿URLから7種のテンプレートとトーン補正を用いてLinkedInコメントやリシェア案を作成し、承認後に公開します。"
+    },
+    "ko": {
+      "name": "LinkedIn 댓글 및 리셰어 초안 스킬",
+      "summary": "게시물 URL을 바탕으로 7가지 템플릿과 톤 보정을 적용해 LinkedIn 댓글·리셰어 초안을 작성하고 승인 후 발행합니다."
+    }
+  },
+  "tags": [
+    "linkedin",
+    "comments",
+    "social-media",
+    "copywriting",
+    "engagement"
+  ],
+  "upstream_url": "https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-comment-drafter",
+  "upstream_repo": "sergebulaev/linkedin-skills",
+  "upstream_path": "skills/linkedin-comment-drafter",
+  "pinned_commit": "c6a9c4183d6d9d3136e7b887e485361f0406a27b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6346,
+    "pushed_at": "2026-12-01T18:13:26Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure prompt/reference skill with strict approval gating and untrusted-content rules; relies on parent bundle lib/ and optional Apify/Publora keys."
+  },
+  "file_sha256": {
+    "LICENSE": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+    "references/comment-templates.md": "496fcb4852c2e79e601eaf23ac79a978b3fe3096076518269254e00bf427be17",
+    "references/examples.md": "3c1d891b8c66b9654d73ddbe62a359720ec389cc3b2be489810cc8e00dee47c3",
+    "references/voice-rules.md": "2f34986133c7ab70c00ebc92fade4e060dcff903e0c1cb3dca64e0f96bebe701",
+    "SKILL.md": "2e2d39176106883e693633cf5d9a79882fef43a08795c651ac0742e76e5b3c74"
+  }
+}

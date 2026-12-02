@@ -1,0 +1,54 @@
+{
+  "id": "churn-prevention",
+  "name": "Churn Prevention",
+  "kind": "skill",
+  "category": "digital-marketing-growth",
+  "summary": "Reduce SaaS voluntary and involuntary churn with targeted cancel flows, exit surveys, dynamic save offers, health scoring, and dunning.",
+  "i18n": {
+    "zh-CN": {
+      "name": "客户流失挽回与留存 (Churn Prevention)",
+      "summary": "设计取消流程、退出问卷、动态挽留优惠、健康度评分与失败扣款催收策略，降低 SaaS 主动与被动流失。"
+    },
+    "ja": {
+      "name": "解約防止・リテンション (Churn Prevention)",
+      "summary": "解約フロー、離脱アンケート、動的リテンションオファー、ヘルススコア、決済失敗リカバリ（ダニング）でSaaS解約率を低減。"
+    },
+    "ko": {
+      "name": "이탈 방지 및 리텐션 (Churn Prevention)",
+      "summary": "해지 플로우, 이탈 설문, 맞춤형 유지 오퍼, 고객 건강도 점수 및 결제 실패 복구(Dunning)로 SaaS 이탈률을 낮춥니다."
+    }
+  },
+  "tags": [
+    "churn-prevention",
+    "saas-retention",
+    "dunning",
+    "cancel-flow",
+    "lifecycle-marketing"
+  ],
+  "upstream_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/churn-prevention",
+  "upstream_repo": "coreyhaines31/marketingskills",
+  "upstream_path": "skills/churn-prevention",
+  "pinned_commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63864,
+    "pushed_at": "2026-12-01T19:23:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill + evals under MIT; 0 preflight findings; explicitly discourages dark patterns and complies with easy-cancel norms."
+  },
+  "file_sha256": {
+    "evals/evals.json": "ee85b927a1bea665b0c080034c76dcc1a81c57be1f4e974a664c7f62c4329dfd",
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "references/cancel-flow-patterns.md": "d64b9282b956da6831ec97a1fffda5841c5c43a71721b512b66b04bde104c139",
+    "references/dunning-playbook.md": "24b96a01cfba174c9f3adde66d417e7282c0cf31789c2719e6bd37b8ad2ecf8c",
+    "SKILL.md": "ddfa4dda517edade4e5b49254fff037a037ed83d66cf7f4e84a676495823eea6"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "co-marketing",
+  "name": "Co-Marketing",
+  "kind": "skill",
+  "category": "digital-marketing-growth",
+  "summary": "Identify co-marketing partners, evaluate overlap and partnership models, and structure joint campaigns, webinars, and co-branded assets.",
+  "i18n": {
+    "zh-CN": {
+      "name": "联合营销合作 (Co-Marketing)",
+      "summary": "帮助 SaaS 团队筛选联合营销伙伴、评估受众重叠与合作模式，并规划联合内容、网络研讨会及合作协议。"
+    },
+    "ja": {
+      "name": "共同マーケティング提携 (Co-Marketing)",
+      "summary": "SaaSの共同マーケティングパートナー探索、適合性評価、共催ウェビナーや共同コンテンツ等のキャンペーン設計・合意形成を支援。"
+    },
+    "ko": {
+      "name": "공동 마케팅 파트너십 (Co-Marketing)",
+      "summary": "SaaS 공동 마케팅 파트너 발굴, 적합성 평가, 공동 웨비나·콘텐츠 캠페인 기획 및 파트너십 계약 구조화를 지원합니다."
+    }
+  },
+  "tags": [
+    "co-marketing",
+    "partnerships",
+    "b2b-growth",
+    "joint-campaigns",
+    "saas-marketing"
+  ],
+  "upstream_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/co-marketing",
+  "upstream_repo": "coreyhaines31/marketingskills",
+  "upstream_path": "skills/co-marketing",
+  "pinned_commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63864,
+    "pushed_at": "2026-12-01T19:23:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill + evals under MIT; 0 preflight findings; clean partner-scoring and co-marketing campaign framework."
+  },
+  "file_sha256": {
+    "evals/evals.json": "4d6693bf2d8490435814090ba204cee5c10648998f5b5699815476736b391d78",
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "references/partnership-types.md": "1f9d48e29097149530bdfe7b1c553f4b35f64486be86a2c72ca9165c6c2298c4",
+    "SKILL.md": "906c48e61f49c7c94e4e0c3bfdad9556c31b8c9312b55bb762df393dfa205adc"
+  }
+}

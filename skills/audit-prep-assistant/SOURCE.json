@@ -1,0 +1,47 @@
+{
+  "id": "audit-prep-assistant",
+  "name": "Audit Prep Assistant",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Prepares codebases for external security audits using Trail of Bits' checklist, static analysis, coverage, and docs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "审计准备助手",
+      "summary": "基于 Trail of Bits 检查清单，通过静态分析、测试覆盖率提升与文档梳理，帮助代码库做好外部安全审计准备。"
+    },
+    "ja": {
+      "name": "監査準備アシスタント",
+      "summary": "Trail of Bits のチェックリストに基づき、静的解析、テスト網羅率、ドキュメント整備で外部セキュリティ監査の準備を支援します。"
+    },
+    "ko": {
+      "name": "보안 감사 준비 도우미",
+      "summary": "Trail of Bits 체크리스트를 바탕으로 정적 분석, 테스트 커버리지, 문서화를 통해 외부 보안 감사 준비를 지원합니다."
+    }
+  },
+  "tags": [
+    "security-audit",
+    "static-analysis",
+    "smart-contracts",
+    "trail-of-bits",
+    "checklist"
+  ],
+  "upstream_url": "https://github.com/trailofbits/skills/tree/main/plugins/building-secure-contracts/skills/audit-prep-assistant",
+  "upstream_repo": "trailofbits/skills",
+  "upstream_path": "plugins/building-secure-contracts/skills/audit-prep-assistant",
+  "pinned_commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+  "license_spdx": "CC-BY-SA-4.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8591,
+    "pushed_at": "2026-12-01T15:50:04Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Trail of Bits skill (0 preflight findings). Caveats: CC-BY-SA-4.0 (permissive_for_vendoring=false) and optional local static-analysis/build tools."
+  }
+}

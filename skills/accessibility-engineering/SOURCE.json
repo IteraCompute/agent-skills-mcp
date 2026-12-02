@@ -1,0 +1,54 @@
+{
+  "id": "accessibility-engineering",
+  "name": "Accessibility Engineering",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Audits web interfaces for WCAG 2.2 AA compliance using axe-core, pa11y, and manual keyboard, screen reader, and contrast checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "无障碍工程审计",
+      "summary": "结合 axe-core、pa11y 与键盘、读屏器及对比度人工测试，对前端界面进行 WCAG 2.2 AA 合规审计与修复。"
+    },
+    "ja": {
+      "name": "アクセシビリティエンジニアリング",
+      "summary": "axe-core、pa11y、キーボード・スクリーンリーダー・コントラストの手動検証でWCAG 2.2 AA準拠を監査・修正するスキル。"
+    },
+    "ko": {
+      "name": "접근성 엔지니어링",
+      "summary": "axe-core, pa11y 및 키보드·스크린 리더·명암비 수동 점검을 통해 웹 인터페이스의 WCAG 2.2 AA 준수를 감사하고 개선합니다."
+    }
+  },
+  "tags": [
+    "accessibility",
+    "wcag",
+    "a11y",
+    "axe-core",
+    "pa11y",
+    "frontend"
+  ],
+  "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/accessibility-engineering",
+  "upstream_repo": "addyosmani/agent-skills",
+  "upstream_path": "skills/accessibility-engineering",
+  "pinned_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 121920,
+    "pushed_at": "2026-11-24T07:11:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean WCAG 2.2 AA audit skill; runs pinned axe-core@4.13.0 and pa11y@9.1.1 via npx when invoked."
+  },
+  "file_sha256": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
+    "scripts/audit-a11y.sh": "cee1d6a07eba48006da838edbda72d0682aa688616ec9bb61d5555ba5ac811e0",
+    "SKILL.md": "75890ff5b6ec110606d023905a2905294b5fd87de60ae7b5f675099ee24dcebe"
+  }
+}

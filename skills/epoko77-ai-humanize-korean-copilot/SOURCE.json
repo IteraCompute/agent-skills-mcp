@@ -1,0 +1,70 @@
+{
+  "id": "epoko77-ai-humanize-korean-copilot",
+  "name": "Humanize Korean (Copilot CLI)",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Single-call GitHub Copilot CLI skill for rewriting AI-written Korean prose into natural Korean while preserving facts, register, and a 30%/50% edit-rate guard.",
+  "i18n": {
+    "zh-CN": {
+      "name": "韩语去AI味润色 (Copilot CLI版)",
+      "summary": "面向 GitHub Copilot CLI 的单次调用韩语润色技能，在保留事实与语域的前提下消除翻译腔与 AI 套话，并控制修改率在 30%/50% 阈值内。"
+    },
+    "ja": {
+      "name": "Humanize Korean (Copilot CLI版)",
+      "summary": "事実や文体を保持したまま、1回の呼び出しで韓国語AI文章を自然な表現に書き換えるGitHub Copilot CLI向けスキル。"
+    },
+    "ko": {
+      "name": "Humanize Korean (Copilot CLI용)",
+      "summary": "사실과 문체 레지스터를 유지하면서 단일 호출로 한국어 AI 텍스트를 자연스럽게 윤문하는 GitHub Copilot CLI용 스킬입니다."
+    }
+  },
+  "tags": [
+    "korean",
+    "copyediting",
+    "github-copilot",
+    "prose-polishing",
+    "writing"
+  ],
+  "upstream_url": "https://github.com/epoko77-ai/im-not-ai/tree/main/skills/humanize-korean",
+  "upstream_repo": "epoko77-ai/im-not-ai",
+  "upstream_path": "skills/humanize-korean",
+  "pinned_commit": "e9793d75a584169108906ee5f7332b27898efef4",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6882,
+    "pushed_at": "2026-11-23T14:47:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Copilot single-call variant (MIT); 0 preflight findings; disambiguated slug due to duplicate suggested_slug."
+  },
+  "file_sha256": {
+    "LICENSE": "4cc7e8c439fe42f09d98457599c129ea6df9e5d0e622750d75952b441a38343f",
+    "references/ai-tell-taxonomy.md": "c23693046e1f57e80e854c10f1df4c2f92c854908a34227574b20301f8b312f8",
+    "references/baseline.json": "6b64904daa27c3f759f39a664bf8e7e6c2ea1f9dcacd6d457e97b10f60f43dc5",
+    "references/baseline_v2.json": "b5f1725bd02fb4cc40eece68c5b8f1d7c7655775743196d8fd0bc5978f2ed916",
+    "references/design-notes.md": "bcdf6cfbb12b3ed6af08f9db7672ae2d283b2d25bc98fcc30effbaa13cf96e9e",
+    "references/diagnosis-rules.md": "82d96d7b716a581bf1c57fe9382df960c78dafbfb0b1e65854871fc1c85481a4",
+    "references/empirical-validation.md": "9c6c43a7de27b6ea6f3c3789e7c39e78009a2a1e93c891858f8d5942c7043216",
+    "references/lexicon.json": "ae09a6b6ef88eacd086ae8a4adf2aa58fc1eb2e744acb48d2627de8e40abf1af",
+    "references/metrics.py": "4b12b3fcabb48c9d92ec8a051954650750e0199b6e6821ee0b2686575644ebe8",
+    "references/metrics_v2.py": "6e3ddb40e2789ab37e95ef0bd5974a8fbeb2678919c17ee9afe16e8ae66ca341",
+    "references/quick-rules.footer.md": "a5468d492216c90b349bbe0c74926b6660ca28bd946b8d8c470d1ed8b419cbf3",
+    "references/quick-rules.header.md": "7d52500806a7b5c014ed71bf7770ed3e743faf9d66be274f147360f2556c5ed4",
+    "references/quick-rules.md": "877fa62d952911153b231b5b14031af0803105e13dae3d8185bcbfb7f90536ea",
+    "references/rewriting-playbook.md": "a05313f9553accb475e93b04d249adbe5bb553352587a5c7c7577f7a70fdeb2d",
+    "references/roles/diagnostician.md": "befa064a7a6d1f350ffb6bbc4ffac333d4ad4e14ac834b026cccb94828f97a3b",
+    "references/roles/finalizer.md": "4eb684b62fce50d78b29bcb28f6a07c5e501398d0af03e1d2cb52b6dec1a02a3",
+    "references/roles/monolith.md": "a0a4979636066f24da68d0f70eadcdd7a6dbe23d4a9ccd6a4987ee83f1abe158",
+    "references/scholarship.md": "e83346a5b0147a923b725295cbee6b7fa3b22020840b5eee95c35f615b182e64",
+    "references/taxonomy-candidates.md": "7b959a5156cfac19d171206ee4d124afd9148eb840b05b38e9118b042f4fa9d8",
+    "references/web-service-spec.md": "be887c5e60b9a37e63a4aa8156ada0da4298098a51451925a3a22b9a37e25f6a",
+    "SKILL.md": "7363629c4b83966abf0a1caa88b727cd95106941302c4b7f69f4d009044d8d71"
+  }
+}

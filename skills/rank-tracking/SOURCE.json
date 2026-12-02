@@ -1,0 +1,51 @@
+{
+  "id": "rank-tracking",
+  "name": "Rank Tracking",
+  "kind": "skill",
+  "category": "seo-growth-marketing",
+  "summary": "Compare Search Console keyword and page rankings across two date windows to identify winners, losers, new queries, and lost traffic without third-party scrapers.",
+  "i18n": {
+    "zh-CN": {
+      "name": "排名追踪",
+      "summary": "基于 Google Search Console 真实数据对比两个时间窗口的关键词与页面排名变化，识别上升、下滑、新增及流失流量的查询。"
+    },
+    "ja": {
+      "name": "検索順位トラッキング",
+      "summary": "Google Search Consoleの実データを使い、2期間の間でクエリやページの順位変動（上昇・下落・新規・消失）を比較分析するランクトラッキングスキル。"
+    },
+    "ko": {
+      "name": "검색 순위 추적",
+      "summary": "별도 순위 추적기 구독 없이 Google Search Console 실제 데이터를 기반으로 두 기간 사이의 키워드 및 페이지 순위 변동을 비교 분석합니다."
+    }
+  },
+  "tags": [
+    "seo",
+    "rank-tracking",
+    "google-search-console",
+    "serp",
+    "analytics"
+  ],
+  "upstream_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/tree/main/skills/rank-tracking",
+  "upstream_repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+  "upstream_path": "skills/rank-tracking",
+  "pinned_commit": "f587b0a69dc1ed92b65cdb241e4f14985b1031fd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10768,
+    "pushed_at": "2026-10-27T08:57:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean instruction-only rank-tracking skill; depends on external Ryze HTTP MCP connector and GSC access."
+  },
+  "file_sha256": {
+    "LICENSE": "2df13980592521711925f0cf7acccc27167f6b825e774f19bbe07fae0c9f9436",
+    "SKILL.md": "da742b96d7b054ba036c8e392de1a7b8065714f520366d3694e8fb39d807cc7b"
+  }
+}

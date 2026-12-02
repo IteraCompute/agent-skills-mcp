@@ -1,0 +1,47 @@
+{
+  "id": "guidelines-advisor",
+  "name": "Smart Contract Guidelines Advisor",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Reviews smart contract architecture, upgradeability, proxies, pitfalls, and tests against Trail of Bits guidelines.",
+  "i18n": {
+    "zh-CN": {
+      "name": "智能合约开发规范顾问",
+      "summary": "依据 Trail of Bits 最佳实践审查智能合约架构、可升级性、代理模式、常见陷阱与测试验证策略。"
+    },
+    "ja": {
+      "name": "スマートコントラクト設計ガイドライン助言",
+      "summary": "Trail of Bits の開発指針に基づき、設計・アップグレード性・プロキシ・落とし穴・テスト体制を体系的にレビューします。"
+    },
+    "ko": {
+      "name": "스마트 컨트랙트 가이드라인 자문",
+      "summary": "Trail of Bits 개발 가이드라인에 따라 컨트랙트 아키텍처, 업그레이드, 프록시, 주요 함정 및 테스트 전략을 점검합니다."
+    }
+  },
+  "tags": [
+    "smart-contracts",
+    "best-practices",
+    "upgradeability",
+    "security-review",
+    "trail-of-bits"
+  ],
+  "upstream_url": "https://github.com/trailofbits/skills/tree/main/plugins/building-secure-contracts/skills/guidelines-advisor",
+  "upstream_repo": "trailofbits/skills",
+  "upstream_path": "plugins/building-secure-contracts/skills/guidelines-advisor",
+  "pinned_commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+  "license_spdx": "CC-BY-SA-4.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8591,
+    "pushed_at": "2026-12-01T15:50:04Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Trail of Bits skill (0 preflight findings). Caveats: CC-BY-SA-4.0 (permissive_for_vendoring=false) and optional Slither diagramming tool."
+  }
+}

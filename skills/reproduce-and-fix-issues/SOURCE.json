@@ -1,0 +1,55 @@
+{
+  "id": "reproduce-and-fix-issues",
+  "name": "Reproduce and Fix Issues",
+  "kind": "skill",
+  "category": "debugging-testing",
+  "summary": "Automated bug reproduction and bounded fixing workflow via app-control adapters, verifying existing fixes and opening draft PRs with UI proof.",
+  "i18n": {
+    "zh-CN": {
+      "name": "问题复现与修复",
+      "summary": "通过应用控制适配器在真实 UI 中双重复现已分诊的 Slack 缺陷，验证现有修复并在取得前后实证后创建受限草稿 PR。"
+    },
+    "ja": {
+      "name": "不具合再現と修正ワークフロー",
+      "summary": "アプリ制御アダプタで Slack 報告の不具合を実 UI 上で二重再現し、既存修正の検証や証跡付きドラフト PR 作成を行う自動化スキル。"
+    },
+    "ko": {
+      "name": "이슈 재현 및 수정 워크플로우",
+      "summary": "앱 제어 어댑터를 통해 Slack 버그 리포트를 실제 UI로 이중 재현하고, 기존 수정 검증 및 전후 증빙 기반의 드래프트 PR을 생성하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "bug-reproduction",
+    "ui-testing",
+    "slack-automation",
+    "benny",
+    "pstack",
+    "draft-pr"
+  ],
+  "upstream_url": "https://github.com/backnotprop/pstack/tree/main/automations/benny/skills/reproduce-and-fix-issues",
+  "upstream_repo": "backnotprop/pstack",
+  "upstream_path": "automations/benny/skills/reproduce-and-fix-issues",
+  "pinned_commit": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5673,
+    "pushed_at": "2026-12-02T05:02:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Fail-closed Slack bug reproduction and bounded fix workflow with strict worker isolation and no preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "references/control-adapter.md": "58b0615d2fca895f9a20df83266e280042b0d585b5f2fd324e2094a682fd846b",
+    "references/feature-map.example.md": "1e5c7c8522daec3e43fcc2e73ceb97289ded65b552949ce65a11cc8eb3d2b6ee",
+    "references/verify-existing-fix.md": "c90eae00abcdec71a58fa8d60f2c495b082a526ad50b8e8e494837609129bf29",
+    "SKILL.md": "809659da0bbd0303d2a42dbe380dd117ae06b6fa3e19e4a31832a2756ae841fe"
+  }
+}

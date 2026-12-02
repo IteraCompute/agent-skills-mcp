@@ -1,0 +1,52 @@
+{
+  "id": "offensive-api-security",
+  "name": "Offensive API Security",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Authorized API security testing methodology covering OWASP API Top 10 2023, REST, gRPC, WebSocket attacks, SSRF, and defender detection indicators.",
+  "i18n": {
+    "zh-CN": {
+      "name": "进攻性 API 安全测试",
+      "summary": "涵盖 OWASP API Top 10 2023、REST/gRPC/WebSocket 攻击面、SSRF 检测与防御检测特征的授权 API 安全渗透测试方法论。"
+    },
+    "ja": {
+      "name": "オフェンシブ API セキュリティテスト",
+      "summary": "OWASP API Top 10 2023、REST・gRPC・WebSocket 攻撃手法、SSRF 検証、検知指標を網羅した認可済みペネトレーションテスト向け API セキュリティ診断手法。"
+    },
+    "ko": {
+      "name": "공격적 API 보안 테스트",
+      "summary": "OWASP API Top 10 2023, REST/gRPC/WebSocket 공격 벡터, SSRF 점검 및 탐지 지표를 다루는 인가된 모의해킹용 API 보안 테스트 방법론입니다."
+    }
+  },
+  "tags": [
+    "api-security",
+    "owasp-api-top-10",
+    "pentesting",
+    "grpc",
+    "websocket",
+    "ssrf"
+  ],
+  "upstream_url": "https://github.com/SnailSploit/Claude-Red/tree/main/Skills/api/offensive-api-security",
+  "upstream_repo": "SnailSploit/Claude-Red",
+  "upstream_path": "Skills/api/offensive-api-security",
+  "pinned_commit": "6196ba7464662de34e8744d359f175d1a7bca530",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11796,
+    "pushed_at": "2026-11-17T14:13:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "PASS_WITH_NOTES: Pure markdown API security methodology; 3 high raw-public-ip-url findings (169.254.169.254) are benign SSRF test payload examples. Use only with authorization."
+  },
+  "file_sha256": {
+    "LICENSE": "f2ebf01e609ee09215fbe0334dc8a96e7474a186f07a73e24e983fa2462e0ff9",
+    "SKILL.md": "c76a14cfc2e427d64b769445de5d6ef233c10188c2aeee1ce3dc1631b8b1cd23"
+  }
+}

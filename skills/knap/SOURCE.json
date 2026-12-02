@@ -1,0 +1,51 @@
+{
+  "id": "knap",
+  "name": "Knap",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Render and batch-generate Markdown notes from templates and JSON, CSV, or Defuddle structured data using the Knap CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Knap",
+      "summary": "使用 Knap CLI 基于模板及 JSON、CSV 或 Defuddle 结构化数据渲染并批量生成 Markdown 笔记。"
+    },
+    "ja": {
+      "name": "Knap",
+      "summary": "Knap CLIを用いてテンプレートやJSON・CSV・Defuddleの構造化データからMarkdownノートを描画・一括生成します。"
+    },
+    "ko": {
+      "name": "Knap",
+      "summary": "Knap CLI를 사용하여 템플릿과 JSON, CSV 또는 Defuddle 구조화 데이터로부터 Markdown 노트를 렌더링하고 일괄 생성합니다."
+    }
+  },
+  "tags": [
+    "markdown",
+    "templating",
+    "obsidian",
+    "cli",
+    "batch-generation"
+  ],
+  "upstream_url": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/knap",
+  "upstream_repo": "obsidianmd/obsidian-skills",
+  "upstream_path": "plugins/obsidian/skills/knap",
+  "pinned_commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 55691,
+    "pushed_at": "2026-11-26T17:50:16Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean CLI instruction skill for Knap Markdown templating; 0 preflight findings in SKILL.md."
+  },
+  "file_sha256": {
+    "LICENSE": "64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567",
+    "SKILL.md": "252d2146d9acc76e1b184bd75e4212a3eae3a8b2a77ad8c578b1d8d6a813e22a"
+  }
+}

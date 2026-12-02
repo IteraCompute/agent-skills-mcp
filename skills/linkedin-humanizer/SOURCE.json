@@ -1,0 +1,73 @@
+{
+  "id": "linkedin-humanizer",
+  "name": "LinkedIn Humanizer",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Rewrite and audit LinkedIn drafts to remove AI writing tells, normalize density and rhythm, manage voice rubrics, and test multi-detector score divergence.",
+  "i18n": {
+    "zh-CN": {
+      "name": "LinkedIn 去 AI 味润色助手",
+      "summary": "重写并审计 LinkedIn 帖子与评论以消除 AI 写作痕迹，按段落密度校准表达节奏，支持个人文风基准管理与多检测器分歧测试。"
+    },
+    "ja": {
+      "name": "LinkedIn ヒューマナイザー",
+      "summary": "LinkedIn の投稿やコメントから AI 特有の表現を除去し、密度やリズムを整え、ボイス基準の管理や複数検出器の結果比較を行うスキル。"
+    },
+    "ko": {
+      "name": "LinkedIn 휴머나이저",
+      "summary": "LinkedIn 게시물과 댓글에서 AI 특유의 문체를 제거하고, 문체 밀도와 리듬을 다듬으며, 루브릭 관리 및 AI 탐지기 편차 테스트를 수행합니다."
+    }
+  },
+  "tags": [
+    "linkedin",
+    "copywriting",
+    "humanizer",
+    "content-audit",
+    "social-media"
+  ],
+  "upstream_url": "https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-humanizer",
+  "upstream_repo": "sergebulaev/linkedin-skills",
+  "upstream_path": "skills/linkedin-humanizer",
+  "pinned_commit": "c6a9c4183d6d9d3136e7b887e485361f0406a27b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6346,
+    "pushed_at": "2026-12-01T18:13:26Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed LinkedIn de-AI skill with 0 preflight findings; requires parent bundle files (../../references, ../../scripts) for full memory/judge modes and optional API keys for external detector/Apify/Publora integrations."
+  },
+  "file_sha256": {
+    "LICENSE": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+    "references/audit-ai-tells.md": "87baf1ae90f04d2c8c5cb519ab65ecf48f961730548deeadcc737d51f22cb104",
+    "references/audit-checklist.md": "94c200a1b8a90396bc59cae7d624e47f53b1222efb5a18c3ca8f9dda7f1489f4",
+    "references/audit-examples.md": "932c6a2465f02946f113a22ec9f882bffb3d6e4bda69c98770379a147d553de0",
+    "references/detector-list.md": "200174145fa441f304fc52caae96fbc72e4ce9de36679a66a17d8ad11eb1ace4",
+    "references/emoji-patterns.md": "0d0334be2d4cf9700876cda92d2d8992a0d713aa2044059e5e1a340df8831c27",
+    "references/examples.md": "5c30bb5699ff29661dadb5fa63438792eff30b710f960c02520df6f5ec52ea7a",
+    "references/rules-explainer.md": "b1fc35ea0a3d364ea0bcfbb50ade0c9bb7096e855ff9ac4c9c38786ce72bbcff",
+    "references/scrub-rules.md": "9716865a9f78fb06f191c1b09836f28dcdb7753bee5336fe55d3754d6e90540d",
+    "references/tier-rationale.md": "7c5fc51ff281adff25ba5e99b1dac3f7f70c615f90e61b80f45c4a97524e19fa",
+    "references/v3-changes.md": "61ab67a0a48d058971d8480f579dd19033d0534a76e68aa3d24c7621f786af52",
+    "references/voice-fingerprint.md": "2eb1af1a0b9a1f6a62dfb5ccd89f17cc73b99bfb883792fb8897a66acca40c4d",
+    "scripts/detectors.env.example": "26eaf2f5f05abef88e6f23aacaf636fc55289f9a91c5a8cbc47518a98451ded5",
+    "scripts/test_detectors.py": "6d6b2fa88bddf6f006a538e622092efae134e9c413e9428221a2508b052faed2",
+    "SKILL.md": "5248f191e902d761b816a04136f60e2c7a413c021d3fc7de696f508f3156977b",
+    "sub-skills/detector-tester.md": "91a5f3941c0af3be93b0d1eae6efb6df0837dce58af65468835913e54b7a4833",
+    "sub-skills/emoji-detector.md": "fa4323dfc7792a025a29fd25d96ba13f29de9db6f99f1d5c2486b711e257696c",
+    "sub-skills/illustration.md": "4e75abf5100e743130f9a016265809e41c6855547de5914d250fab8d498e4035",
+    "sub-skills/judge.md": "9853c669be6fa82174eea7295fc4be9a884c0e60ef49d0ed0488cafc49fff117",
+    "sub-skills/learn-from-edits.md": "d851906842a3f2d0ce8db008693702afc8c4d2b95d2acc8c403d5c89600807cd",
+    "sub-skills/post-audit.md": "83be4f7e755143780a4bcfb0bf3b8f8b592095816f07f80a87010ea56aa9605a",
+    "sub-skills/rubric-setup.md": "2cb8ee5d3b0b5f14161b9ead032a875452895b7ace82b59c4f01487b78ba4947",
+    "sub-skills/rules-explainer.md": "3b2a8c0b5eaab8fdc7ce1bcba77964a97712c42501f50b6ecac6891c1a64ca25",
+    "sub-skills/voice-profile.md": "6b09950701ad583362e73123c937c9578afae81f214a12d70995f4fab65b08b3"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "analytics",
+  "name": "Analytics Tracking",
+  "kind": "skill",
+  "category": "marketing-analytics",
+  "summary": "Design and audit marketing and product analytics tracking plans across GA4, GTM, Mixpanel, PostHog, and UTM conventions.",
+  "i18n": {
+    "zh-CN": {
+      "name": "营销与埋点分析 (Analytics)",
+      "summary": "面向 GA4、GTM、Mixpanel、PostHog 规划与审计事件追踪方案，规范 UTM 命名及数据口径。"
+    },
+    "ja": {
+      "name": "マーケティング・計測アナリティクス (Analytics)",
+      "summary": "GA4、GTM、Mixpanel、PostHog向けの計測計画設計・監査、UTM命名規則、コンバージョン検証ルールを体系的に支援。"
+    },
+    "ko": {
+      "name": "마케팅·제품 애널리틱스 (Analytics)",
+      "summary": "GA4, GTM, Mixpanel, PostHog 환경의 이벤트 추적 계획 수립·감사, UTM 규칙 및 지표 계산 검증을 지원합니다."
+    }
+  },
+  "tags": [
+    "analytics",
+    "ga4",
+    "gtm",
+    "utm-tracking",
+    "tracking-plan"
+  ],
+  "upstream_url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/analytics",
+  "upstream_repo": "coreyhaines31/marketingskills",
+  "upstream_path": "skills/analytics",
+  "pinned_commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 63864,
+    "pushed_at": "2026-12-01T19:23:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill + evals under MIT; 0 preflight findings; enforces PII hygiene and matching observation windows."
+  },
+  "file_sha256": {
+    "evals/evals.json": "526f4bf20cedca26906dd0c3dfb6ae67de3f5b17977eb426820ca406c5ce0e59",
+    "LICENSE": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+    "references/event-library.md": "c60e3e145e6b06258570350b614913ed9150143b4494a71396abaef479502b05",
+    "references/ga4-implementation.md": "a5715de092984fc148b1825f1edc7730813452876f991819c219b477ef03ed6d",
+    "references/gtm-implementation.md": "0b161102de710c978cc2ac52c78c79f32e184bc028aa946eba18e777d7a60d64",
+    "SKILL.md": "45f0d00c1f8ea9ef836882a1ebbc1dadca12f96db8e921c4252e34a4126c903a"
+  }
+}

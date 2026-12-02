@@ -1,0 +1,56 @@
+{
+  "id": "appllama-usage",
+  "name": "Appllama Usage",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Guide for using the Appllama MCP to research top-grossing mobile app screens, flows, and UI elements, then synthesize patterns into mobile builds.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Appllama 使用指南",
+      "summary": "指导使用 Appllama MCP 研究高收入移动应用的界面、流程与 UI 元素，并将设计模式转化为移动应用构建实践。"
+    },
+    "ja": {
+      "name": "Appllama 活用スキル",
+      "summary": "Appllama MCP を活用し、人気モバイルアプリの画面・導線・UI要素を調査して高品質なモバイル画面構築へ活かすための実践ガイド。"
+    },
+    "ko": {
+      "name": "Appllama 활용 스킬",
+      "summary": "Appllama MCP로 상위 매출 모바일 앱의 화면, 플로우, UI 요소를 리서치하고 이를 모바일 앱 구현에 적용하는 가이드입니다."
+    }
+  },
+  "tags": [
+    "appllama",
+    "mobile-ui",
+    "ios",
+    "app-design",
+    "paywall-flows",
+    "mcp-usage"
+  ],
+  "upstream_url": "https://github.com/Appllama/appllama-skills/tree/main/skills/appllama-usage",
+  "upstream_repo": "Appllama/appllama-skills",
+  "upstream_path": "skills/appllama-usage",
+  "pinned_commit": "7682d2c38224e35366029dfac57e22d64d17f9f8",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5747,
+    "pushed_at": "2026-11-21T04:50:38Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Appllama MCP usage skill and mobile design research playbooks; requires external Appllama MCP server and credits."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "58b6f6bb21d6f37d808fdaf1100ff6933eaa6e350dee160d11a511fcac688efa",
+    "LICENSE": "14cffee850f5c761273dfc49798cddc96786b4520c23f3ed1da727c334f07476",
+    "references/build-from-scratch.md": "ec11a7112e1f7988e294a3b90a94820f55f98ee0ad396e0028bb74fd67227983",
+    "references/improve-a-screen.md": "51e2086b676541893f3a174ac7263f80ca92d1c77ae6b0b65f89e91f6e5f3707",
+    "references/research-methods.md": "a0c4abdce9502d9678b87ddb6f67153ef8e2bf23d73c342261cc7da18a7b54a3",
+    "SKILL.md": "8a43b4f319d82aa94d4dff448899cbd6c3d9e641a3e9d4bf156a2d54a376575f"
+  }
+}

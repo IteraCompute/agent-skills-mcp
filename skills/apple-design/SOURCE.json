@@ -1,0 +1,51 @@
+{
+  "id": "apple-design",
+  "name": "Apple Design",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Web translation of Apple's fluid interface principles covering springs, interruptible gestures, momentum projection, translucency, and typography.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Apple 流体交互设计指南（Web 版）",
+      "summary": "将 Apple WWDC 流体界面原则（弹簧物理、可中断手势、半透明材质与排版细节）转化为 Web CSS/JS 实践的设计指南。"
+    },
+    "ja": {
+      "name": "Apple流インタラクション設計（Web実装）",
+      "summary": "AppleのFluid Interface原則（スプリング、割り込み可能なジェスチャー、半透明マテリアル、タイポグラフィ等）をWeb向けに解説するガイド。"
+    },
+    "ko": {
+      "name": "Apple 디자인 원칙 (웹 구현)",
+      "summary": "Apple의 유체 인터페이스 원칙(스프링, 중단 가능한 제스처, 반투명 재질, 타이포그래피, 접근성)을 웹 기술로 번역한 가이드입니다."
+    }
+  },
+  "tags": [
+    "apple-design",
+    "fluid-ui",
+    "springs",
+    "gestures",
+    "css"
+  ],
+  "upstream_url": "https://github.com/emilkowalski/skills/tree/main/skills/apple-design",
+  "upstream_repo": "emilkowalski/skills",
+  "upstream_path": "skills/apple-design",
+  "pinned_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 61969,
+    "pushed_at": "2026-11-29T17:58:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown guide translating Apple fluid interface principles to web CSS/JS; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "SKILL.md": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946"
+  }
+}

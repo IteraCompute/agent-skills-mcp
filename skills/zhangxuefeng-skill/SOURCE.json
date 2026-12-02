@@ -1,0 +1,63 @@
+{
+  "id": "zhangxuefeng-skill",
+  "name": "Zhang Xuefeng Perspective",
+  "kind": "skill",
+  "category": "career-education-advising",
+  "summary": "Persona-driven cognitive framework applying Zhang Xuefeng's mental models and heuristics to college major, grad school, and career planning.",
+  "i18n": {
+    "zh-CN": {
+      "name": "张雪峰思维框架（升学与职业规划）",
+      "summary": "基于张雪峰公开著述与访谈提炼5大心智模型与8条决策启发式，用于高考志愿、考研及职业路径的实用主义分析。"
+    },
+    "ja": {
+      "name": "張雪峰 認知フレームワーク（進学・キャリア助言）",
+      "summary": "張雪峰の公開言論から抽出した5つの思考モデルと8つの意思決定ヒューリスティックで、大学専攻・大学院進学・キャリア選択を分析するスキル。"
+    },
+    "ko": {
+      "name": "장쉐펑 인지 프레임워크 (진학·진로 상담)",
+      "summary": "장쉐펑의 공개 발언을 바탕으로 정립한 5가지 사고 모델과 8가지 의사결정 휴리스틱으로 전공 선택, 대학원, 진로를 분석하는 스킬."
+    }
+  },
+  "tags": [
+    "career-planning",
+    "college-admissions",
+    "mental-models",
+    "persona",
+    "decision-making"
+  ],
+  "upstream_url": "https://github.com/alchaincyf/zhangxuefeng-skill",
+  "upstream_repo": "alchaincyf/zhangxuefeng-skill",
+  "upstream_path": ".",
+  "pinned_commit": "38bbd944e2ecbd7ec0232a7448fcb27ab4710da0",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10851,
+    "pushed_at": "2026-10-13T06:56:37Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "No malicious behavior; notes 5.5MB hero.gif asset, QR image, and optional git ls-remote version check."
+  },
+  "file_sha256": {
+    ".gitignore": "d013768a6a065be72a902af1a9a28a201de007fad6d18fd325b06fb0ed027385",
+    "assets/hero.gif": "1d48c4cd7faa70f3c6ac1c3f7591471a9c7d7ad78d84e779b6b32f616286e1d9",
+    "examples/demo-conversation.md": "65adbec990c810d9d7db027b929c7b068528d4f00a78fdf980dacd03a6db5654",
+    "LICENSE": "d0952e801d7484cc5344f41cc0378567d20a3c996b784eb97460287adde9ab37",
+    "README.md": "f588e715d7a33ca8f1991a4fc012726c4c175f083363e6e486201e997b277a09",
+    "references/about-author.md": "4bb3dd5b67560d039762abf695b92701348fbdfd488f4f5428cd8383b2c107c5",
+    "references/research/01-writings.md": "c3594780cd21cf4012039e2a56bab04dd03614e2ba9d59e6096e4f44f9477779",
+    "references/research/02-conversations.md": "c7b67db8b3a779e18d77faea07fd2aeb11227729a5e5e654f821491cd48d89bc",
+    "references/research/03-expression-dna.md": "04c5abd474652e6ce93bad2dc37e2ea97d088c543c94273658be82b9085489b5",
+    "references/research/04-external-views.md": "ef15f7f81c24c33a086cf578eee88ea274a4f987be1019d4969a515cd899d84b",
+    "references/research/05-decisions.md": "9b06c99684f5070a0952f2c82392a58e1cbcbbfae240f78023fe9d4984054726",
+    "references/research/06-timeline.md": "5452a97240f8a2fd57e737ba9237a6580c480f652b653d6d6f021247b7967417",
+    "SKILL.md": "30a959ddf4c52cc23b11f8f60fce929afec999206b7be4622fc2fca6c0aaa758",
+    "wechat-qrcode.jpg": "08ef797883d46c8dd02088f5f9ed3776b4435d3bbbd8c06d86b4ded1f190d36c"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "citrolabs-ego-browser",
+  "name": "ego-browser (skills mirror)",
+  "kind": "skill",
+  "category": "browser-automation",
+  "summary": "Chromium browser automation skill sharing logged-in ego lite browser state with AI agents; identical mirror of plugins/ego/skills/ego-browser.",
+  "i18n": {
+    "zh-CN": {
+      "name": "ego-browser（skills 镜像版）",
+      "summary": "复用已登录 ego lite 浏览器状态的 Chromium 自动化技能，与 plugins/ego/skills/ego-browser 完全一致。"
+    },
+    "ja": {
+      "name": "ego-browser (skills ミラー)",
+      "summary": "ログイン済み ego lite ブラウザ状態を共有する Chromium 自動化スキル（plugins/ego/skills/ego-browser と同一）。"
+    },
+    "ko": {
+      "name": "ego-browser (skills 미러)",
+      "summary": "로그인된 ego lite 브라우저 상태를 공유하는 Chromium 자동화 스킬로 plugins/ego/skills/ego-browser와 동일합니다."
+    }
+  },
+  "tags": [
+    "browser-automation",
+    "chromium",
+    "ego-lite",
+    "web-testing",
+    "qa"
+  ],
+  "upstream_url": "https://github.com/citrolabs/ego-lite/tree/main/skills/ego-browser",
+  "upstream_repo": "citrolabs/ego-lite",
+  "upstream_path": "skills/ego-browser",
+  "pinned_commit": "56589ea8b98fd3b17a5d2316bfd8ff7b803d3293",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 25738,
+    "pushed_at": "2026-12-02T06:30:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Byte-for-byte mirror of plugins/ego/skills/ego-browser; same caveats apply: unchecksummed macOS DMG download in scripts/install.sh (with xattr quarantine removal and sudo fallback) plus shared browser state."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "81a941e83feb556827d72aa98d7bc97a909294e386ff9f6a1817de92e8767b89",
+    "assets/composer-icon.png": "2822b28752520f2a5506cb0693c8db2fd1ec0345806454b5f92d999b84b5bc1f",
+    "assets/logo.png": "cec732e29ea3b03d8920b28d912306f43651186dc2f4a488800da9db0a50f993",
+    "learnings/github/browser-tools/repo-stats.js": "99f5de2388ebbd24646f43e438587a161988c54f5dab23a7ab23de6c8c8f6bd5",
+    "learnings/github/manifest.json": "a5d459ccb7849a4fa9a8086a0a7452886465f7e46cf4afcce12a998d6e140e3c",
+    "learnings/github/notes/overview.md": "2f5ff75d91526b232d725a8f1c89be7f846fdb334324fa92054fcf868cbba22e",
+    "learnings/github/tools/open-issues.js": "54405d5b5a213372aa2541cd8f6dc141b30ab97fc13072135e466f5f14e996a4",
+    "learnings/github/tools/search-repos.js": "6fcbffbebba96d690187d9123d5226846da60e82991e9f0ec0bbf1568cd9c4be",
+    "learnings/google/browser-tools/autocomplete.js": "95ad95f370533bf56a554e7d79ac39f16f860d1ca4d8c6eb01876fd120beb146",
+    "learnings/google/manifest.json": "639e61238ccdb0ee06855fb8ce2585f6f3e9fcfff86ccafc54c20a48c6e00f74",
+    "learnings/google/notes/overview.md": "78771e9a1f6960efa5e91261dfe44ec5dde7f485a1b181334912a2e45f751865",
+    "learnings/google/tools/search-extract.js": "96350a2d6657f8efc79b639b397ba74d9b5af218f12b6261df1f92e0cb493d34",
+    "learnings/x-com/browser-tools/extract-post.js": "338db35bdf4d83258f5b646e67d38fb7f63bdbd243bac2e94236bb348b6ff64f",
+    "learnings/x-com/manifest.json": "4eb12fecbaa37cc41e8b556e3eea1dc006d6ee587368fb318eca6dd3910fd896",
+    "learnings/x-com/notes/overview.md": "23ef996495cf14b24809e29d5bcdfb3d049bb97fa26b5eebda3e035f1ed6ed1d",
+    "learnings/x-com/notes/timeline.md": "1a1cde5c3f432329b8dee566a65415c2ed5fd93ed556b541bc20e05234889278",
+    "learnings/x-com/tools/search-users.js": "b780616e32761f80e9524375c144b053e920109d49e550281950d0a7fcbd0f74",
+    "learnings/x-com/tools/timeline.js": "6ac5b706a3cc32ea73ffb80d766c0cd78b63489d4f985563fa78d534a28825f7",
+    "LICENSE": "325b6f26ca9452fcfb81cc6f52e3889573a7c141e9d07ab35f678b7d95d48e52",
+    "references/clearing-state.md": "f22189d2c7c9c769f7884eb317704de9db4958a5b456690d78a978459767be94",
+    "references/install-macos.md": "59e7103d5a9f4e243f2562a21adb75ba6d1d6109d7b4d7fa3c137258c18a7316",
+    "references/install-windows.md": "cc7efc842b39a280ce8a6173ad6942a39c5c855b52d3dbd60b2b235ef604e74d",
+    "references/install.md": "c58027080a75aded7e637353ee19496a7d3ffbe0a0297e75fdec615cbde33c64",
+    "scripts/install.sh": "0dcfb371dc37c61fb61cf31747d9c97f72f5b071147815857734d2096db9d2a3",
+    "SKILL.md": "45784c308641ee6eedd1f853baf8041259f2474481d2ee18c5f8d649fcd7f7d4"
+  }
+}

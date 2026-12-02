@@ -1,0 +1,51 @@
+{
+  "id": "humanize-redo",
+  "name": "Humanize Redo",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Runs a targeted second-pass Korean humanization on the latest humanize-korean workspace output by category, paragraph, or intensity.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Humanize Redo（韩语文本二次润色）",
+      "summary": "基于已有的 humanize-korean 工作区输出，按指定类别、段落或强度对韩语文本进行二次润色或局部重跑。"
+    },
+    "ja": {
+      "name": "Humanize Redo（韓国語文章の再推敲）",
+      "summary": "既存の humanize-korean ワークスペース出力に対し、カテゴリ・段落・強度を指定して2次推敲や部分再実行を行う韓国語リライトスキル。"
+    },
+    "ko": {
+      "name": "Humanize Redo (한국어 2차 윤문)",
+      "summary": "기존 humanize-korean 워크스페이스 결과를 대상으로 카테고리·문단·강도를 지정해 2차 윤문이나 부분 재실행을 수행하는 스킬."
+    }
+  },
+  "tags": [
+    "korean",
+    "writing",
+    "humanize",
+    "editing",
+    "post-processing"
+  ],
+  "upstream_url": "https://github.com/epoko77-ai/im-not-ai/tree/main/skills/humanize-redo",
+  "upstream_repo": "epoko77-ai/im-not-ai",
+  "upstream_path": "skills/humanize-redo",
+  "pinned_commit": "e9793d75a584169108906ee5f7332b27898efef4",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6882,
+    "pushed_at": "2026-11-23T14:47:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean pure-Markdown workflow skill; requires sibling humanize-korean skill and prior _workspace run output."
+  },
+  "file_sha256": {
+    "LICENSE": "4cc7e8c439fe42f09d98457599c129ea6df9e5d0e622750d75952b441a38343f",
+    "SKILL.md": "df556584d3225cec290a294a0f746ded3b7b79fbf2ef8dc8186bb880fc10f2cc"
+  }
+}

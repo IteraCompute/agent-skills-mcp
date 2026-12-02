@@ -1,0 +1,51 @@
+{
+  "id": "founder-offer",
+  "name": "Founder Offer",
+  "kind": "skill",
+  "category": "startup-business-validation",
+  "summary": "Turn buyer objections into a high-value, cost-checked offer stack with bonuses, guarantees, and value-equation scoring, then re-test demand.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Founder Offer（高价值方案设计与复测）",
+      "summary": "将买家异议转化为经过成本核算的高价值产品方案（赠品、保障与价值公式评分），并用消费者面板复测转化提升。"
+    },
+    "ja": {
+      "name": "Founder Offer（オファー設計と再検証）",
+      "summary": "購買障壁をコスト検証済みの高価値オファー（特典・保証・価値方程式評価）へ変換し、消費者パネルで需要を再検証します。"
+    },
+    "ko": {
+      "name": "Founder Offer (오퍼 설계 및 재검증)",
+      "summary": "구매 장벽을 비용 검증된 고가치 오퍼 스택(보너스·보증·가치 방정식 평가)으로 전환하고 소비자 패널로 수요를 재검증합니다."
+    }
+  },
+  "tags": [
+    "offer-design",
+    "pricing",
+    "conversion",
+    "startup",
+    "validation"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/founder-skill/tree/main/skills/founder-offer",
+  "upstream_repo": "Jakeschincariol/founder-skill",
+  "upstream_path": "skills/founder-offer",
+  "pinned_commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5664,
+    "pushed_at": "2026-10-07T01:07:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean instruction-only offer-design skill; forbids fake scarcity/testimonials. References ../founder-board/lenses.md and sibling founder skills."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "55630bf289684ba7ba27e62dfbff177c230bddab1a4d68412d6a1ae899a0b222"
+  }
+}

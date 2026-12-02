@@ -1,0 +1,47 @@
+{
+  "id": "account-structure-review",
+  "name": "Account Structure Review",
+  "kind": "skill",
+  "category": "digital-marketing-ads",
+  "summary": "Audits Google and Meta Ads campaign structures for over/under-segmentation, budget fragmentation, and targeting overlap with consolidation plans.",
+  "i18n": {
+    "zh-CN": {
+      "name": "广告账户结构审计（Google + Meta）",
+      "summary": "对照业务目标与预算评估 Google 和 Meta 广告系列结构，识别过度拆分、预算碎片化与受众重叠并提供整合方案。"
+    },
+    "ja": {
+      "name": "広告アカウント構成レビュー（Google + Meta）",
+      "summary": "Google・Meta広告のキャンペーン構成を目標と予算に照らして診断し、細分化過多・予算分散・ターゲティング重複と統合案を提示します。"
+    },
+    "ko": {
+      "name": "광고 계정 구조 검토 (Google + Meta)",
+      "summary": "Google·Meta 광고 캠페인 구조를 목표와 예산 대비로 진단하여 과도한 세분화, 예산 분산, 타겟팅 중복 및 통합 방안을 제시합니다."
+    }
+  },
+  "tags": [
+    "google-ads",
+    "meta-ads",
+    "campaign-structure",
+    "paid-ads",
+    "marketing-audit"
+  ],
+  "upstream_url": "https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/account-structure-review",
+  "upstream_repo": "irinabuht12-oss/marketing-skills",
+  "upstream_path": "skills/account-structure-review",
+  "pinned_commit": "b3bdcd618a61034509f66e48ac0bb588f8defceb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8560,
+    "pushed_at": "2026-10-27T08:57:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean pure-Markdown ad account review skill (0 preflight findings). Note SPDX NOASSERTION (README claims MIT) and optional third-party Ryze MCP URL."
+  }
+}

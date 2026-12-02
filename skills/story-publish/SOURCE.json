@@ -1,0 +1,57 @@
+{
+  "id": "story-publish",
+  "name": "Story Publish",
+  "kind": "skill",
+  "category": "creative-writing-fiction",
+  "summary": "Prepare and validate web-novel publishing metadata (titles, tags, categories, synopses) against platform rules before submission.",
+  "i18n": {
+    "zh-CN": {
+      "name": "小说发布资料准备 (story-publish)",
+      "summary": "整理网文作品书名、笔名、分类、标签与简介为平台建书表单草案，并提供只读格式与候选项校验脚本。"
+    },
+    "ja": {
+      "name": "小説公開資料作成 (story-publish)",
+      "summary": "作品の設定やあらすじからプラットフォーム投稿用の書誌情報・タグ・紹介文を整理し、フォーマットを検証するスキル。"
+    },
+    "ko": {
+      "name": "소설 출간 자료 준비 (story-publish)",
+      "summary": "작품 설정과 개요를 바탕으로 연재 플랫폼 등록용 제목·필명·카테고리·태그·소개글을 정리하고 형식을 검증하는 스킬."
+    }
+  },
+  "tags": [
+    "creative-writing",
+    "web-novels",
+    "publishing",
+    "metadata-validation",
+    "fanqie"
+  ],
+  "upstream_url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story-publish",
+  "upstream_repo": "zenstory-ai/oh-story-claudecode",
+  "upstream_path": "skills/story-publish",
+  "pinned_commit": "7f2eb1c11d61bc23c2ded5d2ee6ebf00dccb2cdf",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 9064,
+    "pushed_at": "2026-11-29T03:25:37Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed novel publishing metadata helper with 0 preflight findings; read-only format validation script."
+  },
+  "file_sha256": {
+    "LICENSE": "52c71355258924a967927780245f70677b38ff7d073c03f9096df33888f34653",
+    "references/fanqie-content-tags.md": "3e36430f20e668cc9e0b9fc67b925a8342f867142a71014a22adc60a8f469181",
+    "references/fanqie-reading-female.md": "035d1ba55ccba8fb62c41232a90b7ee23be386b1c4725bc7235e27fc8be72712",
+    "references/fanqie-reading-male.md": "7d8370f834aff5e0a96143a5aa9bd23f6e2c882f7f926a5100f5492f225ddd16",
+    "references/fanqie-short.md": "27a10259f1d1552fa9cc8d506ede0397848388463acf460f2e2a0f833490b9b9",
+    "references/fanqie.md": "83463ad88a9d72ad7974f998d680fbb2be9331d86c08e08f4a49dfdfd35c04f7",
+    "scripts/check-publish-format.js": "0f219a9dd8264f9cd81c6497698f04479250d5f0a6d157a847184e29046c93cd",
+    "SKILL.md": "164ecc019e9641152cf6bb00c3313ef1ffb8f64f0c3a25ecdb4089aaa10a2d0f"
+  }
+}

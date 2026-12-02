@@ -1,0 +1,51 @@
+{
+  "id": "offensive-jwt",
+  "name": "Offensive JWT Testing",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "JWT security testing methodology covering algorithm confusion, alg:none, weak HMAC brute force, kid/jku/jwk injection, timing attacks, and remediations.",
+  "i18n": {
+    "zh-CN": {
+      "name": "进攻性 JWT 安全测试",
+      "summary": "涵盖算法混淆、alg:none、弱 HMAC 爆破、kid/jku/jwk 注入、时序攻击与修复建议的 JWT 认证安全测试方法论。"
+    },
+    "ja": {
+      "name": "オフェンシブ JWT セキュリティテスト",
+      "summary": "アルゴリズム混同、alg:none、弱い HMAC 総当たり、kid/jku/jwk インジェクション、タイミング攻撃と対策を網羅した JWT セキュリティ診断手法。"
+    },
+    "ko": {
+      "name": "공격적 JWT 보안 테스트",
+      "summary": "알고리즘 혼동, alg:none, 취약한 HMAC 무차별 대입, kid/jku/jwk 인젝션, 타이밍 공격 및 대응 방안을 다루는 JWT 보안 테스트 방법론입니다."
+    }
+  },
+  "tags": [
+    "jwt",
+    "authentication",
+    "pentesting",
+    "security-audit",
+    "token-security"
+  ],
+  "upstream_url": "https://github.com/SnailSploit/Claude-Red/tree/main/Skills/auth/offensive-jwt",
+  "upstream_repo": "SnailSploit/Claude-Red",
+  "upstream_path": "Skills/auth/offensive-jwt",
+  "pinned_commit": "6196ba7464662de34e8744d359f175d1a7bca530",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11796,
+    "pushed_at": "2026-11-17T14:13:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Clean markdown JWT security testing and remediation methodology; 0 preflight findings, placeholder domains only. For authorized testing only."
+  },
+  "file_sha256": {
+    "LICENSE": "f2ebf01e609ee09215fbe0334dc8a96e7474a186f07a73e24e983fa2462e0ff9",
+    "SKILL.md": "3433b8aeb716ca190835fecec9a1e14400dea59be42e18e803815d0b80160779"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "alipay-upload",
+  "name": "Alipay Life Video Upload",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Publish videos to Alipay Life (支付宝生活号) via the sau CLI with account login, session check, cover thumbnails, and collection support.",
+  "i18n": {
+    "zh-CN": {
+      "name": "支付宝生活号视频发布",
+      "summary": "调用 social-auto-upload 的 sau alipay CLI 登录支付宝生活号、检查账号状态并发布视频，支持封面与合集配置。"
+    },
+    "ja": {
+      "name": "Alipay Life 動画投稿",
+      "summary": "sau CLI を用いて Alipay Life（支付宝生活号）へログイン・アカウント確認・動画投稿を行うスキル。カバー画像とコレクション指定に対応。"
+    },
+    "ko": {
+      "name": "Alipay Life 동영상 업로드",
+      "summary": "sau CLI를 사용해 알리페이 라이프(支付宝生活号) 계정 로그인, 상태 확인 및 커버·컬렉션을 포함한 동영상 업로드를 수행하는 스킬."
+    }
+  },
+  "tags": [
+    "alipay",
+    "video-upload",
+    "social-media",
+    "sau-cli",
+    "content-publishing"
+  ],
+  "upstream_url": "https://github.com/dreammis/social-auto-upload/tree/main/skills/alipay-upload",
+  "upstream_repo": "dreammis/social-auto-upload",
+  "upstream_path": "skills/alipay-upload",
+  "pinned_commit": "ea113097bd14956975129f0008ecccd221d02218",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 17180,
+    "pushed_at": "2026-11-27T03:07:43Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT/MIT-0 CLI skill wrapping `sau alipay` for Alipay Life video publishing. No scripts bundled; enforces pre-publish verification and warns against blind retries."
+  },
+  "file_sha256": {
+    "LICENSE": "8fd1171ac198090942b3e7f15887ec682cf010227e7afe74ee97f57351fd9f36",
+    "SKILL.md": "504ff49a52d23917bb0fe4ec76127e938adf730302e60b46c1bd80f4dedc710b"
+  }
+}

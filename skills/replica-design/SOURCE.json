@@ -1,0 +1,53 @@
+{
+  "id": "replica-design",
+  "name": "Replica Design",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Reconstructs a design system as semantic tokens and component specs with open assets and a standard-library WCAG contrast checker.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Replica Design（设计系统与对比度检查）",
+      "summary": "将界面提炼为语义化设计令牌与组件规范，禁止盗用受保护素材与字体，并提供标准库实现的 WCAG 对比度检查脚本。"
+    },
+    "ja": {
+      "name": "Replica Design（デザイントークン・コントラスト検証）",
+      "summary": "固有アセットを排除した意味的デザイントークンとコンポーネント仕様を構築し、標準ライブラリ製ツールでWCAGコントラスト比を検証します。"
+    },
+    "ko": {
+      "name": "Replica Design (디자인 토큰·대비 검증)",
+      "summary": "오픈 에셋을 사용해 시맨틱 디자인 토큰과 컴포넌트 명세를 구축하고 표준 라이브러리 기반 WCAG 명도 대비 검사기로 검증합니다."
+    }
+  },
+  "tags": [
+    "design-system",
+    "design-tokens",
+    "wcag-contrast",
+    "accessibility",
+    "ui-components"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/replica-skill/tree/main/replica-design",
+  "upstream_repo": "Jakeschincariol/replica-skill",
+  "upstream_path": "replica-design",
+  "pinned_commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11165,
+    "pushed_at": "2026-10-03T12:07:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT design-token skill and stdlib WCAG contrast checker; zero security findings."
+  },
+  "file_sha256": {
+    "contrast.py": "2c4b57890fddb799d227cef5cbd9f92f11580376c161f99bf08c86517599101f",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "34f0375bef33a713267e8543b4c4ffd669c59cf0a0b9999c7fb70451b2a5f4d4",
+    "tokens.json": "1dc9afb9f860ab9089ed7ad762878d9e5754570d081a0d2f2cb63382260ec63e"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "doubt-driven-development",
+  "name": "Doubt-Driven Development",
+  "kind": "skill",
+  "category": "critical-thinking-verification",
+  "summary": "Adversarial fresh-context review protocol for non-trivial engineering decisions, with bounded reconciliation loops and optional user-approved cross-model review.",
+  "i18n": {
+    "zh-CN": {
+      "name": "怀疑驱动开发（对抗性验证）",
+      "summary": "针对关键工程决策的独立上下文对抗性审查协议，包含有界收敛循环及需用户明确授权的可选跨模型复核机制。"
+    },
+    "ja": {
+      "name": "Doubt-Driven Development（懐疑駆動開発）",
+      "summary": "重要な設計・実装判断を独立コンテキストの敵対的レビューにかけ、境界付き照合ループと任意・承認制のクロスモデル検証を行う検証プロトコル。"
+    },
+    "ko": {
+      "name": "의심 주도 개발 (Doubt-Driven Development)",
+      "summary": "중요한 엔지니어링 결정을 격리된 컨텍스트의 적대적 리뷰로 교차 검증하고 제한된 루프와 선택적 사용자 승인 교차 모델 검토를 수행하는 프로토콜입니다."
+    }
+  },
+  "tags": [
+    "adversarial-review",
+    "verification",
+    "critical-thinking",
+    "orchestration",
+    "code-quality"
+  ],
+  "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/doubt-driven-development",
+  "upstream_repo": "addyosmani/agent-skills",
+  "upstream_path": "skills/doubt-driven-development",
+  "pinned_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 121920,
+    "pushed_at": "2026-11-24T07:11:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown adversarial review skill; 0 preflight findings; gates external CLIs behind user approval."
+  },
+  "file_sha256": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "references/shared/orchestration-patterns.md": "61e543d86f19f86b83074f8c1c769455c7085a2c72dd47b1da21a8c63785be4a",
+    "SKILL.md": "f2f381941259630dde8163c7a1640b04b8a4675f0b25d3db3cf7e73abc4c64f8"
+  }
+}

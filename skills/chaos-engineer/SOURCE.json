@@ -1,0 +1,56 @@
+{
+  "id": "chaos-engineer",
+  "name": "Chaos Engineer",
+  "kind": "skill",
+  "category": "devops-cloud-infra",
+  "summary": "Design controlled chaos experiments, failure injection frameworks, blast radius guardrails, rollbacks, and game day exercises.",
+  "i18n": {
+    "zh-CN": {
+      "name": "混沌工程师",
+      "summary": "设计受控混沌实验、故障注入框架、爆炸半径控制、自动回滚机制及故障演练（Game Day）。"
+    },
+    "ja": {
+      "name": "カオスエンジニアリング",
+      "summary": "制御されたカオス実験、障害注入フレームワーク、影響範囲制御、ロールバック手順、ゲームデイ演習を設計します。"
+    },
+    "ko": {
+      "name": "카오스 엔지니어",
+      "summary": "제어된 카오스 실험, 장애 주입 프레임워크, 폭발 반경 가드레일, 롤백 절차 및 게임 데이 훈련을 설계합니다."
+    }
+  },
+  "tags": [
+    "chaos-engineering",
+    "resilience",
+    "kubernetes",
+    "sre",
+    "fault-injection"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/chaos-engineer",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/chaos-engineer",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean chaos engineering and resilience testing skill with explicit blast-radius and rollback guardrails; 0 findings."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/chaos-tools.md": "23f070349b66e5d802ef5999b370b2c20fe97389106b31e60d0925a625c63889",
+    "references/experiment-design.md": "308bead232d95dba4d9e27608e20c2d4a6511daa38b7b5fb033753bd1c827d83",
+    "references/game-days.md": "7a19400b365b68bd6d69255d34ebe6ce733f97b87a5d7d168a83744acd652bde",
+    "references/infrastructure-chaos.md": "26580545f0509baa464829b2ad1a7cf53408df19c6d50015fa23ec32464f29f2",
+    "references/kubernetes-chaos.md": "2b8ae4817420a156ecbe337709336762e3d0b68d24e539af566118c39264efe6",
+    "SKILL.md": "97b9db30c0b8a94ec09c8fc8e06ebee6192d9b3845997d841fca8c35b8f454a3"
+  }
+}

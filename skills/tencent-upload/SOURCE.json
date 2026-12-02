@@ -1,0 +1,51 @@
+{
+  "id": "tencent-upload",
+  "name": "WeChat Channels Video Upload",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Log into WeChat Channels (Shipinhao) and publish, schedule, or save draft videos with collections and thumbnails via the sau CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "微信视频号发布",
+      "summary": "通过 sau tencent CLI 登录微信视频号并执行视频立即发布、定时发布或保存草稿。"
+    },
+    "ja": {
+      "name": "WeChat チャンネル（微信视频号）動画投稿",
+      "summary": "sau tencent CLI を使って微信视频号へのログイン、動画の即時・予約投稿および下書き保存を行うスキル。"
+    },
+    "ko": {
+      "name": "WeChat 채널(视频号) 동영상 업로드",
+      "summary": "sau tencent CLI를 통해 위챗 채널 로그인, 동영상 즉시/예약 게시 및 초안 저장을 수행하는 스킬."
+    }
+  },
+  "tags": [
+    "social-media",
+    "wechat-channels",
+    "video-upload",
+    "scheduling",
+    "sau-cli"
+  ],
+  "upstream_url": "https://github.com/dreammis/social-auto-upload/tree/main/skills/tencent-upload",
+  "upstream_repo": "dreammis/social-auto-upload",
+  "upstream_path": "skills/tencent-upload",
+  "pinned_commit": "ea113097bd14956975129f0008ecccd221d02218",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 17180,
+    "pushed_at": "2026-11-27T03:07:43Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean CLI skill for WeChat Channels video publishing; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "8fd1171ac198090942b3e7f15887ec682cf010227e7afe74ee97f57351fd9f36",
+    "SKILL.md": "7fb2fcb53e774653abe96dbd13d0a0e0e18cc984860597722ce2e8b7ed4b6a68"
+  }
+}

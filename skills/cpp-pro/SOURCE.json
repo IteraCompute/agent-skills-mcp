@@ -1,0 +1,57 @@
+{
+  "id": "cpp-pro",
+  "name": "C++ Pro",
+  "kind": "skill",
+  "category": "systems-programming",
+  "summary": "Writes and optimizes modern C++20/23 applications with concepts, ranges, coroutines, RAII, SIMD, lock-free concurrency, and CMake tooling.",
+  "i18n": {
+    "zh-CN": {
+      "name": "C++ 高级工程师",
+      "summary": "使用现代 C++20/23（Concepts、Ranges、协程、RAII、SIMD、无锁并发与 CMake 工具链）编写并优化高性能应用。"
+    },
+    "ja": {
+      "name": "C++ プロ",
+      "summary": "Concepts、Ranges、コルーチン、RAII、SIMD、ロックフリー並行処理、CMake を用いたモダン C++20/23 開発を支援します。"
+    },
+    "ko": {
+      "name": "C++ 프로",
+      "summary": "Concepts, Ranges, 코루틴, RAII, SIMD, 락프리 동시성 및 CMake 기반의 모던 C++20/23 개발을 지원합니다."
+    }
+  },
+  "tags": [
+    "cpp",
+    "cpp20",
+    "cpp23",
+    "cmake",
+    "systems-programming",
+    "simd"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/cpp-pro",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/cpp-pro",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed markdown reference for modern C++20/23 engineering; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/build-tooling.md": "337ae8b622628fafae86f89d914561ee6176b8d74073db2d5580e91ddd240f30",
+    "references/concurrency.md": "cb772cec134530ed7ca4af25c261d42850ce27e92133657849e09d6cb2544891",
+    "references/memory-performance.md": "9bf813632158c49f3843d1b0d803aa710a5ae67a5f37df6420bee42f4f161caa",
+    "references/modern-cpp.md": "7410851bb066f5e6d825fab2efe7d767ed0ca2ea44cd377ff4f6ef7f90a21736",
+    "references/templates.md": "d7a8e294439879126cd5df5b415eecf171d193f97368a2142607162c106a3ee8",
+    "SKILL.md": "53017f862c526df6080210a1a00e6678c2cd5382b5d1a51026bf3b0bde7f7ed2"
+  }
+}

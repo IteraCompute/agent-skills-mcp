@@ -1,0 +1,54 @@
+{
+  "id": "linkedin-employee-advocacy",
+  "name": "LinkedIn Employee Advocacy",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Launch and govern a team-wide LinkedIn employee advocacy program with a 14-day rollout, cadence benchmarks, SLA rules, and ROI tracking.",
+  "i18n": {
+    "zh-CN": {
+      "name": "LinkedIn 员工品牌传播规划技能",
+      "summary": "为营销或销售团队搭建 LinkedIn 员工传播计划，涵盖 14 天启动方案、发布节奏基准、品牌合规 SLA 与 ROI 指标。"
+    },
+    "ja": {
+      "name": "LinkedIn社員アンバサダー推進スキル",
+      "summary": "14日間立ち上げ計画、投稿頻度指標、ブランドガバナンスSLA、ROI計測設計を含むチーム向けLinkedIn社員発信プログラムを構築します。"
+    },
+    "ko": {
+      "name": "LinkedIn 임직원 옹호 프로그램 스킬",
+      "summary": "14일 출시 플레이북, 게시 주기 벤치마크, 브랜드 거버넌스 SLA, ROI 측정 체계를 갖춘 팀 단위 LinkedIn 임직원 옹호 프로그램을 설계합니다."
+    }
+  },
+  "tags": [
+    "linkedin",
+    "employee-advocacy",
+    "b2b-marketing",
+    "governance",
+    "social-media"
+  ],
+  "upstream_url": "https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-employee-advocacy",
+  "upstream_repo": "sergebulaev/linkedin-skills",
+  "upstream_path": "skills/linkedin-employee-advocacy",
+  "pinned_commit": "c6a9c4183d6d9d3136e7b887e485361f0406a27b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6346,
+    "pushed_at": "2026-12-01T18:13:26Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown playbook and governance framework for team LinkedIn advocacy; no executable scripts or network calls."
+  },
+  "file_sha256": {
+    "LICENSE": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+    "references/advocacy-principles.md": "f858daa0c3045a4b5c20911ec7a828e29ccb0fcf8da9a8c8eb014a009b54697c",
+    "references/governance-playbook.md": "a3955bd7d050b2b5961d67fa2023fa924b1f7f28d514786d525fcec446873bee",
+    "references/team-cadence-matrix.md": "eaa81e3752353e0fa1dc73d36ad30fe1d9588722df20a6943796d303ebc4190f",
+    "SKILL.md": "015aa72adbee5bf3487c3b71bd0f18eb2060cab2f8c00e84dd267c9cff46e865"
+  }
+}

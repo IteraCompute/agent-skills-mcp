@@ -1,0 +1,54 @@
+{
+  "id": "architecture-patterns",
+  "name": "Architecture Patterns",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Backend architecture patterns for Clean Architecture, Hexagonal Ports & Adapters, and Domain-Driven Design with Python examples.",
+  "i18n": {
+    "zh-CN": {
+      "name": "后端架构模式（整洁架构与 DDD）",
+      "summary": "提供整洁架构、六边形端口适配器及领域驱动设计（DDD）工程模式与 Python 示例的后端架构指南。"
+    },
+    "ja": {
+      "name": "バックエンド設計パターン (Clean / DDD)",
+      "summary": "クリーンアーキテクチャ、ヘキサゴナルアーキテクチャ、DDD の実践例を Python コード付きで解説する設計スキル。"
+    },
+    "ko": {
+      "name": "백엔드 아키텍처 패턴 (Clean / DDD)",
+      "summary": "클린 아키텍처, 헥사고날 포트/어댑터, 도메인 주도 설계(DDD) 패턴을 Python 예제로 안내하는 설계 스킬입니다."
+    }
+  },
+  "tags": [
+    "architecture",
+    "clean-architecture",
+    "hexagonal",
+    "ddd",
+    "backend",
+    "design-patterns"
+  ],
+  "upstream_url": "https://github.com/wshobson/agents/tree/main/plugins/backend-development/skills/architecture-patterns",
+  "upstream_repo": "wshobson/agents",
+  "upstream_path": "plugins/backend-development/skills/architecture-patterns",
+  "pinned_commit": "c96b5f6552dba32e4492307493ee613581430715",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 43128,
+    "pushed_at": "2026-11-30T01:08:36Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure architecture documentation covering Clean, Hexagonal, and DDD patterns; zero preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "f89abb55d9f073f38f1703e4518f0613c788c6174be7f13b8dfe48a1c076c746",
+    "references/advanced-patterns.md": "a3513435c141f177ae6603697e1fbbaeec404943ea89dab14c6b76a0b51b03e3",
+    "references/details.md": "a53411600b253b343247db9d86140f3136ee7bd26a67aa8411962bcc1f5ff981",
+    "SKILL.md": "350caf22b856b7d2908a10a69a8cc13e743c757ba9838716051b4e29fc1d7595"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "offensive-api-abuse",
+  "name": "Offensive API Abuse",
+  "kind": "skill",
+  "category": "penetration-testing",
+  "summary": "Authorized API penetration testing methodology covering business logic bypass, GraphQL batching, webhook SSRF, race conditions, and JWT attacks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "API 业务逻辑渗透测试方法论",
+      "summary": "涵盖业务逻辑绕过、GraphQL 批量爆破、Webhook SSRF、竞态条件与 JWT 篡改的授权 API 安全评估指南。"
+    },
+    "ja": {
+      "name": "API 脆弱性悪用テスト手法",
+      "summary": "ビジネスロジック迂回、GraphQL バッチ処理、Webhook SSRF、競合状態、JWT 操作を扱う認可済み API ペネトレーションテスト手法です。"
+    },
+    "ko": {
+      "name": "API 비즈니스 로직 모의해킹 방법론",
+      "summary": "비즈니스 로직 우회, GraphQL 배칭, 웹훅 SSRF, 레이스 컨디션, JWT 변조를 다루는 인가된 API 모의해킹 방법론입니다."
+    }
+  },
+  "tags": [
+    "api-security",
+    "penetration-testing",
+    "graphql",
+    "jwt",
+    "ssrf",
+    "race-condition"
+  ],
+  "upstream_url": "https://github.com/SnailSploit/Claude-Red/tree/main/Skills/api/offensive-api-abuse",
+  "upstream_repo": "SnailSploit/Claude-Red",
+  "upstream_path": "Skills/api/offensive-api-abuse",
+  "pinned_commit": "6196ba7464662de34e8744d359f175d1a7bca530",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11796,
+    "pushed_at": "2026-11-17T14:13:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Dual-use API pentest methodology; preflight raw-public-ip-url finding is a benign IMDS SSRF example in SKILL.md."
+  },
+  "file_sha256": {
+    "LICENSE": "f2ebf01e609ee09215fbe0334dc8a96e7474a186f07a73e24e983fa2462e0ff9",
+    "SKILL.md": "42cd1e419aea0b2e5a3e97c1bad3b6503fac9bf9d14a769d7eb65da5486f755a"
+  }
+}

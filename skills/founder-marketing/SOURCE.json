@@ -1,0 +1,51 @@
+{
+  "id": "founder-marketing",
+  "name": "Founder Marketing",
+  "kind": "skill",
+  "category": "marketing-brand-growth",
+  "summary": "Turn buyer panel and competitor evidence into a positioning line, channel plan, 30-day launch campaign with ten hooks, and CAC budget limits.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Founder Marketing（营销定位与获客方案）",
+      "summary": "基于消费者面板与竞品证据制定品牌定位、获客渠道、含 10 条核心钩子的 30 天首发活动及获客成本预算上限。"
+    },
+    "ja": {
+      "name": "Founder Marketing（マーケティング計画）",
+      "summary": "消費者パネルと競合調査をもとにポジショニング、獲得チャネル、10個のフックを含む30日間ローンチ施策、CAC予算上限を策定します。"
+    },
+    "ko": {
+      "name": "Founder Marketing (마케팅·론칭 캠페인 기획)",
+      "summary": "소비자 패널과 경쟁사 데이터를 바탕으로 포지셔닝, 핵심 채널, 10개 훅을 포함한 30일 출시 캠페인 및 CAC 예산 한도를 설계합니다."
+    }
+  },
+  "tags": [
+    "marketing",
+    "positioning",
+    "go-to-market",
+    "copywriting",
+    "startup"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/founder-skill/tree/main/skills/founder-marketing",
+  "upstream_repo": "Jakeschincariol/founder-skill",
+  "upstream_path": "skills/founder-marketing",
+  "pinned_commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5664,
+    "pushed_at": "2026-10-07T01:07:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean instruction-only marketing strategy skill; forbids fake reviews and requires ad disclosure. Requires workspace file I/O."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "eb9d725dce17558fbd67d0a1a91a0e0560472fd4a2c43dba629401a02701931e"
+  }
+}

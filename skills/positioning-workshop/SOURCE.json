@@ -1,0 +1,47 @@
+{
+  "id": "positioning-workshop",
+  "name": "Positioning Workshop",
+  "kind": "skill",
+  "category": "product-management-strategy",
+  "summary": "Facilitates a structured, adaptive positioning workshop to clarify target customer, unmet need, category, benefits, and differentiation into a positioning statement.",
+  "i18n": {
+    "zh-CN": {
+      "name": "产品定位工作坊",
+      "summary": "通过结构化的互动提问引导梳理目标客户、痛点需求、产品品类、核心收益与竞争差异化，输出完整产品定位陈述。"
+    },
+    "ja": {
+      "name": "ポジショニング・ワークショップ",
+      "summary": "対話型の5問形式で対象顧客・課題・カテゴリ・便益・競合差別化を掘り下げ、明確なポジショニング声明を策定するワークショップスキル。"
+    },
+    "ko": {
+      "name": "포지셔닝 워크숍",
+      "summary": "대화형 질문을 통해 타깃 고객, 미충족 니즈, 카테고리, 핵심 편익, 차별화 포인트를 도출해 포지셔닝 문장을 완성합니다."
+    }
+  },
+  "tags": [
+    "product-management",
+    "positioning",
+    "workshop",
+    "facilitation",
+    "gtm-strategy"
+  ],
+  "upstream_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/plugins/pm-define/skills/positioning-workshop",
+  "upstream_repo": "deanpeters/Product-Manager-Skills",
+  "upstream_path": "plugins/pm-define/skills/positioning-workshop",
+  "pinned_commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8220,
+    "pushed_at": "2026-11-13T15:19:58Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean interactive PM workshop skill; NOASSERTION license (not permissive for vendoring) and references sibling skills."
+  }
+}

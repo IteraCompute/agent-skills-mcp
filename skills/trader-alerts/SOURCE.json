@@ -1,0 +1,53 @@
+{
+  "id": "trader-alerts",
+  "name": "Trader Alerts",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "NYSE clock, holiday calendar, and delayed Yahoo/Stooq price-alert CLI that tracks stops, targets, percent moves, and flat-by-close reminders without placing orders.",
+  "i18n": {
+    "zh-CN": {
+      "name": "交易价格提醒",
+      "summary": "内置美股纽交所交易时段与节假日历，基于 Yahoo/Stooq 延迟行情监控止损、目标价、涨跌幅及收盘前平仓提醒（不直接下单）。"
+    },
+    "ja": {
+      "name": "トレーダー価格アラート",
+      "summary": "NYSE取引時間・祝日カレンダーと遅延株価（Yahoo/Stooq）に基づき、損切り・利確・大引け前リマインダーを監視する注文非実行型アラートCLIスキル。"
+    },
+    "ko": {
+      "name": "트레이더 가격 알림",
+      "summary": "NYSE 거래 시간·휴장일과 지연 시세(Yahoo/Stooq)를 바탕으로 손절·목표가·장 마감 청산 알림을 추적하는 비주문형 가격 알림 CLI 스킬입니다."
+    }
+  },
+  "tags": [
+    "trading",
+    "price-alerts",
+    "nyse",
+    "market-data",
+    "python-cli"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/day-trader-skill/tree/main/trader-alerts",
+  "upstream_repo": "Jakeschincariol/day-trader-skill",
+  "upstream_path": "trader-alerts",
+  "pinned_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10531,
+    "pushed_at": "2026-10-20T14:18:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean stdlib Python CLI for NYSE hours and delayed Yahoo/Stooq price alerts; never places orders."
+  },
+  "file_sha256": {
+    "alerts.example.json": "54d4be97231f618cb8766962ace66120c5388d2d69cff16580d43fe38c30f94e",
+    "alerts.py": "2db22d8e9b27ff1776600dd53664e21b55fc8787ed1abdd9e6f1e79bcc80c74f",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "48ba7c580fc64b48ee03b83a6206288641a97495c71dd78205c7f1c6e8b87d11"
+  }
+}

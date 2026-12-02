@@ -1,0 +1,52 @@
+{
+  "id": "json-canvas",
+  "name": "JSON Canvas",
+  "kind": "skill",
+  "category": "knowledge-base-notes",
+  "summary": "Create and edit Obsidian JSON Canvas (.canvas) files with text, file, link, and group nodes, edges, colors, and CJK-aware layouts.",
+  "i18n": {
+    "zh-CN": {
+      "name": "JSON Canvas",
+      "summary": "创建和编辑 Obsidian JSON Canvas（.canvas）文件，支持文本、文件、链接与分组节点、连线及中文排版布局。"
+    },
+    "ja": {
+      "name": "JSON Canvas",
+      "summary": "テキスト・ファイル・リンク・グループノードやエッジ、配色、CJK対応レイアウトを備えたObsidian JSON Canvas（.canvas）ファイルを作成・編集します。"
+    },
+    "ko": {
+      "name": "JSON Canvas",
+      "summary": "텍스트·파일·링크·그룹 노드, 엣지, 색상 및 CJK 맞춤 레이아웃을 활용해 Obsidian JSON Canvas(.canvas) 파일을 생성하고 편집합니다."
+    }
+  },
+  "tags": [
+    "obsidian",
+    "json-canvas",
+    "diagrams",
+    "mind-map",
+    "knowledge-base"
+  ],
+  "upstream_url": "https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/json-canvas",
+  "upstream_repo": "obsidianmd/obsidian-skills",
+  "upstream_path": "plugins/obsidian/skills/json-canvas",
+  "pinned_commit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 55691,
+    "pushed_at": "2026-11-26T17:50:16Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown specification skill for JSON Canvas (.canvas); 0 preflight findings across 2 inspected files."
+  },
+  "file_sha256": {
+    "LICENSE": "64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567",
+    "references/EXAMPLES.md": "f5ce15a4b74643122396265e8c37c828874a4005794de2aee7030662968768eb",
+    "SKILL.md": "4db4e69eea910b598c249e41bcdda85a70856348adaf11c35371198e258d50a6"
+  }
+}

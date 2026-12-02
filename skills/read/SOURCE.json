@@ -1,0 +1,57 @@
+{
+  "id": "read",
+  "name": "Read",
+  "kind": "skill",
+  "category": "web-search-scraping",
+  "summary": "Fetches URLs, PDFs, Feishu docs, and WeChat articles into grounded summaries or clean Markdown, defaulting to local extraction with opt-in proxy tiers.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Read（网页与 PDF 抓取阅读）",
+      "summary": "抓取网页、本地/远程 PDF、飞书文档及微信公众号文章并输出溯源摘要或干净 Markdown；默认仅本地提取，第三方代理与 DeepSeek 搜索需显式启用。"
+    },
+    "ja": {
+      "name": "Read（URL・PDF・ドキュメント取得）",
+      "summary": "URLやPDF、Feishu/WeChat記事を取得し、出典に基づいた要約やクリーンなMarkdownに変換。標準ではローカル抽出のみ行い、プロキシ利用は明示的なオプトイン方式です。"
+    },
+    "ko": {
+      "name": "Read (URL·PDF·문서 읽기)",
+      "summary": "URL, PDF, Feishu/WeChat 문서를 가져와 근거 기반 요약이나 깔끔한 Markdown으로 변환합니다. 기본은 로컬 추출만 수행하며 서드파티 프록시 및 DeepSeek 검색은 선택적입니다."
+    }
+  },
+  "tags": [
+    "web-scraping",
+    "markdown-extraction",
+    "pdf-reader",
+    "feishu",
+    "wechat"
+  ],
+  "upstream_url": "https://github.com/tw93/Waza/tree/main/plugins/waza/skills/read",
+  "upstream_repo": "tw93/Waza",
+  "upstream_path": "plugins/waza/skills/read",
+  "pinned_commit": "b944ba7b815f0c6fec21049e42e7d16efb2da565",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 7672,
+    "pushed_at": "2026-11-18T14:11:54Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean URL/PDF/Feishu/WeChat reader; privacy-first local extraction by default, opt-in third-party proxies and optional API env vars."
+  },
+  "file_sha256": {
+    "LICENSE": "83ef2e3caa22ff257740df8684627ef8c4e21102986cf943e3fdd31ca7b430d5",
+    "references/read-methods.md": "f7b8588f5050c22d8a4797e32dbbb1ae4d79ff4b86d7240d9741760265ffbe74",
+    "scripts/deepseek.py": "30fab7bc919ef840c65de681e94a916c923237c13270e4699ff6fbb376eed239",
+    "scripts/fetch.sh": "fc2dd5ccc4c1ad0ccf822106b402dc38c0917e9d00f8f3da3c6487731779fa57",
+    "scripts/fetch_feishu.py": "bf978ba2516eff3efefe0ec8a0098964234bc4c807d62fbd77f80c98ff6efac0",
+    "scripts/fetch_local.py": "2f2d026f862558d258cba651e8518717571c1c73741a4127aa594ecb0574c7b3",
+    "scripts/fetch_weixin.py": "6fc9575e4b3bb471d74cd6bd22a2a58cd88158968c8bff7a7a13eda8468fd658",
+    "SKILL.md": "f04ea5d2c380680431c7d4100bad5f0711b17763b117f80987e22e9c12a90753"
+  }
+}

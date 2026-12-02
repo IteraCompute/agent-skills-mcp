@@ -1,0 +1,51 @@
+{
+  "id": "emil-design-eng",
+  "name": "Emil Design Engineering",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Design-engineering playbook for UI polish, custom easing curves, springs, clip-path techniques, gesture physics, and animation performance.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Emil 设计工程实践指南",
+      "summary": "涵盖 UI 细节打磨、缓动曲线、弹簧动画、clip-path 技巧、渲染性能与代码评审清单的全面设计工程手册。"
+    },
+    "ja": {
+      "name": "Emil流デザインエンジニアリング実践ガイド",
+      "summary": "UIの磨き上げ、イージング曲線、スプリング、clip-path、パフォーマンス最適化、レビュー基準を網羅したデザインエンジニアリング指針。"
+    },
+    "ko": {
+      "name": "Emil 디자인 엔지니어링 실전 가이드",
+      "summary": "UI 완성도, 커스텀 이징, 스프링 물리, clip-path 기법, 성능 규칙, 코드 리뷰 체크리스트를 다룬 디자인 엔지니어링 가이드입니다."
+    }
+  },
+  "tags": [
+    "design-engineering",
+    "ui-polish",
+    "css-animations",
+    "accessibility",
+    "frontend"
+  ],
+  "upstream_url": "https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng",
+  "upstream_repo": "emilkowalski/skills",
+  "upstream_path": "skills/emil-design-eng",
+  "pinned_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 61969,
+    "pushed_at": "2026-11-29T17:58:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown design-engineering handbook with UI review checklist; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "SKILL.md": "cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6"
+  }
+}

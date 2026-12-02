@@ -1,0 +1,52 @@
+{
+  "id": "correct",
+  "name": "Correct (Mistake-Proofing)",
+  "kind": "skill",
+  "category": "code-review-refactoring",
+  "summary": "Eliminate repeated AI agent mistakes by enforcing fixes via architecture, types, lint rules, tests, and a synced rule table.",
+  "i18n": {
+    "zh-CN": {
+      "name": "纠偏与防错加固",
+      "summary": "归纳 AI 智能体在仓库中反复犯的错误，按架构、类型、Lint、测试与规则表的优先级彻底根除隐患。"
+    },
+    "ja": {
+      "name": "再発ミス防止・リポジトリ構造改善",
+      "summary": "エージェントが繰り返すミスを分析し、設計・型・Lint・テスト・ルール表の順で再発不可能な構造へ改善します。"
+    },
+    "ko": {
+      "name": "반복 실수 방지 및 저장소 개선",
+      "summary": "에이전트가 반복하는 실수를 분류해 아키텍처, 타입, 린트, 테스트, 규칙표 순으로 재발을 구조적으로 차단합니다."
+    }
+  },
+  "tags": [
+    "refactoring",
+    "linting",
+    "architecture",
+    "maintainability",
+    "pstack"
+  ],
+  "upstream_url": "https://github.com/backnotprop/pstack/tree/main/skills/correct",
+  "upstream_repo": "backnotprop/pstack",
+  "upstream_path": "skills/correct",
+  "pinned_commit": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5673,
+    "pushed_at": "2026-12-02T05:02:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed repo hardening skill to prevent repeated agent mistakes; zero preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "SKILL.md": "e347045d00c967a0b831ef883cc6ac79d21329aa10b5968637df95de7febf0ba"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "autonomous-investigation",
+  "name": "Autonomous Investigation Protocol",
+  "kind": "skill",
+  "category": "critical-thinking-verification",
+  "summary": "Canonical protocol for unattended AI research skills featuring a question budget, search-plan gate, Fact/Inference/Assumption labeling, and diffable outputs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "自主调研与证据分级协议",
+      "summary": "面向无人值守 AI 调研的规范协议，包含提问预算、检索计划门禁、Fact/Inference/Assumption 三级证据标注与可对比输出结构。"
+    },
+    "ja": {
+      "name": "自律型リサーチ・プロトコル",
+      "summary": "質問予算、検索計画ゲート、Fact/Inference/Assumption ラベリング、比較可能な出力スキーマを備えた自律型AI調査プロトコル。"
+    },
+    "ko": {
+      "name": "자율 리서치 프로토콜",
+      "summary": "질문 예산, 검색 계획 게이트, Fact/Inference/Assumption 근거 라벨링 및 비교 가능한 출력 스키마를 정의하는 자율 AI 조사 프로토콜."
+    }
+  },
+  "tags": [
+    "research-protocol",
+    "fact-checking",
+    "evidence-labeling",
+    "competitive-intelligence",
+    "osint"
+  ],
+  "upstream_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/plugins/pm-define/skills/autonomous-investigation",
+  "upstream_repo": "deanpeters/Product-Manager-Skills",
+  "upstream_path": "plugins/pm-define/skills/autonomous-investigation",
+  "pinned_commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8220,
+    "pushed_at": "2026-11-13T15:19:58Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean content (0 preflight findings), but repo license is CC BY-NC-SA 4.0 (permissive_for_vendoring=false) prohibiting commercial resale/repackaging without permission."
+  }
+}

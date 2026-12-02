@@ -1,0 +1,50 @@
+{
+  "id": "ask-emil",
+  "name": "Ask Emil",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Task router for the emilkowalski/skills suite that recommends the matching UI engineering, animation, or review skill for a given scenario.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Ask Emil（UI 技能路由指南）",
+      "summary": "根据当前 UI 与动效开发场景，在 emilkowalski/skills 技能套件中推荐最合适工作流与子技能的路由指南。"
+    },
+    "ja": {
+      "name": "Ask Emil（UIスキルルーター）",
+      "summary": "UI設計・アニメーション開発の状況に応じてemilkowalski/skills内の最適なスキルや作業フローを案内するルータースキル。"
+    },
+    "ko": {
+      "name": "Ask Emil (UI 스킬 라우터)",
+      "summary": "UI·애니메이션 작업 상황에 맞는 emilkowalski/skills 내 최적의 스킬과 워크플로를 추천해 주는 라우터 스킬입니다."
+    }
+  },
+  "tags": [
+    "ui-design",
+    "animation",
+    "workflow-router",
+    "frontend"
+  ],
+  "upstream_url": "https://github.com/emilkowalski/skills/tree/main/skills/ask-emil",
+  "upstream_repo": "emilkowalski/skills",
+  "upstream_path": "skills/ask-emil",
+  "pinned_commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 61969,
+    "pushed_at": "2026-11-29T17:58:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown skill router; passes with note that referenced sibling slash-commands require companion skills."
+  },
+  "file_sha256": {
+    "LICENSE": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "SKILL.md": "b14d6fec27af1ce59e48c5444520c08abc3ae90e93e1843e19ca382512ac6233"
+  }
+}

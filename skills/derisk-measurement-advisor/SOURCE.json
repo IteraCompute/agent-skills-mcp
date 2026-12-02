@@ -1,0 +1,47 @@
+{
+  "id": "derisk-measurement-advisor",
+  "name": "De-Risk Measurement Advisor",
+  "kind": "skill",
+  "category": "product-management-discovery",
+  "summary": "Interactive 10-dimension risk scan across DUFV and PESTEL to triage product or AI risks into act-now vs. watch-list items.",
+  "i18n": {
+    "zh-CN": {
+      "name": "降风险度量顾问",
+      "summary": "基于内部 DUFV 与外部 PESTEL 十个维度扫描产品或 AI 创意风险，并分级为立即行动或持续跟踪。"
+    },
+    "ja": {
+      "name": "リスク低減・測定アドバイザー",
+      "summary": "DUFV（内部4軸）とPESTEL（外部6軸）で製品・AI企画のリスクを棚卸しし、即時対応と経過観察に分類する対話スキル。"
+    },
+    "ko": {
+      "name": "리스크 완화 측정 어드바이저",
+      "summary": "내부(DUFV) 및 외부(PESTEL) 10개 차원으로 제품·AI 아이디어를 점검해 즉시 실행과 추적 항목으로 분류하는 스킬."
+    }
+  },
+  "tags": [
+    "product-management",
+    "risk-assessment",
+    "pestel",
+    "product-discovery",
+    "validation"
+  ],
+  "upstream_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/plugins/pm-define/skills/derisk-measurement-advisor",
+  "upstream_repo": "deanpeters/Product-Manager-Skills",
+  "upstream_path": "plugins/pm-define/skills/derisk-measurement-advisor",
+  "pinned_commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8220,
+    "pushed_at": "2026-11-13T15:19:58Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill with 0 preflight issues; note CC BY-NC-SA 4.0 non-commercial license and sibling skill references."
+  }
+}

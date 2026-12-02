@@ -1,0 +1,53 @@
+{
+  "id": "linkedin-content-planner",
+  "name": "LinkedIn Content Planner",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Generate 7-day LinkedIn content calendars with pillar balance, hook formulas, goal mix, posting times, and daily engagement targets.",
+  "i18n": {
+    "zh-CN": {
+      "name": "LinkedIn 内容规划师",
+      "summary": "根据主题和目标受众生成包含支柱配比、钩子公式、互动目标、发布时间与每日评论对象的 7 天 LinkedIn 内容计划。"
+    },
+    "ja": {
+      "name": "LinkedInコンテンツプランナー",
+      "summary": "テーマや対象読者に合わせて、柱配分・フック形式・目標バランス・投稿時刻・毎日の交流目標を含む7日間のLinkedIn投稿計画を作成します。"
+    },
+    "ko": {
+      "name": "LinkedIn 콘텐츠 플래너",
+      "summary": "주제와 타깃 오디언스를 기반으로 필러 비율, 훅 공식, 목표 배분, 게시 시간, 일일 소통 대상을 포함한 7일 LinkedIn 콘텐츠 계획을 생성합니다."
+    }
+  },
+  "tags": [
+    "linkedin",
+    "content-planning",
+    "editorial-calendar",
+    "social-media",
+    "marketing"
+  ],
+  "upstream_url": "https://github.com/sergebulaev/linkedin-skills/tree/main/skills/linkedin-content-planner",
+  "upstream_repo": "sergebulaev/linkedin-skills",
+  "upstream_path": "skills/linkedin-content-planner",
+  "pinned_commit": "c6a9c4183d6d9d3136e7b887e485361f0406a27b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 6346,
+    "pushed_at": "2026-12-01T18:13:26Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Read-only planning skill in Markdown; generates 7-day LinkedIn calendars with zero external write actions."
+  },
+  "file_sha256": {
+    "LICENSE": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+    "references/example-plan-week.md": "b7f5da1fab977e42ceaa1b5c4714f22bf1ef9bdf8ea3f2057a19bdd3babac4c6",
+    "references/pillars-framework.md": "f62502734939e618c7fd99f5ab5420ea54f433ae94b3279206095d57933e8953",
+    "SKILL.md": "384a50460197f6d5420e7f372bd624636951b8bf4a1935506a0ab8a281846966"
+  }
+}

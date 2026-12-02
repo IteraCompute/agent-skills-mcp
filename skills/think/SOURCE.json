@@ -1,0 +1,54 @@
+{
+  "id": "think",
+  "name": "Think",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Turns rough ideas into decision-complete architecture plans, value evaluations, triage tables, and execution-ready handoffs before any code is written.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Think（架构设计与实施规划）",
+      "summary": "在编码前将模糊想法转化为决策完备的架构与实施方案，支持轻量化修复规划、价值评估、需求分诊及可执行交接。"
+    },
+    "ja": {
+      "name": "Think（設計・アーキテクチャ計画）",
+      "summary": "曖昧なアイデアを実装前の意思決定済みプランへ落とし込むスキル。構成設計、価値判断、トリアージ、ハンドオフ計画の作成を支援し、承認前の無断実装を防ぎます。"
+    },
+    "ko": {
+      "name": "Think (아키텍처 및 구현 계획)",
+      "summary": "막연한 아이디어를 코딩 전 의사결정이 완료된 아키텍처·구현 계획으로 구체화합니다. 가치 평가, 트리아지, 핸드오프 설계를 지원하며 승인 전 임의 수정을 방지합니다."
+    }
+  },
+  "tags": [
+    "architecture",
+    "planning",
+    "design-review",
+    "handoff",
+    "waza"
+  ],
+  "upstream_url": "https://github.com/tw93/Waza/tree/main/plugins/waza/skills/think",
+  "upstream_repo": "tw93/Waza",
+  "upstream_path": "plugins/waza/skills/think",
+  "pinned_commit": "b944ba7b815f0c6fec21049e42e7d16efb2da565",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 7672,
+    "pushed_at": "2026-11-18T14:11:54Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean architecture & implementation planning skill (SKILL.md + 3 reference docs); zero scripts, zero preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "83ef2e3caa22ff257740df8684627ef8c4e21102986cf943e3fdd31ca7b430d5",
+    "references/durable-context.md": "c2308bdca7cd0d3f587d70c91cbc24b0574f235ea714b5098ccd31d450115bfc",
+    "references/mode-evaluation.md": "076319b031af7427ee084d15fae413c8359f895116288f642b3f2602ec702e1f",
+    "references/mode-triage.md": "4604343f7eb0a2206b0747b87a6403e6cbefd03455c38510ec43589d8a5e77f1",
+    "SKILL.md": "8753a85d811c1c3f3338beea089184eec0f6de1469f374396dbe09d86cf54817"
+  }
+}

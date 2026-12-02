@@ -1,0 +1,59 @@
+{
+  "id": "story-deslop",
+  "name": "Story Deslop (Web Novel Prose Polisher)",
+  "kind": "skill",
+  "category": "creative-writing-fiction",
+  "summary": "Diagnose and fix AI-slop prose patterns, model degeneration, and punctuation issues in Chinese web novels across style, craft, and story logic.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Story Deslop 网文去AI味",
+      "summary": "从表达、用笔与故事因果三层诊断并修复网文中的AI套路词、模型退化与标点异常，保留作者文风与既有剧情。"
+    },
+    "ja": {
+      "name": "Story Deslop（Web小説AI臭除去・推敲）",
+      "summary": "表現・文筆・因果の3層から小説原稿のAI特有の定型表現や劣化を検出し、作品固有の文体を保ちながら自然に修正するスキル。"
+    },
+    "ko": {
+      "name": "Story Deslop (웹소설 AI 문체 제거)",
+      "summary": "표현·서술·인과관계 3개 층위에서 소설 원고의 AI 상투어와 문장 열화를 탐지하고 작품 고유의 문체를 살려 자연스럽게 교정합니다."
+    }
+  },
+  "tags": [
+    "deslop",
+    "prose-editing",
+    "web-novel",
+    "chinese-nlp",
+    "creative-writing"
+  ],
+  "upstream_url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story-deslop",
+  "upstream_repo": "zenstory-ai/oh-story-claudecode",
+  "upstream_path": "skills/story-deslop",
+  "pinned_commit": "7f2eb1c11d61bc23c2ded5d2ee6ebf00dccb2cdf",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 9064,
+    "pushed_at": "2026-11-29T03:25:37Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure local Node.js AI-slop, model-degeneration, and Chinese punctuation checker/normalizer; zero network or shell execution."
+  },
+  "file_sha256": {
+    "LICENSE": "52c71355258924a967927780245f70677b38ff7d073c03f9096df33888f34653",
+    "references/banned-words.md": "964d1700e7428c16c524dd5c6870a02821e4cfdd34a5e756b30cdd861940b905",
+    "references/deslop-guide.md": "9f186f44470728fd606922a4ad996fddd2a06846eb6d2af5e5c28f0b3256b264",
+    "references/short-deslop.md": "c527b712bb7fc936916a038434c72c81b08ce6a0774b622c297d9bc802d1163c",
+    "references/style-resolution.md": "466b6d66756c0cce6c94887262d8c8f9c457fbc74871d7207493509e36d48315",
+    "scripts/check-ai-patterns.js": "ad82a95586f97c01d0772c6c138dc31c85dd15668ba3aef56fe3440a53e5bbca",
+    "scripts/check-degeneration.js": "a0d193ddfb32bb5b2f27a60fe9e0304f3806530cb40d29117b637a39d915a4a4",
+    "scripts/normalize-punctuation.js": "7878501392482365f385f279889b9e75b5934ad889cfdf37166a8873c0900db7",
+    "scripts/style-whitelist.js": "b8c24d80976c97be71cd219457bd6e7e7cae770fc3aec51db77bb747b8eb197a",
+    "SKILL.md": "fc65fb433538649de43c1299c717608850132e2337f2747eb0f87398ead76726"
+  }
+}

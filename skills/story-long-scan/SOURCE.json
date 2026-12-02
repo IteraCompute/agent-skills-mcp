@@ -1,0 +1,65 @@
+{
+  "id": "story-long-scan",
+  "name": "Story Long Scan",
+  "kind": "skill",
+  "category": "web-search-scraping",
+  "summary": "Scrape and aggregate Chinese web-novel rankings (Qidian, Fanqie, JJWXC, Qimao, Ciweimao) to analyze genre trends and market signals.",
+  "i18n": {
+    "zh-CN": {
+      "name": "长篇网文扫榜 (story-long-scan)",
+      "summary": "采集并聚合起点、番茄、晋江、七猫、刺猬猫等平台长篇榜单与新书数据，提炼题材热度与市场趋势。"
+    },
+    "ja": {
+      "name": "長編Web小説ランキング分析 (story-long-scan)",
+      "summary": "起点・番茄・晋江・七猫などの長編Web小説ランキングを取得・集計し、市場トレンドと有望ジャンルを抽出するスキル。"
+    },
+    "ko": {
+      "name": "장편 웹소설 랭킹 스캐너 (story-long-scan)",
+      "summary": "치디엔·판체·진장·치마오 등 주요 웹소설 플랫폼의 장편 순위와 신작 데이터를 수집·집계해 시장 트렌드를 분석하는 스킬."
+    }
+  },
+  "tags": [
+    "web-scraping",
+    "web-novels",
+    "market-research",
+    "ranking-aggregator",
+    "cdp"
+  ],
+  "upstream_url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story-long-scan",
+  "upstream_repo": "zenstory-ai/oh-story-claudecode",
+  "upstream_path": "skills/story-long-scan",
+  "pinned_commit": "7f2eb1c11d61bc23c2ded5d2ee6ebf00dccb2cdf",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 9064,
+    "pushed_at": "2026-11-29T03:25:37Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Verified MIT-licensed web-novel ranking scraper & aggregator; medium execFileSync finding in cdp-utils.js safely invokes agent-browser without a shell."
+  },
+  "file_sha256": {
+    "LICENSE": "52c71355258924a967927780245f70677b38ff7d073c03f9096df33888f34653",
+    "references/genre-trends.md": "b4aef53809f4532e6adabc6550ad2e29d046b0bfaf006738992b788db024bf8d",
+    "references/platform-ciweimao.md": "2fc929a4571e3a5b6bc4d3f207b2b4f6c987bbc6a9bd1c8a5d698214dbb2fb30",
+    "references/platform-fanqie.md": "6e436be64499cb95bdbb0749efc7324122c74156123630fc0e4b29635285de77",
+    "references/platform-jjwxc.md": "197b9fe3ee4d43917d8d1a769ead5031db3ce9de3a9e6ec716703c18b2cf3813",
+    "references/platform-qidian.md": "c466926d662d572835c2ba4d6bff4294de38c8e0e429dbce72d2f18fc032444d",
+    "references/platform-qimao.md": "76dc2947c689e0f68820e647934233c9533b41a569676e66a718feb4ffc40f04",
+    "references/topic-decision.md": "8d134c9f6074ffabdbb75f372127cdb42aec497c9dc1e9f24b68bee62b29bd33",
+    "scripts/aggregate-rank.js": "7281be9b45f7764cb6fd8b04b84df41b069b425ab058d829869f87ace225eacb",
+    "scripts/cdp-utils.js": "0bbb2379d2889db7db2a6fed2d95bf750ca4d909621acd28f9e47cecece54761",
+    "scripts/ciweimao-rank-scraper.js": "33526fbf452363ffc42792ac4a2d1ca821fbcaec86ce647966eabd4251eb2225",
+    "scripts/fanqie-rank-scraper.js": "15984208e9dcee6e243b6cd1be748d25181ef549b1b4c34c81a8816c81dd610b",
+    "scripts/jjwxc-rank-scraper.js": "345cf54783b36b7dcbdc990ac372f929b957d9727fdcfb7fef4d5612285b02a8",
+    "scripts/qidian-rank-scraper.js": "8223d4b888daf3bec4c135f93edfdc7e0ce1a126a46f3b2fd5a524542c673002",
+    "scripts/qimao-rank-scraper.js": "fb90c7705305f231d68c81ed7f42ba639b60421f4c67753db1f81e8432d8444a",
+    "SKILL.md": "3010be2d435636446811200a9733efe2efecdaa946ca6356b26000cebcc13877"
+  }
+}

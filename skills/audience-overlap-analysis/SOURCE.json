@@ -1,0 +1,46 @@
+{
+  "id": "audience-overlap-analysis",
+  "name": "Audience Overlap Analysis",
+  "kind": "skill",
+  "category": "digital-marketing-ads",
+  "summary": "Analyze Meta Ads ad set targeting to detect audience overlap, internal auction cannibalization, and CPM inflation, with consolidation and exclusion plans.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Meta 广告受众重叠分析",
+      "summary": "分析 Meta 广告组定向设置，识别受众重叠、内部竞价内耗与 CPM 虚高，并给出整合及排除策略。"
+    },
+    "ja": {
+      "name": "オーディエンス重複分析（Meta広告）",
+      "summary": "Meta広告セット間のターゲット重複による自社オークション競合とCPM高騰を特定し、統合や除外設定を提案するスキル。"
+    },
+    "ko": {
+      "name": "타겟 중복 분석 (Meta)",
+      "summary": "Meta 광고 세트 간 오디언스 중복으로 인한 내부 경매 경쟁과 CPM 상승을 진단하고 통합 및 제외 전략을 제시합니다."
+    }
+  },
+  "tags": [
+    "marketing",
+    "meta-ads",
+    "audience-targeting",
+    "cpm-optimization"
+  ],
+  "upstream_url": "https://github.com/irinabuht12-oss/marketing-skills/tree/main/skills/audience-overlap-analysis",
+  "upstream_repo": "irinabuht12-oss/marketing-skills",
+  "upstream_path": "skills/audience-overlap-analysis",
+  "pinned_commit": "b3bdcd618a61034509f66e48ac0bb588f8defceb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8560,
+    "pushed_at": "2026-10-27T08:57:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Static markdown playbook with zero preflight findings; notes NOASSERTION license and optional third-party Ryze MCP connector."
+  }
+}

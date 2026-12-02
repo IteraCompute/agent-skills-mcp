@@ -1,0 +1,51 @@
+{
+  "id": "ad-library-teardown",
+  "name": "Ad Library Teardown",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Analyze active Meta, Google, and LinkedIn ads to extract competitor messaging angles, hooks, offers, CTAs, video transcripts, and ad test ideas.",
+  "i18n": {
+    "zh-CN": {
+      "name": "广告库拆解分析",
+      "summary": "分析 Meta、Google 和 LinkedIn 的在投公开广告，提取竞品的营销话术、开头钩子、优惠方案、CTA、视频字幕及广告测试创意。"
+    },
+    "ja": {
+      "name": "広告ライブラリ分析",
+      "summary": "Meta・Google・LinkedInの公開広告を分析し、競合の訴求軸、フック、オファー、CTA、動画文字起こし、テスト案を抽出します。"
+    },
+    "ko": {
+      "name": "광고 라이브러리 분석",
+      "summary": "Meta, Google, LinkedIn의 공개 광고를 분석하여 경쟁사의 메시징 전략, 훅, 오퍼, CTA, 영상 스크립트 및 테스트 아이디어를 도출합니다."
+    }
+  },
+  "tags": [
+    "social-media",
+    "ad-library",
+    "competitor-analysis",
+    "marketing",
+    "scrapecreators"
+  ],
+  "upstream_url": "https://github.com/ScrapeCreators/social-media-research-skills/tree/main/skills/ad-library-teardown",
+  "upstream_repo": "ScrapeCreators/social-media-research-skills",
+  "upstream_path": "skills/ad-library-teardown",
+  "pinned_commit": "64ba7b4dea71e130d2712ffb6c1c1024b3b7c4b2",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 8549,
+    "pushed_at": "2026-08-26T17:26:01Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown skill; requires SCRAPECREATORS_API_KEY and broad tool permissions (Bash, Read, Write, WebFetch)."
+  },
+  "file_sha256": {
+    "LICENSE": "37a2301a00eef329530cc65ddb9f1c1085a2fbfb1bb748adb9eb6fa05bde4f9b",
+    "SKILL.md": "93b67284b21ad9b5a1310a7d03c5c89dc79995165a277a3769698223232d5b0f"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "gws-calendar-agenda",
+  "name": "Google Calendar Agenda (gws)",
+  "kind": "skill",
+  "category": "knowledge-base-notes",
+  "summary": "Read-only Google Calendar CLI helper skill to list upcoming agenda events across calendars with date range and timezone filters.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Google 日历近期日程查询 (gws +agenda)",
+      "summary": "支持按日期范围、日历与时区过滤，以只读方式列出所有 Google 日历近期日程的 gws 辅助技能。"
+    },
+    "ja": {
+      "name": "Google カレンダー予定一覧 (gws +agenda)",
+      "summary": "日付範囲やタイムゾーンを指定して全カレンダーの直近予定を読み取り専用で取得する gws 補助スキル。"
+    },
+    "ko": {
+      "name": "Google 캘린더 일정 조회 (gws +agenda)",
+      "summary": "날짜 범위와 시간대 필터를 사용해 모든 캘린더의 다가오는 일정을 읽기 전용으로 조회하는 gws 보조 스킬입니다."
+    }
+  },
+  "tags": [
+    "google-calendar",
+    "google-workspace",
+    "agenda",
+    "calendar",
+    "gws-cli"
+  ],
+  "upstream_url": "https://github.com/googleworkspace/cli/tree/main/skills/gws-calendar-agenda",
+  "upstream_repo": "googleworkspace/cli",
+  "upstream_path": "skills/gws-calendar-agenda",
+  "pinned_commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32600,
+    "pushed_at": "2026-11-24T22:05:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Read-only Google Calendar agenda CLI helper; requires external gws binary and sibling gws-shared doc."
+  },
+  "file_sha256": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "SKILL.md": "df3a57f21738db339095055e543c5d9a2f1bff807504966f3bcb95ab7687f97a"
+  }
+}

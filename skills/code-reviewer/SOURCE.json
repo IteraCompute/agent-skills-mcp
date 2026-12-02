@@ -1,0 +1,57 @@
+{
+  "id": "code-reviewer",
+  "name": "Code Reviewer",
+  "kind": "skill",
+  "category": "code-review-refactoring",
+  "summary": "Conducts structured PR and code reviews covering spec compliance, bugs, OWASP security risks, N+1 queries, and actionable feedback.",
+  "i18n": {
+    "zh-CN": {
+      "name": "代码评审专家",
+      "summary": "执行结构化 PR 与代码评审，涵盖需求一致性、缺陷、OWASP 安全风险、N+1 查询及可落地改进建议。"
+    },
+    "ja": {
+      "name": "コードレビュアー",
+      "summary": "仕様準拠、バグ、OWASPセキュリティリスク、N+1クエリを網羅した構造化PR・コードレビューを実施します。"
+    },
+    "ko": {
+      "name": "코드 리뷰어",
+      "summary": "스펙 준수, 버그, OWASP 보안 위험, N+1 쿼리를 다루는 구조화된 PR 및 코드 리뷰를 수행합니다."
+    }
+  },
+  "tags": [
+    "code-review",
+    "pull-request",
+    "refactoring",
+    "owasp",
+    "quality"
+  ],
+  "upstream_url": "https://github.com/Jeffallan/claude-skills/tree/main/plugin/skills/code-reviewer",
+  "upstream_repo": "Jeffallan/claude-skills",
+  "upstream_path": "plugin/skills/code-reviewer",
+  "pinned_commit": "111c923e6f2dd4ce293265af55662f1c36deb823",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 12575,
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed markdown skill for structured code and PR reviews; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "references/common-issues.md": "19de3ccd5611e82d1c94636aaf4b0a11a68a09799459285a3ab250a24c04265c",
+    "references/feedback-examples.md": "e87d7a255efaa04a8ee6acfa53f642974c4b2919658671418e670d0db7d038f6",
+    "references/receiving-feedback.md": "62f3958b0be7f3d03cde7bbf00d3f6051a6d98081be3e97d2e7cca5501749c04",
+    "references/report-template.md": "2f2b63c8543b510d4dceffb9336627d02aa5f6f722a805d6fa93572d7673a885",
+    "references/review-checklist.md": "c0e348f3896a274c407da7bf52570377dd9b7d0d3284d8f582559d890c3dfbcc",
+    "references/spec-compliance-review.md": "a5fcb93e7058b4c089b871ae954d8ab5cf45702e91c54242b06cf7af455f57df",
+    "SKILL.md": "3d720c417adc95e0449bb15fb4dd3bcd3105f456951bbd9d69cf419b5118a0e8"
+  }
+}

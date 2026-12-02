@@ -1,0 +1,55 @@
+{
+  "id": "egm-brainstorm",
+  "name": "EGM Brainstorm",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Interactive multi-lens brainstorming skill that stress-tests feature ideas with parallel Goldfish subagents to produce concepts_brief.md.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EGM Brainstorm（多视角头脑风暴）",
+      "summary": "通过多轮澄清提问与 7 路独立 Goldfish 子智能体压力测试，将初步构想打磨为结构化的 concepts_brief.md 提案。"
+    },
+    "ja": {
+      "name": "EGM Brainstorm",
+      "summary": "対話的な深掘りと 7 つの Goldfish サブエージェントによる多角的レビューで設計ブリーフ concepts_brief.md を作成します。"
+    },
+    "ko": {
+      "name": "EGM Brainstorm",
+      "summary": "대화형 요구사항 구체화와 7개 Goldfish 서브에이전트의 다각도 리뷰로 concepts_brief.md 초안을 작성합니다."
+    }
+  },
+  "tags": [
+    "brainstorming",
+    "architecture-planning",
+    "rfc",
+    "design-review",
+    "egm"
+  ],
+  "upstream_url": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-brainstorm",
+  "upstream_repo": "google/elephant-goldfish-model",
+  "upstream_path": "skills/egm-brainstorm",
+  "pinned_commit": "f2211869d31deaff59d2b478b824bf82fd7a6f6a",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 24448,
+    "pushed_at": "2026-12-02T01:28:34Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 ideation skill by Google with no scripts or exfiltration; notes dependency on parent plugin agent definitions (egm-synthesizer and Goldfish lenses) and harness subagent support."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "2b858c20f9d3b54cc1e02410a4fd6f7989b36d6d5d152cc87cd0d1082ce3bfc9",
+    "assets/icon.svg": "89d894e7e9c10c2ad955ef1964049e508b718e96e8a177f547b240c774498b49",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "SKILL.md": "91818ced884e88573251354e2133f5463ad40e3db93147641fedc5b6229f4400",
+    "TEST.md": "400a936f1b8a622a8ac461c8c21e5b48f28bc32be2b1c3484a9fb64440b1a1fa",
+    "test_scenarios.yaml": "db99fcf40a4fbc505ac95e231b21805b583c9c1675aee43eb8ec23ab0dc76769"
+  }
+}

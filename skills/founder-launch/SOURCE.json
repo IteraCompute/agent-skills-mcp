@@ -1,0 +1,51 @@
+{
+  "id": "founder-launch",
+  "name": "Founder Launch",
+  "kind": "skill",
+  "category": "startup-business-validation",
+  "summary": "Build a dated go-to-market launch plan starting with a low-cost validation test, weekly countdown, launch-day run sheet, and 30-day review.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Founder Launch（上市启动与排期计划）",
+      "summary": "从低成本真实验证测试出发，制定含关键路径的倒计时排期、开业当日执行表及首 30 天复盘指标。"
+    },
+    "ja": {
+      "name": "Founder Launch（ローンチ実行計画）",
+      "summary": "低コストの実証テストから始め、週次カウントダウン、開業当日タイムライン、30日間の検証指標まで日付入りの市場投入計画を作成します。"
+    },
+    "ko": {
+      "name": "Founder Launch (출시 실행 계획)",
+      "summary": "저비용 실제 수요 테스트부터 주간 카운트다운, 오픈 당일 실행표, 첫 30일 점검 지표까지 날짜별 출시 계획을 수립합니다."
+    }
+  },
+  "tags": [
+    "launch-plan",
+    "go-to-market",
+    "project-planning",
+    "startup",
+    "validation"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/founder-skill/tree/main/skills/founder-launch",
+  "upstream_repo": "Jakeschincariol/founder-skill",
+  "upstream_path": "skills/founder-launch",
+  "pinned_commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5664,
+    "pushed_at": "2026-10-07T01:07:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean instruction-only go-to-market launch skill; no scripts, secrets, or unsafe instructions. Requires workspace I/O; references sibling founder skills."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "fa44e8ff5eb16a74f22cc58febb19ab0e5c962beab7bb138024eaa48a262b2b6"
+  }
+}

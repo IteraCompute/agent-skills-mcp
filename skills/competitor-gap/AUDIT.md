@@ -1,0 +1,24 @@
+# Security & Quality Audit — Competitor Gap
+
+- **Upstream**: `Ryze-AI-Adgent/open-seo-mcp-skills` (`skills/competitor-gap`)
+- **Pinned Commit**: `f587b0a69dc1ed92b65cdb241e4f14985b1031fd`
+- **License**: `MIT`
+- **Category**: `seo-search-marketing`
+- **Audit Date**: `2026-12-02`
+- **Auditor**: IteraCompute AI Security Auditor
+- **Verdict**: `PASS_WITH_NOTES`
+
+## Static Preflight Summary
+
+- Files scanned: `1` (`2,338` bytes)
+- Findings: `critical: 0`, `high: 0`, `medium: 0`
+
+## AI Security & Quality Review
+
+- **Pinned Commit**: `f587b0a69dc1ed92b65cdb241e4f14985b1031fd`
+- **Verdict**: `PASS_WITH_NOTES`
+- **Inspected Files**: `SKILL.md`
+- **Preflight Findings**: None (0 critical, 0 high, 0 medium, 0 info).
+- **Security & Policy Review**: Clean Markdown workflow with no scripts, obfuscation, or hidden data exfiltration. Clearly distinguishes third-party index estimates from real first-party GSC query data and stops rather than fabricating metrics if tools are absent.
+- **Permissions / Env Vars**: Requires the hosted Ryze HTTP MCP connector (`https://connector.get-ryze.ai/mcp`) with connected Google Search Console and DataForSEO, Ahrefs, or Semrush providers.
+- **Caveats**: Depends on a third-party hosted MCP service (`connector.get-ryze.ai`) and external SEO APIs; verify OAuth permissions before linking production Search Console accounts.

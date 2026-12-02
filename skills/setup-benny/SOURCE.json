@@ -1,0 +1,51 @@
+{
+  "id": "setup-benny",
+  "name": "Setup Benny",
+  "kind": "skill",
+  "category": "agent-workflow-orchestration",
+  "summary": "Setup workflow for installing the Benny automation pack and configuring Slack, issue-tracker, control-adapter, and thread-safety settings.",
+  "i18n": {
+    "zh-CN": {
+      "name": "配置 Benny 自动化",
+      "summary": "将 Benny 自动化包部署到目标仓库并配置 Slack、问题追踪器、控制适配器、路由映射与线程安全验证的引导技能。"
+    },
+    "ja": {
+      "name": "Benny 自動化セットアップ",
+      "summary": "Benny のトリアージ・不具合再現自動化パックをリポジトリへ導入し、Slack・トラッカー・制御アダプタを設定するガイド。"
+    },
+    "ko": {
+      "name": "Benny 자동화 설정",
+      "summary": "대상 저장소에 Benny 분류 및 재현 자동화 팩을 설치하고 Slack, 이슈 트래커, 제어 어댑터 설정을 구성하는 가이드입니다."
+    }
+  },
+  "tags": [
+    "benny",
+    "pstack",
+    "cursor-automations",
+    "workflow-setup",
+    "slack-triage"
+  ],
+  "upstream_url": "https://github.com/backnotprop/pstack/tree/main/automations/benny/skills/setup-benny",
+  "upstream_repo": "backnotprop/pstack",
+  "upstream_path": "automations/benny/skills/setup-benny",
+  "pinned_commit": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5673,
+    "pushed_at": "2026-12-02T05:02:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean setup guide for Benny automations; depends on parent pstack pack files and Cursor built-in /automate skill."
+  },
+  "file_sha256": {
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "SKILL.md": "1b1298536804eef289718f497a42f48aec135c8f4175b03e5ecfa11075758c59"
+  }
+}

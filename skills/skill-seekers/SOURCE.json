@@ -1,0 +1,50 @@
+{
+  "id": "skill-seekers",
+  "name": "Skill Seekers",
+  "kind": "skill",
+  "category": "agent-skill-authoring",
+  "summary": "Guides agents to convert documentation sites, GitHub repos, PDFs, and videos into AI skills using the Skill Seekers MCP server.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Skill Seekers 技能构建器",
+      "summary": "指导智能体使用 Skill Seekers MCP 服务器，将文档站点、GitHub 仓库、PDF 和视频转换为 AI 技能。"
+    },
+    "ja": {
+      "name": "Skill Seekers スキルビルダー",
+      "summary": "Skill Seekers MCPサーバーを用いて、ドキュメントサイト、GitHubリポジトリ、PDF、動画をAIスキルに変換する手順を案内するスキル。"
+    },
+    "ko": {
+      "name": "Skill Seekers 스킬 빌더",
+      "summary": "Skill Seekers MCP 서버를 사용해 문서 사이트, GitHub 저장소, PDF, 동영상을 AI 스킬로 변환하도록 안내하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "skill-authoring",
+    "skill-seekers",
+    "documentation-scraper",
+    "mcp-workflow"
+  ],
+  "upstream_url": "https://github.com/yusufkaraaslan/Skill_Seekers/tree/development/skills/skill-seekers",
+  "upstream_repo": "yusufkaraaslan/Skill_Seekers",
+  "upstream_path": "skills/skill-seekers",
+  "pinned_commit": "4aed91194d309e0323d5a5904f09a3ef0a3bf07e",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 15402,
+    "pushed_at": "2026-11-27T11:31:40Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown skill (0 preflight findings), but is a shorter duplicate of `distribution/claude-plugin/skills/skill-builder` without prerequisites or CLI fallback."
+  },
+  "file_sha256": {
+    "LICENSE": "fbc4fbffc4598eef4178b4432a4afaa08af9bf9e22724dfd0b45c912a75a1999",
+    "SKILL.md": "7ebbcd5b70370a6ba8f80de89eccd29b883ff3eb5b028ddb7b578eb63bb7b0dd"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "write",
+  "name": "Write",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Polishes Chinese and English prose, technical docs, release notes, and i18n copy to remove AI tone, backed by a stdlib punctuation and CJK-spacing checker.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Write（文案润色与去 AI 味）",
+      "summary": "改写并润色中英文文案、技术说明、发布日志及多语言本地化文本，去除 AI 腔调并保留作者原声，内置本地中英日标点混排检查脚本。"
+    },
+    "ja": {
+      "name": "Write（文章推敲・AI表現除去・多言語校正）",
+      "summary": "中国語・英語の文章、技術ドキュメント、リリースノート、多言語コピーからAI特有の表現を取り除き自然な文体に整えるスキル。ローカルの句読点・CJK混在チェッカーを含みます。"
+    },
+    "ko": {
+      "name": "Write (문체 다듬기 및 AI 톤 제거)",
+      "summary": "중국어·영어 산문, 기술 문서, 릴리스 노트 및 다국어 카피에서 AI 특유의 문체를 제거하고 자연스럽게 다듬습니다. 로컬 문장부호·CJK 혼용 검사 스크립트를 포함합니다."
+    }
+  },
+  "tags": [
+    "copywriting",
+    "technical-writing",
+    "localization",
+    "punctuation-checker",
+    "editing"
+  ],
+  "upstream_url": "https://github.com/tw93/Waza/tree/main/plugins/waza/skills/write",
+  "upstream_repo": "tw93/Waza",
+  "upstream_path": "plugins/waza/skills/write",
+  "pinned_commit": "b944ba7b815f0c6fec21049e42e7d16efb2da565",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 7672,
+    "pushed_at": "2026-11-18T14:11:54Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean prose/localization polishing skill with local stdlib Python punctuation checker; zero preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "83ef2e3caa22ff257740df8684627ef8c4e21102986cf943e3fdd31ca7b430d5",
+    "references/durable-context.md": "c2308bdca7cd0d3f587d70c91cbc24b0574f235ea714b5098ccd31d450115bfc",
+    "references/mode-long-form.md": "83d80fe5f822fdbb2f3e121e58b5c5f7f61e0fa10d15c6e12a6ce3fc41600c90",
+    "references/mode-public-reply.md": "98e1b7a0ae9a66801fbbaeea555fa53b1b24205f8435712b287d6b9ba4ffb4b6",
+    "references/mode-release-notes.md": "bda5272088fb4b34f718fa1d9e46883088edf8eb93048171050c98dfdf65c258",
+    "references/mode-revision-review.md": "e16248979fe43cc51d107b2ed69affe176a1d4109df6324a4056afe483e083e3",
+    "references/write-en.md": "409cd8478ae7e8b7b867934f5adc383d4ac006d396b74cc4bffe5ff97b2cd17c",
+    "references/write-product-localization.md": "a825ca3e9c4619c4bc2c8af3a1de975e393200c941ee7d576000bf91a703f74e",
+    "references/write-technical.md": "39c360f6400decc34ef31f5a114ac40ba4e54a3599e520562be3008362edb741",
+    "references/write-zh-bilingual.md": "37f24f5c9d7142f717e34c99465e59aa614f04fe5b195d85ec21068b5f505917",
+    "references/write-zh-release-notes.md": "5746a2aa93b9e97406f0fcd2b48045eea5efe39716e5c49496b5af474421fdd5",
+    "references/write-zh.md": "1e9734fe84eb35e2d4a806c138472ec4fc432579c7d81ef3498829ff3a6ab814",
+    "scripts/check-punctuation.sh": "76d16ea6e421fdd7a8f39e8918f34567d49ba2baea5bad0b0dad18a463de7f7d",
+    "scripts/check_punctuation.py": "e05fa402dd5a176e9a4b5d4b9fe49a98f30de17cd51361f7dbc851dd6fdfe03f",
+    "SKILL.md": "c341449a298b348f50860a50ed96ae80de122d232e3a979292e8dcc4b19146b0"
+  }
+}

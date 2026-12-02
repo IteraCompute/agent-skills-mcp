@@ -1,0 +1,52 @@
+{
+  "id": "trader-timemachine",
+  "name": "Trader Time Machine",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "Simulate 10,000 intraday replays and historical ORB backtests from 60 days of 5-minute bars to evaluate a day-trade plan before sizing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "交易时光机 (Trader Time Machine)",
+      "summary": "基于近60日5分钟K线进行1万次蒙特卡洛回放与历史规则复盘，评估日内交易计划先触及目标、止损或持仓至收盘的概率。"
+    },
+    "ja": {
+      "name": "トレード・タイムマシン",
+      "summary": "過去60日分の5分足を用いたモンテカルロ再生と過去セッション検証により、デイトレード計画の目標・損切り到達確率を算出するスキル。"
+    },
+    "ko": {
+      "name": "트레이더 타임머신",
+      "summary": "최근 60일 5분봉 기반 몬테카를로 시뮬레이션과 과거 세션 재검증으로 데이 트레이딩 계획의 목표·손절 도달 확률을 계산합니다."
+    }
+  },
+  "tags": [
+    "day-trading",
+    "monte-carlo",
+    "backtesting",
+    "yahoo-finance",
+    "quant"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/day-trader-skill/tree/main/trader-timemachine",
+  "upstream_repo": "Jakeschincariol/day-trader-skill",
+  "upstream_path": "trader-timemachine",
+  "pinned_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10531,
+    "pushed_at": "2026-10-20T14:18:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean stdlib Python Monte Carlo & ORB historical replay tool using read-only Yahoo Finance 5m chart API or offline JSON; no credential access or order execution."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "394e025b2584fee9e485c1c3ff5255ff8efefc816cad72c2a1b97e30107701dc",
+    "timemachine.py": "5e73d566c78e5e42142371319491eef6257b6fc31fab5a87aa62506d03e9b5a1"
+  }
+}

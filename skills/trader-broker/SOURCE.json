@@ -1,0 +1,53 @@
+{
+  "id": "trader-broker",
+  "name": "Trader Broker",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "Strict human-in-the-loop order ticket and fill ledger CLI enforcing daily risk checks, explicit single-order confirmation, and paper-first Alpaca/IBKR execution.",
+  "i18n": {
+    "zh-CN": {
+      "name": "交易订单与台账管理",
+      "summary": "强制执行每日风控校验、逐笔人工显式确认及默认模拟盘规则的本地订单票据与成交台账 CLI，配合 Alpaca/IBKR MCP 审慎下单。"
+    },
+    "ja": {
+      "name": "トレーダー注文チケット管理",
+      "summary": "日次リスクチェック、単一注文ごとの明示的な承認記録、およびペーパートレード優先のAlpaca/IBKR連携手順を強制する注文チケット・約定台帳CLIスキル。"
+    },
+    "ko": {
+      "name": "트레이더 주문 티켓 관리",
+      "summary": "일일 리스크 검증, 단일 주문별 명시적 사용자 승인 기록, 페이퍼 트레이딩 기본 설정을 강제하는 Alpaca/IBKR 연동용 주문 티켓 및 체결 원장 CLI 스킬입니다."
+    }
+  },
+  "tags": [
+    "trading",
+    "order-execution",
+    "risk-controls",
+    "alpaca",
+    "paper-trading"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/day-trader-skill/tree/main/trader-broker",
+  "upstream_repo": "Jakeschincariol/day-trader-skill",
+  "upstream_path": "trader-broker",
+  "pinned_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10531,
+    "pushed_at": "2026-10-20T14:18:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Strict 3-gate order ticket/ledger CLI; never connects to brokers directly, guides paper-first Alpaca/IBKR MCP setup."
+  },
+  "file_sha256": {
+    "claude_desktop_config.example.json": "012ccc622a02dc818448a285651a875bef241a162341d12ba63dcc63d1d77b65",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "d1a34683814cce09c8074a978ac817c1e9f4e4790ad6804ad395c227d50b91b8",
+    "ticket.py": "9500300b3ceba93c1423c0e022654bc6283cbed9084c81b324778f062a5f6559"
+  }
+}

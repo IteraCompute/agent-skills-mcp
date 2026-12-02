@@ -1,0 +1,52 @@
+{
+  "id": "trader-risk",
+  "name": "Trader Risk",
+  "kind": "skill",
+  "category": "finance-research-quant",
+  "summary": "Validates proposed stock orders against risk, stop-loss, daily loss, trading window, and PDT rules before broker confirmation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "交易风控校验器",
+      "summary": "在提交券商前校验订单格式、止损、单日亏损上限、交易时段与 PDT 等风控规则，并输出 PASS/BLOCK 与订单指纹。"
+    },
+    "ja": {
+      "name": "トレーダー・リスク検証ゲート",
+      "summary": "注文提案が損切り・日次損失上限・時間帯・重複・PDT規則に適合するかを事前検証し、PASS/BLOCKと指紋を記録します。"
+    },
+    "ko": {
+      "name": "트레이더 리스크 검증 게이트",
+      "summary": "브로커 확인 전 제안된 주식 주문을 손절매, 일일 손실 한도, 거래 시간, 중복 및 PDT 규칙에 대해 검증합니다."
+    }
+  },
+  "tags": [
+    "trading",
+    "risk-management",
+    "pre-trade-checks",
+    "compliance-gate",
+    "equities"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/day-trader-skill/tree/main/trader-risk",
+  "upstream_repo": "Jakeschincariol/day-trader-skill",
+  "upstream_path": "trader-risk",
+  "pinned_commit": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 10531,
+    "pushed_at": "2026-10-20T14:18:00Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Offline stdlib Python pre-trade risk gate with SHA-256 order fingerprinting; no network calls, 0 preflight findings."
+  },
+  "file_sha256": {
+    "check.py": "6faf9372c20d30b33dbc6175d0d81935f8dc88bc8e94aacd2ed0ae6919aafa18",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "e3671889e6b658ed769f3ccc2f117436ff54080c1378d5bfbbe29463da6c16d5"
+  }
+}

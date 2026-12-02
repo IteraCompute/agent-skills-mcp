@@ -1,0 +1,51 @@
+{
+  "id": "replica-backend",
+  "name": "Replica Backend",
+  "kind": "skill",
+  "category": "backend-api-development",
+  "summary": "Guides backend implementation for app clones including auth, DB migrations, row-level access control, Stripe webhooks, transactional email, jobs, and security checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Replica 后端与接口工程实现",
+      "summary": "指导应用克隆的后端实现，涵盖身份认证、数据库迁移、行级权限控制、Stripe Webhook、事务邮件、后台任务与安全检查清单。"
+    },
+    "ja": {
+      "name": "Replica バックエンド実装スキル",
+      "summary": "認証、DB マイグレーション、行レベルアクセス制御、Stripe Webhook、トランザクションメール、ジョブ、セキュリティ点検を含むバックエンド構築ガイド。"
+    },
+    "ko": {
+      "name": "Replica 백엔드 구현 스킬",
+      "summary": "인증, DB 마이그레이션, 행 수준 접근 제어, Stripe 웹훅, 트랜잭션 이메일, 백그라운드 작업 및 보안 체크리스트를 포함한 백엔드 구현 가이드입니다."
+    }
+  },
+  "tags": [
+    "backend",
+    "authentication",
+    "stripe-webhooks",
+    "database-migrations",
+    "api-security"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/replica-skill/tree/main/replica-backend",
+  "upstream_repo": "Jakeschincariol/replica-skill",
+  "upstream_path": "replica-backend",
+  "pinned_commit": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11165,
+    "pushed_at": "2026-10-03T12:07:53Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean backend engineering skill; zero preflight findings, requires user-owned API keys, test-mode Stripe, and server-side security checks."
+  },
+  "file_sha256": {
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "SKILL.md": "8dda218e858f88d389cde097dc4f8ec0ebd82b1273d72df01598f630ed8923bb"
+  }
+}

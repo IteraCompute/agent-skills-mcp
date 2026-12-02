@@ -1,0 +1,94 @@
+{
+  "id": "story-long-write",
+  "name": "Story Long Write",
+  "kind": "skill",
+  "category": "creative-writing-fiction",
+  "summary": "Plan, outline, draft, and track serialized long-form web novels with genre guides, state tracking, and deterministic AI-slop/punctuation checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "长篇网文写作 (story-long-write)",
+      "summary": "支持长篇网文立项定设定、卷纲细纲规划、日更连载写作、伏笔追踪与去AI味体检的完整创作技能。"
+    },
+    "ja": {
+      "name": "長編Web小説執筆 (story-long-write)",
+      "summary": "長編Web小説の企画、プロット・細綱作成、日次連載執筆、伏線管理と文体チェックを支援する執筆ワークフロースキル。"
+    },
+    "ko": {
+      "name": "장편 웹소설 집필 (story-long-write)",
+      "summary": "장편 웹소설의 기획, 권·화별 개요 작성, 연재 본문 집필, 복선 추적 및 AI 문체 점검을 지원하는 창작 워크플로우 스킬."
+    }
+  },
+  "tags": [
+    "creative-writing",
+    "web-novels",
+    "story-outlining",
+    "prose-linting",
+    "fiction"
+  ],
+  "upstream_url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/story-long-write",
+  "upstream_repo": "zenstory-ai/oh-story-claudecode",
+  "upstream_path": "skills/story-long-write",
+  "pinned_commit": "7f2eb1c11d61bc23c2ded5d2ee6ebf00dccb2cdf",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 9064,
+    "pushed_at": "2026-11-29T03:25:37Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Verified MIT-licensed long-form web-novel planning/drafting skill; medium spawnSync findings in storyctl.js only invoke fixed local sibling Node scripts."
+  },
+  "file_sha256": {
+    "LICENSE": "52c71355258924a967927780245f70677b38ff7d073c03f9096df33888f34653",
+    "references/agent-calls.md": "62e4211c424fc85059ce9330a0e15855df9603b57fffd45e1350235e761a0b71",
+    "references/author-memory.md": "cd91eae29da15aa075eefd454c401f7ede2f892c48c034b8945ac46cb3f95f7a",
+    "references/benchmark-recall.md": "bc6b65e4dd3f37c64df598b12846f46b1f8fd8c7eae145560c47ac9526c158e9",
+    "references/flow-drafting.md": "4864ed2c184750996be196a3b77f1a232e869996f3ce4478a9f90f75b26c4ba2",
+    "references/flow-opening-plan.md": "f479d45c59b70c05495806788e72ae03d9887bfcf78c1c2caf6bd864c0b950fb",
+    "references/flow-outline.md": "9f551518be3ff3ac5cc025c80af77fd4dcf7fee352d731c8370353d7b070e4b8",
+    "references/flow-revision.md": "4d115e2b89b747800eaaf635657586469543e7880f750e03ba8d8d5ba921554d",
+    "references/genre-styles/传统玄幻仙侠.md": "eda355db13215fa418bf044899873177b2efa2ac58a8e837ced98bfb7af696eb",
+    "references/genre-styles/动漫男频衍生.md": "8977273796d1200dfea095a3af4dfcf29a4f2444e6c0932f100f208bf87e351c",
+    "references/genre-styles/历史架空权谋.md": "0ff090add5123ac25e26a016c45a33231be74e4c0730f9db804cc3270cb749e2",
+    "references/genre-styles/双男主.md": "8151ba30f69c90e10f2234183a5499200ac46e8b2681f864d659645a78ebbc40",
+    "references/genre-styles/古言宅斗重生.md": "ca5b41f58dc77e357b31bd99a95a1847f3870e22fca479f9585a5a6d9c36f435",
+    "references/genre-styles/女频年代军婚.md": "05becc23aaecd6f81be10d955622b4aeaa7679c76b903fbfc7b2eafa9c4d7ce7",
+    "references/genre-styles/女频末世天灾囤货.md": "b65eb83dab5508c4c66c0f9e4be4a4ef613d2135a536fa7ea69187a6866b588f",
+    "references/genre-styles/官场商战职场.md": "163dd30466a2516353876acadaf7191fd378e294a8ace77d3fde7ba18c0b5d09",
+    "references/genre-styles/年代种田经商.md": "bcb806ffeb17d4256b37a905061ba6ab82fbeabf1a2a879222cd48d330fbd9dc",
+    "references/genre-styles/幻想言情仙侠.md": "d88ec463b4edf1882f05470b3462c693983c89bdeddc9555c5df88061227f50e",
+    "references/genre-styles/悬疑灵异.md": "dddd7022d78b90f11e8968b737a887d3c17058326926b1bba37b8b60c01dc434",
+    "references/genre-styles/末世规则科幻.md": "5d174353fe7b4608215442e385d5cd38e145dc72a859b35018bb1fd116016f38",
+    "references/genre-styles/玄幻脑洞反套路.md": "0c7cb39d0a282255d962711f984f76c6996217ab8397ff38d7a2821116da8ef3",
+    "references/genre-styles/现言脑洞快穿.md": "0761356906bc308ae2d07690b7204521b0e9fdd55019d6e8d79a765ddc74d62d",
+    "references/genre-styles/男频年代乡村.md": "8629677f0d94ca6202b177d60d4e1d71aed47afb2aaba58a664a296f9950cc40",
+    "references/genre-styles/西幻游戏同人.md": "695a24781b95fe2e4fcdab47920eee5f1729816b974eba6296ab6930e90473ad",
+    "references/genre-styles/豪门虐恋追妻.md": "4237a89dfdbe1f1c5b58b957e642dc4345bec3cfab0349324147b75c6404204d",
+    "references/genre-styles/通用长篇.md": "10108357f11a40d4a4d75627d30698c2920c6eedea81cbb4bc6b745f8fd23b05",
+    "references/genre-styles/都市日常神豪.md": "5de1d77e2dfac46399b8b4cf40f93f581934d9d3bc994c39751a2d97859232ae",
+    "references/genre-styles/都市脑洞系统.md": "717fa819df777f2290ab6b117b98f52378e68afdd9649a9d2abac931a9324520",
+    "references/genre-styles/都市高武异能.md": "61f89044935592d017250a82d3c5ed31597698e5c9de4e307c9216643d503181",
+    "references/genre-styles/青春甜宠文娱.md": "e58acce7537f90a377e8194182372455a367cca63d76b890aa01955295cad97e",
+    "references/tracking-protocol.md": "8d6b9755a10893eb4aedad6d76e1c68874fc698103526389f60c2337bb211733",
+    "scripts/author_memory_commit.js": "861efe6589b4b497c0303838e2c75f78f4861d71d427916c141d30cfdbad3725",
+    "scripts/build_architect_brief.js": "a48b87512ae37e8a0c74c012fb9af005c0a0578ad6cf8f32ae5d11819437c593",
+    "scripts/build_writer_prompt.js": "1d5457b3222832f8128643af37f7146e0c6e444d8593b99e6415d9d6314428b6",
+    "scripts/check-ai-patterns.js": "ad82a95586f97c01d0772c6c138dc31c85dd15668ba3aef56fe3440a53e5bbca",
+    "scripts/check-degeneration.js": "a0d193ddfb32bb5b2f27a60fe9e0304f3806530cb40d29117b637a39d915a4a4",
+    "scripts/check-outline-contract.js": "158e849cbe299496a341997f8b0a749e87c88150efb1795a3087feeb12f45ad8",
+    "scripts/check-outline-copy.js": "8184bdf8b38cbe49953b7131380263ae97e1b8dfcc069240cdd5c0965ae5164f",
+    "scripts/normalize-punctuation.js": "7878501392482365f385f279889b9e75b5934ad889cfdf37166a8873c0900db7",
+    "scripts/outline_view.js": "95fedf697d6804b791abf42c988c12af5bd44e62a825a1ab4ee152ab6fbac305",
+    "scripts/storyctl.js": "6995ad066439a04e6344baa32b2d51e6b320336e74296155054938ea62b69ffc",
+    "scripts/style-whitelist.js": "b8c24d80976c97be71cd219457bd6e7e7cae770fc3aec51db77bb747b8eb197a",
+    "scripts/tracking_commit.js": "5a33e6d7001842d17dd351c5bf497ef0d22a64a77f4cbc3afa68e1357703fa2f",
+    "scripts/wordcount_core.js": "4879d05ba1b517a91e33259ecee83e79274928fd4933aa3380a95117edbf6bf2",
+    "SKILL.md": "9ffb6d8d2f0ab1bc78fb5723cbc0437476339716fcd972eb9ad1f6fd5b8afb3f"
+  }
+}

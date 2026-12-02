@@ -1,0 +1,47 @@
+{
+  "id": "audit-context-building",
+  "name": "Audit Context Building",
+  "kind": "skill",
+  "category": "security-compliance-audit",
+  "summary": "Build deep pre-audit architectural and per-function context—assumptions, invariants, and call dependencies—before hunting for vulnerabilities.",
+  "i18n": {
+    "zh-CN": {
+      "name": "审计上下文构建 (audit-context-building)",
+      "summary": "在安全审计、威胁建模或架构评审前，系统梳理函数前置假设、不变量与跨函数依赖关系的 Trail of Bits 审计技能。"
+    },
+    "ja": {
+      "name": "監査コンテキスト構築 (audit-context-building)",
+      "summary": "脆弱性調査や脅威モデリングの前に、関数の前提条件・不変条件・依存関係を体系的に整理するセキュリティ監査準備スキル。"
+    },
+    "ko": {
+      "name": "감사 컨텍스트 구축 (audit-context-building)",
+      "summary": "취약점 탐색이나 위협 모델링에 앞서 각 함수의 가정, 불변식, 호출 의존성을 체계적으로 정리하는 보안 감사 준비 스킬."
+    }
+  },
+  "tags": [
+    "security-audit",
+    "threat-modeling",
+    "code-analysis",
+    "invariants",
+    "trail-of-bits"
+  ],
+  "upstream_url": "https://github.com/trailofbits/skills/tree/main/plugins/audit-context-building/skills/audit-context-building",
+  "upstream_repo": "trailofbits/skills",
+  "upstream_path": "plugins/audit-context-building/skills/audit-context-building",
+  "pinned_commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+  "license_spdx": "CC-BY-SA-4.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8591,
+    "pushed_at": "2026-12-01T15:50:04Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Benign Trail of Bits audit skill; 2 high unicode-zero-width findings in ANALYSIS_FORMAT.md are harmless nested code-fence escapes. Note CC-BY-SA-4.0 license."
+  }
+}

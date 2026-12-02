@@ -1,0 +1,67 @@
+{
+  "id": "check",
+  "name": "Check (Code Review & Release Gate)",
+  "kind": "skill",
+  "category": "code-review-refactoring",
+  "summary": "Reviews code diffs, PRs, release readiness, and project-wide code-quality scorecards with strict verification, safety-sink, and publication-gate checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Check 代码审查与发布门禁",
+      "summary": "用于代码变更与 PR 审查、项目质量体检评分及发布就绪门禁检查，具备严格工作区保护与授权边界。"
+    },
+    "ja": {
+      "name": "Check コードレビュー・リリース検証",
+      "summary": "差分やPRのレビュー、コード品質スコアカード監査、リリース準備・公開ゲート検証を行うエンジニアリングスキル。"
+    },
+    "ko": {
+      "name": "Check 코드 리뷰 및 릴리스 검증",
+      "summary": "코드 diff와 PR 리뷰, 프로젝트 품질 스코어카드 감사, 릴리스 게이트 및 배포 준비 상태를 검증합니다."
+    }
+  },
+  "tags": [
+    "code-review",
+    "pr-review",
+    "release-gate",
+    "security-audit",
+    "ci-verification"
+  ],
+  "upstream_url": "https://github.com/tw93/Waza/tree/main/plugins/waza/skills/check",
+  "upstream_repo": "tw93/Waza",
+  "upstream_path": "plugins/waza/skills/check",
+  "pinned_commit": "b944ba7b815f0c6fec21049e42e7d16efb2da565",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 7672,
+    "pushed_at": "2026-11-18T14:11:54Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed code review and release-gate skill with read-only Python analyzers and explicit authorization guards."
+  },
+  "file_sha256": {
+    "agents/reviewer-architecture.md": "f677dcffab43a854b5133aebea64988bc32a417c4068ec95a10a5b2f56a21f22",
+    "agents/reviewer-security.md": "c391e0617a3a19835cdf336bd1c9e33b9233b77a418d4021ee3654c85942739d",
+    "LICENSE": "83ef2e3caa22ff257740df8684627ef8c4e21102986cf943e3fdd31ca7b430d5",
+    "references/durable-context.md": "c2308bdca7cd0d3f587d70c91cbc24b0574f235ea714b5098ccd31d450115bfc",
+    "references/incident-ledger.md": "3c246274cb1bbccbeb927e9a46b9991fc67c89c8356e38e4632692f9fa179e7f",
+    "references/mode-audit.md": "074ae61d94fc1508c1299d6bd256bec29fe014dcb645ec9df9a9946d523e8b0e",
+    "references/mode-ship.md": "7f03c75194432a806bf65d8e8588c95fecee72712efcad7681f6408451489023",
+    "references/mode-triage.md": "22d023e224f1cb0d98a927aea315492cb5d6f021e7b7936ed48702562fcbb301",
+    "references/persona-catalog.md": "ad8d95a903cd4d37c2894c0e35b0cb3898c277a8f6ab906346dafefb4531ce5b",
+    "references/project-context.md": "ba63112a1caf2f1fb392c83ebd84f7756d8c549279e2e9a2a0a6ef34003107cc",
+    "references/public-reply.md": "1d1796c1ed23b7953008349e9db752ec98ffb4dddf29c8b852ea3466cbe820ed",
+    "references/release-surfaces.md": "53c139b1b5579d6acb5727f72235c9026a8ab0b18b59f9ccc11ad8753f4b98f4",
+    "references/review-patterns.md": "72dc9727f1a27f88423506b0a208ee01d7e2187c2e6fde55680a3736f79a5dbf",
+    "scripts/audit_signals.py": "a9fc0aa115917850f73b89fb05780ebf83c0db2f6ced270e10fb18a5343a534b",
+    "scripts/incident_ledger.py": "833b1693251a1cd83f0ee6376992f487165c772d1884d6f50543b79fd860ad29",
+    "scripts/release_gate.py": "726106652bc2f9fcfe1556f9cc826e2a4c260254303005290c305efb4614ed7e",
+    "scripts/run-tests.sh": "21c0103486b69e5f55fa900f81e91fbec1418900f7edd90570b7ab93abfc4dc6",
+    "SKILL.md": "16ad936b236eba5e1e5cf66dd47e8948817f6797b7f6825e4bf2499852f1155d"
+  }
+}

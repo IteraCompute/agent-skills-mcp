@@ -1,0 +1,51 @@
+{
+  "id": "skillopt-sleep",
+  "name": "SkillOpt-Sleep for Claude Code",
+  "kind": "skill",
+  "category": "agent-skill-authoring",
+  "summary": "Validation-gated offline sleep cycle that replays Claude Code sessions to propose and stage CLAUDE.md and SKILL.md improvements.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SkillOpt-Sleep (Claude Code 版)",
+      "summary": "基于历史Claude Code会话回放与保留集门禁验证，安全演进CLAUDE.md与SKILL.md的离线自优化技能。"
+    },
+    "ja": {
+      "name": "SkillOpt-Sleep (Claude Code用)",
+      "summary": "過去のClaude Codeセッションを再生・検証し、ホールドアウトゲート付きでCLAUDE.mdとSKILL.mdを改善する自己最適化スキル。"
+    },
+    "ko": {
+      "name": "SkillOpt-Sleep (Claude Code용)",
+      "summary": "과거 Claude Code 세션을 재생·검증해 홀드아웃 게이트를 통과한 개선안만 CLAUDE.md와 SKILL.md에 반영하는 자가 최적화 스킬입니다."
+    }
+  },
+  "tags": [
+    "skill-optimization",
+    "claude-code",
+    "memory-consolidation",
+    "evaluation-gate",
+    "self-improvement"
+  ],
+  "upstream_url": "https://github.com/microsoft/SkillOpt/tree/main/plugins/claude-code/skills/skillopt-sleep",
+  "upstream_repo": "microsoft/SkillOpt",
+  "upstream_path": "plugins/claude-code/skills/skillopt-sleep",
+  "pinned_commit": "9a4b84873939f1ccbbc90471b37b53861077d81f",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 19495,
+    "pushed_at": "2026-12-01T11:03:16Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Official Microsoft SkillOpt Claude Code skill; 0 preflight findings; requires external skillopt_sleep engine and warns on provider transcript transmission."
+  },
+  "file_sha256": {
+    "LICENSE": "9515a04280cf50ce154eb3ab8fa375c7cc5e6b45ea5cb23b7ff3830737020c15",
+    "SKILL.md": "f8e6e40eb1ee9afaa8b150be564ce58105bec8494af980ca3bd5199b85a20089"
+  }
+}

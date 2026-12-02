@@ -1,0 +1,52 @@
+{
+  "id": "offensive-container-escape",
+  "name": "Offensive Container Escape & Breakout",
+  "kind": "skill",
+  "category": "penetration-testing-red-team",
+  "summary": "Red-team methodology for auditing Docker, containerd, and Podman isolation, covering privileged mounts, socket exposure, capabilities, cgroups, and runtime CVEs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "容器逃逸与隔离突破红队评估",
+      "summary": "针对 Docker、containerd 与 Podman 容器隔离的红队评估方法论，涵盖特权挂载、套接字暴露、Linux Capabilities、cgroup 与运行时 CVE。"
+    },
+    "ja": {
+      "name": "コンテナ脱出・エスケープ評価手法",
+      "summary": "Docker、containerd、Podman の分離検証を行うレッドチーム手法。特権マウント、ソケット露出、ケーパビリティ、cgroup、ランタイム CVE を網羅。"
+    },
+    "ko": {
+      "name": "컨테이너 탈출 및 격리 우회 점검 방법론",
+      "summary": "Docker, containerd, Podman의 격리 수준을 점검하는 레드팀 방법론으로 권한 마운트, 소켓 노출, 리눅스 권한, cgroup 및 런타임 CVE를 다룹니다."
+    }
+  },
+  "tags": [
+    "container-security",
+    "docker",
+    "container-escape",
+    "linux-capabilities",
+    "red-team",
+    "mitre-attack"
+  ],
+  "upstream_url": "https://github.com/SnailSploit/Claude-Red/tree/main/Skills/container/offensive-container-escape",
+  "upstream_repo": "SnailSploit/Claude-Red",
+  "upstream_path": "Skills/container/offensive-container-escape",
+  "pinned_commit": "6196ba7464662de34e8744d359f175d1a7bca530",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11796,
+    "pushed_at": "2026-11-17T14:13:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 7,
+    "notes": "Dual-use container escape methodology; preflight /etc/shadow hits are illustrative doc examples. Note unpinned deepce.sh download example; authorized use only."
+  },
+  "file_sha256": {
+    "LICENSE": "f2ebf01e609ee09215fbe0334dc8a96e7474a186f07a73e24e983fa2462e0ff9",
+    "SKILL.md": "0646139103a2be51f4f6875e1bdf53cd00c23e259ee47e0262dc2fd0c38cb4fc"
+  }
+}

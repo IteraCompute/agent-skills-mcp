@@ -1,0 +1,52 @@
+{
+  "id": "dummy-dataset",
+  "name": "Dummy Dataset",
+  "kind": "skill",
+  "category": "debugging-testing",
+  "summary": "Generate realistic mock datasets and Python data-generator scripts in CSV, JSON, or SQL INSERT formats with custom columns and business constraints.",
+  "i18n": {
+    "zh-CN": {
+      "name": "测试虚拟数据集生成",
+      "summary": "按自定义字段与业务约束生成逼真的测试模拟数据集及 Python 生成脚本，支持 CSV、JSON 与 SQL INSERT 格式。"
+    },
+    "ja": {
+      "name": "ダミーデータセット生成",
+      "summary": "カスタム列や業務制約を指定して、テスト・デモ用のリアルなダミーデータ（CSV・JSON・SQL・Python スクリプト）を生成します。"
+    },
+    "ko": {
+      "name": "더미 데이터셋 생성기",
+      "summary": "사용자 지정 컬럼과 비즈니스 제약 조건을 반영해 테스트 및 데모용 현실적인 더미 데이터(CSV, JSON, SQL, Python 스크립트)를 생성합니다."
+    }
+  },
+  "tags": [
+    "testing",
+    "mock-data",
+    "csv",
+    "json",
+    "sql",
+    "python"
+  ],
+  "upstream_url": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/dummy-dataset",
+  "upstream_repo": "phuryn/pm-skills",
+  "upstream_path": "pm-execution/skills/dummy-dataset",
+  "pinned_commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 28445,
+    "pushed_at": "2026-11-08T23:10:04Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown mock-data skill with benign Python CSV snippet; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "a2c922f9b81b4f40347ddfa79c38eda0f1278b5a6d108bd4099b4da254c774ee",
+    "SKILL.md": "35ca70a479f3c9cbdbee2d59c56d777886a8788aa79bd4bf3258b2cf557937aa"
+  }
+}

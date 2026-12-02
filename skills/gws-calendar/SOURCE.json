@@ -1,0 +1,51 @@
+{
+  "id": "gws-calendar",
+  "name": "Google Calendar (gws)",
+  "kind": "skill",
+  "category": "knowledge-base-notes",
+  "summary": "Google Calendar CLI skill for managing calendars, events, ACLs, free/busy queries, settings, and change watch channels via gws.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Google 日历管理 (gws)",
+      "summary": "通过 gws CLI 管理 Google 日历、日程事件、访问控制列表、忙闲查询及变更监听通道的技能。"
+    },
+    "ja": {
+      "name": "Google カレンダー管理 (gws)",
+      "summary": "gws CLI を通じて Google カレンダーの予定、ACL、空き時間照会、設定、監視チャンネルを管理するスキル。"
+    },
+    "ko": {
+      "name": "Google 캘린더 관리 (gws)",
+      "summary": "gws CLI를 통해 Google 캘린더, 일정, ACL, 가용 시간 조회, 설정 및 알림 채널을 관리하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "google-calendar",
+    "google-workspace",
+    "calendar",
+    "scheduling",
+    "gws-cli"
+  ],
+  "upstream_url": "https://github.com/googleworkspace/cli/tree/main/skills/gws-calendar",
+  "upstream_repo": "googleworkspace/cli",
+  "upstream_path": "skills/gws-calendar",
+  "pinned_commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 32600,
+    "pushed_at": "2026-11-24T22:05:55Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Valid Google Calendar CLI skill; requires external gws binary, missing staged gws-shared ref, has destructive calendar/event methods."
+  },
+  "file_sha256": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "SKILL.md": "2be9bcdd12a425169c79473c4e56200715e4a3b6c04ed2988839b12ce8aea6b8"
+  }
+}

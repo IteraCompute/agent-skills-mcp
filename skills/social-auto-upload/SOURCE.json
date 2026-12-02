@@ -1,0 +1,51 @@
+{
+  "id": "social-auto-upload",
+  "name": "Social Auto Upload Router",
+  "kind": "skill",
+  "category": "social-media-marketing",
+  "summary": "Top-level routing skill for dreammis/social-auto-upload that selects platform-specific publishing workflows and enforces pre-publish verification.",
+  "i18n": {
+    "zh-CN": {
+      "name": "social-auto-upload 多平台发布总入口",
+      "summary": "为 social-auto-upload 提供总入口，按用户指定的平台和内容类型路由至对应发布流程并校验前置状态。"
+    },
+    "ja": {
+      "name": "Social Auto Upload マルチプラットフォーム入口",
+      "summary": "social-auto-upload の総括スキルとして、対象プラットフォームと投稿形式に応じた専用ワークフローを選択・案内する。"
+    },
+    "ko": {
+      "name": "Social Auto Upload 멀티 플랫폼 라우터",
+      "summary": "social-auto-upload의 통합 진입 스킬로, 대상 플랫폼과 콘텐츠 유형에 맞는 전용 게시 워크플로우를 선택한다."
+    }
+  },
+  "tags": [
+    "social-media",
+    "multi-platform",
+    "publishing",
+    "routing",
+    "sau-cli"
+  ],
+  "upstream_url": "https://github.com/dreammis/social-auto-upload/tree/main/skills/social-auto-upload",
+  "upstream_repo": "dreammis/social-auto-upload",
+  "upstream_path": "skills/social-auto-upload",
+  "pinned_commit": "ea113097bd14956975129f0008ecccd221d02218",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 17180,
+    "pushed_at": "2026-11-27T03:07:43Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean multi-platform routing entry skill; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "8fd1171ac198090942b3e7f15887ec682cf010227e7afe74ee97f57351fd9f36",
+    "SKILL.md": "14f87f86ca6118c228c02c4e86e0e7941218159286846bfd6b4b0ff58f331b2d"
+  }
+}

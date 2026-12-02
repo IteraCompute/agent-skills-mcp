@@ -1,0 +1,52 @@
+{
+  "id": "browser-cdp",
+  "name": "Browser CDP",
+  "kind": "skill",
+  "category": "browser-automation",
+  "summary": "Control Chrome via local CDP to reuse existing login sessions, launch debug profiles with explicit consent, and automate pages with agent-browser.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Browser CDP 浏览器调试控制",
+      "summary": "通过本地 Chrome DevTools Protocol (CDP) 复用现有浏览器登录态，配合 agent-browser 执行页面打开、交互、快照与令牌提取。"
+    },
+    "ja": {
+      "name": "Browser CDP（Chromeログイン状態再利用）",
+      "summary": "ユーザーのChromeプロファイルをローカルデバッグ用に複製し、CDP経由でログイン状態を維持したブラウザ操作や情報取得を行うスキル。"
+    },
+    "ko": {
+      "name": "Browser CDP (Chrome 로그인 세션 재사용)",
+      "summary": "로컬 Chrome 프로필을 디버그 전용 디렉터리로 복사해 CDP(9222)로 로그인 세션을 재사용하며 웹 자동화 및 토큰 조회를 수행합니다."
+    }
+  },
+  "tags": [
+    "chrome-cdp",
+    "browser-automation",
+    "agent-browser",
+    "cookies",
+    "web-novel"
+  ],
+  "upstream_url": "https://github.com/zenstory-ai/oh-story-claudecode/tree/main/skills/browser-cdp",
+  "upstream_repo": "zenstory-ai/oh-story-claudecode",
+  "upstream_path": "skills/browser-cdp",
+  "pinned_commit": "7f2eb1c11d61bc23c2ded5d2ee6ebf00dccb2cdf",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 9064,
+    "pushed_at": "2026-11-29T03:25:37Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Local Chrome CDP launcher copies Cookies/Login Data to ~/chrome-debug-profile, may kill Chrome with consent gate, and sets --remote-allow-origins=*; no external exfiltration."
+  },
+  "file_sha256": {
+    "LICENSE": "52c71355258924a967927780245f70677b38ff7d073c03f9096df33888f34653",
+    "scripts/setup-cdp-chrome.js": "c2de57ffbb87c7d75c749d827d0834b377a9613739d2ee48afe2e300e97fcb21",
+    "SKILL.md": "3a012fe45aa26aa4c7ddadb38e744bf686699a0d98b26ef2ae4896ac69f9351c"
+  }
+}

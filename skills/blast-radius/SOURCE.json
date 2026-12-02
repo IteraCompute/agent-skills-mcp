@@ -1,0 +1,52 @@
+{
+  "id": "blast-radius",
+  "name": "Blast Radius",
+  "kind": "skill",
+  "category": "code-review-refactoring",
+  "summary": "Assess downstream breakage beyond diffs and prove the core safety assumption by executing real code or reproduction scripts before shipping.",
+  "i18n": {
+    "zh-CN": {
+      "name": "变更影响面分析",
+      "summary": "排查代码改动在差异之外可能引发的下游破坏，并通过运行真实代码或脚本验证核心安全性前提。"
+    },
+    "ja": {
+      "name": "変更影響範囲（ブラストラディウス）分析",
+      "summary": "差分の先にある潜在的な破壊箇所を特定し、安全性の根拠を実コードやテストの実行で証明する変更影響分析スキル。"
+    },
+    "ko": {
+      "name": "변경 영향 범위(Blast Radius) 분석",
+      "summary": "디프 너머의 잠재적 장애 지점을 추적하고 실제 코드나 테스트 실행으로 핵심 안전 근거를 증명하는 변경 영향 분석 스킬입니다."
+    }
+  },
+  "tags": [
+    "code-review",
+    "impact-analysis",
+    "regression-prevention",
+    "testing",
+    "pstack"
+  ],
+  "upstream_url": "https://github.com/backnotprop/pstack/tree/main/skills/blast-radius",
+  "upstream_repo": "backnotprop/pstack",
+  "upstream_path": "skills/blast-radius",
+  "pinned_commit": "4b327b30c6506be11d75cecd7a8dcad12f6e7185",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5673,
+    "pushed_at": "2026-12-02T05:02:12Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed change-impact analysis skill; zero preflight findings and no security risks."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "b9b07e5ea44b7e271957aedf60277653809da9e54bd90c0833fabcb384c7dc95",
+    "LICENSE": "bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e",
+    "SKILL.md": "4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f"
+  }
+}

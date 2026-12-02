@@ -1,0 +1,47 @@
+{
+  "id": "battle-card-builder",
+  "name": "Battle Card Builder",
+  "kind": "skill",
+  "category": "product-management-discovery",
+  "summary": "Research and draft an evidence-labeled competitive battle card from public sources with trap questions and guardrails.",
+  "i18n": {
+    "zh-CN": {
+      "name": "竞品战斗卡构建器",
+      "summary": "基于公开证据编写带来源与标签的竞品战斗卡，包含陷阱提问与禁说清单。"
+    },
+    "ja": {
+      "name": "バトルカードビルダー",
+      "summary": "公開情報から根拠URL・ラベル付きの競合バトルカードを作成し、トラップ質問やNG発言集を整理するスキル。"
+    },
+    "ko": {
+      "name": "배틀카드 빌더",
+      "summary": "공개 근거와 출처 라벨을 기반으로 경쟁사 배틀카드, 유도 질문, 금지 발언 가이드를 작성하는 스킬."
+    }
+  },
+  "tags": [
+    "product-management",
+    "competitive-intelligence",
+    "battle-card",
+    "sales-enablement",
+    "positioning"
+  ],
+  "upstream_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/plugins/pm-define/skills/battle-card-builder",
+  "upstream_repo": "deanpeters/Product-Manager-Skills",
+  "upstream_path": "plugins/pm-define/skills/battle-card-builder",
+  "pinned_commit": "476ae12917b8e77609eb956bcc2203a4e4ec857d",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8220,
+    "pushed_at": "2026-11-13T15:19:58Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown skill with 0 preflight issues; note CC BY-NC-SA 4.0 non-commercial license and sibling skill references."
+  }
+}

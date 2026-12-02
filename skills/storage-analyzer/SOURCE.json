@@ -1,0 +1,58 @@
+{
+  "id": "storage-analyzer",
+  "name": "Storage Analyzer & Cleanup Assistant",
+  "kind": "skill",
+  "category": "os-system-utilities",
+  "summary": "Cross-platform read-only disk usage scanner generating interactive HTML reports with an optional allowlisted local cleanup server.",
+  "i18n": {
+    "zh-CN": {
+      "name": "磁盘存储分析与清理助手",
+      "summary": "跨平台只读磁盘占用扫描工具，生成红黄绿三级清理建议的交互式HTML报告并支持带安全白名单的本地清理服务。"
+    },
+    "ja": {
+      "name": "ストレージ分析・クリーンアップアシスタント",
+      "summary": "macOS/Windows/Linuxのディスク使用量を読み取り専用でスキャンし、3段階分類と保護付きHTMLレポートを生成します。"
+    },
+    "ko": {
+      "name": "스토리지 분석 및 정리 도우미",
+      "summary": "macOS/Windows/Linux 디스크 사용량을 읽기 전용으로 스캔해 3단계 분류와 로컬 보호 삭제 UI를 갖춘 HTML 보고서를 생성합니다."
+    }
+  },
+  "tags": [
+    "disk-usage",
+    "storage-cleanup",
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "upstream_url": "https://github.com/KKKKhazix/khazix-skills/tree/main/storage-analyzer",
+  "upstream_repo": "KKKKhazix/khazix-skills",
+  "upstream_path": "storage-analyzer",
+  "pinned_commit": "76fc0f8e8245b40a809d8eed89b27f04cbcf81bb",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 22746,
+    "pushed_at": "2026-11-18T12:51:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Stdlib-only read-only scanner + localhost token/Host-guarded cleanup server; enforces HOME/git/symlink blocks; deletes allowlisted caches on user confirmation."
+  },
+  "file_sha256": {
+    "assets/report_template.html": "d5b56841cd012af6ec7acf00e0045b061c4d2606654411133fa03a56d56222ce",
+    "LICENSE": "b7f53d07ea4ae2eef26a4f8b28cb7d4df95586e2aa713df408f1ffde9f5a0fea",
+    "references/linux.md": "a1648384499f2d0a1216883f341502b4bc5a10d0b8e7768cb3a831e7d72ec154",
+    "references/macos.md": "8f7ff6d4785834d126415fe465a5aeac7fef689a4f34ad9cf0cb485bdcb6fffc",
+    "references/windows.md": "64f7f6cb9f7887949481311dd5a17006636c6749dbf241e41b7baea0b577ac3f",
+    "scripts/build_report.py": "adc5dd6a95c3eb37ef6b8d6a3f0f117f2024d0244857af818568f48efdf910a5",
+    "scripts/scan.py": "291ba3fc6b9dcdeea9eeacb8cf754ef2c5a6cd37a5474a0d536ff8ee7a102863",
+    "scripts/server.py": "976e3e8d98b8213b98834b7c3517aec3b8e9581555fabccca94f353d93eceb6a",
+    "SKILL.md": "6b4d9c67089bcd61016628752eea1503a66660734061805420149b2ddd5b46bd"
+  }
+}

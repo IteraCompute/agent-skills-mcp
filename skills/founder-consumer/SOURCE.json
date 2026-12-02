@@ -1,0 +1,54 @@
+{
+  "id": "founder-consumer",
+  "name": "Founder Consumer",
+  "kind": "skill",
+  "category": "startup-business-validation",
+  "summary": "Simulate a 20-to-100 buyer agent panel across customer segments and behaviours to surface objections, buy rates, and willingness-to-pay ranges.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Founder Consumer（模拟消费者需求验证面板）",
+      "summary": "按目标客群与购买行为生成 20 至 100 个模拟买家智能体，批量测试核心异议、购买转化率及价格接受区间。"
+    },
+    "ja": {
+      "name": "Founder Consumer（模擬消費者パネル検証）",
+      "summary": "顧客セグメントや購買行動別に20〜100体の買い手エージェントパネルを実行し、反論、購入率、許容価格帯を集計します。"
+    },
+    "ko": {
+      "name": "Founder Consumer (모의 소비자 패널 검증)",
+      "summary": "고객 세그먼트와 구매 행동별로 20~100명의 구매자 에이전트 패널을 시뮬레이션하여 반론, 구매율 및 적정 가격대를 집계합니다."
+    }
+  },
+  "tags": [
+    "consumer-panel",
+    "demand-validation",
+    "customer-research",
+    "pricing-research",
+    "startup"
+  ],
+  "upstream_url": "https://github.com/Jakeschincariol/founder-skill/tree/main/skills/founder-consumer",
+  "upstream_repo": "Jakeschincariol/founder-skill",
+  "upstream_path": "skills/founder-consumer",
+  "pinned_commit": "fd9385b0cfe1b96bebce3898fbd506d73eff5a9d",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 5664,
+    "pushed_at": "2026-10-07T01:07:17Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Python stdlib panel orchestrator and fixtures; no network, eval, or env access. Spawns 20-100 sub-agents per run; use --quick first."
+  },
+  "file_sha256": {
+    "customer.example.json": "b99cd47234629536d5ca12cc0be2c2b2df8094d1a706930e0f8ebf501bcf5963",
+    "LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
+    "panel.py": "fb765256dbf892c48e8622634dd45a37d12422cab510ee88351c43935e167eca",
+    "pitch.example.md": "5f3d4c3723843485c257abc27d3daba2f6bb4562379f5a0f5134daa1121739fc",
+    "SKILL.md": "2f13355139a47ba1079dd7b4a16f719a4dbbf684813bb8193e33bdf85b75e1d0"
+  }
+}
