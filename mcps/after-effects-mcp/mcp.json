@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "AfterEffectsMCP": {
+      "command": "node",
+      "args": [
+        "/path/to/after-effects-mcp/build/index.js"
+      ]
+    }
+  }
+}

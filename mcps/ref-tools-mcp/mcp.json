@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ref": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ref-tools-mcp@3.0.3"
+      ],
+      "env": {
+        "REF_API_KEY": "YOUR_REF_API_KEY"
+      }
+    }
+  }
+}

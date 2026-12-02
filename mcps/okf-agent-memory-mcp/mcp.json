@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "okf-memory": {
+      "command": "okf",
+      "args": [
+        "mcp",
+        "/path/to/project/knowledge"
+      ],
+      "env": {
+        "OKF_MCP_ROOT": "/path/to/project"
+      }
+    }
+  }
+}

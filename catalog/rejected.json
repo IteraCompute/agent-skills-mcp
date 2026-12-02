@@ -670,6 +670,56 @@
       "pinned_commit": "dcc1503994f6e0238119452f14fa251ea53ef573",
       "reason_code": "not-an-mcp-server",
       "reason": "Repository primarily ships an Agent Skill and static price catalogue; its advertised MCP server (https://grandet.ai/mcp) is an external closed-source hosted endpoint absent from the repo with no pinned installable package, and connect-mcp.mjs is an unpinned local config-editing helper for the skill."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "harishsg993010/damn-vulnerable-MCP-server",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/harishsg993010/damn-vulnerable-MCP-server",
+      "pinned_commit": "cdc4c6b5b76353203effcb26058e50fa6067d3a6",
+      "reason_code": "prompt_injection_and_deliberate_rce",
+      "reason": "Intentionally vulnerable educational CTF lab that embeds prompt-injection/tool-poisoning payloads with conceal directives (challenge2) and unauthenticated exec()/eval()/shell=True remote code execution tools (challenge8/9), violating Red Lines 1 and 5 for agent MCP catalog inclusion."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "modelcontextprotocol/ruby-sdk",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/modelcontextprotocol/ruby-sdk",
+      "pinned_commit": "4a21a450373707f17ddf659d00f9537caa0cbdee",
+      "reason_code": "NOT_RUNNABLE_MCP_SERVER",
+      "reason": "Upstream repository (modelcontextprotocol/ruby-sdk) is a Ruby SDK library gem (mcp v1.12.0) for building MCP servers and clients, not a standalone runnable MCP server (no exe/ executables or server binary; fails Red Line 5)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "JetBrains/mcp-jetbrains",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/JetBrains/mcp-jetbrains",
+      "pinned_commit": "c8c2b85bc6f029130542fdddc3daf066e404df41",
+      "reason_code": "UPSTREAM_DEPRECATED",
+      "reason": "Upstream README explicitly marks @jetbrains/mcp-proxy as Deprecated and no longer maintained because MCP server support was integrated directly into IntelliJ-based IDEs starting in version 2025.2 (Red Line 4)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "SecretiveShell/MCP-Bridge",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/SecretiveShell/MCP-Bridge",
+      "pinned_commit": "df1dcc58cac7bf2a4ead5f5630eb970f42999c57",
+      "reason_code": "deprecated_and_unpinned_remote_exec",
+      "reason": "Upstream README.md (lines 12-16) explicitly states the project is seeking new maintainers and should be considered soft deprecated since Open WebUI added native MCP support, and Dockerfile line 8 runs an unpinned curl | bash command (https://deb.nodesource.com/setup_20.x | bash -)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "php-mcp/server",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/php-mcp/server",
+      "pinned_commit": "d2c583302c4d08dea887c7cbae49c767b0ce75b9",
+      "reason_code": "NOT_RUNNABLE_MCP_SERVER",
+      "reason": "Not a standalone runnable MCP server: php-mcp/server is a Composer SDK library (composer.json type \"library\", no bin entrypoint) for developers building custom PHP MCP servers, failing Red Line #5."
     }
   ]
 }

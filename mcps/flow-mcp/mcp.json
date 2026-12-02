@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "flow": {
+      "command": "node",
+      "args": [
+        "/path/to/flow-mcp/dist/index.js"
+      ],
+      "env": {
+        "FLOW_MCP_HOME": "/path/to/.flow-mcp"
+      }
+    }
+  }
+}

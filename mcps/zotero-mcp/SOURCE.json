@@ -1,0 +1,48 @@
+{
+  "id": "zotero-mcp",
+  "name": "Zotero MCP",
+  "kind": "mcp",
+  "category": "academic-research-papers",
+  "summary": "Zotero 7+ plugin with an integrated local Streamable HTTP MCP server for literature search, PDF extraction, annotations, and citations.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Zotero MCP",
+      "summary": "内置 Streamable HTTP MCP 服务器的 Zotero 7+ 插件，支持文献检索、PDF 全文提取、批注分析、语义搜索与引文生成。"
+    },
+    "ja": {
+      "name": "Zotero MCP",
+      "summary": "Streamable HTTP MCP サーバーを内蔵した Zotero 7+ プラグイン。文献検索、PDF 全文抽出、注釈分析、引用生成を提供。"
+    },
+    "ko": {
+      "name": "Zotero MCP",
+      "summary": "Streamable HTTP MCP 서버가 내장된 Zotero 7+ 플러그인으로 문헌 검색, PDF 전문 추출, 주석 분석 및 인용 생성을 지원합니다."
+    }
+  },
+  "tags": [
+    "zotero",
+    "academic-research",
+    "citations",
+    "pdf",
+    "literature-review"
+  ],
+  "upstream_url": "https://github.com/cookjohn/zotero-mcp",
+  "upstream_repo": "cookjohn/zotero-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "fad02b8641fe0c04ced4d8d2038339c9c0975692",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1302,
+    "pushed_at": "2026-11-12T02:07:36Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.7.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Genuine Zotero 7+ plugin with integrated Streamable HTTP MCP server (v1.7.0); requires Zotero desktop plugin installation."
+  }
+}

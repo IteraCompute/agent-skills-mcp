@@ -1,0 +1,48 @@
+{
+  "id": "mcp-sequential-thinking",
+  "name": "MCP Sequential Thinking",
+  "kind": "mcp",
+  "category": "agent-memory-context",
+  "summary": "Local MCP working-notes server for persistent sessions, decisions, evidence, and resumable tasks backed by SQLite storage.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP Sequential Thinking",
+      "summary": "基于 SQLite 持久化存储的本地 MCP 工作笔记服务器，支持可恢复会话、决策记录、证据追踪与后续行动管理。"
+    },
+    "ja": {
+      "name": "MCP Sequential Thinking",
+      "summary": "SQLiteストレージを用いて永続的なセッション、意思決定、根拠、再開可能なタスクを記録するローカルMCP作業メモサーバー。"
+    },
+    "ko": {
+      "name": "MCP Sequential Thinking",
+      "summary": "SQLite 저장소를 기반으로 영구 세션, 의사결정, 근거 및 재개 가능한 작업을 기록하는 로컬 MCP 작업 노트 서버입니다."
+    }
+  },
+  "tags": [
+    "working-notes",
+    "sequential-thinking",
+    "sqlite",
+    "session-memory",
+    "decision-log"
+  ],
+  "upstream_url": "https://github.com/arben-adm/mcp-sequential-thinking",
+  "upstream_repo": "arben-adm/mcp-sequential-thinking",
+  "upstream_path": ".",
+  "pinned_commit": "95fdc0ea977cd56abac3ffb147a359967acb955a",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 961,
+    "pushed_at": "2026-10-23T22:41:55Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.7.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean preflight (0 findings). Genuine Python MCP server v0.7.0 with SQLite persistence, confined exports/, and safe non-execution of stored source URLs."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mysql-mcp-server",
+  "name": "MySQL MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "MCP server for secure MySQL database exploration, schema inspection, data sampling, and SQL query execution over STDIO or SSE.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MySQL MCP 服务器",
+      "summary": "支持通过 STDIO 或 SSE 安全连接 MySQL 数据库、查看表结构、采样数据及执行 SQL 查询的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "MySQL MCP サーバー",
+      "summary": "STDIO や SSE 経由で安全な MySQL データベース探索、スキーマ取得、データサンプリング、SQL 実行を行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "MySQL MCP 서버",
+      "summary": "STDIO 또는 SSE를 통해 안전한 MySQL 데이터베이스 탐색, 스키마 조회, 데이터 샘플링 및 SQL 실행을 지원하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "mysql",
+    "database",
+    "sql",
+    "python"
+  ],
+  "upstream_url": "https://github.com/designcomputer/mysql_mcp_server",
+  "upstream_repo": "designcomputer/mysql_mcp_server",
+  "upstream_path": ".",
+  "pinned_commit": "943ce83816372a03e5872be5424ebfcf252aa5ac",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1423,
+    "pushed_at": "2026-10-28T19:14:33Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.4.5"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed MySQL MCP server (0 preflight findings). Supports STDIO/SSE, SSL/TLS, SSH tunneling, and identifier validation; execute_sql allows single SQL statements including DML."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "projectmem": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "projectmem==0.3.7",
+        "pjm-mcp"
+      ],
+      "env": {
+        "PROJECTMEM_ROOT": "/path/to/your/repo"
+      }
+    }
+  }
+}

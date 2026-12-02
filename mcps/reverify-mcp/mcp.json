@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "reverify": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "reverify==0.11.0",
+        "reverify-mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "meta-ads": {
+      "command": "uvx",
+      "args": [
+        "meta-ads-mcp==1.0.128"
+      ],
+      "env": {
+        "META_ACCESS_TOKEN": "your_meta_access_token"
+      }
+    }
+  }
+}

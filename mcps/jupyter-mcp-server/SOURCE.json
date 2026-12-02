@@ -1,0 +1,48 @@
+{
+  "id": "jupyter-mcp-server",
+  "name": "Jupyter MCP Server",
+  "kind": "mcp",
+  "category": "data-analysis-visualization",
+  "summary": "Real-time MCP server for AI agents to manage Jupyter Notebooks, execute cells, inspect multimodal outputs, and scale to code sandboxes.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Jupyter MCP Server",
+      "summary": "让 AI 智能体实时连接并操控 Jupyter Notebook 的 MCP 服务器，支持单元格读写、代码执行与多云沙盒扩展。"
+    },
+    "ja": {
+      "name": "Jupyter MCP Server",
+      "summary": "AI エージェントが Jupyter Notebook とリアルタイムに連携し、セル操作やコード実行、サンドボックス拡張を行える MCP サーバー。"
+    },
+    "ko": {
+      "name": "Jupyter MCP Server",
+      "summary": "AI 에이전트가 Jupyter Notebook을 실시간으로 제어하고 셀 편집, 코드 실행 및 샌드박스 확장을 수행할 수 있는 MCP 서버."
+    }
+  },
+  "tags": [
+    "jupyter",
+    "notebook",
+    "data-science",
+    "python",
+    "code-execution"
+  ],
+  "upstream_url": "https://github.com/datalayer/jupyter-mcp-server",
+  "upstream_repo": "datalayer/jupyter-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "6067a87905e68f0c8b581381b3b64c8038ab96b5",
+  "license_spdx": "BSD-3-Clause",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1336,
+    "pushed_at": "2026-12-01T16:32:09Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.2.6"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Python MCP server (v2.2.6) for real-time Jupyter Notebook control and sandboxed execution; 0 preflight findings."
+  }
+}

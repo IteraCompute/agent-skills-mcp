@@ -1,0 +1,48 @@
+{
+  "id": "flow-mcp",
+  "name": "Flow MCP (Google Flow Studio)",
+  "kind": "mcp",
+  "category": "video-creation",
+  "summary": "Local MCP server driving Google Flow via Chrome CDP for AI video/image generation, local Kokoro/Gemini narration, and FFmpeg assembly.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Flow MCP（Google Flow 视频自动化）",
+      "summary": "通过 Chrome CDP 驱动 Google Flow 的本地 MCP 服务器，支持 AI 视频与图像生成、本地配音及 FFmpeg 剪辑合成。"
+    },
+    "ja": {
+      "name": "Flow MCP (Google Flow 自動化)",
+      "summary": "Chrome CDP で Google Flow を操作し、AI 動画・画像生成、ローカル音声合成、FFmpeg 編集を行うローカル MCP サーバー。"
+    },
+    "ko": {
+      "name": "Flow MCP (Google Flow 자동화)",
+      "summary": "Chrome CDP로 Google Flow를 제어해 AI 영상/이미지 생성, 로컬 내레이션 및 FFmpeg 편집을 수행하는 로컬 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "google-flow",
+    "video-generation",
+    "ffmpeg",
+    "playwright"
+  ],
+  "upstream_url": "https://github.com/GTAI-1/flow-mcp",
+  "upstream_repo": "GTAI-1/flow-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "770e00181390e6a41393be6a185e49e9987fc9c6",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 912,
+    "pushed_at": "2026-11-21T13:42:03Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "CLAUDE.md:187 is a false positive; subprocess calls wrap ffmpeg/whisper/Chrome CDP; credit & browser-session caveats apply."
+  }
+}

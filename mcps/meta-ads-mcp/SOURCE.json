@@ -1,0 +1,48 @@
+{
+  "id": "meta-ads-mcp",
+  "name": "Meta Ads MCP Server",
+  "kind": "mcp",
+  "category": "digital-marketing-ads",
+  "summary": "MCP server for Meta Ads (Facebook & Instagram) campaign management, creative testing, targeting, and performance insights.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Meta Ads MCP 服务器",
+      "summary": "用于 Meta Ads（Facebook 与 Instagram）广告系列管理、创意测试、受众定向及效果洞察分析的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Meta Ads MCP サーバー",
+      "summary": "Meta Ads（Facebook・Instagram）のキャンペーン管理、クリエイティブ検証、ターゲティング、インサイト分析を行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "Meta Ads MCP 서버",
+      "summary": "Meta Ads(Facebook 및 Instagram) 캠페인 관리, 크리에이티브 테스트, 타겟팅 및 성과 인사이트 분석을 지원하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "marketing"
+  ],
+  "upstream_url": "https://github.com/pipeboard-co/meta-ads-mcp",
+  "upstream_repo": "pipeboard-co/meta-ads-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "5ba9b7da21aca61392d546f3b3d59ef05ea021a1",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1395,
+    "pushed_at": "2026-12-01T13:32:05Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.128"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 22,
+    "notes": "Genuine Meta Ads MCP server with SSRF and token-cache hardening. All 22 high preflight findings are SSRF guard docs/unit tests. Note BUSL-1.1 license in pyproject.toml (converts to Apache-2.0 in 2029) and fallback OAuth App ID in auth.py."
+  }
+}

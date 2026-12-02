@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "android-mcp": {
+      "command": "uvx",
+      "args": [
+        "--python",
+        "3.13",
+        "android-mcp==0.3.0"
+      ],
+      "env": {
+        "ANDROID_MCP_CONNECTION": "auto",
+        "ANDROID_MCP_DEVICE": ""
+      }
+    }
+  }
+}

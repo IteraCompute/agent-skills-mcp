@@ -1,0 +1,48 @@
+{
+  "id": "memory-bank-mcp",
+  "name": "Memory Bank MCP Server",
+  "kind": "mcp",
+  "category": "agent-memory-context",
+  "summary": "MCP server for remote multi-project memory bank management with path-traversal protection and structured file operations.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Memory Bank MCP 服务器",
+      "summary": "支持多项目隔离与路径安全校验的远程记忆库（Memory Bank）MCP 服务器。"
+    },
+    "ja": {
+      "name": "Memory Bank MCP サーバー",
+      "summary": "パストラバーサル防止と構造化ファイル操作を備えた、リモート・マルチプロジェクト対応の Memory Bank MCP サーバー。"
+    },
+    "ko": {
+      "name": "Memory Bank MCP 서버",
+      "summary": "경로 탐색 방지 및 구조화된 파일 작업을 지원하는 원격 멀티 프로젝트 메모리 뱅크 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "memory-bank",
+    "cline",
+    "context-management",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/alioshr/memory-bank-mcp",
+  "upstream_repo": "alioshr/memory-bank-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "559e42274147bb60f263b24c496d54593fb7f807",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 926,
+    "pushed_at": "2025-08-20T10:23:06Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.2.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Clean TypeScript MCP server; prepare script runs tsc build; path-security validators enforced."
+  }
+}

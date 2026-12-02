@@ -1,0 +1,48 @@
+{
+  "id": "after-effects-mcp",
+  "name": "After Effects MCP Server",
+  "kind": "mcp",
+  "category": "video-creation",
+  "summary": "MCP server controlling Adobe After Effects compositions, layers, keyframes, expressions, and effects via a local ExtendScript panel bridge.",
+  "i18n": {
+    "zh-CN": {
+      "name": "After Effects MCP Server",
+      "summary": "通过本地 ExtendScript 面板桥接控制 Adobe After Effects 合成、图层、关键帧、表达式和特效的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "After Effects MCP Server",
+      "summary": "ExtendScriptブリッジパネルを介してAdobe After Effectsのコンポジション、レイヤー、キーフレーム、エフェクトを操作するMCPサーバー。"
+    },
+    "ko": {
+      "name": "After Effects MCP Server",
+      "summary": "로컬 ExtendScript 패널 브리지를 통해 Adobe After Effects의 컴포지션, 레이어, 키프레임 및 이펙트를 제어하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "after-effects",
+    "video-editing",
+    "motion-graphics",
+    "extendscript",
+    "adobe"
+  ],
+  "upstream_url": "https://github.com/Dakkshin/after-effects-mcp",
+  "upstream_repo": "Dakkshin/after-effects-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "88d5fbf08b7ae9f015ee98e5f8c4904095cf8202",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 971,
+    "pushed_at": "2026-04-01T03:23:05Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "postinstall builds TypeScript locally; install-bridge.js uses elevated copy on demand; unused execSync import in src/index.ts. Requires local git clone build and AE ScriptUI panel."
+  }
+}

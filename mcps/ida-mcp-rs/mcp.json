@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ida": {
+      "command": "ida-mcp",
+      "env": {
+        "IDADIR": "/path/to/ida-pro-9.5"
+      }
+    }
+  }
+}

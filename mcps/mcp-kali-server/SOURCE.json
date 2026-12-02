@@ -1,0 +1,49 @@
+{
+  "id": "mcp-kali-server",
+  "name": "MCP Kali Server",
+  "kind": "mcp",
+  "category": "penetration-testing",
+  "summary": "FastMCP bridge connecting AI agents to a Kali Linux Flask API server for authorized penetration testing and CTF tool execution.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP Kali Server",
+      "summary": "用于授权渗透测试与 CTF 场景的 FastMCP 桥接工具，将 AI 智能体连接至 Kali Linux 工具 API 服务。"
+    },
+    "ja": {
+      "name": "MCP Kali Server",
+      "summary": "認可されたペネトレーションテストや CTF のため、AI エージェントを Kali Linux の Flask API サーバーへ接続する FastMCP ブリッジ。"
+    },
+    "ko": {
+      "name": "MCP Kali Server",
+      "summary": "인가된 침투 테스트 및 CTF를 위해 AI 에이전트를 Kali Linux Flask API 서버에 연결하는 FastMCP 브리지입니다."
+    }
+  },
+  "tags": [
+    "kali-linux",
+    "pentesting",
+    "ctf",
+    "offensive-security",
+    "nmap",
+    "fastmcp"
+  ],
+  "upstream_url": "https://github.com/Wh0am123/MCP-Kali-Server",
+  "upstream_repo": "Wh0am123/MCP-Kali-Server",
+  "upstream_path": ".",
+  "pinned_commit": "00154c053845b2ec4c3eef49ad09dd9bb2d3b7aa",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 889,
+    "pushed_at": "2026-03-17T21:13:13Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "00154c05"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Critical preflight finding is a false positive (defensive SAFETY_INSTRUCTIONS in client.py). Runnable offensive-security MCP bridge, but server.py exposes unauthenticated arbitrary shell execution and must stay localhost-bound in an authorized Kali environment."
+  }
+}

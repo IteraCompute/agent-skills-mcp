@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "allpepper-memory-bank": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@allpepper/memory-bank-mcp@0.2.1"
+      ],
+      "env": {
+        "MEMORY_BANK_ROOT": "/path/to/memory-bank"
+      }
+    }
+  }
+}
