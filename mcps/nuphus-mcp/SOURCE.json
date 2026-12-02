@@ -2,7 +2,7 @@
   "id": "nuphus-mcp",
   "name": "Nuphus MCP",
   "kind": "mcp",
-  "category": "desktop-computer-use",
+  "category": "desktop-gui-automation",
   "summary": "Rust stdio MCP server for computer use with 45 tools covering desktop windows, mouse/keyboard, UIA/AX accessibility, local OCR, BYOK vision, and Chrome CDP automation.",
   "i18n": {
     "zh-CN": {

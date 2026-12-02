@@ -2,7 +2,7 @@
   "id": "mcp-server-apple-shortcuts",
   "name": "Apple Shortcuts MCP Server",
   "kind": "mcp",
-  "category": "desktop-os-automation",
+  "category": "desktop-gui-automation",
   "summary": "macOS MCP server for listing and executing Apple Shortcuts automations by name with optional input parameters via the local shortcuts CLI.",
   "i18n": {
     "zh-CN": {

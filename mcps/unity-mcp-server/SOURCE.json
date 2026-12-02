@@ -2,7 +2,7 @@
   "id": "unity-mcp-server",
   "name": "AnkleBreaker Unity MCP Server",
   "kind": "mcp",
-  "category": "game-engine-3d-dev",
+  "category": "game-development",
   "summary": "Multi-agent Unity Editor and Unity Hub MCP server offering 340+ tools for scenes, builds, profiling, and multiplayer testing.",
   "i18n": {
     "zh-CN": {

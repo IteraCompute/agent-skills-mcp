@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T12:14:31Z",
+  "generated_at": "2026-12-02T12:22:19Z",
   "counts": {
     "skills": 422,
     "mcps": 257,
     "total": 679,
-    "registered_categories": 89,
-    "active_categories": 85
+    "registered_categories": 81,
+    "active_categories": 79
   },
   "categories": [
     {
@@ -483,40 +483,6 @@
         "zh-CN": "支付接入、计费账单、结账流程、多边分账、KYC 认证及电商交易变现工作流。",
         "ja": "決済処理、請求・課金、チェックアウト、マーケットプレイス送金、KYC 本人確認、EC 収益ワークフロー。",
         "ko": "결제 처리, 청구 및 과금, 체크아웃, 마켓플레이스 정산, KYC 인증 및 전자상거래 수익 워크플로."
-      }
-    },
-    {
-      "id": "marketing-advertising",
-      "icon": "mega",
-      "order": 290,
-      "names": {
-        "en": "Marketing & Advertising",
-        "zh-CN": "营销与广告投放",
-        "ja": "マーケティング・広告",
-        "ko": "마케팅 및 광고"
-      },
-      "descriptions": {
-        "en": "Paid advertising creative, media buying strategy, copywriting, and performance marketing workflows.",
-        "zh-CN": "付费广告创意策划、投放策略、营销文案及效果营销工作流。",
-        "ja": "有料広告クリエイティブ制作、メディア運用戦略、コピーライティング、パフォーマンスマーケティングのワークフロー。",
-        "ko": "유료 광고 크리에이티브 제작, 미디어 운영 전략, 카피라이팅 및 퍼포먼스 마케팅 워크플로우."
-      }
-    },
-    {
-      "id": "digital-marketing-growth",
-      "icon": "📣",
-      "order": 300,
-      "names": {
-        "en": "Digital Marketing & Growth",
-        "zh-CN": "数字营销与增长运营",
-        "ja": "デジタルマーケティング・グロース",
-        "ko": "디지털 마케팅 및 그로스"
-      },
-      "descriptions": {
-        "en": "Paid acquisition, co-marketing partnerships, customer retention, churn prevention, and growth strategy.",
-        "zh-CN": "付费广告投放、联合营销合作、客户留存、流失挽回及增长策略运营。",
-        "ja": "有料広告運用、共同マーケティング提携、顧客リテンション、解約防止およびグロース戦略。",
-        "ko": "유료 광고 운영, 공동 마케팅 파트너십, 고객 유지, 이탈 방지 및 그로스 전략."
       }
     },
     {
@@ -1030,23 +996,6 @@
       }
     },
     {
-      "id": "game-engine-3d-dev",
-      "icon": "🎮",
-      "order": 610,
-      "names": {
-        "en": "Game Engine & 3D Development",
-        "zh-CN": "游戏引擎与 3D 开发",
-        "ja": "ゲームエンジン・3D開発",
-        "ko": "게임 엔진 및 3D 개발"
-      },
-      "descriptions": {
-        "en": "Game engine automation, 3D scene manipulation, blueprint/node-graph scripting, and editor plugins for engines such as Unreal Engine and Unity.",
-        "zh-CN": "面向 Unreal Engine、Unity 等游戏引擎的 3D 场景编辑、蓝图脚本编排与编辑器自动化插件工具。",
-        "ja": "Unreal Engine や Unity などのゲームエンジン自動化、3D シーン操作、ブループリント構築、エディタプラグイン連携。",
-        "ko": "Unreal Engine 및 Unity 등 게임 엔진 자동화, 3D 씬 제어, 블루프린트 스크립팅 및 에디터 플러그인 연동."
-      }
-    },
-    {
       "id": "game-development",
       "icon": "Game",
       "order": 620,
@@ -1370,23 +1319,6 @@
       }
     },
     {
-      "id": "health-fitness-sports",
-      "icon": "acti",
-      "order": 810,
-      "names": {
-        "en": "Health, Fitness & Sports",
-        "zh-CN": "健康运动与体能训练",
-        "ja": "ヘルス・フィットネス・スポーツ",
-        "ko": "건강·피트니스·스포츠"
-      },
-      "descriptions": {
-        "en": "Athletic training logs, endurance sports telemetry, fitness tracking, workouts, and personal health/wellness APIs.",
-        "zh-CN": "运动训练记录、耐力运动遥测、体能健身追踪、训练计划与个人健康数据接口。",
-        "ja": "トレーニング記録、持久系スポーツのテレメトリ、フィットネス管理、ワークアウトおよびウェルネス API 連携。",
-        "ko": "운동 훈련 기록, 지구력 스포츠 텔레메트리, 피트니스 추적, 워크아웃 및 개인 웰니스 API 연동."
-      }
-    },
-    {
       "id": "ide-code-editor",
       "icon": "code",
       "order": 820,
@@ -1421,57 +1353,6 @@
       }
     },
     {
-      "id": "codebase-search-indexing",
-      "icon": "file",
-      "order": 840,
-      "names": {
-        "en": "Codebase Search & Indexing",
-        "zh-CN": "代码库检索与索引",
-        "ja": "コードベース検索・インデックス",
-        "ko": "코드베이스 검색 및 인덱싱"
-      },
-      "descriptions": {
-        "en": "Semantic codebase indexing, code search, symbol retrieval, and repository context MCP servers and skills.",
-        "zh-CN": "面向代码库增量索引、语义代码检索、符号查找与仓库上下文理解的工具。",
-        "ja": "コードベースのセマンティックインデックス、コード検索、シンボル取得、リポジトリコンテキスト管理向けのツール。",
-        "ko": "코드베이스 시맨틱 인덱싱, 코드 검색, 심볼 조회 및 저장소 컨텍스트 탐색을 위한 도구입니다."
-      }
-    },
-    {
-      "id": "desktop-os-automation",
-      "icon": "work",
-      "order": 850,
-      "names": {
-        "en": "Desktop & OS Automation",
-        "zh-CN": "桌面与系统自动化",
-        "ja": "デスクトップ・OS 自動化",
-        "ko": "데스크톱 및 OS 자동화"
-      },
-      "descriptions": {
-        "en": "Local desktop operating system workflow automation, shortcuts, window management, and GUI/OS scripting tools.",
-        "zh-CN": "面向桌面操作系统本地工作流自动化、快捷指令、窗口控制与系统脚本联动工具。",
-        "ja": "デスクトップ OS のローカルワークフロー自動化、ショートカット実行、ウィンドウ操作、OS スクリプト連携ツール。",
-        "ko": "데스크톱 OS 로컬 워크플로 자동화, 단축어 실행, 창 관리 및 OS 스크립팅 도구입니다."
-      }
-    },
-    {
-      "id": "desktop-computer-use",
-      "icon": "moni",
-      "order": 860,
-      "names": {
-        "en": "Desktop & Computer-Use Automation",
-        "zh-CN": "桌面与计算机操作自动化",
-        "ja": "デスクトップ・コンピュータ操作自動化",
-        "ko": "데스크톱 및 컴퓨터 제어 자동화"
-      },
-      "descriptions": {
-        "en": "Desktop GUI automation, computer-use agents, accessibility tree control, screen OCR, and OS-level input/window orchestration.",
-        "zh-CN": "桌面 GUI 自动化、Computer-Use 智能体、无障碍树语义控制、屏幕 OCR 与操作系统级键鼠及窗口编排。",
-        "ja": "デスクトップ GUI 自動化、コンピュータ操作エージェント、アクセシビリティツリー制御、画面 OCR、OS レベルの入力・ウィンドウ制御。",
-        "ko": "데스크톱 GUI 자동화, 컴퓨터 사용 에이전트, 접근성 트리 제어, 화면 OCR 및 OS 수준 입력·창 제어."
-      }
-    },
-    {
       "id": "api-integration-testing",
       "icon": "flas",
       "order": 870,
@@ -1503,23 +1384,6 @@
         "zh-CN": "密码管理器、加密凭据库、密钥生命周期管理、TOTP 与凭据检索及企业组织访问控制管理。",
         "ja": "パスワードマネージャー、暗号化ボルト、シークレット管理、TOTP/認証情報取得、および組織アクセス管理。",
         "ko": "비밀번호 관리자, 암호화 볼트, 시크릿 수명 주기 관리, TOTP/자격 증명 조회 및 조직 접근 관리."
-      }
-    },
-    {
-      "id": "ide-editor-automation",
-      "icon": "code",
-      "order": 890,
-      "names": {
-        "en": "IDE & Code Editor Automation",
-        "zh-CN": "IDE 与代码编辑器自动化",
-        "ja": "IDE・コードエディタ自動化",
-        "ko": "IDE 및 코드 에디터 자동화"
-      },
-      "descriptions": {
-        "en": "MCP servers and skills that control IDEs, code editors, buffers, tabs, and editor workflows such as Neovim, VS Code, or JetBrains.",
-        "zh-CN": "用于控制 Neovim、VS Code、JetBrains 等 IDE 与代码编辑器缓冲区、标签页及编辑工作流的 MCP 服务器与技能。",
-        "ja": "Neovim、VS Code、JetBrains などの IDE やコードエディタのバッファ、タブ、編集ワークフローを制御する MCP サーバーおよびスキル。",
-        "ko": "Neovim, VS Code, JetBrains 등 IDE 및 코드 에디터의 버퍼, 탭, 편집 워크플로를 제어하는 MCP 서버와 스킬."
       }
     }
   ],
@@ -1715,13 +1579,14 @@
         "stripe-bfcm-dashboard",
         "stripe-stripe-bfcm-dashboard"
       ],
-      "marketing-advertising": [
-        "ad-creative"
-      ],
-      "digital-marketing-growth": [
+      "marketing-growth": [
+        "ad-creative",
         "ads",
         "churn-prevention",
-        "co-marketing"
+        "co-marketing",
+        "cold-email",
+        "community-marketing",
+        "competitor-profiling"
       ],
       "seo-search-marketing": [
         "ai-seo",
@@ -1734,11 +1599,6 @@
       "marketing-analytics": [
         "analytics",
         "attribution"
-      ],
-      "marketing-growth": [
-        "cold-email",
-        "community-marketing",
-        "competitor-profiling"
       ],
       "personal-productivity": [
         "i-have-adhd"
@@ -2301,7 +2161,11 @@
       "game-development": [
         "mcp-unity",
         "cocos-mcp-server",
-        "minecraft-mcp-server"
+        "minecraft-mcp-server",
+        "godot-mcp",
+        "unity-mcp-server",
+        "ivanmurzak-godot-mcp",
+        "funplay-unity-mcp"
       ],
       "code-review-refactoring": [
         "contextplus-mcp"
@@ -2378,12 +2242,6 @@
       "secops-threat-intelligence": [
         "mcp-security"
       ],
-      "game-engine-3d-dev": [
-        "godot-mcp",
-        "unity-mcp-server",
-        "ivanmurzak-godot-mcp",
-        "funplay-unity-mcp"
-      ],
       "critical-thinking-verification": [
         "vibe-check-mcp-server"
       ],
@@ -2410,7 +2268,9 @@
       "desktop-gui-automation": [
         "computer-use-mcp",
         "clawdcursor-mcp",
-        "mcp-server-macos-use"
+        "mcp-server-macos-use",
+        "mcp-server-apple-shortcuts",
+        "nuphus-mcp"
       ],
       "smart-home-iot": [
         "unifi-mcp-server",
@@ -2418,7 +2278,8 @@
         "hass-mcp"
       ],
       "ide-code-editor": [
-        "vscode-mcp-server"
+        "vscode-mcp-server",
+        "mcp-neovim-server"
       ],
       "personal-productivity": [
         "todoist-mcp-server"
@@ -2426,23 +2287,14 @@
       "blockchain-web3": [
         "evm-mcp-server"
       ],
-      "codebase-search-indexing": [
+      "code-search-intelligence": [
         "ace-mcp-node"
-      ],
-      "desktop-os-automation": [
-        "mcp-server-apple-shortcuts"
-      ],
-      "desktop-computer-use": [
-        "nuphus-mcp"
       ],
       "api-integration-testing": [
         "postman-mcp-server"
       ],
       "ai-ml-model-ops": [
         "hf-mcp-server"
-      ],
-      "ide-editor-automation": [
-        "mcp-neovim-server"
       ]
     }
   },
@@ -4675,7 +4527,7 @@
       "id": "ad-creative",
       "name": "Ad Creative",
       "kind": "skill",
-      "category": "marketing-advertising",
+      "category": "marketing-growth",
       "path": "skills/ad-creative",
       "summary": "Performance ad creative skill for Google, Meta, LinkedIn, and TikTok with grounded copy workflows, static/video specs, and a self-contained HTML review page.",
       "tags": [
@@ -4723,7 +4575,7 @@
       "id": "ads",
       "name": "Paid Ads",
       "kind": "skill",
-      "category": "digital-marketing-growth",
+      "category": "marketing-growth",
       "path": "skills/ads",
       "summary": "Plan, audit, and optimize paid ad campaigns across Google, Meta, and LinkedIn with payback math, RSA specs, and kill/scale guardrails.",
       "tags": [
@@ -4963,7 +4815,7 @@
       "id": "churn-prevention",
       "name": "Churn Prevention",
       "kind": "skill",
-      "category": "digital-marketing-growth",
+      "category": "marketing-growth",
       "path": "skills/churn-prevention",
       "summary": "Reduce SaaS voluntary and involuntary churn with targeted cancel flows, exit surveys, dynamic save offers, health scoring, and dunning.",
       "tags": [
@@ -5011,7 +4863,7 @@
       "id": "co-marketing",
       "name": "Co-Marketing",
       "kind": "skill",
-      "category": "digital-marketing-growth",
+      "category": "marketing-growth",
       "path": "skills/co-marketing",
       "summary": "Identify co-marketing partners, evaluate overlap and partnership models, and structure joint campaigns, webinars, and co-branded assets.",
       "tags": [
@@ -31457,7 +31309,7 @@
       "id": "godot-mcp",
       "name": "Godot MCP Server",
       "kind": "mcp",
-      "category": "game-engine-3d-dev",
+      "category": "game-development",
       "path": "mcps/godot-mcp",
       "summary": "Comprehensive Godot 4.x MCP server with 159 tools for scene editing, GDScript/C# validation, headless builds, and runtime debug.",
       "tags": [
@@ -31506,7 +31358,7 @@
       "id": "unity-mcp-server",
       "name": "AnkleBreaker Unity MCP Server",
       "kind": "mcp",
-      "category": "game-engine-3d-dev",
+      "category": "game-development",
       "path": "mcps/unity-mcp-server",
       "summary": "Multi-agent Unity Editor and Unity Hub MCP server offering 340+ tools for scenes, builds, profiling, and multiplayer testing.",
       "tags": [
@@ -33685,7 +33537,7 @@
       "id": "ivanmurzak-godot-mcp",
       "name": "Godot MCP",
       "kind": "mcp",
-      "category": "game-engine-3d-dev",
+      "category": "game-development",
       "path": "mcps/ivanmurzak-godot-mcp",
       "summary": "Godot 4.3+ .NET Editor MCP addon and CLI enabling AI agents to query and edit scenes, run RQL, compile C#, capture viewports, and inspect runtime logs.",
       "tags": [
@@ -34326,7 +34178,7 @@
       "id": "ace-mcp-node",
       "name": "Ace-Mcp-Node Codebase Search MCP",
       "kind": "mcp",
-      "category": "codebase-search-indexing",
+      "category": "code-search-intelligence",
       "path": "mcps/ace-mcp-node",
       "summary": "MCP server for incremental codebase indexing and semantic code search with cross-platform Windows, Unix, and WSL path normalization plus an optional local Web management UI.",
       "tags": [
@@ -34476,7 +34328,7 @@
       "id": "mcp-server-apple-shortcuts",
       "name": "Apple Shortcuts MCP Server",
       "kind": "mcp",
-      "category": "desktop-os-automation",
+      "category": "desktop-gui-automation",
       "path": "mcps/mcp-server-apple-shortcuts",
       "summary": "macOS MCP server for listing and executing Apple Shortcuts automations by name with optional input parameters via the local shortcuts CLI.",
       "tags": [
@@ -34774,7 +34626,7 @@
       "id": "funplay-unity-mcp",
       "name": "Funplay MCP for Unity",
       "kind": "mcp",
-      "category": "game-engine-3d-dev",
+      "category": "game-development",
       "path": "mcps/funplay-unity-mcp",
       "summary": "MIT-licensed Unity Editor HTTP MCP server (v0.7.9) providing 185 tools for scene authoring, UI audits, Play Mode input simulation, video capture, and guarded C# execution.",
       "tags": [
@@ -34923,7 +34775,7 @@
       "id": "nuphus-mcp",
       "name": "Nuphus MCP",
       "kind": "mcp",
-      "category": "desktop-computer-use",
+      "category": "desktop-gui-automation",
       "path": "mcps/nuphus-mcp",
       "summary": "Rust stdio MCP server for computer use with 45 tools covering desktop windows, mouse/keyboard, UIA/AX accessibility, local OCR, BYOK vision, and Chrome CDP automation.",
       "tags": [
@@ -35322,7 +35174,7 @@
       "id": "mcp-neovim-server",
       "name": "Neovim MCP Server",
       "kind": "mcp",
-      "category": "ide-editor-automation",
+      "category": "ide-code-editor",
       "path": "mcps/mcp-neovim-server",
       "summary": "MCP server connecting LLMs to Neovim via socket for buffer editing, regex search/replace, tabs, and Vim commands.",
       "tags": [

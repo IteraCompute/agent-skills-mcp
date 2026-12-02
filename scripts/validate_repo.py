@@ -454,12 +454,24 @@ def _render_stats_line(
 ) -> str:
     ui = UI_STRINGS[locale]
     active_cats = {e["category"] for e in skills + mcps if e.get("category")}
-    return ui["stats"].format(
+    total = len(skills) + len(mcps)
+    badges = (
+        '<p align="center">\n'
+        f'  <a href="#catalog-skills"><img src="https://img.shields.io/badge/Agent_Skills-{len(skills)}-2563EB?style=for-the-badge" alt="Agent Skills"></a>\n'
+        f'  <a href="#catalog-mcps"><img src="https://img.shields.io/badge/MCP_Servers-{len(mcps)}-7C3AED?style=for-the-badge" alt="MCP Servers"></a>\n'
+        f'  <a href="catalog/index.json"><img src="https://img.shields.io/badge/Total_Audited-{total}-10B981?style=for-the-badge" alt="Total Audited"></a>\n'
+        f'  <a href="catalog/categories.json"><img src="https://img.shields.io/badge/Sub--Categories-{len(active_cats)}-F59E0B?style=for-the-badge" alt="Sub-Categories"></a>\n'
+        '  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security_Gate-Static_%2B_AI_Audit-0F172A?style=for-the-badge" alt="Security Audit"></a>\n'
+        '  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748B?style=for-the-badge" alt="MIT License"></a>\n'
+        "</p>\n\n"
+    )
+    summary_line = ui["stats"].format(
         skills=len(skills),
         mcps=len(mcps),
         active_cats=len(active_cats),
         total_cats=len(categories),
     )
+    return f"{badges}{summary_line}"
 
 
 def _render_categorized_section(
@@ -487,16 +499,16 @@ def _render_categorized_section(
     if not populated_cats:
         blocks.append(ui["empty_skill"] if kind == "skill" else ui["empty_mcp"])
     else:
-        nav_lines = [ui["nav_title"], ""]
-        for cat in populated_cats:
+        # Compact clickable pill bar of all active sub-categories, sorted by count desc then order
+        top_sorted = sorted(populated_cats, key=lambda c: (-len(grouped[c["id"]]), c["order"], c["id"]))
+        pill_links = []
+        for cat in top_sorted:
             cid = cat["id"]
             cname = cat["names"].get(locale) or cat["names"].get("en", cid)
-            cdesc = cat["descriptions"].get(locale) or cat["descriptions"].get("en", "")
             cnt = len(grouped[cid])
-            nav_lines.append(
-                f"- [{cat['icon']} {cname} (`{cnt}`)](#{anchor_prefix}-{cid}) — {cdesc}"
-            )
-        blocks.append("\n".join(nav_lines))
+            pill_links.append(f"[{cat['icon']} {cname} (`{cnt}`)](#{anchor_prefix}-{cid})")
+        nav_block = f"{ui['nav_title']}\n\n" + " · ".join(pill_links)
+        blocks.append(nav_block)
 
         for cat in populated_cats:
             cid = cat["id"]
@@ -509,19 +521,21 @@ def _render_categorized_section(
                 "",
                 f"_{cdesc}_",
                 "",
-                f"| {ui['col_name']} | {ui['col_summary']} | {ui['col_license']} | {ui['col_stars']} | {ui['col_audit']} | {ui['col_path']} |",
-                "| --- | --- | --- | ---: | --- | --- |",
+                f"| {ui['col_name']} | {ui['col_summary']} | {ui['col_license']} | {ui['col_stars']} | {ui['col_audit']} |",
+                "| --- | --- | --- | ---: | --- |",
             ]
             for e in items:
                 stars = (e.get("rating_signals") or {}).get("github_stars")
                 stars_str = f"{stars:,}" if isinstance(stars, int) else "—"
                 audit = e.get("audit") or {}
-                audit_str = f"`{audit.get('verdict', 'PASS')}` ({audit.get('date', '')})"
+                verdict = audit.get("verdict", "PASS")
+                adate = audit.get("date", "")
+                path = e["path"]
+                audit_str = f"[`{verdict}`]({path}/AUDIT.md) ({adate})"
                 name = _localized_entry_field(e, locale, "name").replace("|", "\\|")
                 summary = _localized_entry_field(e, locale, "summary").replace("|", "\\|").replace("\n", " ")
-                path = e["path"]
                 sec_lines.append(
-                    f"| [{name}]({path}) | {summary} | `{e.get('license_spdx', 'unknown')}` | {stars_str} | {audit_str} | `{path}` |"
+                    f"| [{name}]({path}) | {summary} | `{e.get('license_spdx', 'unknown')}` | {stars_str} | {audit_str} |"
                 )
             sec_lines.extend(["", f"[{back_label}]({back_anchor})"])
             blocks.append("\n".join(sec_lines))

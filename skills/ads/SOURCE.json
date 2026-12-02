@@ -2,7 +2,7 @@
   "id": "ads",
   "name": "Paid Ads",
   "kind": "skill",
-  "category": "digital-marketing-growth",
+  "category": "marketing-growth",
   "summary": "Plan, audit, and optimize paid ad campaigns across Google, Meta, and LinkedIn with payback math, RSA specs, and kill/scale guardrails.",
   "i18n": {
     "zh-CN": {
