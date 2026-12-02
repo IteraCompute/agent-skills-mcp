@@ -2,7 +2,22 @@
   "id": "playwright-mcp",
   "name": "Playwright MCP",
   "kind": "mcp",
+  "category": "browser-automation",
   "summary": "Official Microsoft Playwright MCP server enabling browser automation via structured accessibility snapshots.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Playwright MCP（微软官方浏览器自动化）",
+      "summary": "微软官方 Playwright MCP 服务，基于结构化无障碍快照实现高效浏览器交互与自动化测试。"
+    },
+    "ja": {
+      "name": "Playwright MCP（Microsoft公式）",
+      "summary": "構造化アクセシビリティスナップショットでWeb操作・自動化を行うMicrosoft公式Playwright MCPサーバー。"
+    },
+    "ko": {
+      "name": "Playwright MCP (Microsoft 공식)",
+      "summary": "구조화된 접근성 스냅샷 기반으로 브라우저 자동화를 지원하는 Microsoft 공식 Playwright MCP 서버."
+    }
+  },
   "tags": [
     "browser",
     "playwright",

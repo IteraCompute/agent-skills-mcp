@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "locales": [
+    "en",
+    "zh-CN",
+    "ja",
+    "ko"
+  ],
+  "categories": [
+    {
+      "id": "architecture-planning",
+      "icon": "🏗️",
+      "order": 10,
+      "names": {
+        "en": "Architecture & Planning",
+        "zh-CN": "架构设计与方案规划",
+        "ja": "アーキテクチャ設計・計画",
+        "ko": "아키텍처 설계 및 기획"
+      },
+      "descriptions": {
+        "en": "Brainstorming, system design, technical specs, and structured task planning.",
+        "zh-CN": "需求拆解、头脑风暴、系统架构设计与实施计划制定。",
+        "ja": "要件整理、ブレインストーミング、システム設計、実装計画の作成。",
+        "ko": "요구사항 정리, 브레인스토밍, 시스템 설계 및 구현 계획 수립."
+      }
+    },
+    {
+      "id": "debugging-testing",
+      "icon": "🐛",
+      "order": 20,
+      "names": {
+        "en": "Debugging & Testing",
+        "zh-CN": "调试排错与测试验证",
+        "ja": "デバッグ・テスト検証",
+        "ko": "디버깅 및 테스트 검증"
+      },
+      "descriptions": {
+        "en": "Root-cause investigation, test-driven workflows, flaky-test bisection, and QA verification.",
+        "zh-CN": "根因定位、测试驱动开发、不稳定测试排查与质量回归验证。",
+        "ja": "根本原因の調査、テスト駆動開発、不安定テストの切り分け、品質検証。",
+        "ko": "근본 원인 분석, 테스트 주도 개발, 불안정 테스트 추적 및 품질 검증."
+      }
+    },
+    {
+      "id": "code-review-refactoring",
+      "icon": "🔍",
+      "order": 30,
+      "names": {
+        "en": "Code Review & Refactoring",
+        "zh-CN": "代码评审与重构优化",
+        "ja": "コードレビュー・リファクタリング",
+        "ko": "코드 리뷰 및 리팩토링"
+      },
+      "descriptions": {
+        "en": "PR auditing, static refactoring patterns, performance profiling, and maintainability upgrades.",
+        "zh-CN": "代码审查、结构重构、性能剖析与可维护性提升。",
+        "ja": "PRレビュー、安全なリファクタリング、性能改善、保守性向上。",
+        "ko": "PR 리뷰, 구조 리팩토링, 성능 최적화 및 유지보수성 개선."
+      }
+    },
+    {
+      "id": "frontend-ui-design",
+      "icon": "🎨",
+      "order": 40,
+      "names": {
+        "en": "Frontend & UI Engineering",
+        "zh-CN": "前端开发与界面设计",
+        "ja": "フロントエンド・UI開発",
+        "ko": "프론트엔드 및 UI 엔지니어링"
+      },
+      "descriptions": {
+        "en": "Web/mobile UI systems, CSS layout, accessibility, design tokens, and interactive prototypes.",
+        "zh-CN": "Web 与移动端界面构建、设计系统、响应式排版、无障碍与交互原型。",
+        "ja": "Web/モバイルUI構築、デザインシステム、アクセシビリティ、プロトタイプ制作。",
+        "ko": "웹/모바일 UI 구축, 디자인 시스템, 접근성 및 인터랙티브 프로토타입."
+      }
+    },
+    {
+      "id": "browser-automation",
+      "icon": "🌐",
+      "order": 50,
+      "names": {
+        "en": "Browser Automation",
+        "zh-CN": "浏览器自动化",
+        "ja": "ブラウザ自動化",
+        "ko": "브라우저 자동화"
+      },
+      "descriptions": {
+        "en": "Headless or interactive browser control, DOM inspection, form flows, and E2E automation.",
+        "zh-CN": "无头或可视浏览器控制、页面交互、表单流程与端到端自动化。",
+        "ja": "ブラウザ操作、アクセシビリティツリー解析、フォーム操作、E2E自動化。",
+        "ko": "브라우저 제어, DOM 탐색, 폼 자동화 및 E2E 워크플로우."
+      }
+    },
+    {
+      "id": "web-search-scraping",
+      "icon": "🔎",
+      "order": 60,
+      "names": {
+        "en": "Web Search & Scraping",
+        "zh-CN": "网页检索与内容抓取",
+        "ja": "Web検索・スクレイピング",
+        "ko": "웹 검색 및 스크래핑"
+      },
+      "descriptions": {
+        "en": "Web search, Markdown extraction, site crawling/mapping, and structured web data collection.",
+        "zh-CN": "实时联网检索、网页转 Markdown、整站爬取映射与结构化信息抽取。",
+        "ja": "Web検索、Markdown抽出、サイトクロール、構造化データ収集。",
+        "ko": "웹 검색, 마크다운 추출, 사이트 크롤링 및 구조화 데이터 수집."
+      }
+    },
+    {
+      "id": "video-creation",
+      "icon": "🎬",
+      "order": 70,
+      "names": {
+        "en": "Video Creation & Editing",
+        "zh-CN": "视频创作与剪辑",
+        "ja": "動画制作・編集",
+        "ko": "영상 제작 및 편집"
+      },
+      "descriptions": {
+        "en": "AI video generation, storyboard scripting, FFmpeg editing, subtitles, and short-video workflows.",
+        "zh-CN": "AI 视频生成、分镜脚本、剪辑转码、字幕处理与短视频制作工作流。",
+        "ja": "AI動画生成、絵コンテ作成、FFmpeg編集、字幕処理、ショート動画制作。",
+        "ko": "AI 영상 생성, 스토리보드 작성, FFmpeg 편집, 자막 및 숏폼 제작 워크플로우."
+      }
+    },
+    {
+      "id": "image-generation-design",
+      "icon": "🖼️",
+      "order": 80,
+      "names": {
+        "en": "Image Generation & Visual Assets",
+        "zh-CN": "图像生成与视觉素材",
+        "ja": "画像生成・ビジュアル素材",
+        "ko": "이미지 생성 및 비주얼 에셋"
+      },
+      "descriptions": {
+        "en": "AI image synthesis, SVG/diagram rendering, asset processing, and brand visual workflows.",
+        "zh-CN": "AI 绘画生成、图表/SVG 渲染、图片批处理与品牌视觉素材制作。",
+        "ja": "AI画像生成、図解・SVG生成、画像加工、ブランドビジュアル制作。",
+        "ko": "AI 이미지 생성, 다이어그램/SVG 렌더링 및 비주얼 에셋 처리."
+      }
+    },
+    {
+      "id": "audio-speech-music",
+      "icon": "🎙️",
+      "order": 90,
+      "names": {
+        "en": "Audio, Speech & Music",
+        "zh-CN": "音频语音与音乐处理",
+        "ja": "音声・オーディオ・音楽",
+        "ko": "오디오·음성 및 음악"
+      },
+      "descriptions": {
+        "en": "Speech-to-text transcription, TTS synthesis, podcast editing, and audio processing.",
+        "zh-CN": "语音转写、语音合成（TTS）、播客剪辑与音频处理工具。",
+        "ja": "音声文字起こし、音声合成（TTS）、ポッドキャスト編集、音響処理。",
+        "ko": "음성 인식(STT), 음성 합성(TTS), 팟캐스트 편집 및 오디오 처리."
+      }
+    },
+    {
+      "id": "document-writing-publishing",
+      "icon": "📝",
+      "order": 100,
+      "names": {
+        "en": "Documents, Office & Publishing",
+        "zh-CN": "文档办公与内容发布",
+        "ja": "ドキュメント作成・オフィス業務",
+        "ko": "문서 작성 및 퍼블리싱"
+      },
+      "descriptions": {
+        "en": "PDF/DOCX/PPTX/XLSX generation, technical writing, localization, and content publishing.",
+        "zh-CN": "PDF/Word/PPT/Excel 读写生成、技术写作、多语言翻译与内容发布。",
+        "ja": "PDF/Word/PPT/Excel処理、技術文書作成、翻訳・ローカライズ、公開作業。",
+        "ko": "PDF/DOCX/PPTX/XLSX 처리, 기술 문서 작성, 번역 및 콘텐츠 발행."
+      }
+    },
+    {
+      "id": "knowledge-base-notes",
+      "icon": "📚",
+      "order": 110,
+      "names": {
+        "en": "Knowledge Base & Collaboration",
+        "zh-CN": "知识库与团队协作",
+        "ja": "ナレッジベース・チーム連携",
+        "ko": "지식 베이스 및 협업"
+      },
+      "descriptions": {
+        "en": "Wikis, note apps, calendars, mail, IM messaging, and team workspace integrations.",
+        "zh-CN": "企业知识库、笔记软件、日程邮件、即时通讯与团队协作接入。",
+        "ja": "Wiki、ノート管理、カレンダー・メール、チャット連携などの協業ツール。",
+        "ko": "위키, 노트, 캘린더, 이메일, 메신저 등 팀 협업 도구 연동."
+      }
+    },
+    {
+      "id": "data-analysis-visualization",
+      "icon": "📊",
+      "order": 120,
+      "names": {
+        "en": "Data Analysis & Visualization",
+        "zh-CN": "数据分析与图表可视化",
+        "ja": "データ分析・可視化",
+        "ko": "데이터 분석 및 시각화"
+      },
+      "descriptions": {
+        "en": "Exploratory data analysis, BI dashboards, chart generation, and statistical reporting.",
+        "zh-CN": "表格/SQL 探索分析、商业智能报表、统计建模与多维图表可视化。",
+        "ja": "データ探索、BIレポート、統計分析、インタラクティブグラフ生成。",
+        "ko": "탐색적 데이터 분석, BI 대시보드, 통계 리포팅 및 차트 시각화."
+      }
+    },
+    {
+      "id": "database-storage",
+      "icon": "🗄️",
+      "order": 130,
+      "names": {
+        "en": "Databases & Storage",
+        "zh-CN": "数据库与云端存储",
+        "ja": "データベース・ストレージ",
+        "ko": "데이터베이스 및 스토리지"
+      },
+      "descriptions": {
+        "en": "SQL/NoSQL databases, vector stores, object buckets, and cloud file drives.",
+        "zh-CN": "关系型与非关系型数据库、向量检索库、对象存储与云盘管理。",
+        "ja": "SQL/NoSQLデータベース、ベクトルDB、オブジェクトストレージ、クラウドドライブ。",
+        "ko": "SQL/NoSQL DB, 벡터 스토어, 오브젝트 스토리지 및 클라우드 드라이브."
+      }
+    },
+    {
+      "id": "devops-cloud-infra",
+      "icon": "☁️",
+      "order": 140,
+      "names": {
+        "en": "DevOps & Cloud Infrastructure",
+        "zh-CN": "运维部署与云基础设施",
+        "ja": "DevOps・クラウド基盤",
+        "ko": "DevOps 및 클라우드 인프라"
+      },
+      "descriptions": {
+        "en": "Containers, Kubernetes, edge/cloud platforms, observability, and deployment tooling.",
+        "zh-CN": "容器化、Kubernetes、边缘与云平台、监控告警及发布运维工具。",
+        "ja": "コンテナ、Kubernetes、クラウド/エッジ基盤、監視、デプロイ自動化。",
+        "ko": "컨테이너, Kubernetes, 클라우드/엣지 플랫폼, 모니터링 및 배포 도구."
+      }
+    },
+    {
+      "id": "git-project-management",
+      "icon": "🌿",
+      "order": 150,
+      "names": {
+        "en": "Git & Project Management",
+        "zh-CN": "代码托管与项目管理",
+        "ja": "Git・プロジェクト管理",
+        "ko": "Git 및 프로젝트 관리"
+      },
+      "descriptions": {
+        "en": "GitHub/GitLab workflows, issue trackers, sprint boards, and release coordination.",
+        "zh-CN": "GitHub/GitLab 仓库协作、工单看板、迭代管理与版本发布协同。",
+        "ja": "GitHub/GitLab操作、Issue・タスク管理、リリース進行管理。",
+        "ko": "GitHub/GitLab 워크플로우, 이슈 트래커, 스프린트 및 릴리스 관리."
+      }
+    },
+    {
+      "id": "ai-ml-model-ops",
+      "icon": "🤖",
+      "order": 160,
+      "names": {
+        "en": "AI/ML & Model Operations",
+        "zh-CN": "AI 模型与训练评测",
+        "ja": "AI/ML・モデル運用",
+        "ko": "AI/ML 및 모델 운영"
+      },
+      "descriptions": {
+        "en": "Model hubs, dataset pipelines, fine-tuning, evaluation benchmarks, and inference APIs.",
+        "zh-CN": "模型仓库、数据集管理、微调训练、评测基准与推理服务接入。",
+        "ja": "モデルハブ、データセット管理、ファインチューニング、評価・推論API。",
+        "ko": "모델 허브, 데이터셋 파이프라인, 파인튜닝, 평가 및 추론 API."
+      }
+    },
+    {
+      "id": "security-compliance-audit",
+      "icon": "🛡️",
+      "order": 170,
+      "names": {
+        "en": "Security & Compliance Audit",
+        "zh-CN": "安全扫描与合规审计",
+        "ja": "セキュリティ・コンプライアンス監査",
+        "ko": "보안 스캔 및 컴플라이언스 감사"
+      },
+      "descriptions": {
+        "en": "Static analysis, supply-chain auditing, secret scanning, and vulnerability triage.",
+        "zh-CN": "静态安全审计、供应链风险检测、密钥泄漏防护与漏洞排查。",
+        "ja": "静的解析、サプライチェーン監査、シークレット検出、脆弱性トリアージ。",
+        "ko": "정적 보안 분석, 공급망 감사, 시크릿 탐지 및 취약점 점검."
+      }
+    },
+    {
+      "id": "finance-research-quant",
+      "icon": "📈",
+      "order": 180,
+      "names": {
+        "en": "Finance & Market Research",
+        "zh-CN": "金融投研与市场分析",
+        "ja": "金融リサーチ・市場分析",
+        "ko": "금융 리서치 및 시장 분석"
+      },
+      "descriptions": {
+        "en": "Financial statements, valuation modeling, market data feeds, and investment research.",
+        "zh-CN": "财报解析、估值建模、行情数据获取与行业投研报告。",
+        "ja": "財務諸表分析、バリュエーション、市場データ取得、投資リサーチ。",
+        "ko": "재무제표 분석, 밸류에이션, 시장 데이터 조회 및 투자 리서치."
+      }
+    }
+  ]
+}
