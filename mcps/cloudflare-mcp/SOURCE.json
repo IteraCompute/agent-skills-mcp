@@ -1,0 +1,49 @@
+{
+  "id": "cloudflare-mcp",
+  "name": "Cloudflare MCP Server",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "Official Cloudflare API MCP server powered by Code Mode for searching endpoints and executing sandboxed API calls.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Cloudflare MCP Server",
+      "summary": "Cloudflare 官方 MCP 服务器，通过 Code Mode 高效检索 2500+ Cloudflare API 并在隔离沙箱中安全调用。"
+    },
+    "ja": {
+      "name": "Cloudflare MCP Server",
+      "summary": "Code Modeで2,500以上のCloudflare APIエンドポイントを検索・サンドボックス実行できるCloudflare公式MCPサーバー。"
+    },
+    "ko": {
+      "name": "Cloudflare MCP Server",
+      "summary": "Code Mode를 통해 2,500개 이상의 Cloudflare API 엔드포인트를 검색하고 샌드박스에서 실행하는 공식 Cloudflare MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "cloudflare",
+    "devops",
+    "cloud-infrastructure",
+    "workers",
+    "api"
+  ],
+  "upstream_url": "https://github.com/cloudflare/mcp",
+  "upstream_repo": "cloudflare/mcp",
+  "upstream_path": ".",
+  "pinned_commit": "c98c95bb92e19b477255eb02dc7c67866ca64997",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1223,
+    "pushed_at": "2026-12-02T02:05:14Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Official Cloudflare API MCP server using Code Mode in isolated Workers; medium findings are strictly build/test scripts outside the Worker runtime."
+  }
+}

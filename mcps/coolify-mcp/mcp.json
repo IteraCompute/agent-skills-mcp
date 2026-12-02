@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "coolify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@masonator/coolify-mcp@3.10.1"
+      ],
+      "env": {
+        "COOLIFY_BASE_URL": "https://your-coolify-instance.example.com",
+        "COOLIFY_ACCESS_TOKEN": "your-coolify-api-token"
+      }
+    }
+  }
+}

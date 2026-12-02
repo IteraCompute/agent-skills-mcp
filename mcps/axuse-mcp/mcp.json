@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "axuse": {
+      "command": "node",
+      "args": [
+        "/path/to/axuse/src/cli.js",
+        "mcp"
+      ]
+    }
+  }
+}

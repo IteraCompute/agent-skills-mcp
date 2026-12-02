@@ -5,7 +5,7 @@
 [IteraCompute](https://github.com/IteraCompute)가 매일 선별하고 보안 감사를 수행하는 고평점 **AI Agent Skills** 및 **Model Context Protocol (MCP) 서버** 공개 디렉터리입니다. 누구나 자유롭게 클론, 다운로드, Issue 추천 및 PR 제출을 할 수 있습니다.
 
 <!-- CATALOG:STATS:START -->
-**실시간 수록 현황**: 보안 감사 완료 Skills `422`개 · MCP Servers `105`개 · 활성 세부 카테고리 `63`개 (전체 등록 `65`개 · 자동 확장 지원)
+**실시간 수록 현황**: 보안 감사 완료 Skills `422`개 · MCP Servers `163`개 · 활성 세부 카테고리 `67`개 (전체 등록 `70`개 · 자동 확장 지원)
 <!-- CATALOG:STATS:END -->
 
 > **보안 최우선 원칙**: 모든 Skill과 MCP 서버는 **고정된 업스트림 커밋/버전** 기준으로 정적 보안 스캔(`scripts/security_preflight.py`)과 AI 코드 라인별 감사를 모두 통과하고, 메인테이너의 검토를 거친 뒤에만 `main`에 병합됩니다.
@@ -1018,7 +1018,7 @@ _사업 계획 수립, 초기 운영 프로세스, SOP, 공급업체 소싱, 가
 [↑ Agent Skills 분류 목차로 돌아가기](#catalog-skills)
 
 <details>
-<summary>추가 등록된 세부 카테고리 (13개 대기 중 — 펼쳐서 보기 및 추천)</summary>
+<summary>추가 등록된 세부 카테고리 (18개 대기 중 — 펼쳐서 보기 및 추천)</summary>
 
 새 항목은 보안 감사를 통과하면 해당 세부 카테고리에 자동 반영됩니다. 적합한 분류가 없으면 `catalog/categories.json`에 새 세부 카테고리를 추가하거나 [Issue로 추천](https://github.com/IteraCompute/agent-skills-mcp/issues/new?template=recommend-skill-mcp.yml)해 주세요.
 
@@ -1035,6 +1035,11 @@ _사업 계획 수립, 초기 운영 프로세스, SOP, 공급업체 소싱, 가
 - calc **과학 및 공학 계산** (`scientific-engineering-computing`) — 과학 기술 계산, 수치 시뮬레이션, MATLAB/Simulink 자동화 및 공학 연산 도구.
 - land **정부 및 공공 오픈데이터** (`government-public-data`) — 정부 공공데이터, 입법·사법 정보, 행정 투명성, 통계 및 공공기관 API.
 - spar **멀티모달 미디어 생성** (`multimodal-media-generation`) — 음성 합성, 보이스 클로닝, 이미지 생성 및 영상 제작을 통합한 멀티모달 미디어 생성 도구입니다.
+- home **스마트 홈·IoT·네트워크 장비** (`smart-home-iot`) — 스마트 홈 자동화, IoT 디바이스 허브, 물리 보안 컨트롤러 및 로컬 네트워크 장비 관리.
+- glob **OSINT 및 글로벌 인텔리전스** (`osint-global-intelligence`) — 공개 출처 정보(OSINT), 지정학적 리스크 모니터링, 국방·항공·해상 추적, 재난 경보 및 다중 도메인 상황 인식.
+- Pane **CMS 및 웹사이트 빌더** (`cms-website-management`) — WordPress, Elementor, 헤드리스 CMS, 페이지 빌더 및 웹사이트 콘텐츠·플러그인·테마 관리.
+- Draf **3D 모델링 및 CAD** (`3d-modeling-cad`) — 2D/3D CAD 설계, 파라메트릭 모델링, AutoCAD/GstarCAD/ZWCAD 자동화 및 기술 도면 워크플로.
+- Brie **CRM 및 영업 운영** (`crm-sales-ops`) — 고객 관계 관리(CRM), 영업 파이프라인, 리드, 연락처, 계정, 청구서 발행 및 캠페인 운영 워크플로.
 
 </details>
 <!-- CATALOG:SKILLS:END -->
@@ -1052,41 +1057,48 @@ _사업 계획 수립, 초기 운영 프로세스, SOP, 공급업체 소싱, 가
 - [🏗️ 아키텍처 설계 및 기획 (`2`)](#mcps-architecture-planning) — 요구사항 정리, 브레인스토밍, 시스템 설계 및 구현 계획 수립.
 - [🐛 디버깅 및 테스트 검증 (`1`)](#mcps-debugging-testing) — 근본 원인 분석, 테스트 주도 개발, 불안정 테스트 추적 및 품질 검증.
 - [🔍 코드 리뷰 및 리팩토링 (`1`)](#mcps-code-review-refactoring) — PR 리뷰, 구조 리팩토링, 성능 최적화 및 유지보수성 개선.
-- [🎨 프론트엔드 및 UI 엔지니어링 (`7`)](#mcps-frontend-ui-design) — 웹/모바일 UI 구축, 디자인 시스템, 접근성 및 인터랙티브 프로토타입.
-- [🌐 브라우저 자동화 (`6`)](#mcps-browser-automation) — 브라우저 제어, DOM 탐색, 폼 자동화 및 E2E 워크플로우.
-- [🔎 웹 검색 및 스크래핑 (`12`)](#mcps-web-search-scraping) — 웹 검색, 마크다운 추출, 사이트 크롤링 및 구조화 데이터 수집.
-- [🎬 영상 제작 및 편집 (`2`)](#mcps-video-creation) — AI 영상 생성, 스토리보드 작성, FFmpeg 편집, 자막 및 숏폼 제작 워크플로우.
-- [🖼️ 이미지 생성 및 비주얼 에셋 (`3`)](#mcps-image-generation-design) — AI 이미지 생성, 다이어그램/SVG 렌더링 및 비주얼 에셋 처리.
+- [🎨 프론트엔드 및 UI 엔지니어링 (`8`)](#mcps-frontend-ui-design) — 웹/모바일 UI 구축, 디자인 시스템, 접근성 및 인터랙티브 프로토타입.
+- [🌐 브라우저 자동화 (`8`)](#mcps-browser-automation) — 브라우저 제어, DOM 탐색, 폼 자동화 및 E2E 워크플로우.
+- [🔎 웹 검색 및 스크래핑 (`16`)](#mcps-web-search-scraping) — 웹 검색, 마크다운 추출, 사이트 크롤링 및 구조화 데이터 수집.
+- [🎬 영상 제작 및 편집 (`5`)](#mcps-video-creation) — AI 영상 생성, 스토리보드 작성, FFmpeg 편집, 자막 및 숏폼 제작 워크플로우.
+- [🖼️ 이미지 생성 및 비주얼 에셋 (`4`)](#mcps-image-generation-design) — AI 이미지 생성, 다이어그램/SVG 렌더링 및 비주얼 에셋 처리.
 - [🎙️ 오디오·음성 및 음악 (`1`)](#mcps-audio-speech-music) — 음성 인식(STT), 음성 합성(TTS), 팟캐스트 편집 및 오디오 처리.
-- [📝 문서 작성 및 퍼블리싱 (`3`)](#mcps-document-writing-publishing) — PDF/DOCX/PPTX/XLSX 처리, 기술 문서 작성, 번역 및 콘텐츠 발행.
-- [📚 지식 베이스 및 협업 (`4`)](#mcps-knowledge-base-notes) — 위키, 노트, 캘린더, 이메일, 메신저 등 팀 협업 도구 연동.
-- [📊 데이터 분석 및 시각화 (`3`)](#mcps-data-analysis-visualization) — 탐색적 데이터 분석, BI 대시보드, 통계 리포팅 및 차트 시각화.
-- [🗄️ 데이터베이스 및 스토리지 (`4`)](#mcps-database-storage) — SQL/NoSQL DB, 벡터 스토어, 오브젝트 스토리지 및 클라우드 드라이브.
-- [☁️ DevOps 및 클라우드 인프라 (`5`)](#mcps-devops-cloud-infra) — 컨테이너, Kubernetes, 클라우드/엣지 플랫폼, 모니터링 및 배포 도구.
+- [📝 문서 작성 및 퍼블리싱 (`5`)](#mcps-document-writing-publishing) — PDF/DOCX/PPTX/XLSX 처리, 기술 문서 작성, 번역 및 콘텐츠 발행.
+- [📚 지식 베이스 및 협업 (`8`)](#mcps-knowledge-base-notes) — 위키, 노트, 캘린더, 이메일, 메신저 등 팀 협업 도구 연동.
+- [📊 데이터 분석 및 시각화 (`4`)](#mcps-data-analysis-visualization) — 탐색적 데이터 분석, BI 대시보드, 통계 리포팅 및 차트 시각화.
+- [🗄️ 데이터베이스 및 스토리지 (`6`)](#mcps-database-storage) — SQL/NoSQL DB, 벡터 스토어, 오브젝트 스토리지 및 클라우드 드라이브.
+- [☁️ DevOps 및 클라우드 인프라 (`13`)](#mcps-devops-cloud-infra) — 컨테이너, Kubernetes, 클라우드/엣지 플랫폼, 모니터링 및 배포 도구.
 - [🌿 Git 및 프로젝트 관리 (`3`)](#mcps-git-project-management) — GitHub/GitLab 워크플로우, 이슈 트래커, 스프린트 및 릴리스 관리.
-- [🛡️ 보안 스캔 및 컴플라이언스 감사 (`3`)](#mcps-security-compliance-audit) — 정적 보안 분석, 공급망 감사, 시크릿 탐지 및 취약점 점검.
-- [📈 금융 리서치 및 시장 분석 (`3`)](#mcps-finance-research-quant) — 재무제표 분석, 밸류에이션, 시장 데이터 조회 및 투자 리서치.
-- [work 에이전트 워크플로우 및 오케스트레이션 (`4`)](#mcps-agent-workflow-orchestration) — 스킬 라우팅 규칙, 멀티 하네스 도구 매핑 및 에이전트 실행 오케스트레이션.
+- [🛡️ 보안 스캔 및 컴플라이언스 감사 (`4`)](#mcps-security-compliance-audit) — 정적 보안 분석, 공급망 감사, 시크릿 탐지 및 취약점 점검.
+- [📈 금융 리서치 및 시장 분석 (`8`)](#mcps-finance-research-quant) — 재무제표 분석, 밸류에이션, 시장 데이터 조회 및 투자 리서치.
+- [work 에이전트 워크플로우 및 오케스트레이션 (`7`)](#mcps-agent-workflow-orchestration) — 스킬 라우팅 규칙, 멀티 하네스 도구 매핑 및 에이전트 실행 오케스트레이션.
 - [plug MCP 서버 개발 (`4`)](#mcps-mcp-server-development) — Model Context Protocol(MCP) 서버 설계, SDK 구현, 스키마 검증 및 평가 하네스 구축을 위한 스킬.
-- [smar 모바일 앱 개발 (`3`)](#mcps-mobile-app-development) — iOS, Android, React Native, Expo 등 모바일 앱 개발 및 성능 최적화.
-- [book 학술 연구 및 논문 (`2`)](#mcps-academic-research-papers) — 학술 논문 검색, arXiv·PDF·Markdown 읽기, 인용 메타데이터 조회 및 연구 문헌 워크플로.
+- [smar 모바일 앱 개발 (`6`)](#mcps-mobile-app-development) — iOS, Android, React Native, Expo 등 모바일 앱 개발 및 성능 최적화.
+- [book 학술 연구 및 논문 (`3`)](#mcps-academic-research-papers) — 학술 논문 검색, arXiv·PDF·Markdown 읽기, 인용 메타데이터 조회 및 연구 문헌 워크플로.
+- [cred 결제 및 전자상거래 (`1`)](#mcps-payment-ecommerce) — 결제 처리, 청구 및 과금, 체크아웃, 마켓플레이스 정산, KYC 인증 및 전자상거래 수익 워크플로.
 - [tren 마케팅 및 그로스 (`1`)](#mcps-marketing-growth) — B2B 아웃바운드, 커뮤니티 주도 성장, 경쟁사 분석, SEO, 카피라이팅 및 그로스 마케팅 워크플로입니다.
 - [serv 백엔드 및 API 개발 (`1`)](#mcps-backend-api-development) — 백엔드 서비스 스캐폴딩, REST/GraphQL API 설계, 라우팅, 유효성 검증 및 서버 측 프레임워크 패턴.
 - [hard OS 및 시스템 유틸리티 (`1`)](#mcps-os-system-utilities) — 로컬 OS 진단, 디스크 용량 분석, 캐시 정리 및 데스크톱 유지보수 도구입니다.
-- [shar 소셜 미디어 및 콘텐츠 배포 (`1`)](#mcps-social-media-marketing) — 소셜 미디어 계정 관리, 동영상·게시물 업로드, 예약 발행 및 크리에이터 콘텐츠 배포 워크플로.
+- [shar 소셜 미디어 및 콘텐츠 배포 (`3`)](#mcps-social-media-marketing) — 소셜 미디어 계정 관리, 동영상·게시물 업로드, 예약 발행 및 크리에이터 콘텐츠 배포 워크플로.
+- [cpu 시스템 프로그래밍 (`1`)](#mcps-systems-programming) — 저수준 시스템 프로그래밍, 모던 C/C++ 및 네이티브 코드, 메모리 관리, SIMD, 동시성, 네이티브 빌드 도구를 다룹니다.
 - [shie 모의해킹 및 레드팀 (`2`)](#mcps-penetration-testing) — 인가된 모의해킹, 레드팀 방법론, 공격 보안 도구 가이드 및 적대적 시뮬레이션을 다룹니다.
 - [Sear SEO 및 그로스 마케팅 (`1`)](#mcps-seo-growth-marketing) — 키워드 리서치, 순위 추적, 기술 SEO 감사, Search Console 분석 및 유료/자연 검색 최적화.
-- [📣 디지털 마케팅 및 유료 광고 (`1`)](#mcps-digital-marketing-ads) — Google, Meta 등 퍼포먼스 마케팅 플랫폼을 위한 광고 계정 구조 점검, 광고 문구 변형 생성, 확장 소재 감사 및 A/B 테스트 분석.
-- [fold 로컬 파일 시스템 작업 (`1`)](#mcps-local-filesystem-ops) — 샌드박스된 로컬 파일 시스템 읽기, 쓰기, 편집, 디렉터리 탐색 및 경로 제한 파일 관리 도구.
-- [brai 에이전트 메모리 및 지식 그래프 (`5`)](#mcps-agent-memory-context) — 지속적인 AI 어시스턴트 메모리, 지식 그래프, 엔티티-관계 저장소 및 세션 간 컨텍스트 유지 도구.
+- [📣 디지털 마케팅 및 유료 광고 (`2`)](#mcps-digital-marketing-ads) — Google, Meta 등 퍼포먼스 마케팅 플랫폼을 위한 광고 계정 구조 점검, 광고 문구 변형 생성, 확장 소재 감사 및 A/B 테스트 분석.
+- [rock 스타트업 및 사업 검증 (`1`)](#mcps-startup-business-validation) — 시장 공백 분석, 고객 수요 검증, 오퍼 설계 및 출시(GTM) 계획 수립.
+- [fold 로컬 파일 시스템 작업 (`3`)](#mcps-local-filesystem-ops) — 샌드박스된 로컬 파일 시스템 읽기, 쓰기, 편집, 디렉터리 탐색 및 경로 제한 파일 관리 도구.
+- [brai 에이전트 메모리 및 지식 그래프 (`6`)](#mcps-agent-memory-context) — 지속적인 AI 어시스턴트 메모리, 지식 그래프, 엔티티-관계 저장소 및 세션 간 컨텍스트 유지 도구.
 - [Cloc 시간 및 시간대 유틸리티 (`1`)](#mcps-time-timezone-utilities) — 현재 시각 조회, 날짜/시간 계산 및 IANA 시간대 변환 유틸리티입니다.
-- [bina 리버스 엔지니어링 및 바이너리 분석 (`7`)](#mcps-reverse-engineering) — 네이티브 실행 파일의 디스어셈블리, 디컴파일, 펌웨어 분석, 디버깅 및 리버스 엔지니어링 워크플로입니다.
+- [bina 리버스 엔지니어링 및 바이너리 분석 (`10`)](#mcps-reverse-engineering) — 네이티브 실행 파일의 디스어셈블리, 디컴파일, 펌웨어 분석, 디버깅 및 리버스 엔지니어링 워크플로입니다.
 - [cpu EDA 및 PCB 설계 (`1`)](#mcps-eda-pcb-design) — 전자 설계 자동화(EDA), 회로도 작성, PCB 레이아웃, 배선, DRC/ERC 검증 및 하드웨어 CAD 워크플로.
 - [scal 법령·판례 리서치 (`1`)](#mcps-legal-research-law) — 법령 조회, 판례 검색, 규제 준수 리서치 및 법률 인용 검증 워크플로.
 - [trai 여행 및 교통 (`1`)](#mcps-travel-transportation) — 철도·항공·대중교통 시간표, 승차권 조회, 환승 경로 탐색 및 여행 검색 워크플로.
-- [Game 게임 개발 및 3D 엔진 (`2`)](#mcps-game-development) — 게임 엔진 연동, 씬 및 에셋 자동화, 셰이더/머티리얼 파이프라인, 인터랙티브 3D 런타임 도구.
+- [Game 게임 개발 및 3D 엔진 (`3`)](#mcps-game-development) — 게임 엔진 연동, 씬 및 에셋 자동화, 셰이더/머티리얼 파이프라인, 인터랙티브 3D 런타임 도구.
 - [calc 과학 및 공학 계산 (`1`)](#mcps-scientific-engineering-computing) — 과학 기술 계산, 수치 시뮬레이션, MATLAB/Simulink 자동화 및 공학 연산 도구.
 - [land 정부 및 공공 오픈데이터 (`1`)](#mcps-government-public-data) — 정부 공공데이터, 입법·사법 정보, 행정 투명성, 통계 및 공공기관 API.
+- [glob OSINT 및 글로벌 인텔리전스 (`1`)](#mcps-osint-global-intelligence) — 공개 출처 정보(OSINT), 지정학적 리스크 모니터링, 국방·항공·해상 추적, 재난 경보 및 다중 도메인 상황 인식.
+- [Pane CMS 및 웹사이트 빌더 (`1`)](#mcps-cms-website-management) — WordPress, Elementor, 헤드리스 CMS, 페이지 빌더 및 웹사이트 콘텐츠·플러그인·테마 관리.
+- [Draf 3D 모델링 및 CAD (`1`)](#mcps-3d-modeling-cad) — 2D/3D CAD 설계, 파라메트릭 모델링, AutoCAD/GstarCAD/ZWCAD 자동화 및 기술 도면 워크플로.
+- [Brie CRM 및 영업 운영 (`1`)](#mcps-crm-sales-ops) — 고객 관계 관리(CRM), 영업 파이프라인, 리드, 연락처, 계정, 청구서 발행 및 캠페인 운영 워크플로.
 
 <a id="mcps-architecture-planning"></a>
 #### 🏗️ 아키텍처 설계 및 기획 (2)
@@ -1123,7 +1135,7 @@ _PR 리뷰, 구조 리팩토링, 성능 최적화 및 유지보수성 개선._
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-frontend-ui-design"></a>
-#### 🎨 프론트엔드 및 UI 엔지니어링 (7)
+#### 🎨 프론트엔드 및 UI 엔지니어링 (8)
 
 _웹/모바일 UI 구축, 디자인 시스템, 접근성 및 인터랙티브 프로토타입._
 
@@ -1136,11 +1148,12 @@ _웹/모바일 UI 구축, 디자인 시스템, 접근성 및 인터랙티브 프
 | [Figma MCP Server (공식 가이드·원격 MCP)](mcps/mcp-server-guide) | Figma 디자인 컨텍스트, 변수 및 컴포넌트 정보를 AI 에이전트에 직접 연결하는 공식 원격 Streamable HTTP MCP 서버입니다. | `NOASSERTION` | 2,252 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-guide` |
 | [Figwright MCP](mcps/figwright-mcp) | 로컬 Figma 플러그인과 연동해 디자인을 코드로 변환하고 캔버스를 양방향으로 편집하는 무료 MCP 서버입니다. | `MIT` | 1,615 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/figwright-mcp` |
 | [Figma MCP Bridge](mcps/figma-mcp-bridge) | 로컬 WebSocket으로 실시간 Figma 및 FigJam 문서 데이터를 스트리밍하여 REST API 요청 제한을 우회하는 플러그인 및 MCP 서버입니다. | `MIT` | 981 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/figma-mcp-bridge` |
+| [Next.js DevTools MCP](mcps/next-devtools-mcp) | 실행 중인 Next.js 16+ 개발 서버에 연결해 실시간 오류, 라우트, 로그 및 버전별 문서를 조회하는 공식 MCP 서버입니다. | `MIT` | 836 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/next-devtools-mcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-browser-automation"></a>
-#### 🌐 브라우저 자동화 (6)
+#### 🌐 브라우저 자동화 (8)
 
 _브라우저 제어, DOM 탐색, 폼 자동화 및 E2E 워크플로우._
 
@@ -1152,11 +1165,13 @@ _브라우저 제어, DOM 탐색, 폼 자동화 및 E2E 워크플로우._
 | [BrowserTools MCP](mcps/browser-tools-mcp) | 로그인된 Chrome 세션의 콘솔 로그, 네트워크 요청, 스크린샷 및 Lighthouse 감사를 스트리밍하는 MCP 서버 및 브라우저 확장 프로그램. | `MIT` | 7,347 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/browser-tools-mcp` |
 | [Stealth Browser MCP](mcps/stealth-browser-mcp) | nodriver 및 CDP 기반 스텔스 Chrome 브라우저 자동화 MCP 서버. DOM 복제, 네트워크 인터셉트, 동적 훅을 지원합니다. | `MIT` | 3,403 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/stealth-browser-mcp` |
 | [Ui.Vision RPA MCP 서버](mcps/rpa-mcp) | OCR, 이미지 인식, JS 매크로 및 마우스/키보드 입력으로 브라우저와 데스크톱을 자동화하는 Ui.Vision MCP 브리지입니다. | `AGPL-family` | 2,114 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/rpa-mcp` |
+| [Browser Use MCP 서버](mcps/browser-use-mcp-server) | browser-use, Playwright 및 OpenAI 모델을 사용해 AI 에이전트가 웹 브라우저를 자동 제어할 수 있는 MCP 서버(SSE/stdio 지원)입니다. | `MIT` | 849 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/browser-use-mcp-server` |
+| [axuse MCP](mcps/axuse-mcp) | 스크린샷 대신 CDP와 접근성 트리를 사용해 브라우저 및 데스크톱을 제어하는 무의존성 Node.js MCP 서버입니다. | `NOASSERTION` | 815 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/axuse-mcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-web-search-scraping"></a>
-#### 🔎 웹 검색 및 스크래핑 (12)
+#### 🔎 웹 검색 및 스크래핑 (16)
 
 _웹 검색, 마크다운 추출, 사이트 크롤링 및 구조화 데이터 수집._
 
@@ -1173,24 +1188,31 @@ _웹 검색, 마크다운 추출, 사이트 크롤링 및 구조화 데이터 �
 | [Brave Search MCP Server](mcps/brave-search-mcp-server) | Brave Search API를 통해 웹·로컬·뉴스·이미지·동영상 검색, LLM 컨텍스트 및 Answers 기능을 제공하는 공식 MCP 서버입니다. | `MIT` | 1,604 | `PASS` (2026-12-02) | `mcps/brave-search-mcp-server` |
 | [DuckDuckGo MCP Server](mcps/duckduckgo-mcp-server) | 속도 제한과 SSRF 보호 기능을 갖추고 DuckDuckGo 웹 검색 및 페이지 텍스트·Markdown 추출을 제공하는 MCP 서버입니다. | `MIT` | 1,598 | `PASS` (2026-12-02) | `mcps/duckduckgo-mcp-server` |
 | [SearXNG MCP 서버](mcps/mcp-searxng) | SSRF 보호 기능을 갖추고 SearXNG 기반 웹 검색, 페이지네이션 및 URL/PDF 콘텐츠 추출을 제공하는 개인정보 보호형 MCP 서버입니다. | `MIT` | 1,400 | `PASS` (2026-12-02) | `mcps/mcp-searxng` |
+| [search2ai MCP](mcps/search2ai-mcp) | 웹 검색, 뉴스, 페이지 크롤링을 폴백 체인으로 통합 제공하는 셀프 호스팅 검색 게이트웨이 MCP 서버입니다. | `MIT` | 1,289 | `PASS` (2026-12-02) | `mcps/search2ai-mcp` |
 | [Ref Tools MCP](mcps/ref-tools-mcp) | 공개 및 비공개 라이브러리·API 문서를 토큰 효율적으로 검색하고 Markdown으로 읽어오는 MCP 서버. | `MIT` | 1,188 | `PASS` (2026-12-02) | `mcps/ref-tools-mcp` |
+| [RedNote(샤오홍슈) MCP 서버](mcps/rednote-mcp) | Playwright를 통해 샤오홍슈(RedNote) 게시물 검색, 본문 및 댓글 조회를 지원하는 MCP 서버입니다. | `MIT` | 1,136 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/rednote-mcp` |
+| [EveryInfra 원격 MCP 및 플러그인](mcps/everyinfra-agent-plugins-mcp) | TikTok, Instagram, Amazon, 샤오홍슈 등 100여 개 플랫폼의 구조화 데이터 스크래핑과 웹 검색, CAPTCHA 해제를 제공하는 원격 MCP 서버입니다. | `Apache-2.0` | 1,116 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/everyinfra-agent-plugins-mcp` |
+| [x-reader MCP 서버](mcps/x-reader-mcp) | X, YouTube, Bilibili, Telegram, RSS 및 웹페이지를 구조화된 소스로 읽어 증거 상태를 반환하는 범용 MCP 서버입니다. | `MIT` | 996 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/x-reader-mcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-video-creation"></a>
-#### 🎬 영상 제작 및 편집 (2)
+#### 🎬 영상 제작 및 편집 (5)
 
 _AI 영상 생성, 스토리보드 작성, FFmpeg 편집, 자막 및 숏폼 제작 워크플로우._
 
 | 이름 | 요약 | 라이선스 | Stars | 보안 감사 | 경로 |
 | --- | --- | --- | ---: | --- | --- |
+| [Adobe Premiere Pro MCP](mcps/adobe-premiere-pro-mcp) | 로컬 MCP 서버와 CEP 브리지를 통해 Adobe Premiere Pro에서 프로젝트 조회, 타임라인 편집, 오디오 처리 및 내보내기를 283개 도구로 자동화합니다. | `MIT` | 974 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/adobe-premiere-pro-mcp` |
 | [After Effects MCP Server](mcps/after-effects-mcp) | 로컬 ExtendScript 패널 브리지를 통해 Adobe After Effects의 컴포지션, 레이어, 키프레임 및 이펙트를 제어하는 MCP 서버입니다. | `MIT` | 971 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/after-effects-mcp` |
 | [Flow MCP (Google Flow 자동화)](mcps/flow-mcp) | Chrome CDP로 Google Flow를 제어해 AI 영상/이미지 생성, 로컬 내레이션 및 FFmpeg 편집을 수행하는 로컬 MCP 서버. | `NOASSERTION` | 912 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/flow-mcp` |
+| [Manim MCP Server](mcps/manim-mcp-server) | Manim 애니메이션 Python 코드를 실행해 수학·과학 시각화 영상을 생성하는 경량 stdio MCP 서버입니다. | `MIT` | 664 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/manim-mcp-server` |
+| [YouTube Transcript MCP Server](mcps/mcp-server-youtube-transcript) | YouTube 동영상 자막 추출 및 광고 구간 필터링, 선택적 TwelveLabs 영상 분석을 지원하는 MCP 서버입니다. | `MIT` | 610 | `PASS` (2026-12-02) | `mcps/mcp-server-youtube-transcript` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-image-generation-design"></a>
-#### 🖼️ 이미지 생성 및 비주얼 에셋 (3)
+#### 🖼️ 이미지 생성 및 비주얼 에셋 (4)
 
 _AI 이미지 생성, 다이어그램/SVG 렌더링 및 비주얼 에셋 처리._
 
@@ -1199,6 +1221,7 @@ _AI 이미지 생성, 다이어그램/SVG 렌더링 및 비주얼 에셋 처리.
 | [Next AI Draw.io MCP](mcps/next-ai-draw-io-mcp) | 실시간 브라우저 미리보기, 버전 기록 및 클라우드 아이콘을 지원하는 draw.io 다이어그램 생성·편집 MCP 서버입니다. | `Apache-2.0` | 37,294 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/next-ai-draw-io-mcp` |
 | [MeiGen AI Design MCP](mcps/meigen-ai-design-mcp) | OAuth 또는 API 키로 MeiGen 호스팅 서비스에 연결해 레퍼런스 탐색과 AI 이미지·영상 생성을 지원하는 MCP 브리지입니다. | `MIT` | 1,814 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/meigen-ai-design-mcp` |
 | [Draw.io MCP 서버](mcps/drawio-mcp-server) | Draw.io(diagrams.net) 순서도, 아키텍처 다이어그램 및 Mermaid 차트를 생성·검사·내보내기하는 내장 에디터 포함 MCP 서버입니다. | `MIT` | 1,505 | `PASS` (2026-12-02) | `mcps/drawio-mcp-server` |
+| [Aseprite MCP 서버](mcps/aseprite-mcp) | 123개 도구와 시각 피드백으로 Aseprite 픽셀 아트 및 스프라이트 애니메이션을 제어하는 Python MCP 서버입니다. | `MIT` | 1,092 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/aseprite-mcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
@@ -1214,7 +1237,7 @@ _음성 인식(STT), 음성 합성(TTS), 팟캐스트 편집 및 오디오 처�
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-document-writing-publishing"></a>
-#### 📝 문서 작성 및 퍼블리싱 (3)
+#### 📝 문서 작성 및 퍼블리싱 (5)
 
 _PDF/DOCX/PPTX/XLSX 처리, 기술 문서 작성, 번역 및 콘텐츠 발행._
 
@@ -1223,11 +1246,13 @@ _PDF/DOCX/PPTX/XLSX 처리, 기술 문서 작성, 번역 및 콘텐츠 발행._
 | [Excel MCP 서버](mcps/excel-mcp-server) | Microsoft Excel 없이 수식, 차트, 피벗 테이블이 포함된 통합 문서를 생성·편집하는 Python MCP 서버. | `MIT` | 4,394 | `PASS` (2026-12-02) | `mcps/excel-mcp-server` |
 | [kordoc MCP](mcps/kordoc-mcp) | HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로 변환하고 HWPX 생성·양식 채우기·문서 비교·렌더링을 수행하는 MCP 서버. | `MIT` | 3,203 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/kordoc-mcp` |
 | [Markdownify MCP 서버](mcps/markdownify-mcp) | PDF, 이미지, 오디오, Office 문서, 웹페이지, YouTube 자막 및 Git 저장소를 Markdown으로 변환하는 MCP 서버. | `MIT` | 3,008 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/markdownify-mcp` |
+| [anymd MCP 서버](mcps/anymd-mcp) | PDF, Office, EPUB, HTML, 이미지 OCR, 오디오·비디오를 로컬에서 Markdown으로 변환하는 고속 Rust MCP 서버입니다. | `MIT` | 1,084 | `PASS` (2026-12-02) | `mcps/anymd-mcp` |
+| [Excel MCP 서버](mcps/negokaz-excel-mcp-server) | Microsoft Excel 파일의 값, 수식, 서식, 표를 읽고 쓰며 Windows 실시간 편집·캡처를 지원하는 Go 기반 MCP 서버입니다. | `MIT` | 1,047 | `PASS` (2026-12-02) | `mcps/negokaz-excel-mcp-server` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-knowledge-base-notes"></a>
-#### 📚 지식 베이스 및 협업 (4)
+#### 📚 지식 베이스 및 협업 (8)
 
 _위키, 노트, 캘린더, 이메일, 메신저 등 팀 협업 도구 연동._
 
@@ -1236,12 +1261,16 @@ _위키, 노트, 캘린더, 이메일, 메신저 등 팀 협업 도구 연동._
 | [Google Workspace MCP 서버](mcps/google-workspace-mcp) | Gmail, Drive, Calendar, Docs, Sheets, Slides, Chat 등을 OAuth로 제어하는 종합 Google Workspace MCP 서버. | `MIT` | 3,612 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/google-workspace-mcp` |
 | [Slack MCP 서버](mcps/slack-mcp-server) | stdio/SSE/HTTP, OAuth 및 세션 토큰, 스마트 히스토리 조회, DM, 검색, 안전 제어 메시지 전송을 지원하는 Go 기반 Slack MCP 서버입니다. | `MIT` | 1,909 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/slack-mcp-server` |
 | [Arkon MCP 서버](mcps/arkon-mcp) | 사내 문서를 RBAC, OAuth 2.1 및 pgvector 시맨틱 검색을 갖춘 권한 범위별 위키로 컴파일해 제공하는 셀프 호스팅 엔터프라이즈 지식 허브 겸 FastMCP 서버입니다. | `NOASSERTION` | 1,533 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/arkon-mcp` |
+| [Microsoft 365 MCP 서버](mcps/ms-365-mcp-server) | Microsoft Graph API를 통해 Outlook, 캘린더, OneDrive, Teams, SharePoint 등 Microsoft 365 서비스와 연동하는 MCP 서버입니다. | `MIT` | 1,184 | `PASS` (2026-12-02) | `mcps/ms-365-mcp-server` |
+| [ChatSum MCP 서버](mcps/mcp-server-chatsum) | 로컬 SQLite 채팅 로그 데이터베이스에서 메시지를 조회하고 요약하는 TypeScript MCP 서버입니다. | `NOASSERTION` | 1,028 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-chatsum` |
 | [Notion MCP 서버](mcps/mcp-notion-server) | 페이지 읽기/편집, 스키마 기반 데이터 소스 조회 및 대화형 MCP Apps를 지원하는 Notion API MCP 서버. | `MIT` | 926 | `PASS` (2026-12-02) | `mcps/mcp-notion-server` |
+| [LINE Bot MCP 서버](mcps/line-bot-mcp-server) | AI 에이전트와 LINE 공식 계정을 연동하는 공식 LINE Messaging API MCP 서버로, 텍스트/Flex 메시지 전송, 리치 메뉴 관리, 프로필 및 팔로워 조회를 지원합니다. | `Apache-2.0` | 809 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/line-bot-mcp-server` |
+| [Obsidian MCP Server](mcps/obsidian-mcp-server) | Local REST API 플러그인을 통해 Obsidian 노트 읽기/쓰기, 검색, 프런트매터 및 태그 편집과 폴더별 권한 제어를 제공하는 MCP 서버입니다. | `Apache-2.0` | 722 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/obsidian-mcp-server` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-data-analysis-visualization"></a>
-#### 📊 데이터 분석 및 시각화 (3)
+#### 📊 데이터 분석 및 시각화 (4)
 
 _탐색적 데이터 분석, BI 대시보드, 통계 리포팅 및 차트 시각화._
 
@@ -1250,11 +1279,12 @@ _탐색적 데이터 분석, BI 대시보드, 통계 리포팅 및 차트 시각
 | [AntV 차트 MCP 서버](mcps/mcp-server-chart) | stdio, SSE, Streamable HTTP로 26종 이상의 차트, 다이어그램, 피벗 테이블, 지도를 생성하는 AntV MCP 서버. | `MIT` | 4,423 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-chart` |
 | [data.gouv.fr MCP 서버](mcps/datagouv-mcp) | 프랑스 국가 오픈데이터 플랫폼 data.gouv.fr의 데이터셋 검색, 표 데이터 조회, OpenAPI 명세 확인을 지원하는 공식 MCP 서버입니다. | `MIT` | 1,644 | `PASS` (2026-12-02) | `mcps/datagouv-mcp` |
 | [Jupyter MCP Server](mcps/jupyter-mcp-server) | AI 에이전트가 Jupyter Notebook을 실시간으로 제어하고 셀 편집, 코드 실행 및 샌드박스 확장을 수행할 수 있는 MCP 서버. | `BSD-3-Clause` | 1,336 | `PASS` (2026-12-02) | `mcps/jupyter-mcp-server` |
+| [dbt MCP Server](mcps/dbt-mcp) | dbt Core, Fusion 및 Platform과 연동해 SQL 실행, Semantic Layer 질의, 리니지 탐색을 지원하는 공식 MCP 서버입니다. | `Apache-2.0` | 626 | `PASS` (2026-12-02) | `mcps/dbt-mcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-database-storage"></a>
-#### 🗄️ 데이터베이스 및 스토리지 (4)
+#### 🗄️ 데이터베이스 및 스토리지 (6)
 
 _SQL/NoSQL DB, 벡터 스토어, 오브젝트 스토리지 및 클라우드 드라이브._
 
@@ -1264,11 +1294,13 @@ _SQL/NoSQL DB, 벡터 스토어, 오브젝트 스토리지 및 클라우드 드�
 | [MySQL MCP Server (@benborla29/mcp-server-mysql)](mcps/mcp-server-mysql) | 기본 읽기 전용 모드, 스키마별 권한 제어, PII 마스킹 및 원격 HTTP 모드를 지원하는 MySQL MCP 서버입니다. | `MIT` | 2,232 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-mysql` |
 | [pg-aiguide MCP Server](mcps/pg-aiguide-mcp) | PostgreSQL, TimescaleDB, PostGIS 공식 문서 시맨틱 검색과 엄선된 Postgres 모범 사례 스킬을 제공하는 TigerData MCP 서버입니다. | `Apache-2.0` | 1,890 | `PASS` (2026-12-02) | `mcps/pg-aiguide-mcp` |
 | [MySQL MCP 서버](mcps/mysql-mcp-server) | STDIO 또는 SSE를 통해 안전한 MySQL 데이터베이스 탐색, 스키마 조회, 데이터 샘플링 및 SQL 실행을 지원하는 MCP 서버입니다. | `MIT` | 1,423 | `PASS` (2026-12-02) | `mcps/mysql-mcp-server` |
+| [MongoDB MCP 서버](mcps/mongodb-mcp-server) | MongoDB 데이터베이스 및 MongoDB Atlas 클러스터에 연결하여 조회와 관리를 수행하는 공식 MCP 서버입니다. | `Apache-2.0` | 1,168 | `PASS` (2026-12-02) | `mcps/mongodb-mcp-server` |
+| [Neon MCP Server](mcps/mcp-server-neon) | 자연어로 Neon 프로젝트, 브랜치, Postgres SQL 실행, 스키마 마이그레이션 및 튜닝을 관리할 수 있는 Neon 공식 Streamable HTTP MCP 서버입니다. | `MIT` | 667 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-neon` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-devops-cloud-infra"></a>
-#### ☁️ DevOps 및 클라우드 인프라 (5)
+#### ☁️ DevOps 및 클라우드 인프라 (13)
 
 _컨테이너, Kubernetes, 클라우드/엣지 플랫폼, 모니터링 및 배포 도구._
 
@@ -1278,7 +1310,15 @@ _컨테이너, Kubernetes, 클라우드/엣지 플랫폼, 모니터링 및 배�
 | [Kubernetes MCP Server](mcps/kubernetes-mcp-server) | Kubernetes 및 OpenShift 클러스터, Pod, Helm 차트, Tekton 파이프라인, OpenTelemetry 관측성을 관리하는 네이티브 Go MCP 서버입니다. | `Apache-2.0` | 2,298 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/kubernetes-mcp-server` |
 | [MCP Server Kubernetes](mcps/mcp-server-kubernetes) | kubectl 및 Helm 기반 클러스터 관리, 파드 진단, 포트 포워딩과 읽기 전용·비파괴 모드를 지원하는 TypeScript Kubernetes MCP 서버입니다. | `MIT` | 1,617 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-kubernetes` |
 | [Terraform MCP 서버](mcps/terraform-mcp-server) | Terraform Registry 조회, IaC 모듈/프로바이더 문서 검색 및 HCP Terraform/Enterprise 워크스페이스 자동화를 지원하는 공식 HashiCorp MCP 서버입니다. | `MPL-2.0` | 1,564 | `PASS` (2026-12-02) | `mcps/terraform-mcp-server` |
+| [Cloudflare MCP Server](mcps/cloudflare-mcp) | Code Mode를 통해 2,500개 이상의 Cloudflare API 엔드포인트를 검색하고 샌드박스에서 실행하는 공식 Cloudflare MCP 서버입니다. | `Apache-2.0` | 1,223 | `PASS` (2026-12-02) | `mcps/cloudflare-mcp` |
+| [StackQL MCP 서버](mcps/stackql-mcp) | SQL을 사용하여 40개 이상의 클라우드 및 SaaS 리소스를 조회하고 프로비저닝할 수 있는 공식 StackQL MCP 서버입니다. | `MIT` | 1,145 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/stackql-mcp` |
+| [SSH MCP 서버](mcps/ssh-mcp-server) | 명령어 화이트리스트, SFTP 파일 전송 및 백그라운드 작업 관리를 지원하는 SSH 원격 제어 MCP 서버입니다. | `ISC` | 1,104 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/ssh-mcp-server` |
 | [MCP-NixOS](mcps/mcp-nixos) | NixOS 패키지, 옵션, Home Manager, nix-darwin, FlakeHub 및 NixHub 버전 이력을 조회하는 FastMCP 서버입니다. | `MIT` | 893 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-nixos` |
+| [Docker MCP 서버](mcps/mcp-server-docker) | Docker SDK를 사용해 컨테이너, 이미지, 네트워크, 볼륨을 관리하는 Python MCP 서버로, 로그·통계 리소스 및 자연어 Compose 프롬프트를 제공합니다. | `GPL-family` | 762 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-docker` |
+| [ProxmoxMCP-Plus](mcps/proxmoxmcp-plus) | Proxmox VE의 VM, LXC, 스냅샷, 백업, 스토리지 관리 및 정책 기반 컨테이너 명령 실행을 지원하는 MCP 및 OpenAPI 서버입니다. | `MIT` | 682 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/proxmoxmcp-plus` |
+| [Secure MCP Tunnel Client & Tunnel MCP](mcps/tunnel-client-mcp) | 로컬 또는 사설 네트워크의 MCP 서버를 OpenAI Secure MCP Tunnel에 연결하고 런타임을 관리하기 위한 공식 클라이언트 및 Tunnel MCP 서버입니다. | `Apache-2.0` | 670 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/tunnel-client-mcp` |
+| [Coolify MCP Server](mcps/coolify-mcp) | AI 어시스턴트로 셀프 호스팅 Coolify PaaS를 배포·진단·관리할 수 있는 46개 도구를 제공하는 MCP 서버입니다. | `MIT` | 632 | `PASS` (2026-12-02) | `mcps/coolify-mcp` |
+| [Argo CD MCP Server](mcps/mcp-for-argocd) | Argo CD 애플리케이션, 클러스터, 리소스 동기화 및 로그 조회를 지원하는 공식 GitOps MCP 서버입니다. | `Apache-2.0` | 612 | `PASS` (2026-12-02) | `mcps/mcp-for-argocd` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
@@ -1296,7 +1336,7 @@ _GitHub/GitLab 워크플로우, 이슈 트래커, 스프린트 및 릴리스 관
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-security-compliance-audit"></a>
-#### 🛡️ 보안 스캔 및 컴플라이언스 감사 (3)
+#### 🛡️ 보안 스캔 및 컴플라이언스 감사 (4)
 
 _정적 보안 분석, 공급망 감사, 시크릿 탐지 및 취약점 점검._
 
@@ -1305,11 +1345,12 @@ _정적 보안 분석, 공급망 감사, 시크릿 탐지 및 취약점 점검._
 | [BLA (Blind LLM Agents) MCP](mcps/bla-mcp) | AI 역공학 에이전트에 대비해 JS, WASM, Python, SQLite, ASAR 및 네이티브 빌드를 감사하고 보호하는 CLI 및 MCP 서버입니다. | `MIT` | 7,460 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/bla-mcp` |
 | [jshookmcp (JS 리버스 엔지니어링 MCP)](mcps/jshookmcp) | 브라우저 후킹, CDP 디버깅, 난독화 해제 및 WASM 분석 도구를 제공하는 검색 우선형 JavaScript 리버스 엔지니어링 MCP 서버입니다. | `GPL-family` | 2,140 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/jshookmcp` |
 | [CVE MCP Server](mcps/cve-mcp-server) | NVD, EPSS, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal 등 24개 API로 CVE 분석과 위협 인텔리전스를 제공하는 MCP 서버입니다. | `Apache-2.0` | 1,798 | `PASS` (2026-12-02) | `mcps/cve-mcp-server` |
+| [SonarQube MCP Server](mcps/sonarqube-mcp-server) | SonarQube Server 및 Cloud와 연동해 AI 에이전트에서 코드 품질 분석, 보안 취약점 점검, 코드 스니펫 검사를 수행하는 공식 MCP 서버입니다. | `PROPRIETARY` | 697 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/sonarqube-mcp-server` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-finance-research-quant"></a>
-#### 📈 금융 리서치 및 시장 분석 (3)
+#### 📈 금융 리서치 및 시장 분석 (8)
 
 _재무제표 분석, 밸류에이션, 시장 데이터 조회 및 투자 리서치._
 
@@ -1318,11 +1359,16 @@ _재무제표 분석, 밸류에이션, 시장 데이터 조회 및 투자 리서
 | [TradingMCP 시장 분석 서버](mcps/tradingmcp) | 시세, 옵션, 스마트머니 분석, 워크포워드 백테스트 및 Marketaux 뉴스 감성 분석 등 13개 도구를 제공하는 Python MCP 서버. | `MIT` | 5,361 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/tradingmcp` |
 | [Financial Datasets MCP Server](mcps/mcp-server) | Financial Datasets API를 통해 기업 재무제표, 주식 및 암호화폐 시세, SEC 공시, 시장 뉴스를 조회하는 MCP 서버입니다. | `MIT` | 2,332 | `PASS` (2026-12-02) | `mcps/mcp-server` |
 | [AKTools MCP](mcps/aktools-mcp) | AI 어시스턴트가 AKShare 금융 데이터 인터페이스를 검색·조회하고 시세 및 재무 데이터를 가져오거나 CSV로 저장할 수 있는 MCP 서버입니다. | `MIT` | 1,588 | `PASS` (2026-12-02) | `mcps/aktools-mcp` |
+| [AI-Trader MCP 서버](mcps/ai-trader-mcp) | Backtrader 기반의 알고리즘 트레이딩 백테스팅 및 다중 시장 데이터 수집용 MCP 서버입니다. | `GPL-family` | 1,146 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/ai-trader-mcp` |
+| [Alpaca 공식 MCP 서버](mcps/alpaca-mcp-server) | 주식, ETF, 암호화폐, 옵션 거래 및 실시간 시장 데이터를 지원하는 Alpaca 공식 MCP 서버입니다. | `MIT` | 1,140 | `PASS` (2026-12-02) | `mcps/alpaca-mcp-server` |
+| [FinanceMCP](mcps/financemcp) | Tushare, Binance, Twingly, Qveris를 통합하여 주식, 펀드, 거시경제 지표 및 금융 뉴스를 제공하는 멀티마켓 금융 데이터 MCP 서버입니다. | `MIT` | 876 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/financemcp` |
+| [MetaTrader 5 MCP 서버](mcps/metatrader-mcp-server) | AI 어시스턴트가 MetaTrader 5에서 시세 조회, 계좌 잔고 확인, 주문 실행 및 포지션 관리를 수행할 수 있는 MCP 서버입니다. | `MIT` | 862 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/metatrader-mcp-server` |
+| [MaverickMCP](mcps/maverick-mcp) | Yahoo Finance 시세 조회, 기술적 분석, 포트폴리오 추적 및 Python 백테스팅을 지원하는 로컬 주식 분석 MCP 서버입니다. | `MIT` | 737 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/maverick-mcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-agent-workflow-orchestration"></a>
-#### work 에이전트 워크플로우 및 오케스트레이션 (4)
+#### work 에이전트 워크플로우 및 오케스트레이션 (7)
 
 _스킬 라우팅 규칙, 멀티 하네스 도구 매핑 및 에이전트 실행 오케스트레이션._
 
@@ -1332,6 +1378,9 @@ _스킬 라우팅 규칙, 멀티 하네스 도구 매핑 및 에이전트 실행
 | [MCPHub](mcps/mcphub) | 시맨틱 스마트 라우팅, 사용자별 암호화 자격 증명, OAuth 2.0, 로깅 및 웹 대시보드를 제공하는 셀프 호스팅 MCP 게이트웨이 및 컨트롤 플레인. | `Apache-2.0` | 2,790 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcphub` |
 | [Gemini MCP Tool](mcps/gemini-mcp-tool) | AI 어시스턴트가 대규모 코드베이스 분석, 파일 검사 및 브레인스토밍을 Google Gemini CLI 또는 Antigravity CLI에 위임할 수 있는 MCP 서버입니다. | `MIT` | 2,316 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/gemini-mcp-tool` |
 | [n8n MCP 서버](mcps/n8n-mcp-server) | n8n REST API를 통해 워크플로 조회·생성·수정·활성화·실행 관리 및 웹훅 호출을 수행하는 TypeScript stdio MCP 서버입니다. | `MIT` | 1,629 | `PASS` (2026-12-02) | `mcps/n8n-mcp-server` |
+| [MCP 프록시 서버 (tbxark/mcp-proxy)](mcps/tbxark-mcp-proxy) | 여러 stdio, SSE, Streamable HTTP MCP 서버를 단일 HTTP 엔드포인트로 통합하는 Go 기반 MCP 프록시 서버로, Bearer 인증, OAuth 2.1 토큰 저장, 도구 필터링을 지원합니다. | `MIT` | 749 | `PASS` (2026-12-02) | `mcps/tbxark-mcp-proxy` |
+| [Codex MCP Server](mcps/codex-mcp-server) | MCP 클라이언트에서 OpenAI Codex CLI의 코드 분석, 리뷰, 웹 검색 기능을 직접 실행할 수 있는 stdio MCP 서버입니다. | `NOASSERTION` | 650 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/codex-mcp-server` |
+| [Claw Orchestrator MCP Server](mcps/claw-orchestrator-mcp) | Claude Code, Codex, OpenCode 및 ACP 에이전트를 단일 런타임으로 오케스트레이션하고 검증하는 MCP 서버입니다. | `MIT` | 631 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/claw-orchestrator-mcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
@@ -1350,7 +1399,7 @@ _Model Context Protocol(MCP) 서버 설계, SDK 구현, 스키마 검증 및 평
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-mobile-app-development"></a>
-#### smar 모바일 앱 개발 (3)
+#### smar 모바일 앱 개발 (6)
 
 _iOS, Android, React Native, Expo 등 모바일 앱 개발 및 성능 최적화._
 
@@ -1358,12 +1407,15 @@ _iOS, Android, React Native, Expo 등 모바일 앱 개발 및 성능 최적화.
 | --- | --- | --- | ---: | --- | --- |
 | [Mobile MCP](mcps/mobile-mcp) | 접근성 트리와 스크린샷을 활용해 iOS 및 Android 시뮬레이터, 에뮬레이터, 실제 기기를 자동화하는 크로스 플랫폼 MCP 서버입니다. | `Apache-2.0` | 11,053 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mobile-mcp` |
 | [MobileBuildMCP](mcps/mobilebuildmcp) | iOS 및 macOS Xcode 프로젝트 빌드, 시뮬레이터 관리, 앱 유틸리티 도구를 제공하는 Sentry 공식 MCP 서버 및 CLI. | `MIT` | 6,619 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mobilebuildmcp` |
+| [Apple Docs MCP](mcps/apple-docs-mcp) | Apple Developer 문서, Swift/Objective-C API, 프레임워크 및 WWDC 영상을 검색할 수 있는 MCP 서버입니다. | `MIT` | 1,391 | `PASS` (2026-12-02) | `mcps/apple-docs-mcp` |
 | [Android MCP](mcps/android-mcp) | ADB를 통해 Android 기기나 에뮬레이터의 UI 트리를 검사하고 스크린샷 캡처 및 터치·입력 자동화를 수행하는 MCP 서버입니다. | `MIT` | 941 | `PASS` (2026-12-02) | `mcps/android-mcp` |
+| [Phone Harness MCP](mcps/phone-harness-mcp) | 클라우드의 실제 iPhone 및 Android 에뮬레이터 화면을 보고 탭, 입력, 앱 실행 등으로 제어하는 MCP 서버입니다. | `MIT` | 854 | `PASS` (2026-12-02) | `mcps/phone-harness-mcp` |
+| [Android Pilot MCP](mcps/android-mcp-server) | adb를 통해 Android 기기의 UI 요소 참조, 탭, 스와이프, 입력, 스크린샷 및 셸 명령을 수행하는 MCP 서버입니다. | `Apache-2.0` | 817 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/android-mcp-server` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-academic-research-papers"></a>
-#### book 학술 연구 및 논문 (2)
+#### book 학술 연구 및 논문 (3)
 
 _학술 논문 검색, arXiv·PDF·Markdown 읽기, 인용 메타데이터 조회 및 연구 문헌 워크플로._
 
@@ -1371,6 +1423,18 @@ _학술 논문 검색, arXiv·PDF·Markdown 읽기, 인용 메타데이터 조�
 | --- | --- | --- | ---: | --- | --- |
 | [arXiv MCP Server](mcps/arxiv-mcp-server) | arXiv 논문 검색, 전문 다운로드, 원본 LaTeX 섹션 읽기 및 BibTeX 내보내기를 지원하는 로컬 MCP 서버. | `Apache-2.0` | 3,317 | `PASS` (2026-12-02) | `mcps/arxiv-mcp-server` |
 | [Zotero MCP](mcps/zotero-mcp) | Streamable HTTP MCP 서버가 내장된 Zotero 7+ 플러그인으로 문헌 검색, PDF 전문 추출, 주석 분석 및 인용 생성을 지원합니다. | `MIT` | 1,302 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/zotero-mcp` |
+| [Anna's Archive MCP 서버](mcps/annas-mcp) | Anna's Archive에서 도서와 학술 논문을 검색하고 문서를 다운로드하는 Go 기반 MCP 서버 및 CLI 도구입니다. | `NOASSERTION` | 1,153 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/annas-mcp` |
+
+[↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
+
+<a id="mcps-payment-ecommerce"></a>
+#### cred 결제 및 전자상거래 (1)
+
+_결제 처리, 청구 및 과금, 체크아웃, 마켓플레이스 정산, KYC 인증 및 전자상거래 수익 워크플로._
+
+| 이름 | 요약 | 라이선스 | Stars | 보안 감사 | 경로 |
+| --- | --- | --- | ---: | --- | --- |
+| [NorthCinder MCP 쇼핑 에이전트](mcps/northcinder-mcp) | 여러 스토어의 제품 근거를 비교하고 중립적인 순위 산정 및 구매 전 서명된 사용자 승인을 강제하는 로컬 우선 MCP 서버입니다. | `MIT` | 1,149 | `PASS` (2026-12-02) | `mcps/northcinder-mcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
@@ -1408,13 +1472,26 @@ _로컬 OS 진단, 디스크 용량 분석, 캐시 정리 및 데스크톱 유�
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-social-media-marketing"></a>
-#### shar 소셜 미디어 및 콘텐츠 배포 (1)
+#### shar 소셜 미디어 및 콘텐츠 배포 (3)
 
 _소셜 미디어 계정 관리, 동영상·게시물 업로드, 예약 발행 및 크리에이터 콘텐츠 배포 워크플로._
 
 | 이름 | 요약 | 라이선스 | Stars | 보안 감사 | 경로 |
 | --- | --- | --- | ---: | --- | --- |
 | [Wenyan(문안) MCP 서버](mcps/wenyan-mcp) | Markdown 문서를 내장 또는 사용자 지정 테마로 서식 지정하여 위챗 공식 계정(微信公众号) 초안에 게시하는 MCP 서버입니다. | `Apache-2.0` | 1,366 | `PASS` (2026-12-02) | `mcps/wenyan-mcp` |
+| [Reddit MCP Buddy](mcps/reddit-mcp-buddy) | 승인된 Reddit API 자격 증명을 사용해 서브레딧 탐색, 게시물 검색, 사용자 분석 및 선택적 게시 기능을 제공하는 Reddit MCP 서버입니다. | `MIT` | 920 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/reddit-mcp-buddy` |
+| [YouTube MCP Server](mcps/youtube-mcp-server) | YouTube Data API v3를 통해 동영상 검색, 자막 추출, 채널 및 크리에이터 분석 기능을 제공하는 MCP 서버입니다. | `MIT` | 615 | `PASS` (2026-12-02) | `mcps/youtube-mcp-server` |
+
+[↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
+
+<a id="mcps-systems-programming"></a>
+#### cpu 시스템 프로그래밍 (1)
+
+_저수준 시스템 프로그래밍, 모던 C/C++ 및 네이티브 코드, 메모리 관리, SIMD, 동시성, 네이티브 빌드 도구를 다룹니다._
+
+| 이름 | 요약 | 라이선스 | Stars | 보안 감사 | 경로 |
+| --- | --- | --- | ---: | --- | --- |
+| [CPU 성능 엔지니어링 MCP](mcps/cpu-performance-engineering-mcp) | CPU 성능 엔지니어링 1차 문헌, 재현 가능한 C 벤치마크, perf 및 컴파일러 진단 분석을 제공하는 로컬 MCP 서버입니다. | `MIT` | 1,168 | `PASS` (2026-12-02) | `mcps/cpu-performance-engineering-mcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
@@ -1442,29 +1519,43 @@ _키워드 리서치, 순위 추적, 기술 SEO 감사, Search Console 분석 �
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-digital-marketing-ads"></a>
-#### 📣 디지털 마케팅 및 유료 광고 (1)
+#### 📣 디지털 마케팅 및 유료 광고 (2)
 
 _Google, Meta 등 퍼포먼스 마케팅 플랫폼을 위한 광고 계정 구조 점검, 광고 문구 변형 생성, 확장 소재 감사 및 A/B 테스트 분석._
 
 | 이름 | 요약 | 라이선스 | Stars | 보안 감사 | 경로 |
 | --- | --- | --- | ---: | --- | --- |
 | [Meta Ads MCP 서버](mcps/meta-ads-mcp) | Meta Ads(Facebook 및 Instagram) 캠페인 관리, 크리에이티브 테스트, 타겟팅 및 성과 인사이트 분석을 지원하는 MCP 서버입니다. | `Apache-2.0` | 1,395 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/meta-ads-mcp` |
+| [Google Ads MCP Server](mcps/mcp-google-ads) | Google Ads API와 연동하여 캠페인 성과, 키워드, 광고 소재 분석 및 GAQL 쿼리 실행을 지원하는 MCP 서버입니다. | `MIT` | 727 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-google-ads` |
+
+[↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
+
+<a id="mcps-startup-business-validation"></a>
+#### rock 스타트업 및 사업 검증 (1)
+
+_시장 공백 분석, 고객 수요 검증, 오퍼 설계 및 출시(GTM) 계획 수립._
+
+| 이름 | 요약 | 라이선스 | Stars | 보안 감사 | 경로 |
+| --- | --- | --- | ---: | --- | --- |
+| [Idea Reality MCP](mcps/idea-reality-mcp) | 구현 전 GitHub, HN, npm, PyPI, Stack Overflow를 스캔해 0~100 현실성 점수와 경쟁 현황을 제공하는 MCP 서버입니다. | `MIT` | 834 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/idea-reality-mcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-local-filesystem-ops"></a>
-#### fold 로컬 파일 시스템 작업 (1)
+#### fold 로컬 파일 시스템 작업 (3)
 
 _샌드박스된 로컬 파일 시스템 읽기, 쓰기, 편집, 디렉터리 탐색 및 경로 제한 파일 관리 도구._
 
 | 이름 | 요약 | 라이선스 | Stars | 보안 감사 | 경로 |
 | --- | --- | --- | ---: | --- | --- |
 | [Filesystem MCP 서버](mcps/filesystem-mcp) | 허용된 디렉터리 및 읽기 전용 경로로 접근을 제한하여 로컬 파일과 디렉터리를 읽기, 쓰기, 편집, 검색하는 공식 MCP 서버입니다. | `MIT` | 92,428 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/filesystem-mcp` |
+| [Coding Tools MCP](mcps/coding-tools-mcp) | 단일 워크스페이스로 격리된 파일 검색, 원자적 패치, Git 조회 및 권한 제어 명령 실행을 제공하는 MCP 서버입니다. | `Apache-2.0` | 1,230 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/coding-tools-mcp` |
+| [MCP Filesystem Server (Go)](mcps/mcp-filesystem-server) | 허용된 디렉터리로 엄격히 제한된 로컬 파일 읽기/쓰기, 검색 및 디렉터리 관리 도구를 제공하는 Go 기반 MCP 서버입니다. | `MIT` | 699 | `PASS` (2026-12-02) | `mcps/mcp-filesystem-server` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-agent-memory-context"></a>
-#### brai 에이전트 메모리 및 지식 그래프 (5)
+#### brai 에이전트 메모리 및 지식 그래프 (6)
 
 _지속적인 AI 어시스턴트 메모리, 지식 그래프, 엔티티-관계 저장소 및 세션 간 컨텍스트 유지 도구._
 
@@ -1475,6 +1566,7 @@ _지속적인 AI 어시스턴트 메모리, 지식 그래프, 엔티티-관계 �
 | [Memory Bank MCP 서버](mcps/memory-bank-mcp) | 경로 탐색 방지 및 구조화된 파일 작업을 지원하는 원격 멀티 프로젝트 메모리 뱅크 MCP 서버. | `MIT` | 926 | `PASS` (2026-12-02) | `mcps/memory-bank-mcp` |
 | [projectmem MCP](mcps/projectmem-mcp) | 코딩 에이전트를 위해 이슈, 수정 시도, 의사결정을 로컬에 기록하고 실패한 접근의 반복을 사전에 경고하는 MCP 서버입니다. | `MIT` | 886 | `PASS` (2026-12-02) | `mcps/projectmem-mcp` |
 | [OKF Agent Memory MCP](mcps/okf-agent-memory-mcp) | 서브밀리초 BM25 검색과 Open Knowledge Format(OKF) 영구 메모리를 구현한 Git 네이티브 Go 기반 MCP 서버입니다. | `MIT` | 880 | `PASS` (2026-12-02) | `mcps/okf-agent-memory-mcp` |
+| [MegaMemory MCP](mcps/megamemory-mcp) | 로컬 SQLite와 시맨틱 임베딩을 활용해 코딩 에이전트에게 영속적인 프로젝트 지식 그래프를 제공하는 MCP 서버입니다. | `MIT` | 853 | `PASS` (2026-12-02) | `mcps/megamemory-mcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
@@ -1490,7 +1582,7 @@ _현재 시각 조회, 날짜/시간 계산 및 IANA 시간대 변환 유틸리�
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-reverse-engineering"></a>
-#### bina 리버스 엔지니어링 및 바이너리 분석 (7)
+#### bina 리버스 엔지니어링 및 바이너리 분석 (10)
 
 _네이티브 실행 파일의 디스어셈블리, 디컴파일, 펌웨어 분석, 디버깅 및 리버스 엔지니어링 워크플로입니다._
 
@@ -1502,7 +1594,10 @@ _네이티브 실행 파일의 디스어셈블리, 디컴파일, 펌웨어 분�
 | [x64dbg-MCP Server](mcps/x64dbg-mcp-server) | Streamable HTTP/SSE 및 Bearer 인증을 통해 80개 이상의 디버깅·리버스 엔지니어링 도구를 제공하는 Zig 기반 x64dbg 네이티브 MCP 플러그인. | `MIT` | 2,937 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/x64dbg-mcp-server` |
 | [Cheat Engine MCP Bridge](mcps/cheatengine-mcp-bridge) | AI 에이전트를 Cheat Engine에 연결해 메모리 분석, 포인터 스캔, 디스어셈블리 및 디버깅을 자동화하는 Windows용 MCP 브리지입니다. | `MIT` | 1,883 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/cheatengine-mcp-bridge` |
 | [Reverify MCP 서버](mcps/reverify-mcp) | PE/ELF/Mach-O 바이너리의 실제 바이트를 기준으로 구조적 가설을 결정론적으로 검증하고 영구 원장에 기록하는 리버스 엔지니어링 MCP 서버입니다. | `MIT` | 1,358 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/reverify-mcp` |
+| [ReVa (Ghidra 리버스 엔지니어링 MCP)](mcps/reverse-engineering-assistant-mcp) | AI 기반 바이너리 디컴파일, 상호 참조, 디핑 및 PyGhidra 스크립팅을 지원하는 Ghidra MCP 서버 및 stdio 브리지(ReVa)입니다. | `Apache-2.0` | 990 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/reverse-engineering-assistant-mcp` |
 | [IDA Pro MCP 서버 (ida-mcp-rs)](mcps/ida-mcp-rs) | Hex-Rays 디컴파일, Apple DSC 지원, 워커 풀 및 IDAPython 스크립팅을 제공하는 Rust 기반 헤드리스 IDA Pro MCP 서버. | `MIT` | 917 | `PASS` (2026-12-02) | `mcps/ida-mcp-rs` |
+| [JADX MCP 서버](mcps/jadx-mcp-server) | JADX-AI-MCP GUI 플러그인과 연동해 실시간 Android APK 디컴파일, 매니페스트 분석, 리팩토링 및 디버깅을 수행하는 Python MCP 서버입니다. | `Apache-2.0` | 864 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/jadx-mcp-server` |
+| [GhidrAssistMCP](mcps/ghidrassistmcp) | Ghidra 12+용 네이티브 MCP 서버 확장으로 HTTP/SSE를 통해 103개의 디컴파일 및 바이너리 분석 도구를 제공합니다. | `MIT` | 823 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/ghidrassistmcp` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
@@ -1540,7 +1635,7 @@ _철도·항공·대중교통 시간표, 승차권 조회, 환승 경로 탐색 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-game-development"></a>
-#### Game 게임 개발 및 3D 엔진 (2)
+#### Game 게임 개발 및 3D 엔진 (3)
 
 _게임 엔진 연동, 씬 및 에셋 자동화, 셰이더/머티리얼 파이프라인, 인터랙티브 3D 런타임 도구._
 
@@ -1548,6 +1643,7 @@ _게임 엔진 연동, 씬 및 에셋 자동화, 셰이더/머티리얼 파이�
 | --- | --- | --- | ---: | --- | --- |
 | [MCP Unity 에디터 서버](mcps/mcp-unity) | AI 코딩 도우미와 Unity 에디터를 연결해 씬, GameObject, 머티리얼, 에셋, 테스트 자동화를 지원하는 MCP 플러그인입니다. | `MIT` | 2,021 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-unity` |
 | [Cocos Creator MCP 서버](mcps/cocos-mcp-server) | Cocos Creator 3.8.6+ 에디터 확장 플러그인으로, 씬·노드·컴포넌트·프리팹·에셋·빌드 자동화를 위한 50개의 통합 HTTP MCP 도구를 제공합니다. | `NOASSERTION` | 1,512 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/cocos-mcp-server` |
+| [Minecraft MCP 서버](mcps/minecraft-mcp-server) | Mineflayer API를 기반으로 AI 어시스턴트가 Minecraft Java Edition 봇의 이동, 건축, 인벤토리, 채팅을 실시간 제어하는 MCP 서버입니다. | `Apache-2.0` | 843 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/minecraft-mcp-server` |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
@@ -1573,8 +1669,52 @@ _정부 공공데이터, 입법·사법 정보, 행정 투명성, 통계 및 공
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
+<a id="mcps-osint-global-intelligence"></a>
+#### glob OSINT 및 글로벌 인텔리전스 (1)
+
+_공개 출처 정보(OSINT), 지정학적 리스크 모니터링, 국방·항공·해상 추적, 재난 경보 및 다중 도메인 상황 인식._
+
+| 이름 | 요약 | 라이선스 | Stars | 보안 감사 | 경로 |
+| --- | --- | --- | ---: | --- | --- |
+| [World Intelligence MCP 서버](mcps/world-intel-mcp) | 금융 시장, 지정학, 군용기 동향, 자연재해, 사이버 위협 등 30개 이상 분야의 160개 도구를 제공하는 실시간 OSINT MCP 서버입니다. | `MIT` | 1,094 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/world-intel-mcp` |
+
+[↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
+
+<a id="mcps-cms-website-management"></a>
+#### Pane CMS 및 웹사이트 빌더 (1)
+
+_WordPress, Elementor, 헤드리스 CMS, 페이지 빌더 및 웹사이트 콘텐츠·플러그인·테마 관리._
+
+| 이름 | 요약 | 라이선스 | Stars | 보안 감사 | 경로 |
+| --- | --- | --- | ---: | --- | --- |
+| [EMCP Tools (Elementor & WordPress MCP)](mcps/elementor-mcp) | Elementor, 페이지 빌더, WooCommerce, 콘텐츠 및 사이트 관리용 249개 이상(Pro 포함 606개)의 MCP 도구를 제공하는 WordPress 플러그인 및 stdio-HTTP 프록시입니다. | `GPL-family` | 774 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/elementor-mcp` |
+
+[↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
+
+<a id="mcps-3d-modeling-cad"></a>
+#### Draf 3D 모델링 및 CAD (1)
+
+_2D/3D CAD 설계, 파라메트릭 모델링, AutoCAD/GstarCAD/ZWCAD 자동화 및 기술 도면 워크플로._
+
+| 이름 | 요약 | 라이선스 | Stars | 보안 감사 | 경로 |
+| --- | --- | --- | ---: | --- | --- |
+| [CAD-MCP 서버](mcps/cad-mcp) | Windows COM 인터페이스로 AutoCAD, GstarCAD, ZWCAD를 자동화하는 FastMCP 서버(v2.0.0)로, 35개의 도면 작성·레이어·블록·조회·스크린샷·명령 전달 도구를 제공합니다. | `MIT` | 753 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/cad-mcp` |
+
+[↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
+
+<a id="mcps-crm-sales-ops"></a>
+#### Brie CRM 및 영업 운영 (1)
+
+_고객 관계 관리(CRM), 영업 파이프라인, 리드, 연락처, 계정, 청구서 발행 및 캠페인 운영 워크플로._
+
+| 이름 | 요약 | 라이선스 | Stars | 보안 감사 | 경로 |
+| --- | --- | --- | ---: | --- | --- |
+| [NextCRM MCP 서버](mcps/nextcrm-app-mcp) | 셀프 호스팅 가능한 Next.js + PostgreSQL 기반 CRM(v0.49.1)으로, 역할 및 토큰 권한 제어가 적용된 Streamable HTTP MCP 서버(/api/mcp/mcp)를 내장하고 있습니다. | `MIT` | 749 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/nextcrm-app-mcp` |
+
+[↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
+
 <details>
-<summary>추가 등록된 세부 카테고리 (27개 대기 중 — 펼쳐서 보기 및 추천)</summary>
+<summary>추가 등록된 세부 카테고리 (25개 대기 중 — 펼쳐서 보기 및 추천)</summary>
 
 새 항목은 보안 감사를 통과하면 해당 세부 카테고리에 자동 반영됩니다. 적합한 분류가 없으면 `catalog/categories.json`에 새 세부 카테고리를 추가하거나 [Issue로 추천](https://github.com/IteraCompute/agent-skills-mcp/issues/new?template=recommend-skill-mcp.yml)해 주세요.
 
@@ -1584,7 +1724,6 @@ _정부 공공데이터, 입법·사법 정보, 행정 투명성, 통계 및 공
 - 🧐 **비판적 사고 및 사실 검증** (`critical-thinking-verification`) — 사실 확인 질문, 추론 가정 검증, 누락된 맥락 점검 및 AI 응답 비판적 검토.
 - spar **프롬프트 엔지니어링 및 평가** (`prompt-engineering-evals`) — AI 에이전트 및 스킬의 작성, 벤치마킹 평가, 프롬프트·트리거 최적화를 위한 도구 모음입니다.
 - acti **모니터링 및 관측성** (`monitoring-observability`) — 애플리케이션 성능 모니터링, 텔레메트리 계측, 메트릭 조회, 오류 추적 및 분산 트레이싱.
-- cred **결제 및 전자상거래** (`payment-ecommerce`) — 결제 처리, 청구 및 과금, 체크아웃, 마켓플레이스 정산, KYC 인증 및 전자상거래 수익 워크플로.
 - mega **마케팅 및 광고** (`marketing-advertising`) — 유료 광고 크리에이티브 제작, 미디어 운영 전략, 카피라이팅 및 퍼포먼스 마케팅 워크플로우.
 - 📣 **디지털 마케팅 및 그로스** (`digital-marketing-growth`) — 유료 광고 운영, 공동 마케팅 파트너십, 고객 유지, 이탈 방지 및 그로스 전략.
 - 🧭 **SEO·AI 검색 및 앱스토어 최적화** (`seo-search-marketing`) — 검색엔진 최적화, AI 답변 가시성(AEO/GEO) 및 앱스토어·구글 플레이 등록 최적화.
@@ -1592,7 +1731,6 @@ _정부 공공데이터, 입법·사법 정보, 행정 투명성, 통계 및 공
 - chec **개인 생산성 및 집중** (`personal-productivity`) — 인지 접근성, ADHD 친화적 출력 형식, 집중 보조 및 개인 작업 실행 워크플로입니다.
 - comp **제품 관리 및 전략** (`product-management`) — 제품 전략, PRD 작성, OKR 수립, JTBD 탐색, 백로그 명세 및 제품 실행 관리.
 - term **CLI 및 터미널 도구 개발** (`cli-terminal-tooling`) — CLI 프레임워크, 터미널 UI, 인자 파싱, 셸 자동 완성 및 명령줄 애플리케이션 개발.
-- cpu **시스템 프로그래밍** (`systems-programming`) — 저수준 시스템 프로그래밍, 모던 C/C++ 및 네이티브 코드, 메모리 관리, SIMD, 동시성, 네이티브 빌드 도구를 다룹니다.
 - shie **모의 침투 테스트 및 레드팀** (`penetration-testing-red-team`) — 적대적 에뮬레이션, 모의 침투 테스트, 레드팀 플레이북 및 공격적 보안 평가 방법론.
 - rock **제품 포지셔닝·브랜딩·출시** (`product-marketing-launch`) — 사용자 리뷰 조사, 제품 포지셔닝, 네이밍 및 리브랜딩, 가격 전략, 랜딩 페이지, 앱 스토어 출시 워크플로우.
 - grad **진학·커리어 자문** (`career-education-advising`) — 대학 진학, 전공 선택, 대학원 및 실용적 커리어 의사결정 자문.
@@ -1601,10 +1739,10 @@ _정부 공공데이터, 입법·사법 정보, 행정 투명성, 통계 및 공
 - targ **프로덕트 매니지먼트 및 전략** (`product-management-strategy`) — 제품 포지셔닝, 가설 검증, 디스커버리 캔버스, 리스크 평가 등 프로덕트 매니지먼트 및 전략 프레임워크.
 - brie **스타트업 및 비즈니스 전략** (`startup-business-strategy`) — 비즈니스 아이디어 검증, 시장 포지셔닝, 가격 전략, 경쟁 분석 및 스타트업 시장 진출 계획.
 - mega **마케팅 및 브랜드 성장** (`marketing-brand-growth`) — 브랜드 아이덴티티, 포지셔닝, 캠페인 기획, 광고 훅 및 고객 확보 채널 설계.
-- rock **스타트업 및 사업 검증** (`startup-business-validation`) — 시장 공백 분석, 고객 수요 검증, 오퍼 설계 및 출시(GTM) 계획 수립.
 - brie **비즈니스 전략 및 운영** (`business-strategy-ops`) — 사업 계획 수립, 초기 운영 프로세스, SOP, 공급업체 소싱, 가격 전략 및 단위 경제성 종합 분석.
 - 🎮 **게임 엔진 및 3D 개발** (`game-engine-3d-dev`) — Unreal Engine 및 Unity 등 게임 엔진 자동화, 3D 씬 제어, 블루프린트 스크립팅 및 에디터 플러그인 연동.
 - spar **멀티모달 미디어 생성** (`multimodal-media-generation`) — 음성 합성, 보이스 클로닝, 이미지 생성 및 영상 제작을 통합한 멀티모달 미디어 생성 도구입니다.
+- home **스마트 홈·IoT·네트워크 장비** (`smart-home-iot`) — 스마트 홈 자동화, IoT 디바이스 허브, 물리 보안 컨트롤러 및 로컬 네트워크 장비 관리.
 
 </details>
 <!-- CATALOG:MCPS:END -->

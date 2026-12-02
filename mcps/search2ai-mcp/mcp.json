@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "search2ai": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "search2ai@0.3.2",
+        "mcp"
+      ],
+      "env": {
+        "SEARCH1API_KEY": "your_provider_key_here"
+      }
+    }
+  }
+}

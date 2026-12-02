@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "phone-harness": {
+      "command": "uvx",
+      "args": [
+        "phone-harness-mcp==0.1.0"
+      ],
+      "env": {
+        "PHONE_HARNESS_API_KEY": "your-phone-harness-api-key"
+      }
+    }
+  }
+}

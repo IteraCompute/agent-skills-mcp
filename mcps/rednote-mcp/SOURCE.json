@@ -1,0 +1,49 @@
+{
+  "id": "rednote-mcp",
+  "name": "RedNote MCP Server",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Playwright-based MCP server for searching Xiaohongshu (RedNote) notes and retrieving note content and comments.",
+  "i18n": {
+    "zh-CN": {
+      "name": "小红书 (RedNote) MCP 服务",
+      "summary": "基于 Playwright 的小红书内容访问 MCP 服务器，支持关键词搜索笔记、提取笔记正文与评论以及本地 Cookie 登录管理。"
+    },
+    "ja": {
+      "name": "RedNote（小紅書）MCP サーバー",
+      "summary": "Playwright を利用して小紅書（RedNote）のノート検索・本文取得・コメント取得を行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "RedNote(샤오홍슈) MCP 서버",
+      "summary": "Playwright를 통해 샤오홍슈(RedNote) 게시물 검색, 본문 및 댓글 조회를 지원하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "xiaohongshu",
+    "rednote",
+    "playwright",
+    "scraping",
+    "social-data",
+    "nodejs"
+  ],
+  "upstream_url": "https://github.com/iFurySt/RedNote-MCP",
+  "upstream_repo": "iFurySt/RedNote-MCP",
+  "upstream_path": ".",
+  "pinned_commit": "74bf739a3db5c5b8e86fc8323ede09038cd89f48",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1136,
+    "pushed_at": "2025-05-11T12:30:52Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.2.3"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Playwright-based Xiaohongshu (RedNote) MCP server (v0.2.3); exec is limited to the CLI open-logs subcommand. Requires Playwright browser & local login cookies."
+  }
+}

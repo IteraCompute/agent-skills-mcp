@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "emcp-tools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@msrbuilds/emcp-proxy@1.11.0"
+      ],
+      "env": {
+        "WP_URL": "https://your-wordpress-site.example.com",
+        "WP_USERNAME": "YOUR_WP_USERNAME",
+        "WP_APP_PASSWORD": "YOUR_WP_APPLICATION_PASSWORD",
+        "MCP_PROTOCOL_VERSION": "2024-11-05"
+      }
+    }
+  }
+}

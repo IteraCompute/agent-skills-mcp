@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "annas-mcp": {
+      "command": "annas-mcp",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "ANNAS_SECRET_KEY": "<your-annas-archive-api-key>",
+        "ANNAS_DOWNLOAD_PATH": "/path/to/downloads",
+        "ANNAS_BASE_URL": "annas-archive.gl"
+      }
+    }
+  }
+}

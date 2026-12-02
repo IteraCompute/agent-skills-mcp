@@ -1,0 +1,49 @@
+{
+  "id": "apple-docs-mcp",
+  "name": "Apple Docs MCP",
+  "kind": "mcp",
+  "category": "mobile-app-development",
+  "summary": "MCP server for searching Apple Developer Documentation, Swift/Objective-C APIs, frameworks, and WWDC 2014-2025 videos.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Apple Docs MCP",
+      "summary": "用于检索 Apple 开发者文档、Swift/Objective-C API、框架索引与 WWDC 视频资料的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Apple Docs MCP",
+      "summary": "Apple Developer公式ドキュメント、Swift/Objective-C API、WWDCビデオを検索・取得できるMCPサーバー。"
+    },
+    "ko": {
+      "name": "Apple Docs MCP",
+      "summary": "Apple Developer 문서, Swift/Objective-C API, 프레임워크 및 WWDC 영상을 검색할 수 있는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "apple",
+    "ios",
+    "macos",
+    "swift",
+    "swiftui"
+  ],
+  "upstream_url": "https://github.com/kimsungwhee/apple-docs-mcp",
+  "upstream_repo": "kimsungwhee/apple-docs-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "28c06cbaa896cb4f89239d30cb20152a74c78cdb",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1391,
+    "pushed_at": "2026-03-17T02:39:50Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.26"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 15,
+    "notes": "PASS: Clean TypeScript stdio MCP server for Apple Developer Docs; preflight zero-width Unicode findings are benign scraped WWDC title artifacts in static JSON fixtures."
+  }
+}

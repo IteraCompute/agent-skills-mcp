@@ -1,0 +1,48 @@
+{
+  "id": "manim-mcp-server",
+  "name": "Manim MCP Server",
+  "kind": "mcp",
+  "category": "video-creation",
+  "summary": "Lightweight stdio MCP server that executes Manim Python scripts to render math and explainer animation videos locally.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Manim MCP Server",
+      "summary": "轻量级 stdio MCP 服务器，用于执行 Manim 动画 Python 脚本并渲染生成数学与科普视频。"
+    },
+    "ja": {
+      "name": "Manim MCP Server",
+      "summary": "Manim のアニメーション用 Python スクリプトを実行し、数式・解説動画をローカル生成するシンプルな stdio MCP サーバー。"
+    },
+    "ko": {
+      "name": "Manim MCP Server",
+      "summary": "Manim 애니메이션 Python 코드를 실행해 수학·과학 시각화 영상을 생성하는 경량 stdio MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "manim",
+    "animation",
+    "video-rendering",
+    "python",
+    "fastmcp"
+  ],
+  "upstream_url": "https://github.com/abhiemj/manim-mcp-server",
+  "upstream_repo": "abhiemj/manim-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "da23214426a56ce3ba4da39b0718d64cf97cd23c",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 664,
+    "pushed_at": "2025-05-19T17:12:31Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "da23214426a56ce3ba4da39b0718d64cf97cd23c"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean FastMCP Manim renderer with zero preflight findings; executes LLM-provided Manim Python code locally."
+  }
+}

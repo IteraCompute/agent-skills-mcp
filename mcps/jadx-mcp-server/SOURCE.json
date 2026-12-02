@@ -1,0 +1,49 @@
+{
+  "id": "jadx-mcp-server",
+  "name": "JADX MCP Server",
+  "kind": "mcp",
+  "category": "reverse-engineering",
+  "summary": "Python MCP server connecting to the JADX-AI-MCP GUI plugin for live Android APK decompilation, manifest inspection, refactoring, and debugging.",
+  "i18n": {
+    "zh-CN": {
+      "name": "JADX MCP 服务器",
+      "summary": "连接 JADX-AI-MCP GUI 插件的 Python MCP 服务器，支持实时 Android APK 反编译、Manifest 解析、重命名重构与调试分析。"
+    },
+    "ja": {
+      "name": "JADX MCP サーバー",
+      "summary": "JADX-AI-MCP GUI プラグインと連携し、Android APK のリアルタイム逆コンパイル、マニフェスト解析、リファクタリング、デバッグを行う Python MCP サーバー。"
+    },
+    "ko": {
+      "name": "JADX MCP 서버",
+      "summary": "JADX-AI-MCP GUI 플러그인과 연동해 실시간 Android APK 디컴파일, 매니페스트 분석, 리팩토링 및 디버깅을 수행하는 Python MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "jadx",
+    "android",
+    "apk-analysis",
+    "reverse-engineering",
+    "smali",
+    "decompiler"
+  ],
+  "upstream_url": "https://github.com/zinja-coder/jadx-mcp-server",
+  "upstream_repo": "zinja-coder/jadx-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "a8e5b7de4f7d7f9ef0ccea9d063631133105bd34",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 864,
+    "pushed_at": "2026-10-19T00:23:17Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Clean FastMCP server for JADX-AI-MCP Android APK reverse engineering. Requires JADX-GUI running the jadx-ai-mcp plugin locally (port 8650); keep HTTP mode bound to 127.0.0.1 as it has no auth."
+  }
+}

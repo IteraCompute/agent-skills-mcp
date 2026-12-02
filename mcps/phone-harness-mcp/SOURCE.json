@@ -1,0 +1,49 @@
+{
+  "id": "phone-harness-mcp",
+  "name": "Phone Harness MCP",
+  "kind": "mcp",
+  "category": "mobile-app-development",
+  "summary": "MCP server for controlling real cloud-hosted iPhones and Android emulators via screenshots, UI element inspection, taps, typing, and app actions.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Phone Harness 移动设备 MCP 服务器",
+      "summary": "让 AI 智能体通过截图、UI 元素识别、点击、输入和启动应用等方式操控云端真实 iPhone 与 Android 模拟器的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Phone Harness MCP",
+      "summary": "クラウド上の実機 iPhone や Android エミュレータをスクリーンショット・タップ・入力・アプリ起動で操作できる MCP サーバー。"
+    },
+    "ko": {
+      "name": "Phone Harness MCP",
+      "summary": "클라우드의 실제 iPhone 및 Android 에뮬레이터 화면을 보고 탭, 입력, 앱 실행 등으로 제어하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "ios",
+    "android",
+    "mobile-automation",
+    "cloud-device",
+    "python"
+  ],
+  "upstream_url": "https://github.com/phone-harness/mcp",
+  "upstream_repo": "phone-harness/mcp",
+  "upstream_path": ".",
+  "pinned_commit": "88eb1cb46bf0f9dcff3e4b031e9b05f2d2b2f49e",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 854,
+    "pushed_at": "2026-11-30T17:40:40Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean cloud phone-control MCP server (v0.1.0) with zero preflight findings, explicit Stripe payment guardrails, and clear stdio/HTTP auth separation."
+  }
+}

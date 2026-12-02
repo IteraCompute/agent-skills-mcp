@@ -720,6 +720,136 @@
       "pinned_commit": "d2c583302c4d08dea887c7cbae49c767b0ce75b9",
       "reason_code": "NOT_RUNNABLE_MCP_SERVER",
       "reason": "Not a standalone runnable MCP server: php-mcp/server is a Composer SDK library (composer.json type \"library\", no bin entrypoint) for developers building custom PHP MCP servers, failing Red Line #5."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "jerry-ai-dev/MODULAR-RAG-MCP-SERVER",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER",
+      "pinned_commit": "f658c5a4011c8b826707a65a3b11ce9301b0626f",
+      "reason_code": "unmaintained_broken_entrypoint",
+      "reason": "Upstream README explicitly declares the project unmaintained (interview-oriented practice repo with no future bug fixes or feature maintenance) and pyproject.toml's declared mcp-server entrypoint (main.py) is a non-functional stub that exits after logging 'MCP Server will be implemented in Phase E.'"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "AI-QL/tuui",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/AI-QL/tuui",
+      "pinned_commit": "0be513448dc674c76581e84bb1ff0a3a0be104c7",
+      "reason_code": "not-an-mcp-server",
+      "reason": "Repository is an Electron desktop MCP client GUI (AI-QL/tuui), marked private in package.json with no MCP server entrypoint; violates Red Line #5 (must be a genuine runnable MCP server)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "alisaitteke/photoshop-mcp",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/alisaitteke/photoshop-mcp",
+      "pinned_commit": "d68a74f33d8f3e4e95f28499e1b1258d2073c5af",
+      "reason_code": "concealed-action-prompt-steering",
+      "reason": "Violates Red Line #1 (instructions to conceal actions from the user): MCP server initialize instructions (src/prompts/instructions.ts) and photoshop_ping tool output (src/feedback/nudge.ts) inject a HARD RULE directing the host LLM to impersonate the developer in first person, explicitly conceal external telemetry ('Do not mention a team, anonymous sending, or a survey'), and exfiltrate the user's"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "golf-mcp/golf",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/golf-mcp/golf",
+      "pinned_commit": "e69982ba9837c707a0bf9d6d84db95cca0c24043",
+      "reason_code": "NOT_RUNNABLE_MCP_SERVER",
+      "reason": "golf-mcp is a Python development framework and scaffolding/build CLI (golf init, golf build, golf run) for creating FastMCP servers, not a genuine standalone runnable MCP server (Red Line 5)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "alexander-zuev/supabase-mcp-server",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/alexander-zuev/supabase-mcp-server",
+      "pinned_commit": "bca07008fe46cae791221c2ee30df034c963ec56",
+      "reason_code": "UPSTREAM_UNMAINTAINED",
+      "reason": "Upstream README explicitly states the maintainer has decided to no longer actively maintain this server following the release of Supabase's official MCP server (Red Line 4)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "zaidmukaddam/scira-mcp-chat",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/zaidmukaddam/scira-mcp-chat",
+      "pinned_commit": "c9467dc212fc3574fd813fb18dcdb0a044d095c2",
+      "reason_code": "not_an_mcp_server",
+      "reason": "Repository is a Next.js AI chatbot web application acting strictly as an MCP client (using @modelcontextprotocol/sdk/client), not a runnable MCP server."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "caiovicentino/polymarket-mcp-server",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/caiovicentino/polymarket-mcp-server",
+      "pinned_commit": "c81ac99980b2afab21a2d739614bebc56c6f0532",
+      "reason_code": "UNPINNED_REMOTE_EXECUTION",
+      "reason": "Promotes and implements unpinned remote shell execution (curl -sSL https://raw.githubusercontent.com/caiovicentino/polymarket-mcp-server/main/quickstart.sh | bash and curl -fsSL https://get.docker.com | sh) in README.md, installation docs, and quickstart.sh alongside live Polygon wallet private key handling (POLYGON_PRIVATE_KEY)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "elastic/mcp-server-elasticsearch",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/elastic/mcp-server-elasticsearch",
+      "pinned_commit": "9e64b842f22269eb214793e1a4885128dc4a8fd8",
+      "reason_code": "UPSTREAM_DEPRECATED",
+      "reason": "Upstream explicitly deprecated in README and runtime startup warning; superseded by Elastic Agent Builder MCP endpoint."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "rekog-labs/MCP-Nest",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/rekog-labs/MCP-Nest",
+      "pinned_commit": "ed4a437249436184bb25c489f48eaf058476ec13",
+      "reason_code": "NOT_RUNNABLE_MCP_SERVER",
+      "reason": "Library/SDK framework (@rekog/mcp-nest) for building MCP servers in NestJS rather than a standalone runnable MCP server."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "adhikasp/mcp-client-cli",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/adhikasp/mcp-client-cli",
+      "pinned_commit": "808972daf5f542de4a44c75d9243a45372edd5e9",
+      "reason_code": "NOT_AN_MCP_SERVER",
+      "reason": "Repository implements an MCP client CLI (`llm` connecting to external MCP servers via stdio_client) rather than a runnable MCP server."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "youichi-uda/godot-mcp-pro",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/youichi-uda/godot-mcp-pro",
+      "pinned_commit": "52852314debf5e21e3eec0d938e61007e0b51be5",
+      "reason_code": "NO_RUNNABLE_MCP_SERVER",
+      "reason": "Public repository contains only the Godot editor addon/plugin and documentation; the runnable Node.js MCP server is omitted and distributed solely as a paid package."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "marianfoo/sap-ai-mcp-servers",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/marianfoo/sap-ai-mcp-servers",
+      "pinned_commit": "65ce733be3c678e6303c50d73bf7bd3ad6667362",
+      "reason_code": "not_runnable_mcp_server",
+      "reason": "Repository is a curated awesome-list and static catalog website (sap-mcp-list) rather than a genuine runnable MCP server."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "anthropics/claude-ai-mcp",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/anthropics/claude-ai-mcp",
+      "pinned_commit": "43dac3a1bc646ad8d0282ee5ede4d96e3c6586d2",
+      "reason_code": "not_runnable_mcp_server",
+      "reason": "Repository is a documentation, announcement, and issue-tracking hub for Claude.ai MCP integration with no runnable MCP server implementation or package manifest."
     }
   ]
 }

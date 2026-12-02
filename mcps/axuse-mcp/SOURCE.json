@@ -1,0 +1,49 @@
+{
+  "id": "axuse-mcp",
+  "name": "axuse MCP",
+  "kind": "mcp",
+  "category": "browser-automation",
+  "summary": "Zero-dependency Node.js MCP server for accessibility-first browser (CDP) and desktop automation with element refs and tree diffs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "axuse MCP",
+      "summary": "零依赖 Node.js 浏览器与桌面自动化 MCP 服务器，基于 CDP 与无障碍树差分（非截图循环）实现高效控制。"
+    },
+    "ja": {
+      "name": "axuse MCP",
+      "summary": "CDPとアクセシビリティツリーを用いて高速・低トークンでブラウザやデスクトップを自動操作する依存関係ゼロのNode.js MCPサーバー。"
+    },
+    "ko": {
+      "name": "axuse MCP",
+      "summary": "스크린샷 대신 CDP와 접근성 트리를 사용해 브라우저 및 데스크톱을 제어하는 무의존성 Node.js MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "browser-automation",
+    "computer-use",
+    "cdp",
+    "accessibility",
+    "desktop-automation",
+    "nodejs"
+  ],
+  "upstream_url": "https://github.com/ctoldigital/axuse",
+  "upstream_repo": "ctoldigital/axuse",
+  "upstream_path": ".",
+  "pinned_commit": "c7f2fa4c5ef04fc899d0bdf91cf90f3ade8d8f52",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 815,
+    "pushed_at": "2026-11-03T19:16:53Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Zero-dependency Node.js browser & desktop MCP server; note PolyForm-Noncommercial-1.0.0 license, prebuilt axdroid.apk binary, and local OS/browser privileges."
+  }
+}

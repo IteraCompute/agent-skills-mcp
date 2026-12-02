@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "proxmox-mcp-plus": {
+      "command": "uvx",
+      "args": [
+        "proxmox-mcp-plus==0.7.5"
+      ],
+      "env": {
+        "PROXMOX_HOST": "<YOUR_PROXMOX_HOST>",
+        "PROXMOX_USER": "<YOUR_PROXMOX_USER>",
+        "PROXMOX_TOKEN_NAME": "<YOUR_PROXMOX_TOKEN_NAME>",
+        "PROXMOX_TOKEN_VALUE": "<YOUR_PROXMOX_TOKEN_VALUE>",
+        "PROXMOX_PORT": "8006",
+        "PROXMOX_VERIFY_SSL": "true"
+      }
+    }
+  }
+}

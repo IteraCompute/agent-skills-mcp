@@ -1,0 +1,49 @@
+{
+  "id": "nextcrm-app-mcp",
+  "name": "NextCRM MCP Server",
+  "kind": "mcp",
+  "category": "crm-sales-ops",
+  "summary": "Self-hosted Next.js/PostgreSQL CRM (v0.49.1) with a built-in Streamable HTTP MCP server (/api/mcp/mcp) exposing scoped CRM, project, campaign, and report tools.",
+  "i18n": {
+    "zh-CN": {
+      "name": "NextCRM MCP 服务器",
+      "summary": "可自托管的 Next.js + PostgreSQL 开源 CRM（v0.49.1），内置 Streamable HTTP MCP 服务器（/api/mcp/mcp），提供基于角色与令牌权限的客户、项目、营销与报表工具。"
+    },
+    "ja": {
+      "name": "NextCRM MCP サーバー",
+      "summary": "セルフホスト可能な Next.js + PostgreSQL 製 CRM（v0.49.1）。ロール・トークン権限制御付きの CRM・プロジェクト・キャンペーン・レポート用 MCP サーバーを内蔵。"
+    },
+    "ko": {
+      "name": "NextCRM MCP 서버",
+      "summary": "셀프 호스팅 가능한 Next.js + PostgreSQL 기반 CRM(v0.49.1)으로, 역할 및 토큰 권한 제어가 적용된 Streamable HTTP MCP 서버(/api/mcp/mcp)를 내장하고 있습니다."
+    }
+  },
+  "tags": [
+    "crm",
+    "sales",
+    "nextjs",
+    "postgresql",
+    "invoicing",
+    "streamable-http"
+  ],
+  "upstream_url": "https://github.com/pdovhomilja/nextcrm-app",
+  "upstream_repo": "pdovhomilja/nextcrm-app",
+  "upstream_path": ".",
+  "pinned_commit": "0d8c0dfac66a842e3de0ab479ca1482ef556fee7",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 749,
+    "pushed_at": "2026-12-01T22:39:14Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.49.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 7,
+    "notes": "Full self-hosted CRM with genuine Streamable HTTP MCP server (/api/mcp/mcp). All preflight findings are CI dummy keys, SSRF-blocklist unit tests, and E2B sandboxed enrichment."
+  }
+}

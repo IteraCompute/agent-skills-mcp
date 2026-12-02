@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "world-intel-mcp": {
+      "command": "uvx",
+      "args": [
+        "world-intel-mcp==0.11.0"
+      ],
+      "env": {
+        "FRED_API_KEY": "YOUR_OPTIONAL_FRED_API_KEY"
+      }
+    }
+  }
+}

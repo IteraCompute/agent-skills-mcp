@@ -1,0 +1,48 @@
+{
+  "id": "mcp-server-neon",
+  "name": "Neon MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Official Neon Streamable HTTP MCP server for managing Neon Postgres projects, branches, SQL queries, and safe schema migrations.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Neon MCP Server",
+      "summary": "Neon 官方 Streamable HTTP MCP 服务器，支持通过自然语言管理 Neon 项目、分支、Postgres SQL 查询及数据库迁移。"
+    },
+    "ja": {
+      "name": "Neon MCP Server",
+      "summary": "Neon Postgres データベースやプロジェクト、ブランチ、SQL 実行、マイグレーションを自然言語で管理できる Neon 公式 Streamable HTTP MCP サーバー。"
+    },
+    "ko": {
+      "name": "Neon MCP Server",
+      "summary": "자연어로 Neon 프로젝트, 브랜치, Postgres SQL 실행, 스키마 마이그레이션 및 튜닝을 관리할 수 있는 Neon 공식 Streamable HTTP MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "neon",
+    "postgres",
+    "database",
+    "sql",
+    "streamable-http"
+  ],
+  "upstream_url": "https://github.com/neondatabase/mcp-server-neon",
+  "upstream_repo": "neondatabase/mcp-server-neon",
+  "upstream_path": ".",
+  "pinned_commit": "aeffb8e931ce42ef9d524101ec081ec260932855",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 667,
+    "pushed_at": "2026-12-02T05:45:33Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "Official Neon Streamable HTTP MCP server (`2.0.0`); preflight findings are CI setup, lint scripts, and SSRF tests."
+  }
+}

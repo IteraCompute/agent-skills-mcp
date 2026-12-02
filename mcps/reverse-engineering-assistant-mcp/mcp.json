@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "reva": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "reverse-engineering-assistant==3.0.0",
+        "mcp-reva"
+      ],
+      "env": {
+        "GHIDRA_INSTALL_DIR": "/path/to/ghidra"
+      }
+    }
+  }
+}

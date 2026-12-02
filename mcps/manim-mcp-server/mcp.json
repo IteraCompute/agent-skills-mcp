@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "manim-server": {
+      "command": "python",
+      "args": [
+        "<PATH_TO_REPO>/src/manim_server.py"
+      ],
+      "env": {
+        "MANIM_EXECUTABLE": "<PATH_TO_MANIM_EXECUTABLE>"
+      }
+    }
+  }
+}

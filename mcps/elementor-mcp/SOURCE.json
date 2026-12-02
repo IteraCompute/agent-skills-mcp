@@ -1,0 +1,49 @@
+{
+  "id": "elementor-mcp",
+  "name": "EMCP Tools (Elementor & WordPress MCP)",
+  "kind": "mcp",
+  "category": "cms-website-management",
+  "summary": "WordPress plugin and stdio-to-HTTP MCP proxy exposing 249+ free (606 with Pro) Elementor, page-builder, WooCommerce, content, and site-admin tools with capability checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EMCP Tools（Elementor 与 WordPress MCP）",
+      "summary": "WordPress 插件及 stdio-HTTP 代理，提供 249+ 免费（Pro 版 606 个）Elementor 页面构建、WooCommerce、内容与站点管理 MCP 工具，具备原生权限校验与回滚审计。"
+    },
+    "ja": {
+      "name": "EMCP Tools（Elementor & WordPress MCP）",
+      "summary": "Elementor やページビルダー、WooCommerce、コンテンツ、サイト管理向けの 249 以上（Pro は 606）の MCP ツールを公開する WordPress プラグインおよび stdio-HTTP プロキシ。"
+    },
+    "ko": {
+      "name": "EMCP Tools (Elementor & WordPress MCP)",
+      "summary": "Elementor, 페이지 빌더, WooCommerce, 콘텐츠 및 사이트 관리용 249개 이상(Pro 포함 606개)의 MCP 도구를 제공하는 WordPress 플러그인 및 stdio-HTTP 프록시입니다."
+    }
+  },
+  "tags": [
+    "wordpress",
+    "elementor",
+    "cms",
+    "page-builder",
+    "woocommerce",
+    "php"
+  ],
+  "upstream_url": "https://github.com/msrbuilds/elementor-mcp",
+  "upstream_repo": "msrbuilds/elementor-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "0ca71d23dac8ce42698d4bea3fa10842f96e8d79",
+  "license_spdx": "GPL-family",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 774,
+    "pushed_at": "2026-11-24T21:57:43Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.11.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Legitimate WordPress MCP plugin (v3.22.2) + @msrbuilds/emcp-proxy (v1.11.0); preflight findings are security guard denylists and safe spawn(shell:false) scripts. Freemium Pro upsell noted."
+  }
+}

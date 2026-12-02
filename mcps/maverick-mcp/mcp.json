@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "maverick-mcp": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/wshobson/maverick-mcp@v1.2.1",
+        "maverick-mcp",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "DATABASE_URL": "sqlite:///maverick.db"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mcp-filesystem-server",
+  "name": "MCP Filesystem Server (Go)",
+  "kind": "mcp",
+  "category": "local-filesystem-ops",
+  "summary": "Go MCP server for sandboxed local filesystem operations with strict allowed-directory and symlink validation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP Filesystem Server (Go)",
+      "summary": "基于 Go 的本地文件系统 MCP 服务器，通过严格目录白名单与符号链接校验提供安全的文件读写、搜索与目录管理能力。"
+    },
+    "ja": {
+      "name": "MCP Filesystem Server (Go)",
+      "summary": "指定ディレクトリ配下のみに厳格制限されたファイル読み書き・検索・ディレクトリ操作を提供するGo製MCPサーバー。"
+    },
+    "ko": {
+      "name": "MCP Filesystem Server (Go)",
+      "summary": "허용된 디렉터리로 엄격히 제한된 로컬 파일 읽기/쓰기, 검색 및 디렉터리 관리 도구를 제공하는 Go 기반 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "filesystem",
+    "golang",
+    "local-files",
+    "sandboxing",
+    "mcp-go"
+  ],
+  "upstream_url": "https://github.com/mark3labs/mcp-filesystem-server",
+  "upstream_repo": "mark3labs/mcp-filesystem-server",
+  "upstream_path": ".",
+  "pinned_commit": "ba3f07f22c309d932fa9b1cebe1eb7c55fcbb83b",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 699,
+    "pushed_at": "2025-11-24T15:46:55Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "ba3f07f22c309d932fa9b1cebe1eb7c55fcbb83b"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Passed: clean Go stdio MCP server with strict allowed-directory and symlink path validation; 0 preflight findings."
+  }
+}

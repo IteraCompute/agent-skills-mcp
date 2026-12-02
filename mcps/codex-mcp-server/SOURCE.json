@@ -1,0 +1,48 @@
+{
+  "id": "codex-mcp-server",
+  "name": "Codex MCP Server",
+  "kind": "mcp",
+  "category": "agent-workflow-orchestration",
+  "summary": "Stdio MCP server wrapping OpenAI Codex CLI for AI coding assistance, multi-turn sessions, code review, and web search.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Codex MCP 服务器",
+      "summary": "封装 OpenAI Codex CLI 的 stdio MCP 服务器，支持多轮会话、代码审查与网页检索。"
+    },
+    "ja": {
+      "name": "Codex MCP Server",
+      "summary": "Claude などの MCP クライアントから OpenAI Codex CLI のコーディング支援・レビュー・検索を呼び出す stdio MCP サーバー。"
+    },
+    "ko": {
+      "name": "Codex MCP Server",
+      "summary": "MCP 클라이언트에서 OpenAI Codex CLI의 코드 분석, 리뷰, 웹 검색 기능을 직접 실행할 수 있는 stdio MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "codex",
+    "openai",
+    "code-review",
+    "orchestration"
+  ],
+  "upstream_url": "https://github.com/tuannvm/codex-mcp-server",
+  "upstream_repo": "tuannvm/codex-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "a57acb6080ae41139211fdfabf2bce4851a86b1a",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 650,
+    "pushed_at": "2026-05-25T02:12:58Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.4.10"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Valid stdio MCP wrapper for OpenAI Codex CLI; spawns local `codex` via child_process (Windows uses shell:true with escaping). Requires pre-installed Codex CLI."
+  }
+}

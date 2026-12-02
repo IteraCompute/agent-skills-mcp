@@ -1,0 +1,48 @@
+{
+  "id": "tunnel-client-mcp",
+  "name": "Secure MCP Tunnel Client & Tunnel MCP",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "Official OpenAI Secure MCP Tunnel client and bundled tunnel-mcp stdio server to expose private MCP servers without inbound firewall rules.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Secure MCP Tunnel Client & Tunnel MCP",
+      "summary": "OpenAI 官方安全 MCP 隧道客户端与 Tunnel MCP 服务器，无需公网暴露即可将本地或内网 MCP 服务安全接入 ChatGPT 与 Codex。"
+    },
+    "ja": {
+      "name": "Secure MCP Tunnel Client & Tunnel MCP",
+      "summary": "ローカルや非公開ネットワーク上の MCP サーバーを OpenAI Secure MCP Tunnel 経由で接続・管理するための公式クライアントおよび Tunnel MCP サーバー。"
+    },
+    "ko": {
+      "name": "Secure MCP Tunnel Client & Tunnel MCP",
+      "summary": "로컬 또는 사설 네트워크의 MCP 서버를 OpenAI Secure MCP Tunnel에 연결하고 런타임을 관리하기 위한 공식 클라이언트 및 Tunnel MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "openai",
+    "mcp-tunnel",
+    "tunneling",
+    "codex",
+    "networking"
+  ],
+  "upstream_url": "https://github.com/openai/tunnel-client",
+  "upstream_repo": "openai/tunnel-client",
+  "upstream_path": ".",
+  "pinned_commit": "e01c2550902190c4cdebe2cb0b0b2d18616f0d6c",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 670,
+    "pushed_at": "2026-12-02T06:21:24Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.7"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 5,
+    "notes": "Official OpenAI Secure MCP Tunnel client & `tunnel-mcp` stdio server; preflight findings are unit tests and binary spawn calls."
+  }
+}

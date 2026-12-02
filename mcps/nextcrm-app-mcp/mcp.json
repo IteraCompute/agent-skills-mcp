@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "nextcrm": {
+      "type": "http",
+      "url": "https://your-nextcrm.example.com/api/mcp/mcp",
+      "headers": {
+        "Authorization": "Bearer nxtc__YOUR_NEXTCRM_API_TOKEN"
+      }
+    }
+  }
+}

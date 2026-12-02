@@ -1,0 +1,49 @@
+{
+  "id": "financemcp",
+  "name": "FinanceMCP",
+  "kind": "mcp",
+  "category": "finance-research-quant",
+  "summary": "Multi-market financial data MCP server integrating Tushare, Binance, Twingly, and Qveris for stocks, funds, macro indicators, and news.",
+  "i18n": {
+    "zh-CN": {
+      "name": "FinanceMCP 金融数据 MCP 服务器",
+      "summary": "多市场金融数据 MCP 服务器，集成 Tushare、Binance、Twingly 与 Qveris，提供股票、基金、宏观经济指标与财经新闻查询能力。"
+    },
+    "ja": {
+      "name": "FinanceMCP",
+      "summary": "Tushare・Binance・Twingly・Qveris を統合し、株式、ファンド、マクロ経済指標、金融ニュースを提供するマルチマーケット金融データ MCP サーバー。"
+    },
+    "ko": {
+      "name": "FinanceMCP",
+      "summary": "Tushare, Binance, Twingly, Qveris를 통합하여 주식, 펀드, 거시경제 지표 및 금융 뉴스를 제공하는 멀티마켓 금융 데이터 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "finance",
+    "tushare",
+    "binance",
+    "stock-market",
+    "macroeconomics",
+    "financial-news"
+  ],
+  "upstream_url": "https://github.com/guangxiangdebizi/FinanceMCP",
+  "upstream_repo": "guangxiangdebizi/FinanceMCP",
+  "upstream_path": ".",
+  "pinned_commit": "2ddd2de9bd9714cd74c6bda8d9a641e569babc34",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 876,
+    "pushed_at": "2026-11-30T13:59:22Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "4.11.2"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "PASS_WITH_NOTES: Multi-source financial data MCP server (v4.11.2). package.json 'prepare' hook is benign tsc compilation. Public hosted endpoint is suspended, so use local stdio or self-hosted HTTP with your own API keys."
+  }
+}

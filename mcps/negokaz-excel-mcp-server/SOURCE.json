@@ -1,0 +1,48 @@
+{
+  "id": "negokaz-excel-mcp-server",
+  "name": "Excel MCP Server",
+  "kind": "mcp",
+  "category": "document-writing-publishing",
+  "summary": "Go-based MCP server to read, write, format, and manage MS Excel spreadsheets with Windows live editing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Excel MCP 服务器",
+      "summary": "基于 Go 的 MCP 服务器，支持读写 Excel 文件数值、公式、样式与表格，并在 Windows 上支持实时编辑与截图。"
+    },
+    "ja": {
+      "name": "Excel MCP サーバー",
+      "summary": "Microsoft Excelファイルの数式・値・書式・テーブルを読み書きし、Windowsでは画面キャプチャも行えるGo製MCPサーバー。"
+    },
+    "ko": {
+      "name": "Excel MCP 서버",
+      "summary": "Microsoft Excel 파일의 값, 수식, 서식, 표를 읽고 쓰며 Windows 실시간 편집·캡처를 지원하는 Go 기반 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "excel",
+    "spreadsheets",
+    "xlsx",
+    "go",
+    "office"
+  ],
+  "upstream_url": "https://github.com/negokaz/excel-mcp-server",
+  "upstream_repo": "negokaz/excel-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "1ff4340573c3e421920282da1602afd89f3bb282",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1047,
+    "pushed_at": "2025-07-19T13:09:21Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.12.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Go/Node MCP server for reading, writing, and formatting Excel files; 1 medium launcher finding is benign."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "search2ai-mcp",
+  "name": "search2ai MCP",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Self-hosted search gateway MCP server unifying web search, news, and page crawling across configurable providers with fallback.",
+  "i18n": {
+    "zh-CN": {
+      "name": "search2ai MCP",
+      "summary": "自托管的 AI 搜索网关 MCP 服务器，支持多搜索引擎、新闻与网页正文抓取及故障回退链。"
+    },
+    "ja": {
+      "name": "search2ai MCP",
+      "summary": "複数の検索・ニュース・ページ抽出プロバイダーをフォールバック付きで統合するセルフホスト型検索ゲートウェイMCPサーバー。"
+    },
+    "ko": {
+      "name": "search2ai MCP",
+      "summary": "웹 검색, 뉴스, 페이지 크롤링을 폴백 체인으로 통합 제공하는 셀프 호스팅 검색 게이트웨이 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "web-search",
+    "news",
+    "web-crawling",
+    "search-gateway",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/fatwang2/search2ai",
+  "upstream_repo": "fatwang2/search2ai",
+  "upstream_path": ".",
+  "pinned_commit": "86d0f8f3b954ed8fe53dccf33c0b5724b3016cf2",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1289,
+    "pushed_at": "2026-11-17T07:41:13Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.3.2"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Clean TypeScript search gateway MCP server (`search2ai`) with zero preflight findings, explicit provider opt-in, and stdio/HTTP transports."
+  }
+}

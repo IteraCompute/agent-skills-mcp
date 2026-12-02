@@ -1,0 +1,48 @@
+{
+  "id": "mcp-google-ads",
+  "name": "Google Ads MCP Server",
+  "kind": "mcp",
+  "category": "digital-marketing-ads",
+  "summary": "MCP server connecting Google Ads API v19 to analyze campaign metrics, keyword performance, ad creatives, and custom GAQL queries.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Google Ads MCP Server",
+      "summary": "连接 Google Ads API 的 MCP 服务器，支持通过自然语言查询账户、广告系列表现、关键词分析与自定义 GAQL 查询。"
+    },
+    "ja": {
+      "name": "Google Ads MCP Server",
+      "summary": "Google Ads APIと連携し、キャンペーン実績・キーワード・広告クリエイティブ分析やGAQLクエリ実行を行えるMCPサーバー。"
+    },
+    "ko": {
+      "name": "Google Ads MCP Server",
+      "summary": "Google Ads API와 연동하여 캠페인 성과, 키워드, 광고 소재 분석 및 GAQL 쿼리 실행을 지원하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "google-ads",
+    "gaql",
+    "paid-ads",
+    "marketing-analytics",
+    "python"
+  ],
+  "upstream_url": "https://github.com/cohnen/mcp-google-ads",
+  "upstream_repo": "cohnen/mcp-google-ads",
+  "upstream_path": ".",
+  "pinned_commit": "461a1d673cf1c369e8b95fc9b5b1d9cb7f3ebb4a",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 727,
+    "pushed_at": "2025-10-16T20:20:14Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Approved with notes: clean FastMCP server; requires local checkout (no PyPI script entrypoint) and Google Ads OAuth/service account credentials."
+  }
+}

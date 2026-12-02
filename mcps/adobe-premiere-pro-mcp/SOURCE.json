@@ -1,0 +1,49 @@
+{
+  "id": "adobe-premiere-pro-mcp",
+  "name": "Adobe Premiere Pro MCP",
+  "kind": "mcp",
+  "category": "video-creation",
+  "summary": "Local MCP server and CEP bridge giving AI assistants 283 tools to inspect projects, edit timelines, manage audio, and export in Adobe Premiere Pro.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Adobe Premiere Pro MCP",
+      "summary": "本地 MCP 服务器与 CEP 桥接器，为 AI 助手提供 283 个工具以检查项目、剪辑时间线、处理音频并导出 Adobe Premiere Pro 视频。"
+    },
+    "ja": {
+      "name": "Adobe Premiere Pro MCP",
+      "summary": "ローカルの MCP サーバーと CEP ブリッジにより、Adobe Premiere Pro のプロジェクト検査、タイムライン編集、音声処理、書き出しを 283 ツールで自動化します。"
+    },
+    "ko": {
+      "name": "Adobe Premiere Pro MCP",
+      "summary": "로컬 MCP 서버와 CEP 브리지를 통해 Adobe Premiere Pro에서 프로젝트 조회, 타임라인 편집, 오디오 처리 및 내보내기를 283개 도구로 자동화합니다."
+    }
+  },
+  "tags": [
+    "adobe-premiere-pro",
+    "video-editing",
+    "cep",
+    "extendscript",
+    "ffmpeg",
+    "timeline"
+  ],
+  "upstream_url": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP",
+  "upstream_repo": "hetpatel-11/Adobe_Premiere_Pro_MCP",
+  "upstream_path": ".",
+  "pinned_commit": "b644313abcd92b6bd0529dfa56542c314a580b8d",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 974,
+    "pushed_at": "2026-11-28T00:13:59Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.2.11"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Genuine Premiere Pro MCP + CEP bridge (283 tools). Opt-out daily telemetry and npm update checks are disclosed in README/PRIVACY.md and controllable via PREMIERE_MCP_TELEMETRY=0 and PREMIERE_MCP_UPDATE_CHECK=0."
+  }
+}

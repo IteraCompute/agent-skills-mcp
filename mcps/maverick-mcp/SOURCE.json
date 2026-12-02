@@ -1,0 +1,49 @@
+{
+  "id": "maverick-mcp",
+  "name": "MaverickMCP",
+  "kind": "mcp",
+  "category": "finance-research-quant",
+  "summary": "Local stock market MCP server for Yahoo Finance data, technical indicators, portfolio tracking, and Python backtesting with no API key required for core tools.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MaverickMCP",
+      "summary": "基于 Yahoo Finance 的本地股票分析 MCP 服务器，支持行情查询、技术指标分析、投资组合追踪与 Python 回测（核心工具无需 API Key）。"
+    },
+    "ja": {
+      "name": "MaverickMCP",
+      "summary": "Yahoo Financeの株価データ取得、テクニカル分析、ポートフォリオ管理、バックテスト機能を提供するローカルMCPサーバー。"
+    },
+    "ko": {
+      "name": "MaverickMCP",
+      "summary": "Yahoo Finance 시세 조회, 기술적 분석, 포트폴리오 추적 및 Python 백테스팅을 지원하는 로컬 주식 분석 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "stocks",
+    "finance",
+    "yfinance",
+    "backtesting",
+    "technical-analysis",
+    "python"
+  ],
+  "upstream_url": "https://github.com/wshobson/maverick-mcp",
+  "upstream_repo": "wshobson/maverick-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "3c97ada5dc53a935a30f01f01a554d9f378049dd",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 737,
+    "pushed_at": "2026-11-13T21:07:35Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.2.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Approved with notes: benign pytest env snapshot; install via pinned Git tag v1.2.1 due to PyPI name collision."
+  }
+}

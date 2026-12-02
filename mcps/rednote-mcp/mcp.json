@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "rednote-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "rednote-mcp@0.2.3",
+        "--stdio"
+      ]
+    }
+  }
+}

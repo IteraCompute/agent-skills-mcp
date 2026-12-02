@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "clawo": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package=@enderfga/claw-orchestrator@8.1.0",
+        "clawo-mcp"
+      ],
+      "env": {
+        "ANTHROPIC_API_KEY": "your-anthropic-api-key",
+        "OPENAI_API_KEY": "your-openai-api-key",
+        "CLAWO_MCP_TOOLS": "session_start,session_send,session_stop,session_list,coding_session_status"
+      }
+    }
+  }
+}

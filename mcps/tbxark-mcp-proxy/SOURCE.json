@@ -1,0 +1,49 @@
+{
+  "id": "tbxark-mcp-proxy",
+  "name": "MCP Proxy Server (tbxark/mcp-proxy)",
+  "kind": "mcp",
+  "category": "agent-workflow-orchestration",
+  "summary": "Go MCP proxy server aggregating multiple stdio, SSE, and streamable-HTTP MCP servers behind one HTTP endpoint with bearer auth, OAuth 2.1 token persistence, and tool filtering.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP 代理服务器（tbxark/mcp-proxy）",
+      "summary": "基于 Go 的 MCP 代理服务器，将多个 stdio、SSE 与 Streamable HTTP MCP 服务聚合为统一 HTTP 入口，支持 Bearer 鉴权、OAuth 2.1 令牌持久化与工具过滤。"
+    },
+    "ja": {
+      "name": "MCP プロキシサーバー（tbxark/mcp-proxy）",
+      "summary": "複数の stdio・SSE・Streamable HTTP MCP サーバーを単一の HTTP エンドポイントに統合する Go 製 MCP プロキシ。Bearer 認証、OAuth 2.1 永続化、ツールフィルタに対応。"
+    },
+    "ko": {
+      "name": "MCP 프록시 서버 (tbxark/mcp-proxy)",
+      "summary": "여러 stdio, SSE, Streamable HTTP MCP 서버를 단일 HTTP 엔드포인트로 통합하는 Go 기반 MCP 프록시 서버로, Bearer 인증, OAuth 2.1 토큰 저장, 도구 필터링을 지원합니다."
+    }
+  },
+  "tags": [
+    "mcp-proxy",
+    "gateway",
+    "oauth",
+    "streamable-http",
+    "sse",
+    "golang"
+  ],
+  "upstream_url": "https://github.com/tbxark/mcp-proxy",
+  "upstream_repo": "tbxark/mcp-proxy",
+  "upstream_path": ".",
+  "pinned_commit": "4525ba4251887b646abd329b0952178d9d8e725a",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 749,
+    "pushed_at": "2026-11-23T03:32:44Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "4525ba425188"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "High-quality Go MCP aggregator (mark3labs/mcp-go); single critical preflight finding in oauth_store.go:157 is a false positive on an explanatory code comment."
+  }
+}

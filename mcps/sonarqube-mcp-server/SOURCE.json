@@ -1,0 +1,48 @@
+{
+  "id": "sonarqube-mcp-server",
+  "name": "SonarQube MCP Server",
+  "kind": "mcp",
+  "category": "security-compliance-audit",
+  "summary": "Official SonarSource MCP server integrating SonarQube Server and Cloud for static code quality, vulnerability triage, and snippet security analysis.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SonarQube MCP Server",
+      "summary": "SonarSource 官方 MCP 服务器，集成 SonarQube Server/Cloud，支持 AI 代理开展代码质量、安全漏洞及代码片段静态分析。"
+    },
+    "ja": {
+      "name": "SonarQube MCP Server",
+      "summary": "SonarQube Server / Cloud と連携し、AI エージェントから静的コード解析、セキュリティ脆弱性検出、コードスニペット検査を実行できる公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "SonarQube MCP Server",
+      "summary": "SonarQube Server 및 Cloud와 연동해 AI 에이전트에서 코드 품질 분석, 보안 취약점 점검, 코드 스니펫 검사를 수행하는 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "sonarqube",
+    "sast",
+    "code-quality",
+    "security-analysis",
+    "docker"
+  ],
+  "upstream_url": "https://github.com/SonarSource/sonarqube-mcp-server",
+  "upstream_repo": "SonarSource/sonarqube-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "21ee80322c8ec1761eba27c5aee62c062600441b",
+  "license_spdx": "PROPRIETARY",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 697,
+    "pushed_at": "2026-12-02T03:14:13Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.33.0.5260"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Official SonarSource MCP server (SSALv1); single high finding is standard gradle-wrapper.jar."
+  }
+}

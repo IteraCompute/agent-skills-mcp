@@ -1,0 +1,48 @@
+{
+  "id": "aseprite-mcp",
+  "name": "Aseprite MCP",
+  "kind": "mcp",
+  "category": "image-generation-design",
+  "summary": "Python MCP server giving AI assistants 123 tools to draw, animate, lint, and export pixel-art sprites in Aseprite.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Aseprite MCP 服务器",
+      "summary": "提供 123 个工具与视觉反馈能力的 Python MCP 服务器，用于驱动 Aseprite 创作像素画与精灵动画。"
+    },
+    "ja": {
+      "name": "Aseprite MCP サーバー",
+      "summary": "123のツールと視覚フィードバックを備え、Asepriteでドット絵やスプライトアニメーションを作成するPython製MCPサーバー。"
+    },
+    "ko": {
+      "name": "Aseprite MCP 서버",
+      "summary": "123개 도구와 시각 피드백으로 Aseprite 픽셀 아트 및 스프라이트 애니메이션을 제어하는 Python MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "aseprite",
+    "pixel-art",
+    "sprite-animation",
+    "python",
+    "fastmcp"
+  ],
+  "upstream_url": "https://github.com/diivi/aseprite-mcp",
+  "upstream_repo": "diivi/aseprite-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "3c8b692e6a8096ff7f8b12c9374c961697060041",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1092,
+    "pushed_at": "2026-11-29T21:48:09Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Python FastMCP server for Aseprite; notes unrestricted run_lua_script tool and local preview http.server."
+  }
+}

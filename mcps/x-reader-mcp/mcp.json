@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "x-reader": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "x-reader[mcp]==0.5.1",
+        "x-reader-mcp"
+      ],
+      "env": {
+        "GROQ_API_KEY": "your-optional-groq-api-key",
+        "TG_API_ID": "your-optional-telegram-api-id",
+        "TG_API_HASH": "your-optional-telegram-api-hash"
+      }
+    }
+  }
+}

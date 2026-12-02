@@ -1111,6 +1111,91 @@
         "ja": "音声合成、音声クローン、画像生成、動画生成を統合したマルチモーダルメディア生成ツール。",
         "ko": "음성 합성, 보이스 클로닝, 이미지 생성 및 영상 제작을 통합한 멀티모달 미디어 생성 도구입니다."
       }
+    },
+    {
+      "id": "smart-home-iot",
+      "icon": "home",
+      "order": 660,
+      "names": {
+        "en": "Smart Home, IoT & Network Hardware",
+        "zh-CN": "智能家居、物联网与网络硬件",
+        "ja": "スマートホーム・IoT・ネットワーク機器",
+        "ko": "스마트 홈·IoT·네트워크 장비"
+      },
+      "descriptions": {
+        "en": "Smart home automation, IoT device hubs, physical security controllers, and local network hardware management.",
+        "zh-CN": "智能家居自动化、物联网设备中枢、安防门禁控制与本地网络硬件管理。",
+        "ja": "スマートホーム自動化、IoT デバイスハブ、物理セキュリティコントローラ、ローカルネットワーク機器管理。",
+        "ko": "스마트 홈 자동화, IoT 디바이스 허브, 물리 보안 컨트롤러 및 로컬 네트워크 장비 관리."
+      }
+    },
+    {
+      "id": "osint-global-intelligence",
+      "icon": "glob",
+      "order": 670,
+      "names": {
+        "en": "OSINT & Global Intelligence",
+        "zh-CN": "开源情报与全球态势",
+        "ja": "OSINT・グローバルインテリジェンス",
+        "ko": "OSINT 및 글로벌 인텔리전스"
+      },
+      "descriptions": {
+        "en": "Open-source intelligence (OSINT), geopolitical risk monitoring, defense/aviation/maritime tracking, disaster alerts, and multi-domain situational awareness.",
+        "zh-CN": "开源情报（OSINT）、地缘政治风险监测、防务航空与海事追踪、自然灾害预警及跨领域态势感知。",
+        "ja": "オープンソースインテリジェンス（OSINT）、地政学リスク監視、防衛・航空・海事トラッキング、災害アラート、マルチドメイン状況認識。",
+        "ko": "공개 출처 정보(OSINT), 지정학적 리스크 모니터링, 국방·항공·해상 추적, 재난 경보 및 다중 도메인 상황 인식."
+      }
+    },
+    {
+      "id": "cms-website-management",
+      "icon": "Pane",
+      "order": 680,
+      "names": {
+        "en": "CMS & Website Builders",
+        "zh-CN": "CMS 与建站工具",
+        "ja": "CMS・ウェブサイトビルダー",
+        "ko": "CMS 및 웹사이트 빌더"
+      },
+      "descriptions": {
+        "en": "WordPress, Elementor, headless CMS, visual page builders, and website content, plugin, and theme administration.",
+        "zh-CN": "WordPress、Elementor、无头 CMS、可视化页面构建器以及网站内容、插件与主题管理。",
+        "ja": "WordPress、Elementor、ヘッドレスCMS、ページビルダー、およびサイトのコンテンツ・プラグイン・テーマ管理。",
+        "ko": "WordPress, Elementor, 헤드리스 CMS, 페이지 빌더 및 웹사이트 콘텐츠·플러그인·테마 관리."
+      }
+    },
+    {
+      "id": "3d-modeling-cad",
+      "icon": "Draf",
+      "order": 690,
+      "names": {
+        "en": "3D Modeling & CAD",
+        "zh-CN": "3D 建模与 CAD 设计",
+        "ja": "3Dモデリング・CAD",
+        "ko": "3D 모델링 및 CAD"
+      },
+      "descriptions": {
+        "en": "2D/3D computer-aided design (CAD), parametric modeling, AutoCAD/GstarCAD/ZWCAD automation, and technical drawing workflows.",
+        "zh-CN": "二维/三维计算机辅助设计（CAD）、参数化建模、AutoCAD/浩辰CAD/中望CAD 自动化及工程制图工作流。",
+        "ja": "2D/3D CAD設計、パラメトリックモデリング、AutoCAD/GstarCAD/ZWCAD 自動化、および製図ワークフロー。",
+        "ko": "2D/3D CAD 설계, 파라메트릭 모델링, AutoCAD/GstarCAD/ZWCAD 자동화 및 기술 도면 워크플로."
+      }
+    },
+    {
+      "id": "crm-sales-ops",
+      "icon": "Brie",
+      "order": 700,
+      "names": {
+        "en": "CRM & Sales Operations",
+        "zh-CN": "CRM 与销售运营",
+        "ja": "CRM・営業オペレーション",
+        "ko": "CRM 및 영업 운영"
+      },
+      "descriptions": {
+        "en": "Customer relationship management (CRM), sales pipelines, leads, contacts, accounts, invoicing, and outbound campaign operations.",
+        "zh-CN": "客户关系管理（CRM）、销售管道、线索、联系人、客户档案、开票及营销推广运营。",
+        "ja": "顧客関係管理（CRM）、営業パイプライン、リード、連絡先、アカウント、請求書発行、およびキャンペーン運用。",
+        "ko": "고객 관계 관리(CRM), 영업 파이프라인, 리드, 연락처, 계정, 청구서 발행 및 캠페인 운영 워크플로."
+      }
     }
   ]
 }

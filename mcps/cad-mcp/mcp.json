@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cad-mcp": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/daobataotie/CAD-MCP.git@daf7502951175e01aba9126a702400186ba2d4f9",
+        "cad-mcp"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

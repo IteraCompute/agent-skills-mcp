@@ -1,0 +1,49 @@
+{
+  "id": "ms-365-mcp-server",
+  "name": "Microsoft 365 MCP Server",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "MCP server for Microsoft 365 and Office services via Microsoft Graph API, supporting Outlook, Calendar, OneDrive, Teams, SharePoint, and To Do.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Microsoft 365 MCP 服务器",
+      "summary": "基于 Microsoft Graph API 的 Microsoft 365 MCP 服务器，支持接入 Outlook、日历、OneDrive、Teams、SharePoint 与 To Do 等服务。"
+    },
+    "ja": {
+      "name": "Microsoft 365 MCP サーバー",
+      "summary": "Microsoft Graph API 経由で Outlook、カレンダー、OneDrive、Teams、SharePoint などと連携する Microsoft 365 用 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Microsoft 365 MCP 서버",
+      "summary": "Microsoft Graph API를 통해 Outlook, 캘린더, OneDrive, Teams, SharePoint 등 Microsoft 365 서비스와 연동하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "microsoft-365",
+    "microsoft-graph",
+    "outlook",
+    "onedrive",
+    "teams",
+    "sharepoint"
+  ],
+  "upstream_url": "https://github.com/Softeria/ms-365-mcp-server",
+  "upstream_repo": "Softeria/ms-365-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "a8e280d22b04347fbbb8456506ae48131a911e3b",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1184,
+    "pushed_at": "2026-12-01T10:02:05Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.0.0-development"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Verified MSAL auth, SSRF tests in test/client-metadata.test.ts, and opt-in CommandTokenCacheStorage in src/token-cache-storage.ts; clean TypeScript MCP server."
+  }
+}

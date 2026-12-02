@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "megamemory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "megamemory@1.6.2"
+      ],
+      "env": {
+        "MEGAMEMORY_DB_PATH": "/path/to/project/.megamemory/knowledge.db"
+      }
+    }
+  }
+}

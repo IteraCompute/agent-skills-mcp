@@ -1,0 +1,49 @@
+{
+  "id": "line-bot-mcp-server",
+  "name": "LINE Bot MCP Server",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "Official LINE Messaging API MCP server for AI agents to push or broadcast text/Flex messages, manage rich menus, and query LINE Official Account profiles and followers.",
+  "i18n": {
+    "zh-CN": {
+      "name": "LINE Bot MCP 服务器",
+      "summary": "官方 LINE Messaging API MCP 服务器，支持 AI 智能体向 LINE 官方账号推送或群发文本与 Flex 消息、管理图文菜单及查询用户资料与关注者列表。"
+    },
+    "ja": {
+      "name": "LINE Bot MCP サーバー",
+      "summary": "AI エージェントと LINE 公式アカウントを連携する公式 LINE Messaging API MCP サーバー。テキスト/Flex メッセージ送信、リッチメニュー管理、プロフィールやフォロワー取得に対応。"
+    },
+    "ko": {
+      "name": "LINE Bot MCP 서버",
+      "summary": "AI 에이전트와 LINE 공식 계정을 연동하는 공식 LINE Messaging API MCP 서버로, 텍스트/Flex 메시지 전송, 리치 메뉴 관리, 프로필 및 팔로워 조회를 지원합니다."
+    }
+  },
+  "tags": [
+    "line",
+    "messaging-api",
+    "chatbot",
+    "rich-menu",
+    "official-account",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/line/line-bot-mcp-server",
+  "upstream_repo": "line/line-bot-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "3a0a0781169dab15df300977ec656682512a1821",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 809,
+    "pushed_at": "2026-11-29T17:12:03Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.3.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Official LY Corp LINE Messaging API MCP server; preflight findings are CI-only. Note Puppeteer --no-sandbox/--disable-web-security in create_rich_menu and preview/experimental status."
+  }
+}

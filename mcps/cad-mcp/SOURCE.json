@@ -1,0 +1,49 @@
+{
+  "id": "cad-mcp",
+  "name": "CAD-MCP Server",
+  "kind": "mcp",
+  "category": "3d-modeling-cad",
+  "summary": "Windows FastMCP server (v2.0.0) automating AutoCAD, GstarCAD, and ZWCAD via COM with 35 drawing, layer, block, query, screenshot, and command-passthrough tools.",
+  "i18n": {
+    "zh-CN": {
+      "name": "CAD-MCP 服务器",
+      "summary": "基于 Windows COM 接口的 FastMCP 服务器（v2.0.0），支持控制 AutoCAD、浩辰 CAD 与中望 CAD，提供 35 个绘图、图层、图块、查询、截图及命令直通工具。"
+    },
+    "ja": {
+      "name": "CAD-MCP サーバー",
+      "summary": "Windows COM 経由で AutoCAD・GstarCAD・ZWCAD を制御する FastMCP サーバー（v2.0.0）。作図・レイヤー・ブロック・図面照会・スクリーンショット・コマンド実行の 35 ツールを提供。"
+    },
+    "ko": {
+      "name": "CAD-MCP 서버",
+      "summary": "Windows COM 인터페이스로 AutoCAD, GstarCAD, ZWCAD를 자동화하는 FastMCP 서버(v2.0.0)로, 35개의 도면 작성·레이어·블록·조회·스크린샷·명령 전달 도구를 제공합니다."
+    }
+  },
+  "tags": [
+    "cad",
+    "autocad",
+    "zwcad",
+    "gstarcad",
+    "windows",
+    "python"
+  ],
+  "upstream_url": "https://github.com/daobataotie/CAD-MCP",
+  "upstream_repo": "daobataotie/CAD-MCP",
+  "upstream_path": ".",
+  "pinned_commit": "daf7502951175e01aba9126a702400186ba2d4f9",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 753,
+    "pushed_at": "2026-10-27T05:47:10Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Genuine FastMCP CAD server (v2.0.0); only preflight finding is a 6.6 MB demo GIF. Windows-only COM automation with powerful send_command passthrough and local file open/save."
+  }
+}

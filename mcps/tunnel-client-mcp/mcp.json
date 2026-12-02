@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "tunnelMcp": {
+      "command": "node",
+      "args": [
+        "<PATH_TO_REPO>/plugins/tunnel-mcp/mcp/server.cjs",
+        "--stdio"
+      ],
+      "env": {
+        "TUNNEL_CLIENT_BIN": "<PATH_TO_TUNNEL_CLIENT_BINARY>",
+        "CONTROL_PLANE_API_KEY": "<YOUR_CONTROL_PLANE_API_KEY>"
+      }
+    }
+  }
+}
