@@ -2,7 +2,7 @@
   "id": "mcp-neovim-server",
   "name": "Neovim MCP Server",
   "kind": "mcp",
-  "category": "ide-editor-automation",
+  "category": "ide-code-editor",
   "summary": "MCP server connecting LLMs to Neovim via socket for buffer editing, regex search/replace, tabs, and Vim commands.",
   "i18n": {
     "zh-CN": {

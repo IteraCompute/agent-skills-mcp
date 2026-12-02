@@ -484,40 +484,6 @@
       }
     },
     {
-      "id": "marketing-advertising",
-      "icon": "mega",
-      "order": 290,
-      "names": {
-        "en": "Marketing & Advertising",
-        "zh-CN": "营销与广告投放",
-        "ja": "マーケティング・広告",
-        "ko": "마케팅 및 광고"
-      },
-      "descriptions": {
-        "en": "Paid advertising creative, media buying strategy, copywriting, and performance marketing workflows.",
-        "zh-CN": "付费广告创意策划、投放策略、营销文案及效果营销工作流。",
-        "ja": "有料広告クリエイティブ制作、メディア運用戦略、コピーライティング、パフォーマンスマーケティングのワークフロー。",
-        "ko": "유료 광고 크리에이티브 제작, 미디어 운영 전략, 카피라이팅 및 퍼포먼스 마케팅 워크플로우."
-      }
-    },
-    {
-      "id": "digital-marketing-growth",
-      "icon": "📣",
-      "order": 300,
-      "names": {
-        "en": "Digital Marketing & Growth",
-        "zh-CN": "数字营销与增长运营",
-        "ja": "デジタルマーケティング・グロース",
-        "ko": "디지털 마케팅 및 그로스"
-      },
-      "descriptions": {
-        "en": "Paid acquisition, co-marketing partnerships, customer retention, churn prevention, and growth strategy.",
-        "zh-CN": "付费广告投放、联合营销合作、客户留存、流失挽回及增长策略运营。",
-        "ja": "有料広告運用、共同マーケティング提携、顧客リテンション、解約防止およびグロース戦略。",
-        "ko": "유료 광고 운영, 공동 마케팅 파트너십, 고객 유지, 이탈 방지 및 그로스 전략."
-      }
-    },
-    {
       "id": "seo-search-marketing",
       "icon": "🧭",
       "order": 310,
@@ -1028,23 +994,6 @@
       }
     },
     {
-      "id": "game-engine-3d-dev",
-      "icon": "🎮",
-      "order": 610,
-      "names": {
-        "en": "Game Engine & 3D Development",
-        "zh-CN": "游戏引擎与 3D 开发",
-        "ja": "ゲームエンジン・3D開発",
-        "ko": "게임 엔진 및 3D 개발"
-      },
-      "descriptions": {
-        "en": "Game engine automation, 3D scene manipulation, blueprint/node-graph scripting, and editor plugins for engines such as Unreal Engine and Unity.",
-        "zh-CN": "面向 Unreal Engine、Unity 等游戏引擎的 3D 场景编辑、蓝图脚本编排与编辑器自动化插件工具。",
-        "ja": "Unreal Engine や Unity などのゲームエンジン自動化、3D シーン操作、ブループリント構築、エディタプラグイン連携。",
-        "ko": "Unreal Engine 및 Unity 등 게임 엔진 자동화, 3D 씬 제어, 블루프린트 스크립팅 및 에디터 플러그인 연동."
-      }
-    },
-    {
       "id": "game-development",
       "icon": "Game",
       "order": 620,
@@ -1368,23 +1317,6 @@
       }
     },
     {
-      "id": "health-fitness-sports",
-      "icon": "acti",
-      "order": 810,
-      "names": {
-        "en": "Health, Fitness & Sports",
-        "zh-CN": "健康运动与体能训练",
-        "ja": "ヘルス・フィットネス・スポーツ",
-        "ko": "건강·피트니스·스포츠"
-      },
-      "descriptions": {
-        "en": "Athletic training logs, endurance sports telemetry, fitness tracking, workouts, and personal health/wellness APIs.",
-        "zh-CN": "运动训练记录、耐力运动遥测、体能健身追踪、训练计划与个人健康数据接口。",
-        "ja": "トレーニング記録、持久系スポーツのテレメトリ、フィットネス管理、ワークアウトおよびウェルネス API 連携。",
-        "ko": "운동 훈련 기록, 지구력 스포츠 텔레메트리, 피트니스 추적, 워크아웃 및 개인 웰니스 API 연동."
-      }
-    },
-    {
       "id": "ide-code-editor",
       "icon": "code",
       "order": 820,
@@ -1419,57 +1351,6 @@
       }
     },
     {
-      "id": "codebase-search-indexing",
-      "icon": "file",
-      "order": 840,
-      "names": {
-        "en": "Codebase Search & Indexing",
-        "zh-CN": "代码库检索与索引",
-        "ja": "コードベース検索・インデックス",
-        "ko": "코드베이스 검색 및 인덱싱"
-      },
-      "descriptions": {
-        "en": "Semantic codebase indexing, code search, symbol retrieval, and repository context MCP servers and skills.",
-        "zh-CN": "面向代码库增量索引、语义代码检索、符号查找与仓库上下文理解的工具。",
-        "ja": "コードベースのセマンティックインデックス、コード検索、シンボル取得、リポジトリコンテキスト管理向けのツール。",
-        "ko": "코드베이스 시맨틱 인덱싱, 코드 검색, 심볼 조회 및 저장소 컨텍스트 탐색을 위한 도구입니다."
-      }
-    },
-    {
-      "id": "desktop-os-automation",
-      "icon": "work",
-      "order": 850,
-      "names": {
-        "en": "Desktop & OS Automation",
-        "zh-CN": "桌面与系统自动化",
-        "ja": "デスクトップ・OS 自動化",
-        "ko": "데스크톱 및 OS 자동화"
-      },
-      "descriptions": {
-        "en": "Local desktop operating system workflow automation, shortcuts, window management, and GUI/OS scripting tools.",
-        "zh-CN": "面向桌面操作系统本地工作流自动化、快捷指令、窗口控制与系统脚本联动工具。",
-        "ja": "デスクトップ OS のローカルワークフロー自動化、ショートカット実行、ウィンドウ操作、OS スクリプト連携ツール。",
-        "ko": "데스크톱 OS 로컬 워크플로 자동화, 단축어 실행, 창 관리 및 OS 스크립팅 도구입니다."
-      }
-    },
-    {
-      "id": "desktop-computer-use",
-      "icon": "moni",
-      "order": 860,
-      "names": {
-        "en": "Desktop & Computer-Use Automation",
-        "zh-CN": "桌面与计算机操作自动化",
-        "ja": "デスクトップ・コンピュータ操作自動化",
-        "ko": "데스크톱 및 컴퓨터 제어 자동화"
-      },
-      "descriptions": {
-        "en": "Desktop GUI automation, computer-use agents, accessibility tree control, screen OCR, and OS-level input/window orchestration.",
-        "zh-CN": "桌面 GUI 自动化、Computer-Use 智能体、无障碍树语义控制、屏幕 OCR 与操作系统级键鼠及窗口编排。",
-        "ja": "デスクトップ GUI 自動化、コンピュータ操作エージェント、アクセシビリティツリー制御、画面 OCR、OS レベルの入力・ウィンドウ制御。",
-        "ko": "데스크톱 GUI 자동화, 컴퓨터 사용 에이전트, 접근성 트리 제어, 화면 OCR 및 OS 수준 입력·창 제어."
-      }
-    },
-    {
       "id": "api-integration-testing",
       "icon": "flas",
       "order": 870,
@@ -1501,23 +1382,6 @@
         "zh-CN": "密码管理器、加密凭据库、密钥生命周期管理、TOTP 与凭据检索及企业组织访问控制管理。",
         "ja": "パスワードマネージャー、暗号化ボルト、シークレット管理、TOTP/認証情報取得、および組織アクセス管理。",
         "ko": "비밀번호 관리자, 암호화 볼트, 시크릿 수명 주기 관리, TOTP/자격 증명 조회 및 조직 접근 관리."
-      }
-    },
-    {
-      "id": "ide-editor-automation",
-      "icon": "code",
-      "order": 890,
-      "names": {
-        "en": "IDE & Code Editor Automation",
-        "zh-CN": "IDE 与代码编辑器自动化",
-        "ja": "IDE・コードエディタ自動化",
-        "ko": "IDE 및 코드 에디터 자동화"
-      },
-      "descriptions": {
-        "en": "MCP servers and skills that control IDEs, code editors, buffers, tabs, and editor workflows such as Neovim, VS Code, or JetBrains.",
-        "zh-CN": "用于控制 Neovim、VS Code、JetBrains 等 IDE 与代码编辑器缓冲区、标签页及编辑工作流的 MCP 服务器与技能。",
-        "ja": "Neovim、VS Code、JetBrains などの IDE やコードエディタのバッファ、タブ、編集ワークフローを制御する MCP サーバーおよびスキル。",
-        "ko": "Neovim, VS Code, JetBrains 등 IDE 및 코드 에디터의 버퍼, 탭, 편집 워크플로를 제어하는 MCP 서버와 스킬."
       }
     }
   ]

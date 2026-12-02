@@ -2,7 +2,7 @@
   "id": "funplay-unity-mcp",
   "name": "Funplay MCP for Unity",
   "kind": "mcp",
-  "category": "game-engine-3d-dev",
+  "category": "game-development",
   "summary": "MIT-licensed Unity Editor HTTP MCP server (v0.7.9) providing 185 tools for scene authoring, UI audits, Play Mode input simulation, video capture, and guarded C# execution.",
   "i18n": {
     "zh-CN": {

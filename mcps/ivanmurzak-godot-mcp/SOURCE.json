@@ -2,7 +2,7 @@
   "id": "ivanmurzak-godot-mcp",
   "name": "Godot MCP",
   "kind": "mcp",
-  "category": "game-engine-3d-dev",
+  "category": "game-development",
   "summary": "Godot 4.3+ .NET Editor MCP addon and CLI enabling AI agents to query and edit scenes, run RQL, compile C#, capture viewports, and inspect runtime logs.",
   "i18n": {
     "zh-CN": {

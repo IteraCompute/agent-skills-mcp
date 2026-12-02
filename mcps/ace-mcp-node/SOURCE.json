@@ -2,7 +2,7 @@
   "id": "ace-mcp-node",
   "name": "Ace-Mcp-Node Codebase Search MCP",
   "kind": "mcp",
-  "category": "codebase-search-indexing",
+  "category": "code-search-intelligence",
   "summary": "MCP server for incremental codebase indexing and semantic code search with cross-platform Windows, Unix, and WSL path normalization plus an optional local Web management UI.",
   "i18n": {
     "zh-CN": {

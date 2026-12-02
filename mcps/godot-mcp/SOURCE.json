@@ -2,7 +2,7 @@
   "id": "godot-mcp",
   "name": "Godot MCP Server",
   "kind": "mcp",
-  "category": "game-engine-3d-dev",
+  "category": "game-development",
   "summary": "Comprehensive Godot 4.x MCP server with 159 tools for scene editing, GDScript/C# validation, headless builds, and runtime debug.",
   "i18n": {
     "zh-CN": {

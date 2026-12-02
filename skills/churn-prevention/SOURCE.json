@@ -2,7 +2,7 @@
   "id": "churn-prevention",
   "name": "Churn Prevention",
   "kind": "skill",
-  "category": "digital-marketing-growth",
+  "category": "marketing-growth",
   "summary": "Reduce SaaS voluntary and involuntary churn with targeted cancel flows, exit surveys, dynamic save offers, health scoring, and dunning.",
   "i18n": {
     "zh-CN": {
