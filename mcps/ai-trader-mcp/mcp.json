@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ai-trader": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "ai-trader==0.3.4",
+        "python",
+        "-m",
+        "ai_trader.mcp"
+      ]
+    }
+  }
+}

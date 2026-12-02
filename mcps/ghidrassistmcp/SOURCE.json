@@ -1,0 +1,49 @@
+{
+  "id": "ghidrassistmcp",
+  "name": "GhidrAssistMCP",
+  "kind": "mcp",
+  "category": "reverse-engineering",
+  "summary": "Native Ghidra 12+ extension exposing 103 reverse-engineering, decompilation, and project analysis tools via Streamable HTTP and SSE MCP.",
+  "i18n": {
+    "zh-CN": {
+      "name": "GhidrAssistMCP",
+      "summary": "面向 Ghidra 12+ 的原生 MCP 服务器扩展，通过本地 HTTP/SSE 提供 103 个反编译、符号与二进制逆向分析工具。"
+    },
+    "ja": {
+      "name": "GhidrAssistMCP",
+      "summary": "Ghidra 12+向けのネイティブMCPサーバー拡張機能。103個の逆アセンブル・デコンパイル・解析ツールをHTTP/SSE経由で提供。"
+    },
+    "ko": {
+      "name": "GhidrAssistMCP",
+      "summary": "Ghidra 12+용 네이티브 MCP 서버 확장으로 HTTP/SSE를 통해 103개의 디컴파일 및 바이너리 분석 도구를 제공합니다."
+    }
+  },
+  "tags": [
+    "ghidra",
+    "reverse-engineering",
+    "decompiler",
+    "binary-analysis",
+    "java",
+    "security"
+  ],
+  "upstream_url": "https://github.com/symgraph/GhidrAssistMCP",
+  "upstream_repo": "symgraph/GhidrAssistMCP",
+  "upstream_path": ".",
+  "pinned_commit": "9c8d8256e3f99e0aae8067a4f09eec40838d0a4d",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 823,
+    "pushed_at": "2026-11-23T17:15:08Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "3.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Native Ghidra Java extension providing 103 MCP reverse-engineering tools over local HTTP/SSE; gradle-wrapper.jar is a standard Gradle 9.6.1 build wrapper."
+  }
+}

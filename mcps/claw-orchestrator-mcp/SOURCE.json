@@ -1,0 +1,48 @@
+{
+  "id": "claw-orchestrator-mcp",
+  "name": "Claw Orchestrator MCP Server",
+  "kind": "mcp",
+  "category": "agent-workflow-orchestration",
+  "summary": "Multi-engine MCP orchestrator running Claude Code, Codex, OpenCode, and ACP coding agents with verification contracts.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Claw Orchestrator MCP 服务器",
+      "summary": "统一编排 Claude Code、Codex、OpenCode 与 ACP 代理的多引擎运行时 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Claw Orchestrator MCP Server",
+      "summary": "Claude Code・Codex・OpenCode・ACP エージェントを統合実行・検証するマルチエンジン MCP サーバー。"
+    },
+    "ko": {
+      "name": "Claw Orchestrator MCP Server",
+      "summary": "Claude Code, Codex, OpenCode 및 ACP 에이전트를 단일 런타임으로 오케스트레이션하고 검증하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "orchestration",
+    "multi-agent",
+    "coding-agents",
+    "workflow"
+  ],
+  "upstream_url": "https://github.com/Enderfga/claw-orchestrator",
+  "upstream_repo": "Enderfga/claw-orchestrator",
+  "upstream_path": ".",
+  "pinned_commit": "e6f02825073cbb4ef80694f402eaf3f6fa1c9f57",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 631,
+    "pushed_at": "2026-12-02T06:11:04Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "8.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 10,
+    "notes": "Multi-engine coding-agent orchestrator with stdio MCP server (`clawo-mcp`). Spawns local agent CLIs and verification commands by design; use only in trusted workspaces."
+  }
+}

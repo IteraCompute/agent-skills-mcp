@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "stackql": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@stackql/mcp-server@1.0.888"
+      ],
+      "env": {
+        "AWS_ACCESS_KEY_ID": "YOUR_AWS_ACCESS_KEY_ID",
+        "AWS_SECRET_ACCESS_KEY": "YOUR_AWS_SECRET_ACCESS_KEY"
+      }
+    }
+  }
+}

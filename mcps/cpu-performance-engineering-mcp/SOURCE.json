@@ -1,0 +1,49 @@
+{
+  "id": "cpu-performance-engineering-mcp",
+  "name": "CPU Performance Engineering MCP",
+  "kind": "mcp",
+  "category": "systems-programming",
+  "summary": "MCP server indexing primary-source CPU performance engineering papers, manuals, perf/compiler diagnostics, and reproducible C benchmarks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "CPU 性能工程 MCP 服务器",
+      "summary": "索引 CPU 性能工程一手文献、可复现 C 基准测试以及 perf 与编译器诊断分析的本地 MCP 服务器。"
+    },
+    "ja": {
+      "name": "CPU パフォーマンスエンジニアリング MCP",
+      "summary": "CPU パフォーマンス工学の一次資料、ベンチマーク、perf・コンパイラ解析結果を参照・検索できるローカル MCP サーバー。"
+    },
+    "ko": {
+      "name": "CPU 성능 엔지니어링 MCP",
+      "summary": "CPU 성능 엔지니어링 1차 문헌, 재현 가능한 C 벤치마크, perf 및 컴파일러 진단 분석을 제공하는 로컬 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "cpu-performance",
+    "systems-programming",
+    "linux-perf",
+    "simd",
+    "benchmarks",
+    "microarchitecture"
+  ],
+  "upstream_url": "https://github.com/usamahz/cpu-performance-engineering",
+  "upstream_repo": "usamahz/cpu-performance-engineering",
+  "upstream_path": ".",
+  "pinned_commit": "3f2337bf7cb1851bec66797391ace7d88c60546f",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1168,
+    "pushed_at": "2026-11-22T23:38:45Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Verified SSRF protections and fixture tests in misc/mcp/tests/test_library.py; clean Python uvx MCP server cpu-perf v0.1.1."
+  }
+}

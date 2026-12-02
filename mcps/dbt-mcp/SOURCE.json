@@ -1,0 +1,48 @@
+{
+  "id": "dbt-mcp",
+  "name": "dbt MCP Server",
+  "kind": "mcp",
+  "category": "data-analysis-visualization",
+  "summary": "Official dbt Labs MCP server for querying Semantic Layer metrics, SQL, lineage, Admin API, and dbt CLI workflows.",
+  "i18n": {
+    "zh-CN": {
+      "name": "dbt 官方 MCP 服务器",
+      "summary": "dbt Labs 官方 MCP 服务器，支持 Semantic Layer 指标查询、SQL 执行、血缘分析与 dbt CLI。"
+    },
+    "ja": {
+      "name": "dbt MCP Server",
+      "summary": "dbt Core・Fusion・Platform と連携し、SQL 実行、Semantic Layer 照会、リネージ確認を行う公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "dbt MCP Server",
+      "summary": "dbt Core, Fusion 및 Platform과 연동해 SQL 실행, Semantic Layer 질의, 리니지 탐색을 지원하는 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "dbt",
+    "analytics",
+    "sql",
+    "data-lineage"
+  ],
+  "upstream_url": "https://github.com/dbt-labs/dbt-mcp",
+  "upstream_repo": "dbt-labs/dbt-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "7c7e29ea4b08699d7dbb85bc204b414b6438b1ba",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 626,
+    "pushed_at": "2026-11-30T14:50:01Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.10.3"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official dbt Labs MCP server (`dbt-mcp` 2.10.3). Single critical finding is in a GitHub Actions docs check workflow installing `d2`, not shipped runtime code."
+  }
+}

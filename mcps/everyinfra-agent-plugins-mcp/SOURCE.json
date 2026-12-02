@@ -1,0 +1,49 @@
+{
+  "id": "everyinfra-agent-plugins-mcp",
+  "name": "EveryInfra MCP Server",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Remote Streamable HTTP MCP server and skills for structured scraping across 100+ platforms, web search, and CAPTCHA solving.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EveryInfra 远程数据采集 MCP 与插件",
+      "summary": "支持 TikTok、Instagram、Amazon、小红书等百余平台结构化数据抓取、网页检索与验证码识别的远程 Streamable HTTP MCP 服务。"
+    },
+    "ja": {
+      "name": "EveryInfra リモート MCP ＆ プラグイン",
+      "summary": "TikTok、Instagram、Amazon、小紅書など 100 以上のプラットフォームから構造化データを取得し、Web 検索・CAPTCHA 解決を提供するリモート MCP サーバー。"
+    },
+    "ko": {
+      "name": "EveryInfra 원격 MCP 및 플러그인",
+      "summary": "TikTok, Instagram, Amazon, 샤오홍슈 등 100여 개 플랫폼의 구조화 데이터 스크래핑과 웹 검색, CAPTCHA 해제를 제공하는 원격 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "scraping",
+    "web-search",
+    "structured-data",
+    "remote-mcp",
+    "streamable-http",
+    "tiktok"
+  ],
+  "upstream_url": "https://github.com/everyinfra/everyinfra-agent-plugins",
+  "upstream_repo": "everyinfra/everyinfra-agent-plugins",
+  "upstream_path": ".",
+  "pinned_commit": "22dfbb4d9719fad3496e2861d0fb74f1e011db2f",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1116,
+    "pushed_at": "2026-12-01T11:11:05Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.1.2"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Official plugin & remote Streamable HTTP MCP metadata (v1.1.2) for https://api.everyinfra.com/mcp; backend is proprietary/remote and calls are billed per usage."
+  }
+}

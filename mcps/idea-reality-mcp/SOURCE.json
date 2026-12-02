@@ -1,0 +1,49 @@
+{
+  "id": "idea-reality-mcp",
+  "name": "Idea Reality MCP",
+  "kind": "mcp",
+  "category": "startup-business-validation",
+  "summary": "Pre-build reality check MCP server scanning GitHub, HN, npm, PyPI, and Stack Overflow to score existing competition and market trends.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Idea Reality MCP",
+      "summary": "在编码前自动检索 GitHub、HN、npm、PyPI 与 Stack Overflow，返回 0-100 竞品存在度评分与趋势分析的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Idea Reality MCP",
+      "summary": "GitHub・HN・npm・PyPI・Stack Overflowを横断検索し、実装前に既存競合や市場動向を0〜100スコアで検証するMCPサーバー。"
+    },
+    "ko": {
+      "name": "Idea Reality MCP",
+      "summary": "구현 전 GitHub, HN, npm, PyPI, Stack Overflow를 스캔해 0~100 현실성 점수와 경쟁 현황을 제공하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "idea-validation",
+    "market-research",
+    "competitor-analysis",
+    "fastmcp",
+    "python",
+    "github"
+  ],
+  "upstream_url": "https://github.com/mnemox-ai/idea-reality-mcp",
+  "upstream_repo": "mnemox-ai/idea-reality-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "83281b4cf7b66da8e80ad6e2527a154cefdaa480",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 834,
+    "pushed_at": "2026-09-18T08:23:57Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.5.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Python FastMCP server in maintenance mode; sends idea_text to hosted Render keyword-extraction API by default and appends an AngelRun CTA link."
+  }
+}

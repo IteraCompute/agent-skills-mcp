@@ -1,0 +1,49 @@
+{
+  "id": "next-devtools-mcp",
+  "name": "Next.js DevTools MCP",
+  "kind": "mcp",
+  "category": "frontend-ui-design",
+  "summary": "Official Vercel MCP server connecting coding agents to running Next.js 16+ dev servers for live errors, routes, logs, and versioned docs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Next.js DevTools MCP",
+      "summary": "Vercel 官方 Next.js 16+ 开发工具 MCP 服务器，连接本地开发服务器获取实时报错、路由、日志与版本匹配文档。"
+    },
+    "ja": {
+      "name": "Next.js DevTools MCP",
+      "summary": "実行中のNext.js 16+開発サーバーに接続し、リアルタイムエラーやルート・ログ、バージョン対応ドキュメントを参照できる公式MCPサーバー。"
+    },
+    "ko": {
+      "name": "Next.js DevTools MCP",
+      "summary": "실행 중인 Next.js 16+ 개발 서버에 연결해 실시간 오류, 라우트, 로그 및 버전별 문서를 조회하는 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "nextjs",
+    "vercel",
+    "devtools",
+    "debugging",
+    "frontend",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/vercel/next-devtools-mcp",
+  "upstream_repo": "vercel/next-devtools-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "1b212fcfcdcbe258fde6a1111ae75a3d522692bf",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 836,
+    "pushed_at": "2026-11-28T13:59:11Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.4.2"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official Vercel Next.js 16+ runtime MCP connector; clean stdio server with disclosed, opt-out telemetry (NEXT_TELEMETRY_DISABLED=1) and local port/process discovery."
+  }
+}

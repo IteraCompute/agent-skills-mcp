@@ -1,0 +1,49 @@
+{
+  "id": "ai-trader-mcp",
+  "name": "AI-Trader MCP Server",
+  "kind": "mcp",
+  "category": "finance-research-quant",
+  "summary": "Backtrader-powered algorithmic trading backtesting and multi-market data fetching MCP server with 20+ built-in strategies.",
+  "i18n": {
+    "zh-CN": {
+      "name": "AI-Trader 量化回测 MCP 服务",
+      "summary": "基于 Backtrader 的量化交易回测与多市场行情获取 MCP 服务器，内置 20 余种策略并支持美股、台股、加密货币与外汇。"
+    },
+    "ja": {
+      "name": "AI-Trader MCP サーバー",
+      "summary": "Backtrader ベースのアルゴリズム取引バックテストおよび市場データ取得用 MCP サーバー（20以上の戦略を内蔵）。"
+    },
+    "ko": {
+      "name": "AI-Trader MCP 서버",
+      "summary": "Backtrader 기반의 알고리즘 트레이딩 백테스팅 및 다중 시장 데이터 수집용 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "backtesting",
+    "algorithmic-trading",
+    "backtrader",
+    "quant",
+    "fastmcp",
+    "stocks"
+  ],
+  "upstream_url": "https://github.com/whchien/ai-trader",
+  "upstream_repo": "whchien/ai-trader",
+  "upstream_path": ".",
+  "pinned_commit": "7681fe331fb638beab1ae20d3552c802bbaa9174",
+  "license_spdx": "GPL-family",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1146,
+    "pushed_at": "2026-03-28T11:16:18Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.3.4"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Genuine FastMCP backtesting server (v0.3.4); critical finding is a third-party README uv install doc. Requires TA-Lib native libs."
+  }
+}

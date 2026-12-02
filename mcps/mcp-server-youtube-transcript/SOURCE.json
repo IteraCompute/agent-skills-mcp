@@ -1,0 +1,48 @@
+{
+  "id": "mcp-server-youtube-transcript",
+  "name": "YouTube Transcript MCP Server",
+  "kind": "mcp",
+  "category": "video-creation",
+  "summary": "MCP server extracting YouTube captions with ad-chapter filtering and optional TwelveLabs visual video analysis.",
+  "i18n": {
+    "zh-CN": {
+      "name": "YouTube 字幕提取 MCP 服务器",
+      "summary": "提取 YouTube 视频多语言字幕并自动过滤赞助片段，可选集成 TwelveLabs 进行视频理解分析。"
+    },
+    "ja": {
+      "name": "YouTube Transcript MCP Server",
+      "summary": "YouTube 動画の字幕・トランスクリプト抽出と TwelveLabs による動画解析に対応する MCP サーバー。"
+    },
+    "ko": {
+      "name": "YouTube Transcript MCP Server",
+      "summary": "YouTube 동영상 자막 추출 및 광고 구간 필터링, 선택적 TwelveLabs 영상 분석을 지원하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "youtube",
+    "transcripts",
+    "subtitles",
+    "video-analysis"
+  ],
+  "upstream_url": "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+  "upstream_repo": "kimtaeyoon83/mcp-server-youtube-transcript",
+  "upstream_path": ".",
+  "pinned_commit": "bd3437acd016a50e07dea20a0abe68f59c39c3b7",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 610,
+    "pushed_at": "2026-11-21T10:06:38Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Clean MCP server for YouTube transcript extraction and optional TwelveLabs video understanding. Preflight `prepare` script only runs `npm run build`."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "browser-use-mcp-server",
+  "name": "Browser Use MCP Server",
+  "kind": "mcp",
+  "category": "browser-automation",
+  "summary": "MCP server enabling AI agents to automate web browsers asynchronously using browser-use, Playwright, and OpenAI models with SSE and stdio support.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Browser Use 浏览器自动化 MCP 服务器",
+      "summary": "基于 browser-use、Playwright 与 OpenAI 模型，让 AI 智能体以 SSE 或 stdio 模式异步操控浏览器的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Browser Use MCP サーバー",
+      "summary": "browser-use・Playwright・OpenAI モデルを用いて AI エージェントが Web ブラウザを自動操作できる MCP サーバー（SSE・stdio 対応）。"
+    },
+    "ko": {
+      "name": "Browser Use MCP 서버",
+      "summary": "browser-use, Playwright 및 OpenAI 모델을 사용해 AI 에이전트가 웹 브라우저를 자동 제어할 수 있는 MCP 서버(SSE/stdio 지원)입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "browser-automation",
+    "browser-use",
+    "playwright",
+    "web-agent",
+    "python"
+  ],
+  "upstream_url": "https://github.com/kontext-security/browser-use-mcp-server",
+  "upstream_repo": "kontext-security/browser-use-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "a9864a400979e6e80fac9bff3e38adf3fa4e64cb",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 849,
+    "pushed_at": "2026-11-17T10:10:38Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.3"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Functional browser-use MCP server (v0.1.3); critical preflight flag is only a uv install command in README.md. Note 0.0.0.0 bind, mcp-proxy subprocess in stdio mode, and OpenAI key requirement."
+  }
+}

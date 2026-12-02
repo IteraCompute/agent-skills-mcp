@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "anymd": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@sylphx/anymd@8.5.19",
+        "mcp"
+      ],
+      "env": {
+        "MCP_PDF_ALLOWED_DIRS": "/path/to/allowed/docs"
+      }
+    }
+  }
+}

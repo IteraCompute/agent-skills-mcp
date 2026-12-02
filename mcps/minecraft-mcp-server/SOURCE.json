@@ -1,0 +1,49 @@
+{
+  "id": "minecraft-mcp-server",
+  "name": "Minecraft MCP Server",
+  "kind": "mcp",
+  "category": "game-development",
+  "summary": "Mineflayer-powered MCP server that lets AI assistants control a Minecraft Java Edition bot for navigation, building, inventory, and chat.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Minecraft MCP 服务器",
+      "summary": "基于 Mineflayer API 的 MCP 服务器，让 AI 助手实时控制 Minecraft Java 版角色执行移动、建造、采集、合成、背包与聊天等操作。"
+    },
+    "ja": {
+      "name": "Minecraft MCP サーバー",
+      "summary": "Mineflayer API により AI アシスタントが Minecraft Java Edition のボットをリアルタイム制御（移動・建築・採掘・チャット等）できる MCP サーバー。"
+    },
+    "ko": {
+      "name": "Minecraft MCP 서버",
+      "summary": "Mineflayer API를 기반으로 AI 어시스턴트가 Minecraft Java Edition 봇의 이동, 건축, 인벤토리, 채팅을 실시간 제어하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "minecraft",
+    "mineflayer",
+    "gaming",
+    "bot",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/yuniko-software/minecraft-mcp-server",
+  "upstream_repo": "yuniko-software/minecraft-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "240c8cec337ce152cc9e058ebdef511055808406",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 843,
+    "pushed_at": "2026-04-04T20:59:29Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.4"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Genuine Mineflayer-based Minecraft MCP server (v2.0.4); high preflight finding is a benign TypeScript build prepare hook needed for git-based npx installs."
+  }
+}

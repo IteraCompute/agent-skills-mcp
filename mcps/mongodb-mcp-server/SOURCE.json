@@ -1,0 +1,48 @@
+{
+  "id": "mongodb-mcp-server",
+  "name": "MongoDB MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Official MongoDB MCP server for querying, analyzing, and managing MongoDB databases and MongoDB Atlas clusters.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MongoDB MCP 服务器",
+      "summary": "官方 MongoDB MCP 服务器，用于连接、检索与管理本地 MongoDB 数据库及 MongoDB Atlas 集群。"
+    },
+    "ja": {
+      "name": "MongoDB MCP サーバー",
+      "summary": "MongoDB データベースおよび MongoDB Atlas クラスターに接続し、クエリや管理を行う公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "MongoDB MCP 서버",
+      "summary": "MongoDB 데이터베이스 및 MongoDB Atlas 클러스터에 연결하여 조회와 관리를 수행하는 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mongodb",
+    "atlas",
+    "nosql",
+    "database",
+    "official"
+  ],
+  "upstream_url": "https://github.com/mongodb-js/mongodb-mcp-server",
+  "upstream_repo": "mongodb-js/mongodb-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "ff57f41a3120d7253d894f1f7095eb6dfc5bd7a2",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1168,
+    "pushed_at": "2026-12-02T05:20:05Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "3.4.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Verified test dummy AWS key in config.test.ts and root-only husky hook; official mongodb-mcp-server v3.4.0 is clean."
+  }
+}

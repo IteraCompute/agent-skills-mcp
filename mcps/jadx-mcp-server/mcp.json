@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "jadx-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/zinja-coder/jadx-mcp-server@a8e5b7de4f7d7f9ef0ccea9d063631133105bd34",
+        "jadx_mcp_server"
+      ]
+    }
+  }
+}

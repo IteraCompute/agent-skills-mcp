@@ -1,0 +1,49 @@
+{
+  "id": "annas-mcp",
+  "name": "Anna's Archive MCP Server",
+  "kind": "mcp",
+  "category": "academic-research-papers",
+  "summary": "Go MCP server and CLI for searching books and academic articles on Anna's Archive and downloading documents with optional mirror selection.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Anna's Archive MCP 服务器",
+      "summary": "用于从 Anna's Archive 检索书籍与学术论文（支持 DOI 查询）并下载文档的 Go 语言 MCP 服务器及命令行工具。"
+    },
+    "ja": {
+      "name": "Anna's Archive MCP サーバー",
+      "summary": "Anna's Archive から書籍や学術論文をキーワード・DOI で検索し、文書を取得する Go 製 MCP サーバーおよび CLI ツール。"
+    },
+    "ko": {
+      "name": "Anna's Archive MCP 서버",
+      "summary": "Anna's Archive에서 도서와 학술 논문을 검색하고 문서를 다운로드하는 Go 기반 MCP 서버 및 CLI 도구입니다."
+    }
+  },
+  "tags": [
+    "annas-archive",
+    "books",
+    "academic-papers",
+    "doi",
+    "go",
+    "research"
+  ],
+  "upstream_url": "https://github.com/iosifache/annas-mcp",
+  "upstream_repo": "iosifache/annas-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "c095963ad5d10d33da3c614495246b6ec7f680d4",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1153,
+    "pushed_at": "2026-06-26T07:54:30Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "v0.0.5"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Go MCP server v0.0.5 with zero preflight findings and safe filename sanitization; noted NOASSERTION license and download API key requirement."
+  }
+}

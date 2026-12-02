@@ -1,0 +1,48 @@
+{
+  "id": "coolify-mcp",
+  "name": "Coolify MCP Server",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "MCP server for managing self-hosted Coolify PaaS infrastructure with 46 diagnostic, deployment, and config tools.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Coolify MCP 服务器",
+      "summary": "面向自托管 PaaS 平台 Coolify 的 MCP 服务器，提供 46 个部署、诊断与运维工具。"
+    },
+    "ja": {
+      "name": "Coolify MCP Server",
+      "summary": "セルフホスト PaaS の Coolify を AI から操作・診断・デプロイできる 46 ツール搭載の MCP サーバー。"
+    },
+    "ko": {
+      "name": "Coolify MCP Server",
+      "summary": "AI 어시스턴트로 셀프 호스팅 Coolify PaaS를 배포·진단·관리할 수 있는 46개 도구를 제공하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "coolify",
+    "paas",
+    "devops",
+    "deployment"
+  ],
+  "upstream_url": "https://github.com/StuMason/coolify-mcp",
+  "upstream_repo": "StuMason/coolify-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "94a4c8a79a9ee0c4f34e1e9d820ed4809f68f877",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 632,
+    "pushed_at": "2026-12-02T06:08:15Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "3.10.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 5,
+    "notes": "All 13 preflight findings verified as false positives or defensive security controls (SSRF tests, secret masking, docs). Clean Coolify v4 PaaS MCP server."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "android-mcp-server",
+  "name": "Android Pilot MCP",
+  "kind": "mcp",
+  "category": "mobile-app-development",
+  "summary": "MCP server driving Android devices and emulators via adb using element-ref UI snapshots, touch actions, screenshots, and adb shell.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Android Pilot MCP",
+      "summary": "通过 adb 控制 Android 手机或模拟器的 MCP 服务器，基于无障碍树元素引用进行点击、滑动、输入、截图与 shell 操作。"
+    },
+    "ja": {
+      "name": "Android Pilot MCP",
+      "summary": "adb経由でAndroid端末のUIツリー解析・タップ・スワイプ・入力・スクリーンショット・シェル操作を行うMCPサーバー。"
+    },
+    "ko": {
+      "name": "Android Pilot MCP",
+      "summary": "adb를 통해 Android 기기의 UI 요소 참조, 탭, 스와이프, 입력, 스크린샷 및 셸 명령을 수행하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "android",
+    "adb",
+    "mobile-automation",
+    "ui-testing",
+    "python",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/minhalvp/android-mcp-server",
+  "upstream_repo": "minhalvp/android-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "f1afa3b5bdfb79ab99f8bd5197d7deb7abe90ae4",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 817,
+    "pushed_at": "2026-11-28T17:21:00Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.2.0a3"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Python stdio MCP server (android-pilot) driving Android devices via adb; passes safely with note on full adb shell tool access and alpha status."
+  }
+}

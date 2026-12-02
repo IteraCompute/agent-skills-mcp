@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "google-ads": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/path/to/mcp-google-ads",
+        "run",
+        "google_ads_server.py"
+      ],
+      "env": {
+        "GOOGLE_ADS_AUTH_TYPE": "oauth",
+        "GOOGLE_ADS_CREDENTIALS_PATH": "/path/to/credentials.json",
+        "GOOGLE_ADS_DEVELOPER_TOKEN": "<your-google-ads-developer-token>",
+        "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "<optional-mcc-customer-id>"
+      }
+    }
+  }
+}

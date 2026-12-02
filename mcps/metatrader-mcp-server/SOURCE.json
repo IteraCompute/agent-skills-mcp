@@ -1,0 +1,49 @@
+{
+  "id": "metatrader-mcp-server",
+  "name": "MetaTrader MCP Server",
+  "kind": "mcp",
+  "category": "finance-research-quant",
+  "summary": "MCP server enabling AI assistants to query market data, inspect account balances, and execute or manage trades on MetaTrader 5.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MetaTrader 5 交易 MCP 服务器",
+      "summary": "连接 AI 助手与 MetaTrader 5 平台的 MCP 服务器，支持查询行情数据、账户资金与持仓，并自动下单或平仓管理交易。"
+    },
+    "ja": {
+      "name": "MetaTrader 5 MCP サーバー",
+      "summary": "AI アシスタントが MetaTrader 5 で市場データの取得、口座残高の確認、注文の発注・決済・管理を行える MCP サーバー。"
+    },
+    "ko": {
+      "name": "MetaTrader 5 MCP 서버",
+      "summary": "AI 어시스턴트가 MetaTrader 5에서 시세 조회, 계좌 잔고 확인, 주문 실행 및 포지션 관리를 수행할 수 있는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "metatrader5",
+    "trading",
+    "finance",
+    "forex",
+    "python"
+  ],
+  "upstream_url": "https://github.com/ariadng/metatrader-mcp-server",
+  "upstream_repo": "ariadng/metatrader-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "bd2ff591e32cb492fafefe74221d502dd78b71ef",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 862,
+    "pushed_at": "2026-03-28T18:39:29Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.5.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Genuine MT5 trading MCP server (v0.5.1); preflight flags are benign (.pypirc in .gitignore, stale v0.3.3 wheel in dist/, cls/clear in tests). Requires MT5 credentials and executes live trades."
+  }
+}

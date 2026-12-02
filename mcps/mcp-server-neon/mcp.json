@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "Neon": {
+      "type": "http",
+      "url": "https://mcp.neon.tech/mcp?category=projects&category=branches&category=endpoints&category=querying&category=schema&readonly=true",
+      "headers": {
+        "Authorization": "Bearer <YOUR_NEON_API_KEY>"
+      }
+    }
+  }
+}

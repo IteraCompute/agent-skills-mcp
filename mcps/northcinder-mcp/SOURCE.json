@@ -1,0 +1,49 @@
+{
+  "id": "northcinder-mcp",
+  "name": "NorthCinder MCP Shopping Agent",
+  "kind": "mcp",
+  "category": "payment-ecommerce",
+  "summary": "Local-first MCP shopping agent that compares multi-store product evidence, enforces neutral ranking, and requires signed buyer approval before checkout.",
+  "i18n": {
+    "zh-CN": {
+      "name": "NorthCinder MCP 购物代理服务器",
+      "summary": "本地优先的 MCP 购物代理服务器，支持跨店铺商品证据比价、中立排序审计，并在结账前强制执行买家签名确认。"
+    },
+    "ja": {
+      "name": "NorthCinder MCP ショッピングエージェント",
+      "summary": "複数ストアの製品根拠を比較し、中立的なランキングと購入前の署名付き承認確認を強制するローカル優先 MCP サーバー。"
+    },
+    "ko": {
+      "name": "NorthCinder MCP 쇼핑 에이전트",
+      "summary": "여러 스토어의 제품 근거를 비교하고 중립적인 순위 산정 및 구매 전 서명된 사용자 승인을 강제하는 로컬 우선 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "ecommerce",
+    "shopping-agent",
+    "checkout",
+    "shopify",
+    "price-comparison",
+    "local-first"
+  ],
+  "upstream_url": "https://github.com/cinderline/northcinder",
+  "upstream_repo": "cinderline/northcinder",
+  "upstream_path": ".",
+  "pinned_commit": "d1343096a7afff58e0aee4fbf608daf2fa28dc03",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1149,
+    "pushed_at": "2026-08-22T12:11:30Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.2.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "All prompt-injection findings are defensive trust-boundary tests; clean local-first commerce MCP server northcinder v0.2.1."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "finance-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "finance-mcp@4.11.2"
+      ],
+      "env": {
+        "TUSHARE_TOKEN": "YOUR_TUSHARE_TOKEN",
+        "QVERIS_API_KEY": "YOUR_QVERIS_API_KEY",
+        "TWINGLY_API_KEY": "YOUR_TWINGLY_API_KEY",
+        "FINANCE_SOURCE_PRIORITY": "tushare,twingly,qveris,binance"
+      }
+    }
+  }
+}

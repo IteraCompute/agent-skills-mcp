@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "idea-reality": {
+      "command": "uvx",
+      "args": [
+        "idea-reality-mcp==0.5.1"
+      ],
+      "env": {
+        "GITHUB_TOKEN": "YOUR_GITHUB_TOKEN_OPTIONAL"
+      }
+    }
+  }
+}

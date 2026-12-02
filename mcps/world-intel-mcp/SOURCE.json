@@ -1,0 +1,49 @@
+{
+  "id": "world-intel-mcp",
+  "name": "World Intelligence MCP Server",
+  "kind": "mcp",
+  "category": "osint-global-intelligence",
+  "summary": "160-tool real-time global OSINT MCP server covering markets, geopolitics, military flights, maritime, disasters, and cyber threats.",
+  "i18n": {
+    "zh-CN": {
+      "name": "全球态势感知 OSINT MCP 服务",
+      "summary": "覆盖金融市场、地缘冲突、军事航空、海事航道、自然灾害与网络威胁等 30 余领域的 160 工具实时全球情报 MCP 服务器。"
+    },
+    "ja": {
+      "name": "World Intelligence MCP サーバー",
+      "summary": "市場、地政学、軍事航空、自然災害、サイバー脅威など 30 以上の領域を網羅する 160 ツールのリアルタイム OSINT MCP サーバー。"
+    },
+    "ko": {
+      "name": "World Intelligence MCP 서버",
+      "summary": "금융 시장, 지정학, 군용기 동향, 자연재해, 사이버 위협 등 30개 이상 분야의 160개 도구를 제공하는 실시간 OSINT MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "osint",
+    "geopolitics",
+    "intelligence",
+    "aviation",
+    "maritime",
+    "disasters"
+  ],
+  "upstream_url": "https://github.com/marc-shade/world-intel-mcp",
+  "upstream_repo": "marc-shade/world-intel-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "fdebf9a8de6e00ed688053dd647cafedc179708b",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1094,
+    "pushed_at": "2026-10-18T19:44:29Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.11.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 6,
+    "notes": "PASS_WITH_NOTES: Genuine 160-tool OSINT MCP server (v0.11.0); preflight zero-width Unicode and 169.254.169.254 SSRF findings are defensive unit tests."
+  }
+}

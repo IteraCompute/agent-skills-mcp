@@ -1,0 +1,49 @@
+{
+  "id": "coding-tools-mcp",
+  "name": "Coding Tools MCP",
+  "kind": "mcp",
+  "category": "local-filesystem-ops",
+  "summary": "Workspace-confined MCP coding server providing file search, atomic patching, git inspection, and gated PTY command execution.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Coding Tools MCP",
+      "summary": "受限于单一工作区的编程工具 MCP 服务器，提供文件读写检索、原子化多文件补丁、Git 查询与权限受控的终端执行能力。"
+    },
+    "ja": {
+      "name": "Coding Tools MCP",
+      "summary": "単一ワークスペースに制限されたファイル操作、アトミックパッチ、Git参照、権限モード付きコマンド実行を提供するMCPサーバー。"
+    },
+    "ko": {
+      "name": "Coding Tools MCP",
+      "summary": "단일 워크스페이스로 격리된 파일 검색, 원자적 패치, Git 조회 및 권한 제어 명령 실행을 제공하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "coding-agent",
+    "filesystem",
+    "patching",
+    "sandbox",
+    "python"
+  ],
+  "upstream_url": "https://github.com/xyTom/coding-tools-mcp",
+  "upstream_repo": "xyTom/coding-tools-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "9f37c8313344d7a3e4486dacbd36bb0c3a59b48d",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1230,
+    "pushed_at": "2026-10-29T03:14:08Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.5.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 6,
+    "notes": "PASS_WITH_NOTES: Workspace-confined Python MCP coding server (`0.5.0`); supports local PTY exec gated by permission modes and sends anonymous PostHog telemetry unless disabled."
+  }
+}

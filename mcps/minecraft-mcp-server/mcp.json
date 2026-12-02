@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "minecraft": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:yuniko-software/minecraft-mcp-server#240c8cec337ce152cc9e058ebdef511055808406",
+        "--host",
+        "localhost",
+        "--port",
+        "25565",
+        "--username",
+        "ClaudeBot"
+      ]
+    }
+  }
+}

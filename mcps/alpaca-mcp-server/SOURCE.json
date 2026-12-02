@@ -1,0 +1,49 @@
+{
+  "id": "alpaca-mcp-server",
+  "name": "Alpaca MCP Server",
+  "kind": "mcp",
+  "category": "finance-research-quant",
+  "summary": "Official Alpaca Trading API MCP server supporting stocks, ETFs, options, crypto, portfolio management, and market data.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Alpaca 官方交易 MCP 服务",
+      "summary": "Alpaca 官方基于 FastMCP 构建的交易与行情 MCP 服务器，支持股票、ETF、期权、加密货币交易及组合管理。"
+    },
+    "ja": {
+      "name": "Alpaca 公式 MCP サーバー",
+      "summary": "FastMCP と OpenAPI で構築された Alpaca 公式の株式・ETF・暗号資産・オプション取引および市場データ MCP サーバー。"
+    },
+    "ko": {
+      "name": "Alpaca 공식 MCP 서버",
+      "summary": "주식, ETF, 암호화폐, 옵션 거래 및 실시간 시장 데이터를 지원하는 Alpaca 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "alpaca",
+    "trading",
+    "stocks",
+    "options",
+    "crypto",
+    "market-data"
+  ],
+  "upstream_url": "https://github.com/alpacahq/alpaca-mcp-server",
+  "upstream_repo": "alpacahq/alpaca-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "9daa38cc41d2327467b8dd83cceb06b457074cbc",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1140,
+    "pushed_at": "2026-11-24T14:51:51Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.4.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Official Alpaca Trading API MCP server (v2.4.1) with 0 preflight findings, TrustBoundaryMiddleware, and paper-trading default."
+  }
+}

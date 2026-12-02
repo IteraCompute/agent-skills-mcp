@@ -1,0 +1,48 @@
+{
+  "id": "mcp-for-argocd",
+  "name": "Argo CD MCP Server",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "Official Argo CD MCP server for inspecting clusters, managing applications, syncing GitOps state, and reading pod logs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Argo CD 官方 MCP 服务器",
+      "summary": "Argo Proj 官方 MCP 服务器，用于管理 Argo CD 应用、集群状态、资源同步与工作负载日志。"
+    },
+    "ja": {
+      "name": "Argo CD MCP Server",
+      "summary": "Argo CD のアプリケーション・クラスター・リソース同期とログ取得を AI から行う公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Argo CD MCP Server",
+      "summary": "Argo CD 애플리케이션, 클러스터, 리소스 동기화 및 로그 조회를 지원하는 공식 GitOps MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "argocd",
+    "gitops",
+    "kubernetes",
+    "devops"
+  ],
+  "upstream_url": "https://github.com/argoproj-labs/mcp-for-argocd",
+  "upstream_repo": "argoproj-labs/mcp-for-argocd",
+  "upstream_path": ".",
+  "pinned_commit": "9ec48418ffa9ac86841bbfa43ac5114c0123f1fa",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 612,
+    "pushed_at": "2026-11-24T12:09:50Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.9.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Official Argo Proj MCP server (`argocd-mcp@0.9.0`). Preflight findings are a GitHub release `.npmrc` token write and a Kubernetes OpenAPI doc comment. Strong token & bind security."
+  }
+}

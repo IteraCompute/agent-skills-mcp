@@ -1,0 +1,49 @@
+{
+  "id": "stackql-mcp",
+  "name": "StackQL MCP Server",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "Official SQL-native MCP server to query, provision, and operate 40+ cloud and SaaS providers safely.",
+  "i18n": {
+    "zh-CN": {
+      "name": "StackQL 云资源 SQL MCP 服务",
+      "summary": "官方 StackQL MCP 服务器，支持通过标准 SQL 查询、配置和运维 40 余种云平台与 SaaS API 资源。"
+    },
+    "ja": {
+      "name": "StackQL MCP サーバー",
+      "summary": "SQL を用いて 40 以上のクラウドおよび SaaS リソースを照会・プロビジョニングできる公式 StackQL MCP サーバー。"
+    },
+    "ko": {
+      "name": "StackQL MCP 서버",
+      "summary": "SQL을 사용하여 40개 이상의 클라우드 및 SaaS 리소스를 조회하고 프로비저닝할 수 있는 공식 StackQL MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "stackql",
+    "sql",
+    "cloud-infrastructure",
+    "multi-cloud",
+    "aws",
+    "gcp"
+  ],
+  "upstream_url": "https://github.com/stackql/stackql",
+  "upstream_repo": "stackql/stackql",
+  "upstream_path": ".",
+  "pinned_commit": "1b0bbd8de656ecc481455a8c54e72c1afaf65f6e",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1145,
+    "pushed_at": "2026-12-01T22:45:49Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.888"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 9,
+    "notes": "PASS_WITH_NOTES: Official StackQL MCP server (v1.0.888). First-run launcher downloads SHA-256 verified binary; preflight findings are test fixtures and website installer scripts."
+  }
+}

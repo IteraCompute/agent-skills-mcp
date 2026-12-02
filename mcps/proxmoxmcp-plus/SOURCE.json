@@ -1,0 +1,48 @@
+{
+  "id": "proxmoxmcp-plus",
+  "name": "ProxmoxMCP-Plus",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "MCP and OpenAPI server to manage Proxmox VE VMs, LXCs, snapshots, backups, and storage with command policies and persistent job tracking.",
+  "i18n": {
+    "zh-CN": {
+      "name": "ProxmoxMCP-Plus",
+      "summary": "用于安全管理 Proxmox VE 虚拟机、LXC 容器、快照、备份与存储的 MCP 及 OpenAPI 服务器，内置命令策略与异步任务追踪。"
+    },
+    "ja": {
+      "name": "ProxmoxMCP-Plus",
+      "summary": "Proxmox VE の VM・LXC・スナップショット・バックアップ・ストレージ操作やガード付きコンテナコマンド実行を行う MCP / OpenAPI サーバー。"
+    },
+    "ko": {
+      "name": "ProxmoxMCP-Plus",
+      "summary": "Proxmox VE의 VM, LXC, 스냅샷, 백업, 스토리지 관리 및 정책 기반 컨테이너 명령 실행을 지원하는 MCP 및 OpenAPI 서버입니다."
+    }
+  },
+  "tags": [
+    "proxmox",
+    "virtualization",
+    "lxc",
+    "infrastructure",
+    "python"
+  ],
+  "upstream_url": "https://github.com/im-xiangda-li/ProxmoxMCP-Plus",
+  "upstream_repo": "im-xiangda-li/ProxmoxMCP-Plus",
+  "upstream_path": ".",
+  "pinned_commit": "fdf512a00e2835fe81f2019a5ffd36608a846a19",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 682,
+    "pushed_at": "2026-12-02T00:38:52Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.7.5"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 13,
+    "notes": "Runnable PyPI/Docker MCP server for Proxmox VE; SSH path and env findings are docs/examples/tests."
+  }
+}

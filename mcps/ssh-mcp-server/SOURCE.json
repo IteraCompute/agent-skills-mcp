@@ -1,0 +1,49 @@
+{
+  "id": "ssh-mcp-server",
+  "name": "SSH MCP Server",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "SSH and SFTP MCP server with ~/.ssh/config support, command allowlists, file transfer, and background job control.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SSH 远程运维 MCP 服务",
+      "summary": "基于 SSH/SFTP 的 MCP 服务器，支持多主机管理、~/.ssh/config 复用、命令黑白名单控制、文件读写及后台长任务调度。"
+    },
+    "ja": {
+      "name": "SSH MCP サーバー",
+      "summary": "コマンドホワイトリスト・SFTP 転送・バックグラウンドジョブ管理を備えた SSH リモート操作用 MCP サーバー。"
+    },
+    "ko": {
+      "name": "SSH MCP 서버",
+      "summary": "명령어 화이트리스트, SFTP 파일 전송 및 백그라운드 작업 관리를 지원하는 SSH 원격 제어 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "ssh",
+    "sftp",
+    "remote-execution",
+    "devops",
+    "sysadmin",
+    "mcp-server"
+  ],
+  "upstream_url": "https://github.com/classfang/ssh-mcp-server",
+  "upstream_repo": "classfang/ssh-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "ff97574651f6e1efe938797ba29f526c499c36a3",
+  "license_spdx": "ISC",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1104,
+    "pushed_at": "2026-11-04T06:27:41Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.11.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 42,
+    "notes": "PASS_WITH_NOTES: Genuine SSH/SFTP MCP server (v1.11.0). Preflight hits are expected ~/.ssh config/key handling; configure command whitelist and allowedRemotePaths in production."
+  }
+}
