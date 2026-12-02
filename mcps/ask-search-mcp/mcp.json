@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ask-search": {
+      "command": "python3",
+      "args": [
+        "/path/to/ask-search/mcp/server.py"
+      ],
+      "env": {
+        "SEARXNG_URL": "http://localhost:8080",
+        "TAVILY_API_KEY": "your-tavily-api-key-optional"
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "todoist-mcp-server",
+  "name": "Todoist MCP Server",
+  "kind": "mcp",
+  "category": "personal-productivity",
+  "summary": "MCP server for Todoist enabling natural language task creation, searching, updating, completion, and deletion via the Todoist REST API.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Todoist MCP 服务器",
+      "summary": "对接 Todoist API 的 MCP 服务器，支持以自然语言创建、查询、更新、完成及删除待办任务。"
+    },
+    "ja": {
+      "name": "Todoist MCP サーバー",
+      "summary": "Todoist REST API を通じて自然言語でタスクの作成・検索・更新・完了・削除を行える MCP サーバーです。"
+    },
+    "ko": {
+      "name": "Todoist MCP 서버",
+      "summary": "Todoist REST API를 통해 자연어로 할 일을 생성, 조회, 수정, 완료 및 삭제할 수 있는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "todoist",
+    "task-management",
+    "productivity",
+    "stdio"
+  ],
+  "upstream_url": "https://github.com/abhiz123/todoist-mcp-server",
+  "upstream_repo": "abhiz123/todoist-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "70802047442604b197c59e3ea0706f173f4e6e48",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 392,
+    "pushed_at": "2025-04-20T04:03:50Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Clean Todoist stdio MCP server v0.1.0; single preflight hit is benign npm prepare build script (tsc)."
+  }
+}

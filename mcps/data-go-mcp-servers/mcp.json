@@ -1,0 +1,58 @@
+{
+  "mcpServers": {
+    "data-go-mcp.nps-business-enrollment": {
+      "command": "uvx",
+      "args": [
+        "data-go-mcp.nps-business-enrollment==0.2.0"
+      ],
+      "env": {
+        "API_KEY": "your-data-go-kr-api-key"
+      }
+    },
+    "data-go-mcp.nts-business-verification": {
+      "command": "uvx",
+      "args": [
+        "data-go-mcp.nts-business-verification==0.2.0"
+      ],
+      "env": {
+        "API_KEY": "your-data-go-kr-api-key"
+      }
+    },
+    "data-go-mcp.pps-narajangteo": {
+      "command": "uvx",
+      "args": [
+        "data-go-mcp.pps-narajangteo==0.1.1"
+      ],
+      "env": {
+        "API_KEY": "your-data-go-kr-api-key"
+      }
+    },
+    "data-go-mcp.fsc-financial-info": {
+      "command": "uvx",
+      "args": [
+        "data-go-mcp.fsc-financial-info==0.2.0"
+      ],
+      "env": {
+        "API_KEY": "your-data-go-kr-api-key"
+      }
+    },
+    "data-go-mcp.presidential-speeches": {
+      "command": "uvx",
+      "args": [
+        "data-go-mcp.presidential-speeches==0.1.0"
+      ],
+      "env": {
+        "API_KEY": "your-data-go-kr-api-key"
+      }
+    },
+    "data-go-mcp.msds-chemical-info": {
+      "command": "uvx",
+      "args": [
+        "data-go-mcp.msds-chemical-info==0.1.1"
+      ],
+      "env": {
+        "API_KEY": "your-data-go-kr-api-key"
+      }
+    }
+  }
+}

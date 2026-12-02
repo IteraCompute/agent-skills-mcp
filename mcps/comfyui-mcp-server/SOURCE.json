@@ -1,0 +1,49 @@
+{
+  "id": "comfyui-mcp-server",
+  "name": "ComfyUI MCP Server",
+  "kind": "mcp",
+  "category": "multimodal-media-generation",
+  "summary": "Lightweight Python MCP server for local ComfyUI supporting iterative AI image, audio, and video workflow generation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "ComfyUI MCP 服务器",
+      "summary": "连接本地 ComfyUI 实例的轻量级 MCP 服务器，支持通过对话生成并迭代优化图像、音频与视频工作流。"
+    },
+    "ja": {
+      "name": "ComfyUI MCP サーバー",
+      "summary": "ローカル ComfyUI に接続し、会話形式で AI 画像・音声・動画を生成および反復調整できる MCP サーバー。"
+    },
+    "ko": {
+      "name": "ComfyUI MCP 서버",
+      "summary": "로컬 ComfyUI 인스턴스와 연동해 대화형으로 AI 이미지·오디오·비디오를 생성하고 반복 개선하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "comfyui",
+    "image-generation",
+    "audio",
+    "video",
+    "workflows"
+  ],
+  "upstream_url": "https://github.com/joenorton/comfyui-mcp-server",
+  "upstream_repo": "joenorton/comfyui-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "e0101b2312f30501664dabe4a74c1283c4268eb8",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 412,
+    "pushed_at": "2026-02-17T15:42:46Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "e0101b2"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Zero preflight findings; repo has no PyPI package and prints startup banners before --stdio mode, so HTTP mode is noted."
+  }
+}

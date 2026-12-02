@@ -1,0 +1,49 @@
+{
+  "id": "quickbooks-online-mcp-server",
+  "name": "QuickBooks Online MCP Server",
+  "kind": "mcp",
+  "category": "accounting-bookkeeping",
+  "summary": "MCP server for QuickBooks Online with 145 tools covering CRUD across 29 accounting entities, 11 financial reports, and OAuth 2.0.",
+  "i18n": {
+    "zh-CN": {
+      "name": "QuickBooks Online MCP 服务器",
+      "summary": "提供 QuickBooks Online 29 类实体增删改查、11 份财务报表及 OAuth 2.0 认证的 145 个工具的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "QuickBooks Online MCP サーバー",
+      "summary": "QuickBooks Onlineの29エンティティに対するCRUD、11種類の財務レポート、OAuth 2.0対応の145ツールを提供するMCPサーバー。"
+    },
+    "ko": {
+      "name": "QuickBooks Online MCP 서버",
+      "summary": "QuickBooks Online의 29개 엔티티 CRUD, 11개 재무 보고서 및 OAuth 2.0을 지원하는 145개 도구 제공 MCP 서버."
+    }
+  },
+  "tags": [
+    "quickbooks",
+    "accounting",
+    "invoicing",
+    "financial-reports",
+    "oauth2",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/intuit/quickbooks-online-mcp-server",
+  "upstream_repo": "intuit/quickbooks-online-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "31a1dd5c3e170e368dbff651abbaf61aabde6ed9",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 463,
+    "pushed_at": "2026-09-15T17:56:34Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.0.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 5,
+    "notes": "Clean QuickBooks Online MCP server; preflight alerts are benign docs/tests (ngrok OAuth guide, prepare build script, test comment ZWSP, SSRF test IPs). Requires local build and Intuit OAuth setup."
+  }
+}

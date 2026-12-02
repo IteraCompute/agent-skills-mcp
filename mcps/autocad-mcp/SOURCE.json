@@ -1,0 +1,48 @@
+{
+  "id": "autocad-mcp",
+  "name": "AutoCAD MCP Pro",
+  "kind": "mcp",
+  "category": "3d-modeling-cad",
+  "summary": "Dual-engine AutoCAD MCP server supporting live Windows COM and headless ezdxf DWG/DXF workflows.",
+  "i18n": {
+    "zh-CN": {
+      "name": "AutoCAD MCP Pro",
+      "summary": "支持 Windows 实时 COM 与无头 ezdxf 双引擎的 AutoCAD DWG/DXF 自动化 MCP 服务器。"
+    },
+    "ja": {
+      "name": "AutoCAD MCP Pro",
+      "summary": "Windows COM 連携とヘッドレス ezdxf の両エンジンに対応した AutoCAD 向け MCP サーバー。"
+    },
+    "ko": {
+      "name": "AutoCAD MCP Pro",
+      "summary": "실시간 Windows COM과 헤드리스 ezdxf 듀얼 엔진을 지원하는 AutoCAD DWG/DXF MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "autocad",
+    "cad",
+    "dxf",
+    "ezdxf"
+  ],
+  "upstream_url": "https://github.com/U-C4N/Autocad-MCP",
+  "upstream_repo": "U-C4N/Autocad-MCP",
+  "upstream_path": ".",
+  "pinned_commit": "6f6a538255ca9f885232e845ac32f10b4433fe3e",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 435,
+    "pushed_at": "2026-11-06T20:07:27Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.8.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "All 4 preflight findings verified benign/false-positive; strong path/policy/HTTP guards; set ALLOWED_PATHS."
+  }
+}

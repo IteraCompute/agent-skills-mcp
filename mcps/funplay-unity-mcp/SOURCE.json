@@ -1,0 +1,48 @@
+{
+  "id": "funplay-unity-mcp",
+  "name": "Funplay MCP for Unity",
+  "kind": "mcp",
+  "category": "game-engine-3d-dev",
+  "summary": "MIT-licensed Unity Editor HTTP MCP server (v0.7.9) providing 185 tools for scene authoring, UI audits, Play Mode input simulation, video capture, and guarded C# execution.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Funplay Unity MCP",
+      "summary": "内置于 Unity 编辑器的 HTTP MCP 服务器（v0.7.9），提供 185 个工具用于场景编辑、UI 审计、Play Mode 输入模拟、视频录制与受护栏保护的 C# 执行。"
+    },
+    "ja": {
+      "name": "Funplay Unity MCP",
+      "summary": "シーン編集、UI 監査、Play Mode 入力シミュレーション、録画、C# 実行を含む 185 ツールを備えた Unity Editor 組み込みの HTTP MCP サーバー（v0.7.9）です。"
+    },
+    "ko": {
+      "name": "Funplay Unity MCP",
+      "summary": "씬 편집, UI 감사, Play Mode 입력 시뮬레이션, 녹화 및 가드된 C# 실행을 포함한 185개 도구를 제공하는 Unity Editor 내장 HTTP MCP 서버(v0.7.9)입니다."
+    }
+  },
+  "tags": [
+    "unity",
+    "game-dev",
+    "mcp",
+    "editor-automation",
+    "csharp"
+  ],
+  "upstream_url": "https://github.com/FunplayAI/funplay-unity-mcp",
+  "upstream_repo": "FunplayAI/funplay-unity-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "4e0e53cd949cb315b63158300d6b097488358ada",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 339,
+    "pushed_at": "2026-12-02T06:55:21Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.7.9"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Genuine Unity Editor UPM HTTP MCP server (v0.7.9) with 185 tools and safety guards; caveat that execute_code is not OS-sandboxed and the optional NuGet stdio wrapper lives outside this repo."
+  }
+}

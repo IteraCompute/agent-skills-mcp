@@ -1,0 +1,49 @@
+{
+  "id": "obsidian-mcp-plugin",
+  "name": "Obsidian Semantic Vault MCP Plugin",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "Obsidian plugin embedding an authenticated Streamable HTTP MCP server inside Obsidian for vault CRUD, search, Dataview/Bases, and link-graph traversal.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Obsidian Semantic Vault MCP 插件",
+      "summary": "内置于 Obsidian 的本地 Streamable HTTP MCP 服务器插件，支持 Vault 读写、Dataview/Bases 查询与链接图谱遍历，具备只读与路径权限控制。"
+    },
+    "ja": {
+      "name": "Obsidian Semantic Vault MCP プラグイン",
+      "summary": "Obsidian 内で動作する Streamable HTTP MCP サーバーを内蔵し、ボールトの読み書き・検索・リンクグラフ探索を権限制御付きで提供するプラグイン。"
+    },
+    "ko": {
+      "name": "Obsidian Semantic Vault MCP 플러그인",
+      "summary": "Obsidian 내부에 내장된 Streamable HTTP MCP 서버를 통해 볼트 읽기/쓰기, 검색 및 그래프 탐색을 권한 제어와 함께 제공하는 플러그인입니다."
+    }
+  },
+  "tags": [
+    "obsidian",
+    "markdown",
+    "knowledge-base",
+    "notes",
+    "dataview",
+    "streamable-http"
+  ],
+  "upstream_url": "https://github.com/aaronsb/obsidian-mcp-plugin",
+  "upstream_repo": "aaronsb/obsidian-mcp-plugin",
+  "upstream_path": ".",
+  "pinned_commit": "103ee962ff879f5f062a89145969c8225f09b38c",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 472,
+    "pushed_at": "2026-11-30T09:11:45Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.13.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 25,
+    "notes": "Obsidian community plugin embedding a Streamable HTTP MCP server inside Obsidian; preflight findings are dev/scorecard scripts, docs, and mocked SSRF unit tests."
+  }
+}

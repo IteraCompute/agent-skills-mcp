@@ -1,0 +1,49 @@
+{
+  "id": "computer-use-mcp",
+  "name": "Computer Use MCP Server",
+  "kind": "mcp",
+  "category": "desktop-gui-automation",
+  "summary": "MCP server enabling AI agents to control a desktop via screenshots, mouse actions, and keyboard input using nut.js.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Computer Use MCP 服务器",
+      "summary": "通过屏幕截图、鼠标与键盘自动化让 AI 直接控制本地桌面环境的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Computer Use MCP サーバー",
+      "summary": "スクリーンショット・マウス・キーボード操作により AI にローカル PC の GUI 制御を提供する MCP サーバー。"
+    },
+    "ko": {
+      "name": "Computer Use MCP 서버",
+      "summary": "스크린샷, 마우스 및 키보드 자동화를 통해 AI가 로컬 컴퓨터를 직접 제어하도록 지원하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "computer-use",
+    "desktop-automation",
+    "gui",
+    "nut-js",
+    "screenshots"
+  ],
+  "upstream_url": "https://github.com/domdomegg/computer-use-mcp",
+  "upstream_repo": "domdomegg/computer-use-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "5a3d4777a263d792367a0b11786c52e9f41fe2ab",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 411,
+    "pushed_at": "2026-11-19T04:22:39Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Legitimate desktop control MCP; 8 medium shell-exec findings are macOS xattr cleanup, xdotool/screencapture via execFileSync, and tests."
+  }
+}

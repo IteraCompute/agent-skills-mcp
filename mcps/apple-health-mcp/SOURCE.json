@@ -1,0 +1,48 @@
+{
+  "id": "apple-health-mcp",
+  "name": "Apple Health MCP Server",
+  "kind": "mcp",
+  "category": "health-fitness-tracking",
+  "summary": "Local-first Apple Health MCP server powered by DuckDB to query sleep, workouts, activity, and heart rate from CSV exports via read-only SQL.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Apple Health MCP 服务器",
+      "summary": "本地优先的 Apple Health MCP 服务器，通过 DuckDB 与只读 SQL 查询睡眠、运动与心率导出数据。"
+    },
+    "ja": {
+      "name": "Apple Health MCP Server",
+      "summary": "ローカルの Apple Health CSV エクスポートを DuckDB と SQL で安全に分析し、睡眠・ワークアウト・心拍データを照会できる MCP サーバー。"
+    },
+    "ko": {
+      "name": "Apple Health MCP Server",
+      "summary": "로컬 Apple Health CSV 내보내기를 DuckDB와 SQL로 안전하게 분석하여 수면·운동·심박 데이터를 조회하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "apple-health",
+    "duckdb",
+    "health-data",
+    "biometrics",
+    "sql"
+  ],
+  "upstream_url": "https://github.com/neiltron/apple-health-mcp",
+  "upstream_repo": "neiltron/apple-health-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "ea9c6b00ca81f944e5d7ad21d561a5e14da39774",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 580,
+    "pushed_at": "2026-11-24T12:41:03Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.4.5"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Clean local-first Apple Health DuckDB MCP server; .githooks only runs lint and stdio tests spawn node safely."
+  }
+}

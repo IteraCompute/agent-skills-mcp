@@ -1,0 +1,51 @@
+{
+  "mcpServers": {
+    "secops": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "google-secops-mcp==0.7.1",
+        "secops_mcp"
+      ],
+      "env": {
+        "CHRONICLE_PROJECT_ID": "your-gcp-project-id",
+        "CHRONICLE_CUSTOMER_ID": "your-chronicle-customer-uuid",
+        "CHRONICLE_REGION": "us"
+      }
+    },
+    "gti": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "gti-mcp==0.1.4",
+        "gti_mcp"
+      ],
+      "env": {
+        "VT_APIKEY": "your-virustotal-gti-api-key"
+      }
+    },
+    "scc": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "scc-mcp==0.1.1",
+        "scc_mcp"
+      ],
+      "env": {}
+    },
+    "secops-soar": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "secops-soar-mcp==0.2.0",
+        "secops_soar_mcp",
+        "--integrations",
+        "CSV,OKTA"
+      ],
+      "env": {
+        "SOAR_URL": "https://your-instance.siemplify-soar.com:443",
+        "SOAR_APP_KEY": "your-soar-app-key"
+      }
+    }
+  }
+}

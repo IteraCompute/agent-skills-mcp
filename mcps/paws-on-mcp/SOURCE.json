@@ -1,0 +1,49 @@
+{
+  "id": "paws-on-mcp",
+  "name": "Paws-on-MCP",
+  "kind": "mcp",
+  "category": "mcp-server-development",
+  "summary": "FastMCP reference server implementing MCP 2025-03-26 tools, resources, prompts, roots, and sampling with HackerNews/GitHub APIs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Paws-on-MCP",
+      "summary": "实现 MCP 2025-03-26 规范（工具、资源、提示词、Roots 与采样）并集成 HackerNews/GitHub 的参考服务端。"
+    },
+    "ja": {
+      "name": "Paws-on-MCP",
+      "summary": "MCP 2025-03-26 仕様（ツール・リソース・プロンプト・Roots・Sampling）と HackerNews/GitHub 連携を実装した参照用 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Paws-on-MCP",
+      "summary": "MCP 2025-03-26 사양(도구, 리소스, 프롬프트, Roots, Sampling)과 HackerNews/GitHub 연동을 구현한 참조 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp-spec",
+    "fastmcp",
+    "sampling",
+    "hackernews",
+    "github",
+    "reference-server"
+  ],
+  "upstream_url": "https://github.com/hemanth/paws-on-mcp",
+  "upstream_repo": "hemanth/paws-on-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "4714b37d81d343f339bde711f15697d0456ea511",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 327,
+    "pushed_at": "2025-06-22T05:40:34Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "4714b37d81d343f339bde711f15697d0456ea511"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Runnable FastMCP 2025-03-26 reference server (HackerNews/GitHub/sampling); unpinned requirements.txt and HTTP-only default entrypoint."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "qanat-mcp",
+  "name": "Qanat MCP",
+  "kind": "mcp",
+  "category": "finance-research-quant",
+  "summary": "Point-in-time SEC EDGAR financial data platform and DuckDB/Parquet MCP server for computing company filing metrics and historical stock screens.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Qanat MCP",
+      "summary": "基于 DuckDB/Parquet 的时点（Point-in-Time）投研数据平台与 MCP 服务器，支持解析 SEC EDGAR 财报并回测历史筛选指标。"
+    },
+    "ja": {
+      "name": "Qanat MCP",
+      "summary": "SEC EDGAR の企業開示書類から時点ベース（Point-in-Time）の財務指標を算出し、DuckDB/Parquet で銘柄スクリーニングを行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "Qanat MCP",
+      "summary": "SEC EDGAR 공시 자료를 기반으로 시점 기준(Point-in-Time) 재무 지표를 계산하고 DuckDB/Parquet로 기업을 스크리닝하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "sec-edgar",
+    "financial-filings",
+    "point-in-time",
+    "duckdb",
+    "investment-research",
+    "python"
+  ],
+  "upstream_url": "https://github.com/fidetolabs/qanat",
+  "upstream_repo": "fidetolabs/qanat",
+  "upstream_path": ".",
+  "pinned_commit": "1fbe05222318359467fb105ead1f6393dc358b6a",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 336,
+    "pushed_at": "2026-11-14T14:48:48Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.12.3"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Verified 2 critical preflight hits as false positives in DuckDB timestamp comments/docs; requires SEC_USER_AGENT and project init."
+  }
+}

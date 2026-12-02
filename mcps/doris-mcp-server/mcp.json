@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "doris": {
+      "command": "uvx",
+      "args": [
+        "doris-mcp-server==1.0.0",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "DORIS_HOST": "127.0.0.1",
+        "DORIS_PORT": "9030",
+        "DORIS_USER": "<doris-username>",
+        "DORIS_PASSWORD": "<doris-password>",
+        "DORIS_DATABASE": "information_schema"
+      }
+    }
+  }
+}

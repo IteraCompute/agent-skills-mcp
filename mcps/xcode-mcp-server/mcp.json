@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "xcode-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "xcode-mcp-server@1.0.3"
+      ],
+      "env": {
+        "PROJECTS_BASE_DIR": "/path/to/your/xcode-projects"
+      }
+    }
+  }
+}

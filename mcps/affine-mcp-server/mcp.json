@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "affine-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "affine-mcp-server@3.16.0"
+      ],
+      "env": {
+        "AFFINE_BASE_URL": "https://app.affine.pro",
+        "AFFINE_COOKIE": "your-affine-session-cookie",
+        "AFFINE_WORKSPACE_ID": "your-workspace-id-optional"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "db-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@freepeak/db-mcp-server@1.15.2",
+        "-t",
+        "stdio",
+        "-c",
+        "/path/to/config.json"
+      ],
+      "env": {
+        "DB_MCP_MYSQL_PASSWORD": "YOUR_DB_PASSWORD"
+      }
+    }
+  }
+}

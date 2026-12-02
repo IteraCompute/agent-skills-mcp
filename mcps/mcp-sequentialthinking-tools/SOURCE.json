@@ -1,0 +1,48 @@
+{
+  "id": "mcp-sequentialthinking-tools",
+  "name": "MCP Sequential Thinking Tools",
+  "kind": "mcp",
+  "category": "agent-workflow-orchestration",
+  "summary": "Lightweight stdio MCP server for sequential reasoning scratchpads with session history, branching, revision tracking, and tool-plan validation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP 顺序思考工具服务器",
+      "summary": "轻量级顺序思考 MCP 服务器，支持分会话推理草稿、分支修订追踪及工具调用计划校验。"
+    },
+    "ja": {
+      "name": "MCP Sequential Thinking Tools",
+      "summary": "セッション別の思考履歴、分岐・修正追跡、ツール計画の検証を提供する軽量な逐次思考 MCP サーバー。"
+    },
+    "ko": {
+      "name": "MCP Sequential Thinking Tools",
+      "summary": "세션별 사고 기록, 분기 및 수정 추적, 도구 계획 검증을 제공하는 경량 순차적 사고 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "sequential-thinking",
+    "reasoning",
+    "planning",
+    "scratchpad",
+    "tool-validation"
+  ],
+  "upstream_url": "https://github.com/spences10/mcp-sequentialthinking-tools",
+  "upstream_repo": "spences10/mcp-sequentialthinking-tools",
+  "upstream_path": ".",
+  "pinned_commit": "c2ecbde6334b17871ef06a61b5988be977496b2b",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 587,
+    "pushed_at": "2026-12-02T03:30:42Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "All 8 critical findings are Vitest assertions testing defensive prompt-injection redaction in src/security.ts; clean stdio MCP server."
+  }
+}

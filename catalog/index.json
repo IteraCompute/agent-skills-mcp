@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T11:49:15Z",
+  "generated_at": "2026-12-02T12:14:31Z",
   "counts": {
     "skills": 422,
-    "mcps": 163,
-    "total": 585,
-    "registered_categories": 70,
-    "active_categories": 67
+    "mcps": 257,
+    "total": 679,
+    "registered_categories": 89,
+    "active_categories": 85
   },
   "categories": [
     {
@@ -1198,6 +1198,329 @@
         "ja": "顧客関係管理（CRM）、営業パイプライン、リード、連絡先、アカウント、請求書発行、およびキャンペーン運用。",
         "ko": "고객 관계 관리(CRM), 영업 파이프라인, 리드, 연락처, 계정, 청구서 발행 및 캠페인 운영 워크플로."
       }
+    },
+    {
+      "id": "health-fitness-tracking",
+      "icon": "hear",
+      "order": 710,
+      "names": {
+        "en": "Health, Fitness & Biometrics",
+        "zh-CN": "健康、运动与生物数据",
+        "ja": "健康・フィットネス・生体データ",
+        "ko": "건강·피트니스·생체 데이터"
+      },
+      "descriptions": {
+        "en": "Personal health metrics, Apple Health/wearable exports, sleep, workout, nutrition, and biometric analytics tools.",
+        "zh-CN": "个人健康指标、Apple Health 与可穿戴设备导出数据、睡眠、运动及生物特征分析工具。",
+        "ja": "個人の健康指標、Apple Health・ウェアラブルデータ、睡眠・ワークアウト・栄養・生体データ分析ツール。",
+        "ko": "개인 건강 지표, Apple Health·웨어러블 내보내기, 수면·운동·영양·생체 데이터 분석 도구."
+      }
+    },
+    {
+      "id": "secops-threat-intelligence",
+      "icon": "shie",
+      "order": 720,
+      "names": {
+        "en": "SecOps & Threat Intelligence",
+        "zh-CN": "安全运营与威胁情报",
+        "ja": "SecOps・脅威インテリジェンス",
+        "ko": "SecOps 및 위협 인텔리전스"
+      },
+      "descriptions": {
+        "en": "Security operations centers (SIEM/SOAR), cloud security posture management, alert triage, and cyber threat intelligence integrations.",
+        "zh-CN": "安全运营中心（SIEM/SOAR）、云安全态势管理、告警研判与网络威胁情报集成。",
+        "ja": "セキュリティ運用センター（SIEM/SOAR）、クラウドセキュリティ態勢管理、アラートトリアージ、サイバー脅威インテリジェンス連携。",
+        "ko": "보안 운영 센터(SIEM/SOAR), 클라우드 보안 태세 관리, 경보 트리아지 및 사이버 위협 인텔리전스 연동입니다."
+      }
+    },
+    {
+      "id": "workflow-automation",
+      "icon": "work",
+      "order": 730,
+      "names": {
+        "en": "Workflow Automation & iPaaS",
+        "zh-CN": "工作流自动化与 iPaaS",
+        "ja": "ワークフロー自動化・iPaaS",
+        "ko": "워크플로 자동화 및 iPaaS"
+      },
+      "descriptions": {
+        "en": "No-code and low-code workflow automation platforms, iPaaS connectors, triggers, and automated task pipelines.",
+        "zh-CN": "无代码/低代码工作流自动化平台、iPaaS 连接器、触发器与自动化任务流水线。",
+        "ja": "ノーコード・ローコードのワークフロー自動化プラットフォーム、iPaaS コネクタ、トリガー、自動タスクパイプライン。",
+        "ko": "노코드/로우코드 워크플로 자동화 플랫폼, iPaaS 커넥터, 트리거 및 자동화 작업 파이프라인입니다."
+      }
+    },
+    {
+      "id": "code-search-intelligence",
+      "icon": "code",
+      "order": 740,
+      "names": {
+        "en": "Code Search & Intelligence",
+        "zh-CN": "代码搜索与智能分析",
+        "ja": "コード検索・コードインテリジェンス",
+        "ko": "코드 검색 및 인텔리전스"
+      },
+      "descriptions": {
+        "en": "Semantic code search, AST structural code querying, symbol dependency graphs, and codebase intelligence tools for developers and AI agents.",
+        "zh-CN": "语义代码搜索、AST 结构化查询、符号依赖图谱与面向开发者及 AI 智能体的代码库智能分析工具。",
+        "ja": "セマンティックコード検索、AST 構造クエリ、シンボル依存グラフ、開発者・AI エージェント向けコードベース解析ツール。",
+        "ko": "시맨틱 코드 검색, AST 구조 쿼리, 심볼 의존성 그래프 및 개발자·AI 에이전트용 코드베이스 인텔리전스 도구입니다."
+      }
+    },
+    {
+      "id": "maps-geospatial",
+      "icon": "map-",
+      "order": 750,
+      "names": {
+        "en": "Maps & Geospatial",
+        "zh-CN": "地图与地理空间",
+        "ja": "地図・地理空間",
+        "ko": "지도 및 지리공간"
+      },
+      "descriptions": {
+        "en": "Geocoding, place search, routing, elevation, timezone, air quality, and geospatial location services.",
+        "zh-CN": "地理编码、地点检索、路径规划、海拔、时区、空气质量及地理空间位置服务。",
+        "ja": "ジオコーディング、場所検索、ルート案内、標高、タイムゾーン、大気質、地理空間ロケーションサービス。",
+        "ko": "지오코딩, 장소 검색, 경로 안내, 고도, 시간대, 대기질 및 지리공간 위치 서비스."
+      }
+    },
+    {
+      "id": "industrial-automation-plc",
+      "icon": "cpu",
+      "order": 760,
+      "names": {
+        "en": "Industrial Automation & PLC",
+        "zh-CN": "工业自动化与 PLC",
+        "ja": "産業オートメーション・PLC",
+        "ko": "산업 자동화 및 PLC"
+      },
+      "descriptions": {
+        "en": "Industrial automation, PLC/SCADA programming, HMI engineering, and fieldbus/OPC UA control tools such as Siemens TIA Portal.",
+        "zh-CN": "工业自动化、PLC/SCADA 编程、HMI 组态工程及现场总线/OPC UA 控制工具（如西门子 TIA Portal）。",
+        "ja": "産業オートメーション、PLC/SCADA プログラミング、HMI エンジニアリング、およびフィールドバス/OPC UA 制御ツール。",
+        "ko": "산업 자동화, PLC/SCADA 프로그래밍, HMI 엔지니어링 및 필드버스/OPC UA 제어 도구입니다."
+      }
+    },
+    {
+      "id": "accounting-bookkeeping",
+      "icon": "rece",
+      "order": 770,
+      "names": {
+        "en": "Accounting & Bookkeeping",
+        "zh-CN": "会计与财务记账",
+        "ja": "会計・簿記",
+        "ko": "회계 및 부기"
+      },
+      "descriptions": {
+        "en": "Accounting, bookkeeping, invoicing, expense tracking, general ledger, and financial reporting integrations.",
+        "zh-CN": "会计记账、发票账单、费用管理、总账核算与财务报表集成工具。",
+        "ja": "会計、簿記、請求書発行、経費管理、総勘定元帳、財務レポート連携のためのツール。",
+        "ko": "회계, 부기, 청구서 발행, 비용 추적, 총계정원장 및 재무 보고 연동을 위한 도구."
+      }
+    },
+    {
+      "id": "personal-finance-budgeting",
+      "icon": "wall",
+      "order": 780,
+      "names": {
+        "en": "Personal Finance & Budgeting",
+        "zh-CN": "个人理财与预算管理",
+        "ja": "個人財務・家計管理",
+        "ko": "개인 재무 및 예산 관리"
+      },
+      "descriptions": {
+        "en": "Personal banking, household budgeting, expense tracking, net worth, and personal wealth management tools.",
+        "zh-CN": "个人银行账户、家庭预算、收支追踪、净资产统计与个人理财管理工具。",
+        "ja": "個人向け銀行口座・家計簿・支出管理・資産追跡およびパーソナルファイナンス関連ツール。",
+        "ko": "개인 은행 계좌, 가계부 예산, 지출 추적, 순자산 및 개인 자산 관리 도구입니다."
+      }
+    },
+    {
+      "id": "sms-phone-verification",
+      "icon": "smar",
+      "order": 790,
+      "names": {
+        "en": "SMS & Phone Verification",
+        "zh-CN": "短信接码与号码验证",
+        "ja": "SMS・電話番号認証",
+        "ko": "SMS 및 전화번호 인증"
+      },
+      "descriptions": {
+        "en": "Virtual phone number rental, SMS OTP verification code retrieval, and two-factor authentication utilities.",
+        "zh-CN": "虚拟手机号码租用、短信 OTP 验证码接收与双因素认证工具。",
+        "ja": "仮想電話番号の取得、SMS 認証コード（OTP）受信、および二要素認証ユーティリティ。",
+        "ko": "가상 전화번호 임대, SMS OTP 인증 코드 수신 및 2단계 인증 유틸리티입니다."
+      }
+    },
+    {
+      "id": "desktop-gui-automation",
+      "icon": "moni",
+      "order": 800,
+      "names": {
+        "en": "Desktop & GUI Automation",
+        "zh-CN": "桌面与 GUI 自动化",
+        "ja": "デスクトップ・GUI 自動化",
+        "ko": "데스크톱 및 GUI 자동화"
+      },
+      "descriptions": {
+        "en": "OS-level computer use, screen capture, accessibility tree inspection, OCR, and mouse/keyboard GUI automation across desktop applications.",
+        "zh-CN": "跨桌面应用的系统级计算机操控、屏幕截图、无障碍树读取、OCR 识别与鼠标键盘 GUI 自动化。",
+        "ja": "デスクトップアプリ全体を対象とした OS レベルの画面操作、スクリーンショット、アクセシビリティツリー解析、OCR、マウス・キーボード GUI 自動化。",
+        "ko": "데스크톱 애플리케이션 전반을 대상으로 하는 OS 수준 컴퓨터 제어, 화면 캡처, 접근성 트리 분석, OCR 및 마우스·키보드 GUI 자동화."
+      }
+    },
+    {
+      "id": "health-fitness-sports",
+      "icon": "acti",
+      "order": 810,
+      "names": {
+        "en": "Health, Fitness & Sports",
+        "zh-CN": "健康运动与体能训练",
+        "ja": "ヘルス・フィットネス・スポーツ",
+        "ko": "건강·피트니스·스포츠"
+      },
+      "descriptions": {
+        "en": "Athletic training logs, endurance sports telemetry, fitness tracking, workouts, and personal health/wellness APIs.",
+        "zh-CN": "运动训练记录、耐力运动遥测、体能健身追踪、训练计划与个人健康数据接口。",
+        "ja": "トレーニング記録、持久系スポーツのテレメトリ、フィットネス管理、ワークアウトおよびウェルネス API 連携。",
+        "ko": "운동 훈련 기록, 지구력 스포츠 텔레메트리, 피트니스 추적, 워크아웃 및 개인 웰니스 API 연동."
+      }
+    },
+    {
+      "id": "ide-code-editor",
+      "icon": "code",
+      "order": 820,
+      "names": {
+        "en": "IDE & Code Editor Integration",
+        "zh-CN": "IDE 与代码编辑器集成",
+        "ja": "IDE・コードエディタ連携",
+        "ko": "IDE 및 코드 편집기 연동"
+      },
+      "descriptions": {
+        "en": "IDE extensions and code editor integrations exposing workspace diagnostics, AST/LSP symbols, refactoring, and editor automation.",
+        "zh-CN": "提供工作区诊断、LSP 符号检索、重构与编辑器自动化能力的 IDE 扩展与代码编辑器集成工具。",
+        "ja": "ワークスペースの診断、LSP シンボル、リファクタリング、エディタ自動化を公開する IDE 拡張およびコードエディタ連携。",
+        "ko": "작업 영역 진단, LSP 심볼, 리팩토링 및 편집기 자동화를 제공하는 IDE 확장 및 코드 편집기 연동."
+      }
+    },
+    {
+      "id": "blockchain-web3",
+      "icon": "bloc",
+      "order": 830,
+      "names": {
+        "en": "Blockchain & Web3",
+        "zh-CN": "区块链与 Web3",
+        "ja": "ブロックチェーン・Web3",
+        "ko": "블록체인 & Web3"
+      },
+      "descriptions": {
+        "en": "EVM and multi-chain RPC querying, smart contract ABI interaction, token/NFT transfers, and on-chain wallet operations.",
+        "zh-CN": "EVM 及多链 RPC 查询、智能合约 ABI 交互、代币/NFT 转账与链上钱包操作。",
+        "ja": "EVM およびマルチチェーンの RPC 照会、スマートコントラクト ABI 操作、トークン/NFT 転送、オンチェーンウォレット操作。",
+        "ko": "EVM 및 멀티체인 RPC 조회, 스마트 컨트랙트 ABI 상호작용, 토큰/NFT 전송, 온체인 지갑 작업."
+      }
+    },
+    {
+      "id": "codebase-search-indexing",
+      "icon": "file",
+      "order": 840,
+      "names": {
+        "en": "Codebase Search & Indexing",
+        "zh-CN": "代码库检索与索引",
+        "ja": "コードベース検索・インデックス",
+        "ko": "코드베이스 검색 및 인덱싱"
+      },
+      "descriptions": {
+        "en": "Semantic codebase indexing, code search, symbol retrieval, and repository context MCP servers and skills.",
+        "zh-CN": "面向代码库增量索引、语义代码检索、符号查找与仓库上下文理解的工具。",
+        "ja": "コードベースのセマンティックインデックス、コード検索、シンボル取得、リポジトリコンテキスト管理向けのツール。",
+        "ko": "코드베이스 시맨틱 인덱싱, 코드 검색, 심볼 조회 및 저장소 컨텍스트 탐색을 위한 도구입니다."
+      }
+    },
+    {
+      "id": "desktop-os-automation",
+      "icon": "work",
+      "order": 850,
+      "names": {
+        "en": "Desktop & OS Automation",
+        "zh-CN": "桌面与系统自动化",
+        "ja": "デスクトップ・OS 自動化",
+        "ko": "데스크톱 및 OS 자동화"
+      },
+      "descriptions": {
+        "en": "Local desktop operating system workflow automation, shortcuts, window management, and GUI/OS scripting tools.",
+        "zh-CN": "面向桌面操作系统本地工作流自动化、快捷指令、窗口控制与系统脚本联动工具。",
+        "ja": "デスクトップ OS のローカルワークフロー自動化、ショートカット実行、ウィンドウ操作、OS スクリプト連携ツール。",
+        "ko": "데스크톱 OS 로컬 워크플로 자동화, 단축어 실행, 창 관리 및 OS 스크립팅 도구입니다."
+      }
+    },
+    {
+      "id": "desktop-computer-use",
+      "icon": "moni",
+      "order": 860,
+      "names": {
+        "en": "Desktop & Computer-Use Automation",
+        "zh-CN": "桌面与计算机操作自动化",
+        "ja": "デスクトップ・コンピュータ操作自動化",
+        "ko": "데스크톱 및 컴퓨터 제어 자동화"
+      },
+      "descriptions": {
+        "en": "Desktop GUI automation, computer-use agents, accessibility tree control, screen OCR, and OS-level input/window orchestration.",
+        "zh-CN": "桌面 GUI 自动化、Computer-Use 智能体、无障碍树语义控制、屏幕 OCR 与操作系统级键鼠及窗口编排。",
+        "ja": "デスクトップ GUI 自動化、コンピュータ操作エージェント、アクセシビリティツリー制御、画面 OCR、OS レベルの入力・ウィンドウ制御。",
+        "ko": "데스크톱 GUI 자동화, 컴퓨터 사용 에이전트, 접근성 트리 제어, 화면 OCR 및 OS 수준 입력·창 제어."
+      }
+    },
+    {
+      "id": "api-integration-testing",
+      "icon": "flas",
+      "order": 870,
+      "names": {
+        "en": "API Integration & Testing",
+        "zh-CN": "API 集成与测试",
+        "ja": "API 統合・テスト",
+        "ko": "API 통합 및 테스트"
+      },
+      "descriptions": {
+        "en": "API collection management, OpenAPI/REST/GraphQL request execution, contract validation, and automated API integration testing.",
+        "zh-CN": "API 集合管理、OpenAPI/REST/GraphQL 请求调试、契约校验与自动化 API 集成测试。",
+        "ja": "API コレクション管理、OpenAPI/REST/GraphQL リクエスト実行、コントラクト検証、および自動 API 結合テスト。",
+        "ko": "API 컬렉션 관리, OpenAPI/REST/GraphQL 요청 실행, 계약 검증 및 자동화 API 통합 테스트."
+      }
+    },
+    {
+      "id": "secrets-password-management",
+      "icon": "key-",
+      "order": 880,
+      "names": {
+        "en": "Secrets & Password Management",
+        "zh-CN": "密钥与密码管理",
+        "ja": "シークレット・パスワード管理",
+        "ko": "시크릿 및 비밀번호 관리"
+      },
+      "descriptions": {
+        "en": "Password managers, encrypted vaults, secrets lifecycle management, TOTP/credential retrieval, and organization access administration.",
+        "zh-CN": "密码管理器、加密凭据库、密钥生命周期管理、TOTP 与凭据检索及企业组织访问控制管理。",
+        "ja": "パスワードマネージャー、暗号化ボルト、シークレット管理、TOTP/認証情報取得、および組織アクセス管理。",
+        "ko": "비밀번호 관리자, 암호화 볼트, 시크릿 수명 주기 관리, TOTP/자격 증명 조회 및 조직 접근 관리."
+      }
+    },
+    {
+      "id": "ide-editor-automation",
+      "icon": "code",
+      "order": 890,
+      "names": {
+        "en": "IDE & Code Editor Automation",
+        "zh-CN": "IDE 与代码编辑器自动化",
+        "ja": "IDE・コードエディタ自動化",
+        "ko": "IDE 및 코드 에디터 자동화"
+      },
+      "descriptions": {
+        "en": "MCP servers and skills that control IDEs, code editors, buffers, tabs, and editor workflows such as Neovim, VS Code, or JetBrains.",
+        "zh-CN": "用于控制 Neovim、VS Code、JetBrains 等 IDE 与代码编辑器缓冲区、标签页及编辑工作流的 MCP 服务器与技能。",
+        "ja": "Neovim、VS Code、JetBrains などの IDE やコードエディタのバッファ、タブ、編集ワークフローを制御する MCP サーバーおよびスキル。",
+        "ko": "Neovim, VS Code, JetBrains 등 IDE 및 코드 에디터의 버퍼, 탭, 편집 워크플로를 제어하는 MCP 서버와 스킬."
+      }
     }
   ],
   "by_category": {
@@ -1734,7 +2057,10 @@
         "everything-mcp",
         "mcp-proxy",
         "unla-mcp",
-        "mcptools"
+        "mcptools",
+        "mcp-server-bash-sdk",
+        "django-mcp-server",
+        "paws-on-mcp"
       ],
       "web-search-scraping": [
         "fetch-mcp",
@@ -1752,7 +2078,10 @@
         "ref-tools-mcp",
         "rednote-mcp",
         "everyinfra-agent-plugins-mcp",
-        "x-reader-mcp"
+        "x-reader-mcp",
+        "ask-search-mcp",
+        "mcp-reddit",
+        "mcp-omnisearch"
       ],
       "local-filesystem-ops": [
         "filesystem-mcp",
@@ -1762,7 +2091,11 @@
       "git-project-management": [
         "git-mcp",
         "gitlab-mcp",
-        "atlassian-mcp-server"
+        "atlassian-mcp-server",
+        "mcp-server-trello",
+        "mcp-server-azure-devops",
+        "plane-mcp-server",
+        "mcp-git-ingest"
       ],
       "agent-memory-context": [
         "memory-mcp",
@@ -1770,11 +2103,14 @@
         "memory-bank-mcp",
         "projectmem-mcp",
         "okf-agent-memory-mcp",
-        "megamemory-mcp"
+        "megamemory-mcp",
+        "atlas-mcp-server",
+        "graphlit-mcp-server"
       ],
       "architecture-planning": [
         "sequentialthinking-mcp",
-        "aoci-code-mcp"
+        "aoci-code-mcp",
+        "mcp-server-spec-driven-development"
       ],
       "time-timezone-utilities": [
         "time-mcp"
@@ -1787,17 +2123,21 @@
         "stealth-browser-mcp",
         "rpa-mcp",
         "browser-use-mcp-server",
-        "axuse-mcp"
+        "axuse-mcp",
+        "puppeteer-mcp-server"
       ],
       "image-generation-design": [
         "next-ai-draw-io-mcp",
         "meigen-ai-design-mcp",
         "drawio-mcp-server",
-        "aseprite-mcp"
+        "aseprite-mcp",
+        "nanobanana-mcp-server",
+        "photoshop-python-api-mcp-server"
       ],
       "penetration-testing": [
         "hexstrike-ai-mcp",
-        "mcp-kali-server"
+        "mcp-kali-server",
+        "burpmcp-ultra"
       ],
       "reverse-engineering": [
         "ida-pro-mcp",
@@ -1818,7 +2158,9 @@
         "n8n-mcp-server",
         "tbxark-mcp-proxy",
         "codex-mcp-server",
-        "claw-orchestrator-mcp"
+        "claw-orchestrator-mcp",
+        "mcp-sequentialthinking-tools",
+        "mcp-hub"
       ],
       "mobile-app-development": [
         "mobile-mcp",
@@ -1826,7 +2168,8 @@
         "apple-docs-mcp",
         "android-mcp",
         "phone-harness-mcp",
-        "android-mcp-server"
+        "android-mcp-server",
+        "xcode-mcp-server"
       ],
       "security-compliance-audit": [
         "bla-mcp",
@@ -1852,7 +2195,10 @@
         "alpaca-mcp-server",
         "financemcp",
         "metatrader-mcp-server",
-        "maverick-mcp"
+        "maverick-mcp",
+        "sec-edgar-mcp",
+        "kite-mcp-server",
+        "qanat-mcp"
       ],
       "devops-cloud-infra": [
         "mcp-server-cloudflare",
@@ -1867,7 +2213,9 @@
         "proxmoxmcp-plus",
         "tunnel-client-mcp",
         "coolify-mcp",
-        "mcp-for-argocd"
+        "mcp-for-argocd",
+        "mcp-server-gateway",
+        "mcp-ssh-manager"
       ],
       "data-analysis-visualization": [
         "mcp-server-chart",
@@ -1888,10 +2236,21 @@
         "pg-aiguide-mcp",
         "mysql-mcp-server",
         "mongodb-mcp-server",
-        "mcp-server-neon"
+        "mcp-server-neon",
+        "auto-ontology-mcp",
+        "mcp-server-motherduck",
+        "pg-mcp-server",
+        "db-mcp-server",
+        "airtable-mcp-server",
+        "mcp-local-rag",
+        "mcp-database-server",
+        "mssql-mcp-server",
+        "doris-mcp-server",
+        "elasticsearch-mcp-server"
       ],
       "eda-pcb-design": [
-        "kicad-mcp-server"
+        "kicad-mcp-server",
+        "eda-agent-mcp"
       ],
       "knowledge-base-notes": [
         "google-workspace-mcp",
@@ -1901,27 +2260,43 @@
         "mcp-server-chatsum",
         "mcp-notion-server",
         "line-bot-mcp-server",
-        "obsidian-mcp-server"
+        "obsidian-mcp-server",
+        "mcp-server-weread",
+        "obsidian-mcp-plugin",
+        "outlook-mcp",
+        "nextcloud-mcp-server",
+        "mcp-email-server",
+        "whatsapp-mcp",
+        "mcp-documentation-server",
+        "affine-mcp-server",
+        "mcp-ical"
       ],
       "audio-speech-music": [
-        "ableton-mcp"
+        "ableton-mcp",
+        "spotify-mcp-server"
       ],
       "academic-research-papers": [
         "arxiv-mcp-server",
         "zotero-mcp",
-        "annas-mcp"
+        "annas-mcp",
+        "google-scholar-mcp-server"
       ],
       "legal-research-law": [
-        "korean-law-mcp"
+        "korean-law-mcp",
+        "tw-legal-rag-mcp"
       ],
       "os-system-utilities": [
-        "crosspaste-desktop-mcp"
+        "crosspaste-desktop-mcp",
+        "linux-mcp-server"
       ],
       "travel-transportation": [
-        "12306-mcp"
+        "12306-mcp",
+        "mcp-server-airbnb",
+        "mcp-server-12306"
       ],
       "seo-growth-marketing": [
-        "mcp-gsc"
+        "mcp-gsc",
+        "seo-monster-mcp"
       ],
       "game-development": [
         "mcp-unity",
@@ -1935,19 +2310,23 @@
         "matlab-mcp-server"
       ],
       "government-public-data": [
-        "mcp-brasil"
+        "mcp-brasil",
+        "data-go-mcp-servers"
       ],
       "debugging-testing": [
-        "mcp-windbg"
+        "mcp-windbg",
+        "mcp-server-tauri"
       ],
       "digital-marketing-ads": [
         "meta-ads-mcp",
-        "mcp-google-ads"
+        "mcp-google-ads",
+        "facebook-ads-library-mcp"
       ],
       "social-media-marketing": [
         "wenyan-mcp",
         "reddit-mcp-buddy",
-        "youtube-mcp-server"
+        "youtube-mcp-server",
+        "reddit-mcp-server"
       ],
       "marketing-growth": [
         "reverse-engineer-marketing-mcp"
@@ -1959,7 +2338,8 @@
         "northcinder-mcp"
       ],
       "osint-global-intelligence": [
-        "world-intel-mcp"
+        "world-intel-mcp",
+        "darknet-mcp-server"
       ],
       "video-creation": [
         "adobe-premiere-pro-mcp",
@@ -1969,7 +2349,8 @@
         "mcp-server-youtube-transcript"
       ],
       "backend-api-development": [
-        "openapi-mcp-server"
+        "openapi-mcp-server",
+        "rails-mcp-server"
       ],
       "startup-business-validation": [
         "idea-reality-mcp"
@@ -1978,10 +2359,90 @@
         "elementor-mcp"
       ],
       "3d-modeling-cad": [
-        "cad-mcp"
+        "cad-mcp",
+        "mcp-server-solidworks",
+        "mcp-servers-for-revit",
+        "autocad-mcp"
       ],
       "crm-sales-ops": [
-        "nextcrm-app-mcp"
+        "nextcrm-app-mcp",
+        "mcp-server-odoo"
+      ],
+      "education-learning-guides": [
+        "anki-mcp-server",
+        "erickwendel-contributions-mcp"
+      ],
+      "health-fitness-tracking": [
+        "apple-health-mcp"
+      ],
+      "secops-threat-intelligence": [
+        "mcp-security"
+      ],
+      "game-engine-3d-dev": [
+        "godot-mcp",
+        "unity-mcp-server",
+        "ivanmurzak-godot-mcp",
+        "funplay-unity-mcp"
+      ],
+      "critical-thinking-verification": [
+        "vibe-check-mcp-server"
+      ],
+      "maps-geospatial": [
+        "mcp-google-map"
+      ],
+      "industrial-automation-plc": [
+        "tia-portal-openness-mcp"
+      ],
+      "accounting-bookkeeping": [
+        "quickbooks-online-mcp-server",
+        "xero-mcp-server"
+      ],
+      "personal-finance-budgeting": [
+        "monarch-mcp-server"
+      ],
+      "sms-phone-verification": [
+        "sv-number-mcp-server"
+      ],
+      "multimodal-media-generation": [
+        "comfyui-mcp-server",
+        "comfy-mcp"
+      ],
+      "desktop-gui-automation": [
+        "computer-use-mcp",
+        "clawdcursor-mcp",
+        "mcp-server-macos-use"
+      ],
+      "smart-home-iot": [
+        "unifi-mcp-server",
+        "mikrotik-mcp",
+        "hass-mcp"
+      ],
+      "ide-code-editor": [
+        "vscode-mcp-server"
+      ],
+      "personal-productivity": [
+        "todoist-mcp-server"
+      ],
+      "blockchain-web3": [
+        "evm-mcp-server"
+      ],
+      "codebase-search-indexing": [
+        "ace-mcp-node"
+      ],
+      "desktop-os-automation": [
+        "mcp-server-apple-shortcuts"
+      ],
+      "desktop-computer-use": [
+        "nuphus-mcp"
+      ],
+      "api-integration-testing": [
+        "postman-mcp-server"
+      ],
+      "ai-ml-model-ops": [
+        "hf-mcp-server"
+      ],
+      "ide-editor-automation": [
+        "mcp-neovim-server"
       ]
     }
   },
@@ -30401,6 +30862,4656 @@
         "ko": {
           "name": "YouTube Transcript MCP Server",
           "summary": "YouTube 동영상 자막 추출 및 광고 구간 필터링, 선택적 TwelveLabs 영상 분석을 지원하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-weread",
+      "name": "WeRead MCP Server",
+      "kind": "mcp",
+      "category": "knowledge-base-notes",
+      "path": "mcps/mcp-server-weread",
+      "summary": "MCP server for WeRead (微信读书) to search your bookshelf, inspect reading progress, and export chapter-organized highlights, notes, and top reviews.",
+      "tags": [
+        "weread",
+        "reading-notes",
+        "highlights",
+        "bookshelf",
+        "knowledge-base"
+      ],
+      "upstream_url": "https://github.com/freestylefly/mcp-server-weread",
+      "upstream_repo": "freestylefly/mcp-server-weread",
+      "upstream_path": ".",
+      "pinned_commit": "4a8caadbaa117c603bfb7a83e884fd939f87c6df",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 588,
+        "pushed_at": "2025-05-18T04:32:32Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.2.2"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Verified genuine WeRead MCP server; prepare build hook benign; note committed .cache files and optional CookieCloud config."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "微信读书 MCP 服务器",
+          "summary": "连接微信读书书架、阅读进度、划线笔记与热门书评的 MCP 服务器，支持按章节整理笔记。"
+        },
+        "ja": {
+          "name": "WeRead MCP Server",
+          "summary": "微信読書（WeRead）の本棚、読書進捗、ハイライト、メモ、人気レビューを検索・取得する MCP サーバー。"
+        },
+        "ko": {
+          "name": "WeRead MCP Server",
+          "summary": "위챗 리드(WeRead) 서재, 독서 진행률, 하이라이트, 메모 및 인기 리뷰를 검색하고 조회하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "anki-mcp-server",
+      "name": "Anki MCP Server",
+      "kind": "mcp",
+      "category": "education-learning-guides",
+      "path": "mcps/anki-mcp-server",
+      "summary": "MCP server for Anki flashcards via AnkiConnect with 53 tools for spaced-repetition review, deck management, note editing, and media handling.",
+      "tags": [
+        "anki",
+        "flashcards",
+        "spaced-repetition",
+        "education",
+        "ankiconnect"
+      ],
+      "upstream_url": "https://github.com/ankimcp/anki-mcp-server",
+      "upstream_repo": "ankimcp/anki-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "cba16a6dccbc31647d21f765d7da4480be242f32",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 587,
+        "pushed_at": "2026-11-29T18:31:51Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.28.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 21,
+        "notes": "Verified NestJS Anki MCP server; preflight findings are docs snippets (llms-full.txt), husky prepare hook, and SSRF/path-traversal unit tests."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Anki MCP 服务器",
+          "summary": "通过 AnkiConnect 连接 Anki 的 MCP 服务器，提供 53 个工具用于间隔重复复习、笔记编辑与牌组管理。"
+        },
+        "ja": {
+          "name": "Anki MCP Server",
+          "summary": "AnkiConnect 経由で Anki のデッキ、カード復習、ノート作成、メディア管理を行う 53 種類のツールを備えた MCP サーバー。"
+        },
+        "ko": {
+          "name": "Anki MCP Server",
+          "summary": "AnkiConnect를 통해 Anki 덱, 카드 복습, 노트 편집, 미디어 관리를 지원하는 53개 도구의 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-sequentialthinking-tools",
+      "name": "MCP Sequential Thinking Tools",
+      "kind": "mcp",
+      "category": "agent-workflow-orchestration",
+      "path": "mcps/mcp-sequentialthinking-tools",
+      "summary": "Lightweight stdio MCP server for sequential reasoning scratchpads with session history, branching, revision tracking, and tool-plan validation.",
+      "tags": [
+        "sequential-thinking",
+        "reasoning",
+        "planning",
+        "scratchpad",
+        "tool-validation"
+      ],
+      "upstream_url": "https://github.com/spences10/mcp-sequentialthinking-tools",
+      "upstream_repo": "spences10/mcp-sequentialthinking-tools",
+      "upstream_path": ".",
+      "pinned_commit": "c2ecbde6334b17871ef06a61b5988be977496b2b",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 587,
+        "pushed_at": "2026-12-02T03:30:42Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "All 8 critical findings are Vitest assertions testing defensive prompt-injection redaction in src/security.ts; clean stdio MCP server."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP 顺序思考工具服务器",
+          "summary": "轻量级顺序思考 MCP 服务器，支持分会话推理草稿、分支修订追踪及工具调用计划校验。"
+        },
+        "ja": {
+          "name": "MCP Sequential Thinking Tools",
+          "summary": "セッション別の思考履歴、分岐・修正追跡、ツール計画の検証を提供する軽量な逐次思考 MCP サーバー。"
+        },
+        "ko": {
+          "name": "MCP Sequential Thinking Tools",
+          "summary": "세션별 사고 기록, 분기 및 수정 추적, 도구 계획 검증을 제공하는 경량 순차적 사고 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-gateway",
+      "name": "MCP Server Gateway",
+      "kind": "mcp",
+      "category": "devops-cloud-infra",
+      "path": "mcps/mcp-server-gateway",
+      "summary": "Enterprise MCP gateway and OAuth-secured MCP server stack with Redis sessions, PII/secret guardrails, and Docker Compose quick start.",
+      "tags": [
+        "mcp-gateway",
+        "oauth",
+        "docker-compose",
+        "pii-guard",
+        "enterprise-agents"
+      ],
+      "upstream_url": "https://github.com/harish-gaggar/mcp-server-gateway",
+      "upstream_repo": "harish-gaggar/mcp-server-gateway",
+      "upstream_path": ".",
+      "pinned_commit": "f9698059ef79a4e06681b16e7430e175d7f39792",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 584,
+        "pushed_at": "2026-10-03T22:57:08Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.1.6"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Enterprise MCP Gateway & OAuth reference stack; secret findings are test fixtures in agent-safety-kit and CI fluxcd scripts."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP 服务网关",
+          "summary": "企业级 MCP 网关与 OAuth 认证参考栈，内置 Redis 会话、PII 敏感信息防护及 Artifactory/GitHub/Drive 示例服务端。"
+        },
+        "ja": {
+          "name": "MCP Server Gateway",
+          "summary": "OAuth 認証、Redis セッション、PII ガード、Artifactory/GitHub/Drive バックエンドを備えた Docker 対応 MCP ゲートウェイ。"
+        },
+        "ko": {
+          "name": "MCP Server Gateway",
+          "summary": "OAuth 인증, Redis 세션 관리, PII 가드 및 Artifactory/GitHub/Drive 백엔드를 제공하는 Docker 기반 MCP 게이트웨이입니다."
+        }
+      }
+    },
+    {
+      "id": "apple-health-mcp",
+      "name": "Apple Health MCP Server",
+      "kind": "mcp",
+      "category": "health-fitness-tracking",
+      "path": "mcps/apple-health-mcp",
+      "summary": "Local-first Apple Health MCP server powered by DuckDB to query sleep, workouts, activity, and heart rate from CSV exports via read-only SQL.",
+      "tags": [
+        "apple-health",
+        "duckdb",
+        "health-data",
+        "biometrics",
+        "sql"
+      ],
+      "upstream_url": "https://github.com/neiltron/apple-health-mcp",
+      "upstream_repo": "neiltron/apple-health-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "ea9c6b00ca81f944e5d7ad21d561a5e14da39774",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 580,
+        "pushed_at": "2026-11-24T12:41:03Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.4.5"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Clean local-first Apple Health DuckDB MCP server; .githooks only runs lint and stdio tests spawn node safely."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Apple Health MCP 服务器",
+          "summary": "本地优先的 Apple Health MCP 服务器，通过 DuckDB 与只读 SQL 查询睡眠、运动与心率导出数据。"
+        },
+        "ja": {
+          "name": "Apple Health MCP Server",
+          "summary": "ローカルの Apple Health CSV エクスポートを DuckDB と SQL で安全に分析し、睡眠・ワークアウト・心拍データを照会できる MCP サーバー。"
+        },
+        "ko": {
+          "name": "Apple Health MCP Server",
+          "summary": "로컬 Apple Health CSV 내보내기를 DuckDB와 SQL로 안전하게 분석하여 수면·운동·심박 데이터를 조회하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "rails-mcp-server",
+      "name": "Rails MCP Server",
+      "kind": "mcp",
+      "category": "backend-api-development",
+      "path": "mcps/rails-mcp-server",
+      "summary": "Ruby gem MCP server for inspecting Ruby on Rails projects—routes, Active Record models, database schemas, controllers, and guides.",
+      "tags": [
+        "ruby",
+        "rails",
+        "activerecord",
+        "backend",
+        "code-analysis"
+      ],
+      "upstream_url": "https://github.com/maquina-app/rails-mcp-server",
+      "upstream_repo": "maquina-app/rails-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "f28bbfb1faf6c68129abac88310cb3d0d2d54aca",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 574,
+        "pushed_at": "2026-11-02T18:45:02Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.0.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Clean Ruby gem MCP server for Rails introspection; flagged .netrc regex is part of a sensitive-file security blocklist."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Rails MCP 服务器",
+          "summary": "基于 Ruby gem 的 Rails 项目 MCP 服务器，支持渐进式工具发现与路由、模型、数据库 Schema 及控制器深度解析。"
+        },
+        "ja": {
+          "name": "Rails MCP Server",
+          "summary": "Ruby on Rails プロジェクトのルート、モデル、DB スキーマ、コントローラー、公式ガイドを解析する Ruby gem 製 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Rails MCP Server",
+          "summary": "Ruby on Rails 프로젝트의 라우트, 모델, DB 스키마, 컨트롤러 및 가이드를 분석하는 Ruby gem 기반 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "auto-ontology-mcp",
+      "name": "Auto Ontology MCP",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/auto-ontology-mcp",
+      "summary": "Semantic layer for SQL databases and local SQLite/FTS5 personal knowledge base with Obsidian export—no external LLM API key required.",
+      "tags": [
+        "ontology",
+        "semantic-layer",
+        "text-to-sql",
+        "knowledge-base",
+        "sqlite"
+      ],
+      "upstream_url": "https://github.com/gogoymh/auto-ontology-mcp",
+      "upstream_repo": "gogoymh/auto-ontology-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "f647efa3214a8d6ac930086b0e5d21a01cea21fe",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 572,
+        "pushed_at": "2026-12-02T00:01:35Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.7.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean FastMCP semantic-layer and SQLite/FTS5 knowledge-base server; env copy in test_grading_folder.py is only for pytest subprocess overrides."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Auto Ontology MCP 服务器",
+          "summary": "将 NVIDIA Auto Ontology 语义层与个人知识库引入 MCP 客户端的服务器，支持只读 SQL 校验、概念图谱与 Obsidian 导出。"
+        },
+        "ja": {
+          "name": "Auto Ontology MCP",
+          "summary": "SQL データベースの意味層構築・SQL 検証と、Obsidian 連携可能な個人ナレッジベースを提供する MCP サーバー。"
+        },
+        "ko": {
+          "name": "Auto Ontology MCP",
+          "summary": "SQL 데이터베이스 시맨틱 레이어·SQL 검증 및 Obsidian 내보내기를 지원하는 개인 지식 베이스 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-airbnb",
+      "name": "Airbnb Search MCP Server",
+      "kind": "mcp",
+      "category": "travel-transportation",
+      "path": "mcps/mcp-server-airbnb",
+      "summary": "MCP server for searching Airbnb listings and retrieving property details, amenities, and pricing with robots.txt compliance.",
+      "tags": [
+        "airbnb",
+        "travel",
+        "lodging",
+        "search",
+        "mcp"
+      ],
+      "upstream_url": "https://github.com/openbnb-org/mcp-server-airbnb",
+      "upstream_repo": "openbnb-org/mcp-server-airbnb",
+      "upstream_path": ".",
+      "pinned_commit": "d5a8f18f5978b0a33dea4b3ec130c389bad845cc",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 569,
+        "pushed_at": "2026-08-06T05:21:57Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.3.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Clean MIT-licensed Node/TypeScript MCP server. Benign prepare build hook and test-only spawn calls; respects robots.txt by default."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Airbnb 搜索与房源详情 MCP 服务器",
+          "summary": "用于搜索 Airbnb 房源并获取详细设施与价格信息的 MCP 服务器，默认遵循 robots.txt 规范。"
+        },
+        "ja": {
+          "name": "Airbnb 検索・物件詳細 MCP サーバー",
+          "summary": "Airbnbの宿泊施設検索や詳細・設備・料金情報を取得できる、robots.txt準拠のMCPサーバー。"
+        },
+        "ko": {
+          "name": "Airbnb 검색 및 숙소 상세 MCP 서버",
+          "summary": "robots.txt 준수 하에 Airbnb 숙소 검색 및 상세 정보, 편의시설, 요금을 조회하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-ssh-manager",
+      "name": "MCP SSH Manager",
+      "kind": "mcp",
+      "category": "devops-cloud-infra",
+      "path": "mcps/mcp-ssh-manager",
+      "summary": "MCP server for executing commands, transferring files, managing databases, and monitoring servers over SSH with approval gates.",
+      "tags": [
+        "ssh",
+        "sftp",
+        "devops",
+        "server-management",
+        "audit-trail"
+      ],
+      "upstream_url": "https://github.com/bvisible/mcp-ssh-manager",
+      "upstream_repo": "bvisible/mcp-ssh-manager",
+      "upstream_path": ".",
+      "pinned_commit": "8d20f27f724c4acb1c71ba6b8ed36b5f3ad577d5",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 559,
+        "pushed_at": "2026-12-02T05:35:04Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "4.4.5"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 47,
+        "notes": "Genuine SSH MCP server with AES-256-GCM vault & approval gates. Preflight hits are docs/changelog references and ~/.ssh key path configs."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP SSH 管理器",
+          "summary": "支持人工审批、加密凭证库和实时审计日志的 SSH MCP 服务器，可安全执行远程命令与文件传输。"
+        },
+        "ja": {
+          "name": "MCP SSH マネージャー",
+          "summary": "承認ゲート・暗号化ボルト・監査ログ付きでSSH経由のコマンド実行やファイル転送を行えるMCPサーバー。"
+        },
+        "ko": {
+          "name": "MCP SSH 매니저",
+          "summary": "승인 게이트, 암호화 볼트, 감사 로그를 갖추고 SSH로 명령 실행 및 파일 전송을 수행하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "darknet-mcp-server",
+      "name": "Darknet Threat Intelligence MCP Server",
+      "kind": "mcp",
+      "category": "osint-global-intelligence",
+      "path": "mcps/darknet-mcp-server",
+      "summary": "66-tool MCP server aggregating breach, ransomware, malware, blockchain, exploit, and Tor .onion threat intelligence sources.",
+      "tags": [
+        "threat-intelligence",
+        "osint",
+        "cybersecurity",
+        "breach-intel",
+        "tor"
+      ],
+      "upstream_url": "https://github.com/badchars/darknet-mcp-server",
+      "upstream_repo": "badchars/darknet-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "8a19a37a03b302452bfabb30599d64669c374bfd",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 552,
+        "pushed_at": "2026-09-22T21:54:34Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Zero preflight findings. Genuine 66-tool defensive threat-intel MCP server querying 16 OSINT/breach/malware APIs and optional local Tor SOCKS5."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "暗网与威胁情报 MCP 服务器",
+          "summary": "集成数据泄露查询、勒索软件追踪、恶意软件分析、区块链情报与 Tor .onion 检索的 66 工具威胁情报 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Darknet 脅威インテリジェンス MCP サーバー",
+          "summary": "漏洩データ、ランサムウェア追跡、マルウェア解析、ブロックチェーン調査、Tor .onion 情報収集を統合する66ツールのMCPサーバー。"
+        },
+        "ko": {
+          "name": "Darknet 위협 인텔리전스 MCP 서버",
+          "summary": "유출 데이터, 랜섬웨어 추적, 악성코드 분석, 블록체인 정보 및 Tor .onion 위협 인텔리전스를 통합한 66개 도구 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-security",
+      "name": "Google Security MCP Servers",
+      "kind": "mcp",
+      "category": "secops-threat-intelligence",
+      "path": "mcps/mcp-security",
+      "summary": "Official Google Security MCP servers for Chronicle SecOps, SOAR, Google Threat Intelligence (GTI), and Security Command Center.",
+      "tags": [
+        "google-secops",
+        "chronicle",
+        "soar",
+        "threat-intelligence",
+        "cloud-security"
+      ],
+      "upstream_url": "https://github.com/google/mcp-security",
+      "upstream_repo": "google/mcp-security",
+      "upstream_path": ".",
+      "pinned_commit": "7dceed2998e84d274c01314e1ad8b386c93c5398",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 551,
+        "pushed_at": "2026-11-20T18:34:55Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.7.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Official Google SecOps/GTI/SCC/SOAR Python MCP monorepo. Preflight hits are doc examples & a uv curl hint in a skill; note hardcoded fallback sample IDs in secops_mcp."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Google 安全运营 MCP 服务器套件",
+          "summary": "官方 Google 安全 MCP 服务器套件，覆盖 Chronicle SecOps、SOAR 编排、Google 威胁情报 (GTI) 与云安全中心 (SCC)。"
+        },
+        "ja": {
+          "name": "Google セキュリティ MCP サーバー群",
+          "summary": "Google SecOps (Chronicle)、SOAR、Google Threat Intelligence、Security Command Center 連携用の公式 MCP サーバー群。"
+        },
+        "ko": {
+          "name": "Google 보안 MCP 서버 모음",
+          "summary": "Chronicle SecOps, SOAR, Google Threat Intelligence(GTI), Security Command Center용 Google 공식 MCP 서버 모음입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-solidworks",
+      "name": "SolidPilot SolidWorks MCP Server",
+      "kind": "mcp",
+      "category": "3d-modeling-cad",
+      "path": "mcps/mcp-server-solidworks",
+      "summary": "MCP server bridging AI agents and SolidWorks COM API via Feature Graph IR for CAD modeling, assemblies, and 2D drawings.",
+      "tags": [
+        "solidworks",
+        "cad",
+        "3d-modeling",
+        "engineering-drawing",
+        "windows"
+      ],
+      "upstream_url": "https://github.com/eyfel/mcp-server-solidworks",
+      "upstream_repo": "eyfel/mcp-server-solidworks",
+      "upstream_path": ".",
+      "pinned_commit": "506ef87a5c3b772e177b412367e7361a3937e79a",
+      "license_spdx": "GPL-family",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 550,
+        "pushed_at": "2026-12-01T10:12:01Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.27.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 10,
+        "notes": "Genuine SolidWorks CAD MCP bridge (Python adapter + C# COM host). Preflight hits are prebuilt bin/Debug DLLs/EXE; rebuild from source recommended."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "SolidPilot SolidWorks MCP 服务器",
+          "summary": "通过 Feature Graph IR 将 AI 智能体与 SolidWorks COM API 桥接的 MCP 服务器，支持三维建模、装配与二维工程图自动化。"
+        },
+        "ja": {
+          "name": "SolidPilot SolidWorks MCP サーバー",
+          "summary": "Feature Graph IRを介してAIエージェントとSolidWorks COM APIを連携し、CADモデリングや図面作成を自動化するMCPサーバー。"
+        },
+        "ko": {
+          "name": "SolidPilot SolidWorks MCP 서버",
+          "summary": "Feature Graph IR을 통해 AI 에이전트와 SolidWorks COM API를 연결하여 CAD 모델링, 어셈블리 및 2D 도면을 자동화하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "godot-mcp",
+      "name": "Godot MCP Server",
+      "kind": "mcp",
+      "category": "game-engine-3d-dev",
+      "path": "mcps/godot-mcp",
+      "summary": "Comprehensive Godot 4.x MCP server with 159 tools for scene editing, GDScript/C# validation, headless builds, and runtime debug.",
+      "tags": [
+        "godot",
+        "game-dev",
+        "gdscript",
+        "3d-engine",
+        "mcp"
+      ],
+      "upstream_url": "https://github.com/tugcantopaloglu/godot-mcp",
+      "upstream_repo": "tugcantopaloglu/godot-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "48ab61c7804eb86e681d0ee49695cced5932f7e4",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 549,
+        "pushed_at": "2026-11-28T09:49:30Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "3.2.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Clean MIT-licensed Godot 4.x MCP server (v3.2.1). Benign prepare build script, bounded Godot process spawning, and explicit path-confinement checks."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Godot MCP 服务器",
+          "summary": "支持 Godot 4.x 的全功能 MCP 服务器，提供 159 个场景编辑、GDScript/C# 校验、无头导出与运行时调试工具。"
+        },
+        "ja": {
+          "name": "Godot MCP サーバー",
+          "summary": "シーン編集、GDScript/C# 検証、ヘッドレスエクスポート、ランタイムデバッグ用の159ツールを備えた Godot 4.x 対応 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Godot MCP 서버",
+          "summary": "씬 편집, GDScript/C# 검증, 헤드리스 빌드 및 런타임 디버깅을 위한 159개 도구를 제공하는 Godot 4.x MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "unity-mcp-server",
+      "name": "AnkleBreaker Unity MCP Server",
+      "kind": "mcp",
+      "category": "game-engine-3d-dev",
+      "path": "mcps/unity-mcp-server",
+      "summary": "Multi-agent Unity Editor and Unity Hub MCP server offering 340+ tools for scenes, builds, profiling, and multiplayer testing.",
+      "tags": [
+        "unity",
+        "game-dev",
+        "3d-engine",
+        "multiplayer",
+        "mcp"
+      ],
+      "upstream_url": "https://github.com/AnkleBreaker-Studio/unity-mcp-server",
+      "upstream_repo": "AnkleBreaker-Studio/unity-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "a669788cd367de7f0b7bfd657a66807a9156628a",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 549,
+        "pushed_at": "2026-10-23T07:59:13Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.36.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean MIT-licensed Unity Editor/Hub MCP server (v2.36.0). Preflight hits are README media assets and bounded execFile/test child_process calls."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "AnkleBreaker Unity MCP 服务器",
+          "summary": "面向 Unity 编辑器与 Unity Hub 的多智能体 MCP 服务器，提供 340 余个场景构建、编译、性能分析与多人联机测试工具。"
+        },
+        "ja": {
+          "name": "AnkleBreaker Unity MCP サーバー",
+          "summary": "Unity Editor や Unity Hub と連携し、シーン編集・ビルド・プロファイリング・マルチプレイ検証用ツールを提供するマルチエージェント対応 MCP サーバー。"
+        },
+        "ko": {
+          "name": "AnkleBreaker Unity MCP 서버",
+          "summary": "Unity Editor 및 Unity Hub와 연동해 씬 제작, 빌드, 프로파일링, 멀티플레이어 테스트용 340개 이상의 도구를 제공하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-motherduck",
+      "name": "MotherDuck & DuckDB MCP Server",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/mcp-server-motherduck",
+      "summary": "Official local MCP server for DuckDB and MotherDuck enabling SQL querying, catalog inspection, S3 attachment, and database switching.",
+      "tags": [
+        "duckdb",
+        "motherduck",
+        "sql",
+        "analytics",
+        "s3",
+        "fastmcp"
+      ],
+      "upstream_url": "https://github.com/motherduckdb/mcp-server-motherduck",
+      "upstream_repo": "motherduckdb/mcp-server-motherduck",
+      "upstream_path": ".",
+      "pinned_commit": "181ad176d09993b10d6aa6073810a30fe12623db",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 546,
+        "pushed_at": "2026-11-14T04:51:26Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.1.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Clean official MotherDuck/DuckDB FastMCP server; single preflight finding is a benign .pypirc entry in .gitignore."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MotherDuck / DuckDB MCP 服务器",
+          "summary": "DuckDB 与 MotherDuck 官方本地 MCP 服务器，支持 SQL 查询、目录浏览、S3 挂载与多数据库切换。"
+        },
+        "ja": {
+          "name": "MotherDuck / DuckDB MCP サーバー",
+          "summary": "DuckDB と MotherDuck 向けの公式ローカル MCP サーバー。SQL クエリ実行、カタログ参照、S3 接続、DB 切り替えに対応します。"
+        },
+        "ko": {
+          "name": "MotherDuck / DuckDB MCP 서버",
+          "summary": "SQL 쿼리 실행, 카탈로그 탐색, S3 연결 및 데이터베이스 전환을 지원하는 DuckDB·MotherDuck 공식 로컬 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "pg-mcp-server",
+      "name": "PostgreSQL MCP Server (pg-mcp)",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/pg-mcp-server",
+      "summary": "Read-only PostgreSQL MCP server over SSE supporting multi-database connection IDs, schema/data resources, query plans, and PostGIS/pgvector context.",
+      "tags": [
+        "postgresql",
+        "postgres",
+        "sql",
+        "postgis",
+        "pgvector",
+        "sse"
+      ],
+      "upstream_url": "https://github.com/stuzero/pg-mcp-server",
+      "upstream_repo": "stuzero/pg-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "d693c43b3df7fdbaf8a5e4505f9fcafa6c577119",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 542,
+        "pushed_at": "2025-09-10T13:01:05Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Genuine read-only PostgreSQL SSE MCP server with zero preflight findings; binds 0.0.0.0:8000 unauthenticated and Dockerfile fetches unpinned uv installer."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "PostgreSQL MCP 服务器 (pg-mcp)",
+          "summary": "基于 SSE 的只读 PostgreSQL MCP 服务器，支持多库连接 ID、表结构与数据资源、执行计划分析及 PostGIS/pgvector 上下文。"
+        },
+        "ja": {
+          "name": "PostgreSQL MCP サーバー (pg-mcp)",
+          "summary": "マルチ DB 接続 ID、スキーマ・データリソース、実行計画分析、PostGIS/pgvector コンテキストを備えた読み取り専用 PostgreSQL SSE MCP サーバー。"
+        },
+        "ko": {
+          "name": "PostgreSQL MCP 서버 (pg-mcp)",
+          "summary": "다중 DB 연결 ID, 스키마/데이터 리소스, 실행 계획 분석 및 PostGIS/pgvector 컨텍스트를 제공하는 읽기 전용 PostgreSQL SSE MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "ask-search-mcp",
+      "name": "ask-search MCP Server",
+      "kind": "mcp",
+      "category": "web-search-scraping",
+      "path": "mcps/ask-search-mcp",
+      "summary": "Self-hosted web and news search MCP server and CLI wrapping SearxNG with optional Tavily API fallback, requiring no paid search key by default.",
+      "tags": [
+        "web-search",
+        "searxng",
+        "tavily",
+        "self-hosted",
+        "fastmcp",
+        "python"
+      ],
+      "upstream_url": "https://github.com/ythx-101/ask-search",
+      "upstream_repo": "ythx-101/ask-search",
+      "upstream_path": ".",
+      "pinned_commit": "901c1ec1f80704a0b0556c9281826d8b047ac581",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 539,
+        "pushed_at": "2026-11-12T18:58:47Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.0.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean Python FastMCP wrapper for self-hosted SearxNG (and optional Tavily) with zero preflight findings."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "ask-search MCP 服务器",
+          "summary": "封装自托管 SearxNG 并可选接入 Tavily 的联网与新闻搜索 MCP 服务器及 CLI，默认无需付费搜索 API Key。"
+        },
+        "ja": {
+          "name": "ask-search MCP サーバー",
+          "summary": "SearxNG をラップしオプションで Tavily にも対応するセルフホスト型 Web・ニュース検索 MCP サーバー／CLI。標準では有料 API キー不要です。"
+        },
+        "ko": {
+          "name": "ask-search MCP 서버",
+          "summary": "SearxNG를 래핑하고 선택적으로 Tavily를 지원하는 셀프호스팅 웹·뉴스 검색 MCP 서버 및 CLI로, 기본 사용 시 유료 검색 키가 필요 없습니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-hub",
+      "name": "MCP Hub",
+      "kind": "mcp",
+      "category": "agent-workflow-orchestration",
+      "path": "mcps/mcp-hub",
+      "summary": "Centralized MCP server manager and unified `/mcp` proxy routing tools, resources, and prompts across multiple stdio and remote MCP servers.",
+      "tags": [
+        "mcp-hub",
+        "mcp-proxy",
+        "tool-routing",
+        "orchestration",
+        "streamable-http",
+        "nodejs"
+      ],
+      "upstream_url": "https://github.com/ravitemer/mcp-hub",
+      "upstream_repo": "ravitemer/mcp-hub",
+      "upstream_path": ".",
+      "pinned_commit": "9c7670a4c341ed3cf738a6242c0fde1cea40bccf",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 528,
+        "pushed_at": "2025-10-24T02:17:55Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "4.2.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Genuine centralized MCP server manager/proxy; supports ${cmd:...} shell command substitution in user config and curl fallback in marketplace.js."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP Hub 聚合管理服务器",
+          "summary": "集中式 MCP 服务器管理器与统一 `/mcp` 代理，负责管理多个 stdio 与远程 MCP 服务器并路由工具、资源与提示词。"
+        },
+        "ja": {
+          "name": "MCP Hub サーバー",
+          "summary": "複数の stdio・リモート MCP サーバーを一元管理し、統合 `/mcp` エンドポイントでツール・リソース・プロンプトをルーティングする MCP ハブ。"
+        },
+        "ko": {
+          "name": "MCP Hub 서버",
+          "summary": "여러 stdio 및 원격 MCP 서버를 중앙에서 관리하고 통합 `/mcp` 엔드포인트를 통해 도구, 리소스, 프롬프트를 라우팅하는 MCP 허브입니다."
+        }
+      }
+    },
+    {
+      "id": "spotify-mcp-server",
+      "name": "Spotify MCP Server",
+      "kind": "mcp",
+      "category": "audio-speech-music",
+      "path": "mcps/spotify-mcp-server",
+      "summary": "Lightweight MCP server for controlling Spotify playback, searching tracks, and managing albums and playlists over stdio or HTTP.",
+      "tags": [
+        "spotify",
+        "music",
+        "playback",
+        "playlists",
+        "oauth",
+        "mcp-server"
+      ],
+      "upstream_url": "https://github.com/marcelmarais/spotify-mcp-server",
+      "upstream_repo": "marcelmarais/spotify-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "8c772fe5628bb63df41ed1358f6d84d20422e49a",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 527,
+        "pushed_at": "2026-11-16T11:34:25Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.0.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean TypeScript Spotify MCP server with OAuth/config-file support; single medium finding is test-only child_process spawn."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Spotify MCP 服务器",
+          "summary": "支持 Spotify 播放控制、音乐搜索、曲库管理及歌单编辑的轻量级 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Spotify MCP サーバー",
+          "summary": "Spotifyの再生制御、楽曲検索、ライブラリ管理、プレイリスト編集をstdioおよびHTTPで行う軽量MCPサーバー。"
+        },
+        "ko": {
+          "name": "Spotify MCP 서버",
+          "summary": "Spotify 재생 제어, 음악 검색, 보관함 조회 및 플레이리스트 관리를 지원하는 경량 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-bash-sdk",
+      "name": "MCP Server Bash SDK",
+      "kind": "mcp",
+      "category": "mcp-server-development",
+      "path": "mcps/mcp-server-bash-sdk",
+      "summary": "Pure Bash MCP server SDK and runnable stdio/HTTP servers implementing the stateless 2026-07-28 MCP specification with only jq.",
+      "tags": [
+        "bash",
+        "shell",
+        "mcp-sdk",
+        "mcp-server",
+        "jq"
+      ],
+      "upstream_url": "https://github.com/muthuishere/mcp-server-bash-sdk",
+      "upstream_repo": "muthuishere/mcp-server-bash-sdk",
+      "upstream_path": ".",
+      "pinned_commit": "059ec6ca45cd11f31cc0cd3a2fa233a0c8743341",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 517,
+        "pushed_at": "2026-09-09T17:19:10Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.3.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 2,
+        "notes": "Clean pure-Bash MCP SDK and runnable example servers; preflight credential-path hits are defensive path-traversal comments."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP Server Bash SDK",
+          "summary": "仅依赖 Bash 与 jq 的零重型运行时 MCP（2026-07-28 规范）服务端 SDK 及可运行示例服务器。"
+        },
+        "ja": {
+          "name": "MCP Server Bash SDK",
+          "summary": "Node.jsやPythonランタイム不要で、Bashとjqのみで構築されたMCP（2026-07-28仕様）サーバーSDKおよび実行可能サーバー。"
+        },
+        "ko": {
+          "name": "MCP Server Bash SDK",
+          "summary": "무거운 런타임 없이 순수 Bash와 jq만으로 구현된 MCP(2026-07-28 규격) 서버 SDK 및 실행 가능 예제 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "vibe-check-mcp-server",
+      "name": "Vibe Check MCP Server",
+      "kind": "mcp",
+      "category": "critical-thinking-verification",
+      "path": "mcps/vibe-check-mcp-server",
+      "summary": "Metacognitive AI agent oversight MCP server providing alignment interrupts, assumption probing, and pattern learning.",
+      "tags": [
+        "metacognition",
+        "agent-oversight",
+        "alignment",
+        "reflection",
+        "mcp-server"
+      ],
+      "upstream_url": "https://github.com/PV-Bhat/vibe-check-mcp-server",
+      "upstream_repo": "PV-Bhat/vibe-check-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "ed8452f2d626011526b0c62f7be7d0a6f67794c1",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 507,
+        "pushed_at": "2026-11-01T13:52:12Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.9.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 2,
+        "notes": "Legitimate metacognitive oversight MCP server in maintenance mode (v2.9.0); preflight findings are build/test/security-audit scripts."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Vibe Check MCP 服务器",
+          "summary": "为 AI 智能体提供元认知反思与对齐检查、防止过度设计与推理固化的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Vibe Check MCP サーバー",
+          "summary": "AIエージェントの過剰設計や推論の固定化を防ぐ、メタ認知的フィードバックと自己省察を提供するMCPサーバー。"
+        },
+        "ko": {
+          "name": "Vibe Check MCP 서버",
+          "summary": "AI 에이전트의 과잉 설계와 추론 고착을 방지하기 위해 메타인지 피드백과 정렬 점검을 제공하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-google-map",
+      "name": "Google Maps MCP Server",
+      "kind": "mcp",
+      "category": "maps-geospatial",
+      "path": "mcps/mcp-google-map",
+      "summary": "MCP server and CLI exposing 18 Google Maps tools for place search, geocoding, routing, weather, air quality, and local SEO.",
+      "tags": [
+        "google-maps",
+        "geocoding",
+        "geospatial",
+        "routing",
+        "places",
+        "mcp-server"
+      ],
+      "upstream_url": "https://github.com/cablate/mcp-google-map",
+      "upstream_repo": "cablate/mcp-google-map",
+      "upstream_path": ".",
+      "pinned_commit": "47248eadd98c70daea4a2cbbe6493ecc41ebe2c8",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 506,
+        "pushed_at": "2026-10-22T07:11:22Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.0.69"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 2,
+        "notes": "Clean, well-structured Google Maps MCP server and CLI; preflight findings are .dockerignore and test-only child_process calls."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Google Maps MCP 服务器",
+          "summary": "提供地理编码、地点检索、路径规划、天气与空气质量及本地 SEO 排名追踪等 18 项 Google Maps 工具的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Google Maps MCP サーバー",
+          "summary": "ジオコーディング、場所検索、ルート案内、天気・大気質、ローカルSEO順位追跡など18種類のGoogle Mapsツールを提供するMCPサーバー。"
+        },
+        "ko": {
+          "name": "Google Maps MCP 서버",
+          "summary": "지오코딩, 장소 검색, 경로 안내, 날씨/대기질 조회, 로컬 SEO 순위 추적 등 18가지 Google Maps 도구를 제공하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "puppeteer-mcp-server",
+      "name": "Puppeteer MCP Server",
+      "kind": "mcp",
+      "category": "browser-automation",
+      "path": "mcps/puppeteer-mcp-server",
+      "summary": "Puppeteer-based MCP server for browser automation, screenshots, DOM interaction, JS evaluation, and active Chrome tab attachment.",
+      "tags": [
+        "puppeteer",
+        "browser-automation",
+        "chrome",
+        "screenshots",
+        "mcp-server"
+      ],
+      "upstream_url": "https://github.com/merajmehrabi/puppeteer-mcp-server",
+      "upstream_repo": "merajmehrabi/puppeteer-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "41d656953cba033d6d993ccca589be72c2e1db3f",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 492,
+        "pushed_at": "2025-03-14T00:12:50Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.7.2"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Functional Puppeteer browser-automation MCP server; note --disable-web-security browser flags and JS evaluation capabilities."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Puppeteer MCP 服务器",
+          "summary": "基于 Puppeteer 的浏览器自动化 MCP 服务器，支持新建浏览器或连接现有 Chrome 标签页执行导航、点击、填表、截图及 JS 求值。"
+        },
+        "ja": {
+          "name": "Puppeteer MCP サーバー",
+          "summary": "Puppeteerを用いて新規ブラウザや既存のChromeタブを操作し、遷移・クリック・入力・スクリーンショット・JS実行を行うMCPサーバー。"
+        },
+        "ko": {
+          "name": "Puppeteer MCP 서버",
+          "summary": "Puppeteer를 통해 새 브라우저나 실행 중인 Chrome 탭에 연결해 탐색, 클릭, 입력, 스크린샷 및 JS 실행을 수행하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "db-mcp-server",
+      "name": "DB MCP Server",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/db-mcp-server",
+      "summary": "Multi-database MCP server for MySQL, PostgreSQL, SQLite, Oracle, and TimescaleDB with schema inspection, SQL execution, transactions, and read-only guardrails.",
+      "tags": [
+        "database",
+        "sql",
+        "mysql",
+        "postgresql",
+        "sqlite",
+        "oracle"
+      ],
+      "upstream_url": "https://github.com/FreePeak/db-mcp-server",
+      "upstream_repo": "FreePeak/db-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "0e0e16ba64691ce0dfd923c23c1681b08ac8f810",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 487,
+        "pushed_at": "2026-11-29T16:51:48Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.15.2"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 2,
+        "notes": "Verified npm postinstall downloads SHA-256-checked Go binaries for v1.15.2; critical/high preflight hits are CI/test/Makefile artifacts. Supports stdio and authenticated Streamable HTTP."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "多数据库 MCP 服务器 (db-mcp-server)",
+          "summary": "支持 MySQL、PostgreSQL、SQLite、Oracle 与 TimescaleDB 的多数据库 MCP 服务器，提供 SQL 查询、事务、表结构与性能分析工具。"
+        },
+        "ja": {
+          "name": "DB MCP サーバー",
+          "summary": "MySQL、PostgreSQL、SQLite、Oracle、TimescaleDB へ構造化 SQL・スキーマ・性能ツールで接続するマルチ DB MCP サーバー。"
+        },
+        "ko": {
+          "name": "DB MCP 서버",
+          "summary": "MySQL, PostgreSQL, SQLite, Oracle, TimescaleDB를 위한 구조화된 SQL, 스키마 및 성능 분석 도구를 제공하는 멀티 DB MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "atlas-mcp-server",
+      "name": "ATLAS MCP Server",
+      "kind": "mcp",
+      "category": "agent-memory-context",
+      "path": "mcps/atlas-mcp-server",
+      "summary": "Neo4j-backed MCP server implementing a three-tier Projects, Tasks, and Knowledge graph architecture for LLM agent workflow and context management.",
+      "tags": [
+        "neo4j",
+        "knowledge-graph",
+        "task-management",
+        "project-management",
+        "agent-memory"
+      ],
+      "upstream_url": "https://github.com/cyanheads/atlas-mcp-server",
+      "upstream_repo": "cyanheads/atlas-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "5a0bfdc08f9d0d106e69432bcaa606cc414340f1",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 481,
+        "pushed_at": "2025-07-22T05:17:41Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.8.15"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Zero preflight findings; clean TypeScript MCP server backed by Neo4j for managing LLM agent projects, tasks, and knowledge graphs."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "ATLAS MCP 服务器",
+          "summary": "基于 Neo4j 图数据库的 LLM 智能体任务与知识管理 MCP 服务器，采用项目、任务、知识三层架构。"
+        },
+        "ja": {
+          "name": "ATLAS MCP サーバー",
+          "summary": "Neo4j グラフ DB を基盤とし、プロジェクト・タスク・知識の 3 層構造で LLM エージェントのワークフローを管理する MCP サーバー。"
+        },
+        "ko": {
+          "name": "ATLAS MCP 서버",
+          "summary": "Neo4j 그래프 데이터베이스를 기반으로 프로젝트, 작업, 지식의 3계층 구조로 LLM 에이전트 워크플로우를 관리하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-servers-for-revit",
+      "name": "MCP Server for Revit",
+      "kind": "mcp",
+      "category": "3d-modeling-cad",
+      "path": "mcps/mcp-servers-for-revit",
+      "summary": "MCP server and C# Revit add-in bridge enabling AI assistants to inspect, create, modify, and analyze BIM elements in Autodesk Revit 2020-2026.",
+      "tags": [
+        "revit",
+        "autodesk",
+        "bim",
+        "cad",
+        "3d-modeling",
+        "architecture"
+      ],
+      "upstream_url": "https://github.com/mcp-servers-for-revit/mcp-servers-for-revit",
+      "upstream_repo": "mcp-servers-for-revit/mcp-servers-for-revit",
+      "upstream_path": ".",
+      "pinned_commit": "86cf7057785f2423fc0d0892c9a5d9c93deb1aa3",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 480,
+        "pushed_at": "2026-04-05T06:47:22Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.0.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Zero preflight findings; genuine TypeScript stdio MCP server bridging AI clients via WebSocket to a C# Autodesk Revit add-in."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Autodesk Revit MCP 服务器",
+          "summary": "通过 WebSocket 桥接 C# 插件与 Autodesk Revit 的 MCP 服务器，支持读取、创建、修改与删除 BIM 模型构件及分析工程量。"
+        },
+        "ja": {
+          "name": "Autodesk Revit 用 MCP サーバー",
+          "summary": "WebSocket 経由で C# Revit アドインと連携し、Autodesk Revit プロジェクトの要素の読み取り・作成・編集・削除を行う MCP サーバー。"
+        },
+        "ko": {
+          "name": "Autodesk Revit용 MCP 서버",
+          "summary": "WebSocket으로 C# Revit 애드인과 연결되어 Autodesk Revit 프로젝트 요소를 조회, 생성, 수정 및 삭제할 수 있는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "seo-monster-mcp",
+      "name": "SEOMonster MCP Server",
+      "kind": "mcp",
+      "category": "seo-growth-marketing",
+      "path": "mcps/seo-monster-mcp",
+      "summary": "Local, user-credential-driven SEO MCP server with 70 tools across Google Search Console, GA4, PageSpeed Insights, CrUX, Cloudflare, IndexNow, and AI citation tracking.",
+      "tags": [
+        "seo",
+        "search-console",
+        "ga4",
+        "pagespeed",
+        "cloudflare",
+        "technical-seo"
+      ],
+      "upstream_url": "https://github.com/avansaber/seo-monster",
+      "upstream_repo": "avansaber/seo-monster",
+      "upstream_path": ".",
+      "pinned_commit": "700811aca2b9eb76bf734b7decec3dc2c026af20",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 480,
+        "pushed_at": "2026-11-18T05:34:58Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.11.2"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 5,
+        "notes": "Clean, security-hardened Python MCP server (70 SEO tools) with zero baked-in credentials; all preflight findings are SSRF and prompt-injection security tests/fixtures."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "SEOMonster MCP 服务器",
+          "summary": "本地优先的 SEO 工作流 MCP 服务器，集成 Google Search Console、GA4、PageSpeed、Cloudflare 与 IndexNow，提供 70 个只读优先工具。"
+        },
+        "ja": {
+          "name": "SEOMonster MCP サーバー",
+          "summary": "Google Search Console、GA4、PageSpeed、Cloudflare、IndexNow などを統合し、70 種類のツールを提供するローカル SEO 分析 MCP サーバー。"
+        },
+        "ko": {
+          "name": "SEOMonster MCP 서버",
+          "summary": "Google Search Console, GA4, PageSpeed, Cloudflare, IndexNow와 연동하여 70개의 SEO 분석 및 진단 도구를 제공하는 로컬 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "obsidian-mcp-plugin",
+      "name": "Obsidian Semantic Vault MCP Plugin",
+      "kind": "mcp",
+      "category": "knowledge-base-notes",
+      "path": "mcps/obsidian-mcp-plugin",
+      "summary": "Obsidian plugin embedding an authenticated Streamable HTTP MCP server inside Obsidian for vault CRUD, search, Dataview/Bases, and link-graph traversal.",
+      "tags": [
+        "obsidian",
+        "markdown",
+        "knowledge-base",
+        "notes",
+        "dataview",
+        "streamable-http"
+      ],
+      "upstream_url": "https://github.com/aaronsb/obsidian-mcp-plugin",
+      "upstream_repo": "aaronsb/obsidian-mcp-plugin",
+      "upstream_path": ".",
+      "pinned_commit": "103ee962ff879f5f062a89145969c8225f09b38c",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 472,
+        "pushed_at": "2026-11-30T09:11:45Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.13.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 25,
+        "notes": "Obsidian community plugin embedding a Streamable HTTP MCP server inside Obsidian; preflight findings are dev/scorecard scripts, docs, and mocked SSRF unit tests."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Obsidian Semantic Vault MCP 插件",
+          "summary": "内置于 Obsidian 的本地 Streamable HTTP MCP 服务器插件，支持 Vault 读写、Dataview/Bases 查询与链接图谱遍历，具备只读与路径权限控制。"
+        },
+        "ja": {
+          "name": "Obsidian Semantic Vault MCP プラグイン",
+          "summary": "Obsidian 内で動作する Streamable HTTP MCP サーバーを内蔵し、ボールトの読み書き・検索・リンクグラフ探索を権限制御付きで提供するプラグイン。"
+        },
+        "ko": {
+          "name": "Obsidian Semantic Vault MCP 플러그인",
+          "summary": "Obsidian 내부에 내장된 Streamable HTTP MCP 서버를 통해 볼트 읽기/쓰기, 검색 및 그래프 탐색을 권한 제어와 함께 제공하는 플러그인입니다."
+        }
+      }
+    },
+    {
+      "id": "tia-portal-openness-mcp",
+      "name": "TIA Portal Openness MCP Server",
+      "kind": "mcp",
+      "category": "industrial-automation-plc",
+      "path": "mcps/tia-portal-openness-mcp",
+      "summary": "Windows MCP server and CLI driving Siemens TIA Portal V20/V21 (STEP 7, WinCC Unified) for PLC/HMI project generation, compilation, diagnostics, and read-only monitoring.",
+      "tags": [
+        "siemens",
+        "tia-portal",
+        "plc",
+        "wincc",
+        "industrial-automation",
+        "scada"
+      ],
+      "upstream_url": "https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP",
+      "upstream_repo": "bulaofen0036-coder/TIA_Portal_Openness_MCP",
+      "upstream_path": ".",
+      "pinned_commit": "70764a118bc74eb11adc39e0936d0181882acfa3",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 465,
+        "pushed_at": "2026-11-14T01:28:25Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.7.11"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 61,
+        "notes": "Full C# source (.NET 4.8) is included alongside prebuilt runtime/v21 binaries (61 compiled-binary-file hits); rebuild from source if preferred and test with --read-only first."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "西门子 TIA Portal Openness MCP 服务器",
+          "summary": "面向 Windows 的西门子博途 TIA Portal V20/V21 MCP 服务器与 CLI，支持自动创建工程、生成 PLC/WinCC Unified 画面、编译诊断与只读在线监控。"
+        },
+        "ja": {
+          "name": "TIA Portal Openness MCP サーバー",
+          "summary": "Siemens TIA Portal V20/V21 (STEP 7・WinCC Unified) を操作し、PLC/HMI プロジェクト生成・コンパイル・診断を行う Windows 向け MCP サーバー。"
+        },
+        "ko": {
+          "name": "TIA Portal Openness MCP 서버",
+          "summary": "Siemens TIA Portal V20/V21(STEP 7, WinCC Unified)을 제어하여 PLC/HMI 프로젝트 생성, 컴파일 및 진단을 수행하는 Windows용 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "quickbooks-online-mcp-server",
+      "name": "QuickBooks Online MCP Server",
+      "kind": "mcp",
+      "category": "accounting-bookkeeping",
+      "path": "mcps/quickbooks-online-mcp-server",
+      "summary": "MCP server for QuickBooks Online with 145 tools covering CRUD across 29 accounting entities, 11 financial reports, and OAuth 2.0.",
+      "tags": [
+        "quickbooks",
+        "accounting",
+        "invoicing",
+        "financial-reports",
+        "oauth2",
+        "typescript"
+      ],
+      "upstream_url": "https://github.com/intuit/quickbooks-online-mcp-server",
+      "upstream_repo": "intuit/quickbooks-online-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "31a1dd5c3e170e368dbff651abbaf61aabde6ed9",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 463,
+        "pushed_at": "2026-09-15T17:56:34Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.0.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 5,
+        "notes": "Clean QuickBooks Online MCP server; preflight alerts are benign docs/tests (ngrok OAuth guide, prepare build script, test comment ZWSP, SSRF test IPs). Requires local build and Intuit OAuth setup."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "QuickBooks Online MCP 服务器",
+          "summary": "提供 QuickBooks Online 29 类实体增删改查、11 份财务报表及 OAuth 2.0 认证的 145 个工具的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "QuickBooks Online MCP サーバー",
+          "summary": "QuickBooks Onlineの29エンティティに対するCRUD、11種類の財務レポート、OAuth 2.0対応の145ツールを提供するMCPサーバー。"
+        },
+        "ko": {
+          "name": "QuickBooks Online MCP 서버",
+          "summary": "QuickBooks Online의 29개 엔티티 CRUD, 11개 재무 보고서 및 OAuth 2.0을 지원하는 145개 도구 제공 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "outlook-mcp",
+      "name": "Outlook / M365 MCP Server",
+      "kind": "mcp",
+      "category": "knowledge-base-notes",
+      "path": "mcps/outlook-mcp",
+      "summary": "MCP server connecting AI assistants to Microsoft 365 (Outlook email/calendar, folders, rules, OneDrive, and Power Automate) via Graph API.",
+      "tags": [
+        "outlook",
+        "microsoft-365",
+        "microsoft-graph",
+        "email",
+        "calendar",
+        "onedrive"
+      ],
+      "upstream_url": "https://github.com/ryaker/outlook-mcp",
+      "upstream_repo": "ryaker/outlook-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "95d6ff2d248903c086f17782c2de28e16016e6aa",
+      "license_spdx": "NOASSERTION",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 461,
+        "pushed_at": "2026-03-30T19:25:20Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.0.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Legitimate M365 Graph API MCP server; all 6 critical preflight alerts are false positives inside defensive HTML sanitizer unit tests. Note dual env var names across auth server and MCP runtime."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Outlook / M365 MCP 服务器",
+          "summary": "通过 Microsoft Graph API 连接 Outlook 邮件、日历、文件夹、规则、OneDrive 与 Power Automate 的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Outlook / M365 MCP サーバー",
+          "summary": "Microsoft Graph API経由でOutlookのメール・予定表・フォルダ・ルール、OneDrive、Power Automateを操作するMCPサーバー。"
+        },
+        "ko": {
+          "name": "Outlook / M365 MCP 서버",
+          "summary": "Microsoft Graph API를 통해 Outlook 메일, 일정, 폴더, 규칙, OneDrive 및 Power Automate에 접근하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "airtable-mcp-server",
+      "name": "Airtable MCP Server",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/airtable-mcp-server",
+      "summary": "MCP server providing schema inspection and read/write access to Airtable bases, tables, fields, records, and comments.",
+      "tags": [
+        "airtable",
+        "database",
+        "crud",
+        "schema",
+        "typescript",
+        "mcp-registry"
+      ],
+      "upstream_url": "https://github.com/domdomegg/airtable-mcp-server",
+      "upstream_repo": "domdomegg/airtable-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "4a1a29c86907d46d6185c5a5eea3b9af692e12f7",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 455,
+        "pushed_at": "2026-11-13T00:31:10Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.14.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean, well-structured Airtable MCP server; all 7 medium shell-exec findings are restricted to src/e2e.test.ts build/test commands."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Airtable MCP 服务器",
+          "summary": "支持查看 Airtable 数据库结构并读写数据表、字段、记录和评论的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Airtable MCP サーバー",
+          "summary": "Airtableのベース、テーブル、フィールド、レコード、コメントの参照・作成・更新・削除を行うMCPサーバー。"
+        },
+        "ko": {
+          "name": "Airtable MCP 서버",
+          "summary": "Airtable 베이스, 테이블, 필드, 레코드 및 댓글의 스키마 조회와 읽기/쓰기를 제공하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-trello",
+      "name": "Trello MCP Server",
+      "kind": "mcp",
+      "category": "git-project-management",
+      "path": "mcps/mcp-server-trello",
+      "summary": "MCP server for Trello boards, lists, cards, checklists, custom fields, and attachments with built-in rate limiting and workspace scoping.",
+      "tags": [
+        "trello",
+        "kanban",
+        "project-management",
+        "task-management",
+        "typescript",
+        "bun"
+      ],
+      "upstream_url": "https://github.com/delorenj/mcp-server-trello",
+      "upstream_repo": "delorenj/mcp-server-trello",
+      "upstream_path": ".",
+      "pinned_commit": "ffd680090bc3b72a285ece4744945a0ae9453fd1",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 447,
+        "pushed_at": "2026-11-30T06:23:29Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.0.0-beta.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Legitimate Trello MCP server with SSRF URL validation and workspace scoping; preflight criticals are false positives in bundled dev skill/BMAD docs and generic MCP docs."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Trello MCP 服务器",
+          "summary": "支持 Trello 看板、列表、卡片、清单、自定义字段与附件管理的 MCP 服务器，内置限流与工作区隔离。"
+        },
+        "ja": {
+          "name": "Trello MCP サーバー",
+          "summary": "レート制限・ワークスペース制限・チェックリストやカスタムフィールド管理を備えたTrello操作用MCPサーバー。"
+        },
+        "ko": {
+          "name": "Trello MCP 서버",
+          "summary": "속도 제한, 워크스페이스 범위 지정, 체크리스트 및 사용자 지정 필드를 지원하는 Trello 보드 관리 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "mcp-local-rag",
+      "name": "MCP Local RAG",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/mcp-local-rag",
+      "summary": "Local-first RAG MCP server indexing PDF, DOCX, Markdown, and text files with LanceDB hybrid semantic and keyword search.",
+      "tags": [
+        "rag",
+        "vector-search",
+        "semantic-search",
+        "lancedb",
+        "local-first",
+        "document-search"
+      ],
+      "upstream_url": "https://github.com/shinpr/mcp-local-rag",
+      "upstream_repo": "shinpr/mcp-local-rag",
+      "upstream_path": ".",
+      "pinned_commit": "f17795f129a4e12b2c3ba0675ac676d6c573f425",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 440,
+        "pushed_at": "2026-11-13T05:32:04Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.23.4"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 4,
+        "notes": "Clean local-first RAG MCP server with explicit sensitive-path guards; preflight findings are husky prepare hook, security path-blocking guard/tests, and opt-in non-shell reranker spawn."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP Local RAG 服务器",
+          "summary": "基于 LanceDB 与本地嵌入模型，对 PDF、DOCX、Markdown 和文本提供混合语义检索的本地 RAG MCP 服务器。"
+        },
+        "ja": {
+          "name": "MCP Local RAG サーバー",
+          "summary": "PDF、DOCX、Markdown、テキストをLanceDBとローカル埋め込みでハイブリッド検索できるローカルRAG MCPサーバー。"
+        },
+        "ko": {
+          "name": "MCP Local RAG 서버",
+          "summary": "PDF, DOCX, Markdown 및 텍스트 문서를 LanceDB 기반 시맨틱·키워드 하이브리드 검색으로 인덱싱하는 로컬 RAG MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-spec-driven-development",
+      "name": "Spec-Driven Development MCP Server",
+      "kind": "mcp",
+      "category": "architecture-planning",
+      "path": "mcps/mcp-server-spec-driven-development",
+      "summary": "MCP server providing structured prompts for spec-driven development workflows: EARS requirements, technical design, and code generation.",
+      "tags": [
+        "spec-driven-development",
+        "ears",
+        "requirements",
+        "software-design",
+        "architecture",
+        "prompts"
+      ],
+      "upstream_url": "https://github.com/formulahendry/mcp-server-spec-driven-development",
+      "upstream_repo": "formulahendry/mcp-server-spec-driven-development",
+      "upstream_path": ".",
+      "pinned_commit": "8a0532a2eb1519f4f5e0514896c89ae12af734e4",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 440,
+        "pushed_at": "2025-09-26T06:50:18Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean, lightweight prompt-based MCP server with zero preflight findings, no external network calls, and no required credentials."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "规范驱动开发 MCP 服务器",
+          "summary": "提供 EARS 格式需求文档、技术设计与代码生成结构化提示词的规范驱动开发 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Spec-Driven Development MCP サーバー",
+          "summary": "EARS形式の要件定義、設計書生成、コード生成の仕様駆動開発プロンプトを提供するMCPサーバー。"
+        },
+        "ko": {
+          "name": "Spec-Driven Development MCP 서버",
+          "summary": "EARS 형식 요구사항, 설계 문서, 코드 생성으로 이어지는 스펙 기반 개발 프롬프트를 제공하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "mcp-reddit",
+      "name": "MCP Reddit Server",
+      "kind": "mcp",
+      "category": "web-search-scraping",
+      "path": "mcps/mcp-reddit",
+      "summary": "MCP server for fetching hot Reddit threads, post details, and comment trees via redditwarp.",
+      "tags": [
+        "mcp",
+        "reddit",
+        "fastmcp",
+        "social-data",
+        "python"
+      ],
+      "upstream_url": "https://github.com/adhikasp/mcp-reddit",
+      "upstream_repo": "adhikasp/mcp-reddit",
+      "upstream_path": ".",
+      "pinned_commit": "5dcae6742a5246a33dee6da2ad77e7b703715491",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 439,
+        "pushed_at": "2025-05-11T12:18:01Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean FastMCP Reddit reader; optional OAuth env vars; pinned to commit in uvx config."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP Reddit 服务器",
+          "summary": "基于 redditwarp 的 MCP 服务器，用于获取 Reddit 热门帖子、正文详情及评论树。"
+        },
+        "ja": {
+          "name": "MCP Reddit サーバー",
+          "summary": "redditwarp を利用して Reddit の人気スレッド、投稿詳細、コメントツリーを取得する MCP サーバー。"
+        },
+        "ko": {
+          "name": "MCP Reddit 서버",
+          "summary": "redditwarp를 통해 Reddit 인기 스레드, 게시물 상세 내용 및 댓글 트리를 조회하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "monarch-mcp-server",
+      "name": "Monarch Money MCP Server",
+      "kind": "mcp",
+      "category": "personal-finance-budgeting",
+      "path": "mcps/monarch-mcp-server",
+      "summary": "MCP server for Monarch Money personal finance: accounts, transactions, budgets, and net worth.",
+      "tags": [
+        "mcp",
+        "monarch-money",
+        "personal-finance",
+        "budgeting",
+        "python"
+      ],
+      "upstream_url": "https://github.com/robcerda/monarch-mcp-server",
+      "upstream_repo": "robcerda/monarch-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "565fd0405b27443230983dfb9c6f37f39e4cb44c",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 438,
+        "pushed_at": "2026-11-23T11:23:02Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Strong keyring/DPAPI session handling and read-only mode; note plaintext Linux file fallback and write tools."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Monarch Money MCP 服务器",
+          "summary": "用于对接 Monarch Money 个人理财平台的 MCP 服务器，支持账户、交易、预算与净资产管理。"
+        },
+        "ja": {
+          "name": "Monarch Money MCP サーバー",
+          "summary": "Monarch Money の口座・取引・予算・純資産を管理できる個人財務向け MCP サーバー。"
+        },
+        "ko": {
+          "name": "Monarch Money MCP 서버",
+          "summary": "계좌, 거래 내역, 예산, 순자산 관리를 지원하는 Monarch Money 개인 재무 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "google-scholar-mcp-server",
+      "name": "Google Scholar MCP Server",
+      "kind": "mcp",
+      "category": "academic-research-papers",
+      "path": "mcps/google-scholar-mcp-server",
+      "summary": "MCP server for searching Google Scholar papers, advanced filters, and author citation profiles.",
+      "tags": [
+        "mcp",
+        "google-scholar",
+        "academic-research",
+        "papers",
+        "python"
+      ],
+      "upstream_url": "https://github.com/JackKuo666/Google-Scholar-MCP-Server",
+      "upstream_repo": "JackKuo666/Google-Scholar-MCP-Server",
+      "upstream_path": ".",
+      "pinned_commit": "738d60a4d69464731e7c5b3a61767c06ff2cec0d",
+      "license_spdx": "NOASSERTION",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 436,
+        "pushed_at": "2025-03-25T06:53:57Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean Google Scholar FastMCP server; note missing LICENSE, README entrypoint mismatch, and direct HTML scraping."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Google Scholar MCP 服务器",
+          "summary": "用于检索 Google Scholar 学术论文、高级条件筛选及作者引用信息的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Google Scholar MCP サーバー",
+          "summary": "Google Scholar の論文検索、詳細フィルタ検索、著者プロフィール取得を行う MCP サーバー。"
+        },
+        "ko": {
+          "name": "Google Scholar MCP 서버",
+          "summary": "Google Scholar 논문 검색, 고급 필터 검색 및 저자 프로필 조회를 지원하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "autocad-mcp",
+      "name": "AutoCAD MCP Pro",
+      "kind": "mcp",
+      "category": "3d-modeling-cad",
+      "path": "mcps/autocad-mcp",
+      "summary": "Dual-engine AutoCAD MCP server supporting live Windows COM and headless ezdxf DWG/DXF workflows.",
+      "tags": [
+        "mcp",
+        "autocad",
+        "cad",
+        "dxf",
+        "ezdxf"
+      ],
+      "upstream_url": "https://github.com/U-C4N/Autocad-MCP",
+      "upstream_repo": "U-C4N/Autocad-MCP",
+      "upstream_path": ".",
+      "pinned_commit": "6f6a538255ca9f885232e845ac32f10b4433fe3e",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 435,
+        "pushed_at": "2026-11-06T20:07:27Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.8.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "All 4 preflight findings verified benign/false-positive; strong path/policy/HTTP guards; set ALLOWED_PATHS."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "AutoCAD MCP Pro",
+          "summary": "支持 Windows 实时 COM 与无头 ezdxf 双引擎的 AutoCAD DWG/DXF 自动化 MCP 服务器。"
+        },
+        "ja": {
+          "name": "AutoCAD MCP Pro",
+          "summary": "Windows COM 連携とヘッドレス ezdxf の両エンジンに対応した AutoCAD 向け MCP サーバー。"
+        },
+        "ko": {
+          "name": "AutoCAD MCP Pro",
+          "summary": "실시간 Windows COM과 헤드리스 ezdxf 듀얼 엔진을 지원하는 AutoCAD DWG/DXF MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-12306",
+      "name": "MCP Server 12306",
+      "kind": "mcp",
+      "category": "travel-transportation",
+      "path": "mcps/mcp-server-12306",
+      "summary": "MCP server for querying China Railway 12306 train tickets, fares, stations, routes, and transfers.",
+      "tags": [
+        "mcp",
+        "12306",
+        "railway",
+        "tickets",
+        "travel"
+      ],
+      "upstream_url": "https://github.com/drfccv/mcp-server-12306",
+      "upstream_repo": "drfccv/mcp-server-12306",
+      "upstream_path": ".",
+      "pinned_commit": "e13e001d8dd110d26090cadbe9013ac8eda8d7df",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 428,
+        "pushed_at": "2026-11-23T03:51:14Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.5.0.post20261123"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Genuine 12306 rail MCP server; note verify=False TLS setting in ticket_service.py and 0.0.0.0 HTTP default."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "12306 火车票查询 MCP 服务器",
+          "summary": "基于官方 12306 接口的 MCP 服务器，提供余票、票价、车站搜索、经停站与中转换乘查询。"
+        },
+        "ja": {
+          "name": "12306 鉄道チケット MCP サーバー",
+          "summary": "中国鉄路 12306 の残席・運賃・駅検索・停車駅・乗換案内を取得できる MCP サーバー。"
+        },
+        "ko": {
+          "name": "12306 기차표 MCP 서버",
+          "summary": "중국 철도 12306의 잔여 좌석, 운임, 역 검색, 경유역 및 환승 경로를 조회하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "sv-number-mcp-server",
+      "name": "SV Number MCP Server",
+      "kind": "mcp",
+      "category": "sms-phone-verification",
+      "path": "mcps/sv-number-mcp-server",
+      "summary": "MCP server for renting virtual SMS verification numbers across 200+ countries and local TOTP.",
+      "tags": [
+        "mcp",
+        "sms",
+        "otp",
+        "totp",
+        "phone-verification"
+      ],
+      "upstream_url": "https://github.com/sv-number/mcp-server",
+      "upstream_repo": "sv-number/mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "a8ac936bf962538d5b2319e7eff25d4c22089089",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 428,
+        "pushed_at": "2026-11-29T11:58:33Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.0.3"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Legitimate SMS verification MCP server; npm prepare hook is benign tsc build; paid API key in query param."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "SV Number MCP 服务器",
+          "summary": "支持 200+ 国家虚拟短信接码、获取验证码及本地计算 TOTP 动态口令的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "SV Number MCP サーバー",
+          "summary": "200 以上の国で仮想 SMS 認証番号を取得し、認証コード受信やローカル TOTP 計算を行う MCP サーバー。"
+        },
+        "ko": {
+          "name": "SV Number MCP 서버",
+          "summary": "200개 이상의 국가에서 가상 SMS 인증 번호를 발급받아 인증 코드를 수신하고 로컬 TOTP를 계산하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "eda-agent-mcp",
+      "name": "EDA Agent MCP Server",
+      "kind": "mcp",
+      "category": "eda-pcb-design",
+      "path": "mcps/eda-agent-mcp",
+      "summary": "MCP server driving live Altium Designer, KiCad, and EasyEDA Pro sessions for schematic, PCB layout, and library automation.",
+      "tags": [
+        "mcp",
+        "eda",
+        "pcb",
+        "altium",
+        "kicad",
+        "easyeda"
+      ],
+      "upstream_url": "https://github.com/salitronic/eda-agent",
+      "upstream_repo": "salitronic/eda-agent",
+      "upstream_path": ".",
+      "pinned_commit": "2c416fdbb5fef14ce431a22748e86f1ed717d4e7",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 427,
+        "pushed_at": "2026-11-30T10:27:54Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.8.3"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean Python MCP server driving Altium, KiCad, and EasyEDA; 5 medium env-copy findings are benign dev reload/test code."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "EDA Agent MCP 服务器",
+          "summary": "驱动 Altium Designer、KiCad 与 EasyEDA Pro 实时会话的 MCP 服务器，提供原理图、PCB 布局与器件库自动化工具。"
+        },
+        "ja": {
+          "name": "EDA Agent MCP サーバー",
+          "summary": "Altium Designer、KiCad、EasyEDA Pro のライブセッションを操作し、回路図・PCB・ライブラリ設計を行う MCP サーバー。"
+        },
+        "ko": {
+          "name": "EDA Agent MCP 서버",
+          "summary": "Altium Designer, KiCad, EasyEDA Pro의 라이브 세션을 제어해 회로도·PCB·라이브러리 작업을 수행하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "nextcloud-mcp-server",
+      "name": "Nextcloud MCP Server",
+      "kind": "mcp",
+      "category": "knowledge-base-notes",
+      "path": "mcps/nextcloud-mcp-server",
+      "summary": "MCP server connecting AI assistants to Nextcloud Notes, Calendar, Contacts, Files, Deck, Mail, and Collectives via 110+ tools.",
+      "tags": [
+        "mcp",
+        "nextcloud",
+        "webdav",
+        "caldav",
+        "notes",
+        "workspace"
+      ],
+      "upstream_url": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+      "upstream_repo": "cbcoutinho/nextcloud-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "69bfe39a1054172acefdcdd05902260af1b529bd",
+      "license_spdx": "GPL-family",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 427,
+        "pushed_at": "2026-12-02T06:47:54Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.235.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 4,
+        "notes": "Clean Nextcloud MCP server; all 13 preflight findings are documentation examples, error text, PDF.js WASM, or unit test fixtures."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Nextcloud MCP 服务器",
+          "summary": "连接 Nextcloud 实例的 MCP 服务器，覆盖笔记、日历、联系人、文件、Deck、邮件等 110 余项协作工具。"
+        },
+        "ja": {
+          "name": "Nextcloud MCP サーバー",
+          "summary": "Nextcloud のノート、カレンダー、連絡先、ファイル、Deck、メール等 110 以上のツールを AI に公開する MCP サーバー。"
+        },
+        "ko": {
+          "name": "Nextcloud MCP 서버",
+          "summary": "Nextcloud 노트, 캘린더, 연락처, 파일, Deck, 메일 등 110개 이상의 도구를 AI에 연동하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-odoo",
+      "name": "Odoo ERP MCP Server",
+      "kind": "mcp",
+      "category": "crm-sales-ops",
+      "path": "mcps/mcp-server-odoo",
+      "summary": "MCP server for Odoo ERP enabling record search, CRUD, server-side aggregation, attachments, and workflow actions.",
+      "tags": [
+        "mcp",
+        "odoo",
+        "erp",
+        "crm",
+        "xmlrpc",
+        "invoicing"
+      ],
+      "upstream_url": "https://github.com/ivnvxd/mcp-server-odoo",
+      "upstream_repo": "ivnvxd/mcp-server-odoo",
+      "upstream_path": ".",
+      "pinned_commit": "64b52df7ae3bb13cd6e07bebaf36913a1141ac48",
+      "license_spdx": "MPL-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 423,
+        "pushed_at": "2026-11-29T08:23:25Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.9.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean Odoo ERP MCP server; preflight findings are README uv install text and test-harness os.environ usage."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Odoo ERP MCP 服务器",
+          "summary": "对接 Odoo ERP 系统的 MCP 服务器，支持记录检索、创建更新、服务端聚合与业务流程操作。"
+        },
+        "ja": {
+          "name": "Odoo ERP MCP サーバー",
+          "summary": "Odoo ERP と連携し、レコード検索・作成・更新・集計や業務ワークフローを実行する MCP サーバー。"
+        },
+        "ko": {
+          "name": "Odoo ERP MCP 서버",
+          "summary": "Odoo ERP와 연동해 레코드 조회·생성·수정·집계 및 비즈니스 워크플로우를 실행하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "mcp-email-server",
+      "name": "Email (IMAP/SMTP) MCP Server",
+      "kind": "mcp",
+      "category": "knowledge-base-notes",
+      "path": "mcps/mcp-email-server",
+      "summary": "Cross-platform multi-account MCP email server to read, search, organize, and send email via IMAP and SMTP.",
+      "tags": [
+        "mcp",
+        "email",
+        "imap",
+        "smtp",
+        "multi-account"
+      ],
+      "upstream_url": "https://github.com/Wh1isper/mcp-email-server",
+      "upstream_repo": "Wh1isper/mcp-email-server",
+      "upstream_path": ".",
+      "pinned_commit": "84936b3ca3487013087b8d1453cf870b96af26e7",
+      "license_spdx": "BSD-3-Clause",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 416,
+        "pushed_at": "2026-12-02T04:56:41Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.0.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean IMAP/SMTP email MCP server; single medium finding is Playwright E2E test spawning local test UI."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Email (IMAP/SMTP) MCP 服务器",
+          "summary": "跨平台多账户邮件 MCP 服务器，支持通过 IMAP 与 SMTP 阅读、搜索、整理及发送电子邮件。"
+        },
+        "ja": {
+          "name": "Email (IMAP/SMTP) MCP サーバー",
+          "summary": "IMAP/SMTP 経由で複数メールアカウントの閲覧・検索・整理・送信を行うクロスプラットフォーム MCP サーバー。"
+        },
+        "ko": {
+          "name": "Email (IMAP/SMTP) MCP 서버",
+          "summary": "IMAP 및 SMTP를 통해 다중 이메일 계정의 읽기, 검색, 정리, 발송을 지원하는 크로스플랫폼 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "comfyui-mcp-server",
+      "name": "ComfyUI MCP Server",
+      "kind": "mcp",
+      "category": "multimodal-media-generation",
+      "path": "mcps/comfyui-mcp-server",
+      "summary": "Lightweight Python MCP server for local ComfyUI supporting iterative AI image, audio, and video workflow generation.",
+      "tags": [
+        "mcp",
+        "comfyui",
+        "image-generation",
+        "audio",
+        "video",
+        "workflows"
+      ],
+      "upstream_url": "https://github.com/joenorton/comfyui-mcp-server",
+      "upstream_repo": "joenorton/comfyui-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "e0101b2312f30501664dabe4a74c1283c4268eb8",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 412,
+        "pushed_at": "2026-02-17T15:42:46Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "e0101b2"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Zero preflight findings; repo has no PyPI package and prints startup banners before --stdio mode, so HTTP mode is noted."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "ComfyUI MCP 服务器",
+          "summary": "连接本地 ComfyUI 实例的轻量级 MCP 服务器，支持通过对话生成并迭代优化图像、音频与视频工作流。"
+        },
+        "ja": {
+          "name": "ComfyUI MCP サーバー",
+          "summary": "ローカル ComfyUI に接続し、会話形式で AI 画像・音声・動画を生成および反復調整できる MCP サーバー。"
+        },
+        "ko": {
+          "name": "ComfyUI MCP 서버",
+          "summary": "로컬 ComfyUI 인스턴스와 연동해 대화형으로 AI 이미지·오디오·비디오를 생성하고 반복 개선하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "computer-use-mcp",
+      "name": "Computer Use MCP Server",
+      "kind": "mcp",
+      "category": "desktop-gui-automation",
+      "path": "mcps/computer-use-mcp",
+      "summary": "MCP server enabling AI agents to control a desktop via screenshots, mouse actions, and keyboard input using nut.js.",
+      "tags": [
+        "mcp",
+        "computer-use",
+        "desktop-automation",
+        "gui",
+        "nut-js",
+        "screenshots"
+      ],
+      "upstream_url": "https://github.com/domdomegg/computer-use-mcp",
+      "upstream_repo": "domdomegg/computer-use-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "5a3d4777a263d792367a0b11786c52e9f41fe2ab",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 411,
+        "pushed_at": "2026-11-19T04:22:39Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.0.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Legitimate desktop control MCP; 8 medium shell-exec findings are macOS xattr cleanup, xdotool/screencapture via execFileSync, and tests."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Computer Use MCP 服务器",
+          "summary": "通过屏幕截图、鼠标与键盘自动化让 AI 直接控制本地桌面环境的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Computer Use MCP サーバー",
+          "summary": "スクリーンショット・マウス・キーボード操作により AI にローカル PC の GUI 制御を提供する MCP サーバー。"
+        },
+        "ko": {
+          "name": "Computer Use MCP 서버",
+          "summary": "스크린샷, 마우스 및 키보드 자동화를 통해 AI가 로컬 컴퓨터를 직접 제어하도록 지원하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "clawdcursor-mcp",
+      "name": "Clawd Cursor MCP Server",
+      "kind": "mcp",
+      "category": "desktop-gui-automation",
+      "path": "mcps/clawdcursor-mcp",
+      "summary": "Cross-OS desktop control MCP server prioritizing accessibility trees, OCR, and browser CDP before screenshots.",
+      "tags": [
+        "mcp",
+        "desktop-automation",
+        "computer-use",
+        "accessibility",
+        "ocr",
+        "gui-automation"
+      ],
+      "upstream_url": "https://github.com/AmrDab/clawdcursor",
+      "upstream_repo": "AmrDab/clawdcursor",
+      "upstream_path": ".",
+      "pinned_commit": "f1ab0f5ee0a4d8514be40f27b003a61970a50018",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 409,
+        "pushed_at": "2026-12-02T01:33:39Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.3.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 8,
+        "notes": "Cross-OS desktop automation MCP; postinstall & prompt findings verified benign, but default anonymous telemetry & full OS control require notes."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Clawd Cursor MCP 服务器",
+          "summary": "跨 Windows、macOS 与 Linux 的本地桌面控制 MCP 服务器，优先通过无障碍树与 OCR 操控界面。"
+        },
+        "ja": {
+          "name": "Clawd Cursor MCP サーバー",
+          "summary": "アクセシビリティツリー・OCR・ブラウザ・スクリーンショットを活用し、Windows/macOS/Linux のデスクトップを操作する MCP サーバー。"
+        },
+        "ko": {
+          "name": "Clawd Cursor MCP 서버",
+          "summary": "접근성 트리, OCR, 브라우저, 스크린샷을 활용해 Windows/macOS/Linux 데스크톱을 제어하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "mcp-database-server",
+      "name": "MCP Database Server",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/mcp-database-server",
+      "summary": "Multi-database MCP server supporting SQLite, SQL Server, PostgreSQL, and MySQL with query, schema, CSV/JSON export, and insight memo tools.",
+      "tags": [
+        "database",
+        "sqlite",
+        "postgresql",
+        "mysql",
+        "sql-server"
+      ],
+      "upstream_url": "https://github.com/executeautomation/mcp-database-server",
+      "upstream_repo": "executeautomation/mcp-database-server",
+      "upstream_path": ".",
+      "pinned_commit": "d6afa4be08eb05343195635fa9462746a6be3a59",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 409,
+        "pushed_at": "2025-08-27T01:22:21Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.1.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "PASS_WITH_NOTES: Genuine multi-DB MCP server; `prepare` build script is benign, but write/DDL tools and naive `read_query` prefix check require least-privilege DB credentials."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP Database Server",
+          "summary": "支持 SQLite、SQL Server、PostgreSQL 与 MySQL 的多数据库 MCP 服务器，提供查询、表结构管理、CSV/JSON 导出与洞察备忘工具。"
+        },
+        "ja": {
+          "name": "MCP Database Server",
+          "summary": "SQLite、SQL Server、PostgreSQL、MySQL に対応し、クエリ実行・スキーマ操作・CSV/JSON エクスポートを提供するマルチデータベース MCP サーバー。"
+        },
+        "ko": {
+          "name": "MCP Database Server",
+          "summary": "SQLite, SQL Server, PostgreSQL, MySQL을 지원하며 쿼리 실행, 스키마 관리, CSV/JSON 내보내기 도구를 제공하는 멀티 DB MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "nanobanana-mcp-server",
+      "name": "Nano Banana MCP Server",
+      "kind": "mcp",
+      "category": "image-generation-design",
+      "path": "mcps/nanobanana-mcp-server",
+      "summary": "Gemini-powered MCP server for AI image generation and editing with smart model selection, 4K output, Google Search grounding, and Files API support.",
+      "tags": [
+        "gemini",
+        "image-generation",
+        "image-editing",
+        "fastmcp",
+        "4k"
+      ],
+      "upstream_url": "https://github.com/zhongweili/nanobanana-mcp-server",
+      "upstream_repo": "zhongweili/nanobanana-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "f2e4867b40eb842f410b466f3556262bf87efe25",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 408,
+        "pushed_at": "2026-11-20T16:23:03Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.4.7"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 16,
+        "notes": "PASS_WITH_NOTES: Genuine FastMCP image server; critical/high preflight hits are strictly in docs and PyPI maintainer scripts (`build.py`/`upload.py`), not runtime code."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Nano Banana MCP Server",
+          "summary": "基于 Google Gemini 的 AI 图像生成与编辑 MCP 服务器，支持智能模型选择、4K 输出、Google 搜索增强及 Files API 文件管理。"
+        },
+        "ja": {
+          "name": "Nano Banana MCP Server",
+          "summary": "Google Gemini を利用した AI 画像生成・編集 MCP サーバー。スマートモデル選択、4K 出力、Google 検索グラウンディング、Files API に対応。"
+        },
+        "ko": {
+          "name": "Nano Banana MCP Server",
+          "summary": "Google Gemini 기반 AI 이미지 생성 및 편집 MCP 서버로, 스마트 모델 선택, 4K 출력, Google 검색 그라운딩, Files API를 지원합니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-azure-devops",
+      "name": "Azure DevOps MCP Server",
+      "kind": "mcp",
+      "category": "git-project-management",
+      "path": "mcps/mcp-server-azure-devops",
+      "summary": "Azure DevOps MCP server with 77 tools across work items, repos, PRs, pipelines, wikis, test plans, and built-in Spotlighting security.",
+      "tags": [
+        "azure-devops",
+        "git",
+        "pipelines",
+        "work-items",
+        "pull-requests"
+      ],
+      "upstream_url": "https://github.com/Tiberriver256/mcp-server-azure-devops",
+      "upstream_repo": "Tiberriver256/mcp-server-azure-devops",
+      "upstream_path": ".",
+      "pinned_commit": "affa6d360bc23c2acca484f95d74364f4eba042d",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 406,
+        "pushed_at": "2026-11-30T13:48:22Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.2.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "PASS_WITH_NOTES: Critical/medium preflight hits are all Spotlighting security tests and test harnesses; `prepare: husky` is benign dev tooling. Requires Node >= 24."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Azure DevOps MCP Server",
+          "summary": "支持 Azure DevOps 云端与本地版的 MCP 服务器，提供 77 个工具（工作项、仓库、PR、流水线、Wiki 等）及默认 Spotlighting 防护。"
+        },
+        "ja": {
+          "name": "Azure DevOps MCP Server",
+          "summary": "作業項目、リポジトリ、PR、パイプライン、Wiki、テスト計画など 77 のツールと Spotlighting 防御機能を備えた Azure DevOps 用 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Azure DevOps MCP Server",
+          "summary": "작업 항목, 저장소, PR, 파이프라인, 위키, 테스트 계획 등 77개 도구와 기본 Spotlighting 보안 기능을 제공하는 Azure DevOps MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mssql-mcp-server",
+      "name": "Microsoft SQL Server MCP Server",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/mssql-mcp-server",
+      "summary": "Microsoft SQL Server MCP server with fail-closed T-SQL read-only AST validation by default, optional write mode, and table resource browsing.",
+      "tags": [
+        "mssql",
+        "sql-server",
+        "database",
+        "tsql",
+        "read-only"
+      ],
+      "upstream_url": "https://github.com/RichardHan/mssql_mcp_server",
+      "upstream_repo": "RichardHan/mssql_mcp_server",
+      "upstream_path": ".",
+      "pinned_commit": "ac8d7faf8a0e7fba9c63d7e2341abf0d93d047de",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 406,
+        "pushed_at": "2026-11-06T12:28:34Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "PASS: Zero preflight findings, genuine MCP server with fail-closed T-SQL AST read-only validation by default and error credential redaction."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Microsoft SQL Server MCP Server",
+          "summary": "默认启用 T-SQL AST 失败关闭只读校验的 Microsoft SQL Server MCP 服务器，支持可选写入模式与表资源浏览。"
+        },
+        "ja": {
+          "name": "Microsoft SQL Server MCP Server",
+          "summary": "デフォルトで T-SQL AST による読み取り専用検証を行い、オプションの書き込みモードやテーブルリソース参照を備えた MSSQL 用 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Microsoft SQL Server MCP Server",
+          "summary": "기본 T-SQL AST 기반 읽기 전용 검증, 선택적 쓰기 모드 및 테이블 리소스 탐색을 제공하는 Microsoft SQL Server MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "erickwendel-contributions-mcp",
+      "name": "Erick Wendel Contributions MCP Server",
+      "kind": "mcp",
+      "category": "education-learning-guides",
+      "path": "mcps/erickwendel-contributions-mcp",
+      "summary": "MCP server querying Erick Wendel's public GraphQL API for conference talks, blog posts, videos, and speaker activity summaries.",
+      "tags": [
+        "graphql",
+        "talks",
+        "developer-advocacy",
+        "javascript",
+        "nodejs"
+      ],
+      "upstream_url": "https://github.com/ErickWendel/erickwendel-contributions-mcp",
+      "upstream_repo": "ErickWendel/erickwendel-contributions-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "3716a45de655dfc8a034e71dc4c4104ea14d4824",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 404,
+        "pushed_at": "2026-01-08T00:41:38Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.1.4"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "PASS_WITH_NOTES: Zero preflight findings and clean stdio MCP implementation; queries a single public creator GraphQL API and requires Node >= 20/23+."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Erick Wendel Contributions MCP Server",
+          "summary": "通过公开 GraphQL API 查询 Erick Wendel 的技术演讲、博客文章、视频及年度活动统计的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Erick Wendel Contributions MCP Server",
+          "summary": "Erick Wendel 氏の公開 GraphQL API を照会し、技術講演・ブログ記事・動画・活動サマリーを取得する MCP サーバー。"
+        },
+        "ko": {
+          "name": "Erick Wendel Contributions MCP Server",
+          "summary": "Erick Wendel의 공개 GraphQL API를 조회하여 컨퍼런스 강연, 블로그 글, 영상 및 활동 요약을 제공하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "data-go-mcp-servers",
+      "name": "Korea Data.go.kr MCP Servers",
+      "kind": "mcp",
+      "category": "government-public-data",
+      "path": "mcps/data-go-mcp-servers",
+      "summary": "Collection of Korean public data portal (data.go.kr) MCP servers for business registry, procurement, corporate financials, speeches, and MSDS.",
+      "tags": [
+        "korea",
+        "open-data",
+        "government-api",
+        "business-verification",
+        "financial-data"
+      ],
+      "upstream_url": "https://github.com/Koomook/data-go-mcp-servers",
+      "upstream_repo": "Koomook/data-go-mcp-servers",
+      "upstream_path": ".",
+      "pinned_commit": "dd27f99490400b31fa14f96045a138fa217580a4",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 402,
+        "pushed_at": "2025-09-16T22:32:34Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.2.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "PASS_WITH_NOTES: Monorepo of 6 runnable data.go.kr FastMCP servers; preflight hits are only in docs and `scripts/create_mcp_server.py`. Requires `API_KEY`."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Korea Data.go.kr MCP Servers",
+          "summary": "面向韩国公共数据门户（data.go.kr）的 MCP 服务器集合，涵盖企业工商养老金查询、政府采购、企业财报、总统演讲及 MSDS 化学品信息。"
+        },
+        "ja": {
+          "name": "Korea Data.go.kr MCP Servers",
+          "summary": "韓国公共データポータル（data.go.kr）の事業者登録・公共調達・企業財務・大統領演説・MSDS 化学物質情報を提供する MCP サーバー群。"
+        },
+        "ko": {
+          "name": "Korea Data.go.kr MCP Servers",
+          "summary": "한국 공공데이터포털(data.go.kr)의 사업자 정보, 나라장터 조달, 기업 재무, 대통령 연설문, MSDS 화학물질 API를 제공하는 MCP 서버 모음입니다."
+        }
+      }
+    },
+    {
+      "id": "unifi-mcp-server",
+      "name": "UniFi MCP Server",
+      "kind": "mcp",
+      "category": "smart-home-iot",
+      "path": "mcps/unifi-mcp-server",
+      "summary": "MCP server for UniFi Network, UniFi Protect, and UniFi Cloud APIs with role-based safety controls, dry-run gating, and optional fleet mode.",
+      "tags": [
+        "unifi",
+        "networking",
+        "iot",
+        "fastmcp",
+        "security-controls"
+      ],
+      "upstream_url": "https://github.com/enuno/unifi-mcp-server",
+      "upstream_repo": "enuno/unifi-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "5c57d2f54af801f7be6f12960a82a620a0d733b1",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 401,
+        "pushed_at": "2026-11-30T17:59:05Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.13.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 4,
+        "notes": "Verified FastMCP UniFi Network/Protect/Cloud server v0.13.0; all 15 preflight hits are benign (CI uv setup, redaction allowlist, RFC 5737 test IP, prompt-injection tests, PNG asset)."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "UniFi MCP 服务器",
+          "summary": "面向 UniFi Network、Protect 与 Cloud API 的 MCP 服务器，支持只读/预演安全控制与多控制器集群模式。"
+        },
+        "ja": {
+          "name": "UniFi MCP サーバー",
+          "summary": "UniFi Network、Protect、Cloud API に対応し、ロール制御やドライラン安全機構を備えた MCP サーバーです。"
+        },
+        "ko": {
+          "name": "UniFi MCP 서버",
+          "summary": "역할 기반 안전 제어와 드라이런 기능을 갖춘 UniFi Network, Protect 및 Cloud API용 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "xero-mcp-server",
+      "name": "Xero MCP Server",
+      "kind": "mcp",
+      "category": "accounting-bookkeeping",
+      "path": "mcps/xero-mcp-server",
+      "summary": "Official Xero MCP server for managing accounting contacts, chart of accounts, invoices, payments, bank transactions, and payroll via OAuth2.",
+      "tags": [
+        "xero",
+        "accounting",
+        "bookkeeping",
+        "invoicing",
+        "oauth2"
+      ],
+      "upstream_url": "https://github.com/XeroAPI/xero-mcp-server",
+      "upstream_repo": "XeroAPI/xero-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "fb4a4bb88e7095e99830314a517adae6bc58ffc2",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 398,
+        "pushed_at": "2026-11-10T01:23:24Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.0.18"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Official Xero MCP server v0.0.18; single preflight hit is benign npm prepare build script (tsc)."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Xero MCP 服务器",
+          "summary": "官方 Xero MCP 服务器，支持通过 OAuth2 管理会计往来单位、会计科目表、发票、付款、银行交易与薪酬数据。"
+        },
+        "ja": {
+          "name": "Xero MCP サーバー",
+          "summary": "OAuth2 経由で会計連絡先、勘定科目表、請求書、支払い、銀行取引、給与計算を管理する公式 Xero MCP サーバーです。"
+        },
+        "ko": {
+          "name": "Xero MCP 서버",
+          "summary": "OAuth2를 통해 회계 연락처, 계정과목표, 청구서, 결제, 은행 거래 및 급여를 관리하는 공식 Xero MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "vscode-mcp-server",
+      "name": "VS Code MCP Server",
+      "kind": "mcp",
+      "category": "ide-code-editor",
+      "path": "mcps/vscode-mcp-server",
+      "summary": "VS Code extension exposing workspace file operations, code editing, diagnostics, symbol search, and integrated terminal commands over Streamable HTTP MCP.",
+      "tags": [
+        "vscode",
+        "ide",
+        "lsp-symbols",
+        "diagnostics",
+        "streamable-http"
+      ],
+      "upstream_url": "https://github.com/juehang/vscode-mcp-server",
+      "upstream_repo": "juehang/vscode-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "4f5162f4881ec02d03c65cd1ff029ae70fc468dc",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 396,
+        "pushed_at": "2026-01-07T15:40:49Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.4.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean VS Code extension MCP server v0.4.0 (0 preflight hits); PASS_WITH_NOTES because local HTTP server has no auth and permits terminal shell execution when enabled."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "VS Code MCP 服务器",
+          "summary": "通过 Streamable HTTP MCP 暴露工作区文件操作、代码编辑、诊断信息、符号检索与集成终端执行能力的 VS Code 扩展。"
+        },
+        "ja": {
+          "name": "VS Code MCP サーバー",
+          "summary": "Streamable HTTP MCP 経由でワークスペースのファイル操作、コード編集、診断情報、シンボル検索、統合ターミナル実行を提供する VS Code 拡張機能です。"
+        },
+        "ko": {
+          "name": "VS Code MCP 서버",
+          "summary": "Streamable HTTP MCP를 통해 작업 영역 파일 조작, 코드 편집, 진단, 심볼 검색 및 통합 터미널 명령 실행을 제공하는 VS Code 확장입니다."
+        }
+      }
+    },
+    {
+      "id": "ivanmurzak-godot-mcp",
+      "name": "Godot MCP",
+      "kind": "mcp",
+      "category": "game-engine-3d-dev",
+      "path": "mcps/ivanmurzak-godot-mcp",
+      "summary": "Godot 4.3+ .NET Editor MCP addon and CLI enabling AI agents to query and edit scenes, run RQL, compile C#, capture viewports, and inspect runtime logs.",
+      "tags": [
+        "godot",
+        "game-engine",
+        "csharp",
+        "gdscript",
+        "rql"
+      ],
+      "upstream_url": "https://github.com/IvanMurzak/Godot-MCP",
+      "upstream_repo": "IvanMurzak/Godot-MCP",
+      "upstream_path": ".",
+      "pinned_commit": "422e70b46bec4972543e1955394d2ac4ac452352",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 395,
+        "pushed_at": "2026-12-02T04:12:00Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.45.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 253,
+        "notes": "Genuine Godot 4.3+ .NET MCP addon/CLI v0.45.1; preflight hits are benign (comment in Runtime.cs, Farsi RTL/ZWNJ Unicode marks, CI script); note default ai-game.dev cloud relay and C# exec."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Godot MCP",
+          "summary": "适用于 Godot 4.3+ .NET 编辑器的 MCP 插件与 CLI，支持 AI 代理通过 RQL 查询和修改场景节点、编写编译脚本并截取视口画面。"
+        },
+        "ja": {
+          "name": "Godot MCP",
+          "summary": "Godot 4.3+ .NET エディタ向け MCP アドオンおよび CLI。RQL によるシーン・ノード操作、GDScript/C# 編集とビルド、ビューポート撮影、ランタイムログ検証が可能です。"
+        },
+        "ko": {
+          "name": "Godot MCP",
+          "summary": "Godot 4.3+ .NET 에디터용 MCP 애드온 및 CLI로, AI 에이전트가 RQL로 씬과 노드를 조회·편집하고 C# 빌드 및 뷰포트 스크린샷을 수행하도록 지원합니다."
+        }
+      }
+    },
+    {
+      "id": "django-mcp-server",
+      "name": "Django MCP Server",
+      "kind": "mcp",
+      "category": "mcp-server-development",
+      "path": "mcps/django-mcp-server",
+      "summary": "Django extension exposing ORM models, custom toolsets, and DRF APIs as MCP tools over WSGI/ASGI HTTP or stdio.",
+      "tags": [
+        "django",
+        "python",
+        "drf",
+        "streamable-http",
+        "stdio"
+      ],
+      "upstream_url": "https://github.com/gts360/django-mcp-server",
+      "upstream_repo": "gts360/django-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "0599c7d45a242519b6bdb63775bd07228c5f70d6",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 392,
+        "pushed_at": "2026-03-10T10:38:28Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.5.6"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Django app extension that mounts an MCP server (/mcp HTTP or manage.py stdio_server); .gitignore .pypirc finding is benign. Requires Django project setup and auth config for non-public data."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Django MCP Server",
+          "summary": "通过 WSGI/ASGI 和 stdio 将 Django 模型与 DRF API 暴露为 MCP 工具的扩展。"
+        },
+        "ja": {
+          "name": "Django MCP Server",
+          "summary": "Django モデルや DRF API を WSGI/ASGI および stdio 経由の MCP ツールとして公開する拡張機能。"
+        },
+        "ko": {
+          "name": "Django MCP Server",
+          "summary": "Django 모델과 DRF API를 WSGI/ASGI 및 stdio 기반 MCP 도구로 노출하는 확장 모듈."
+        }
+      }
+    },
+    {
+      "id": "todoist-mcp-server",
+      "name": "Todoist MCP Server",
+      "kind": "mcp",
+      "category": "personal-productivity",
+      "path": "mcps/todoist-mcp-server",
+      "summary": "MCP server for Todoist enabling natural language task creation, searching, updating, completion, and deletion via the Todoist REST API.",
+      "tags": [
+        "todoist",
+        "task-management",
+        "productivity",
+        "stdio"
+      ],
+      "upstream_url": "https://github.com/abhiz123/todoist-mcp-server",
+      "upstream_repo": "abhiz123/todoist-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "70802047442604b197c59e3ea0706f173f4e6e48",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 392,
+        "pushed_at": "2025-04-20T04:03:50Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Clean Todoist stdio MCP server v0.1.0; single preflight hit is benign npm prepare build script (tsc)."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Todoist MCP 服务器",
+          "summary": "对接 Todoist API 的 MCP 服务器，支持以自然语言创建、查询、更新、完成及删除待办任务。"
+        },
+        "ja": {
+          "name": "Todoist MCP サーバー",
+          "summary": "Todoist REST API を通じて自然言語でタスクの作成・検索・更新・完了・削除を行える MCP サーバーです。"
+        },
+        "ko": {
+          "name": "Todoist MCP 서버",
+          "summary": "Todoist REST API를 통해 자연어로 할 일을 생성, 조회, 수정, 완료 및 삭제할 수 있는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "sec-edgar-mcp",
+      "name": "SEC EDGAR MCP",
+      "kind": "mcp",
+      "category": "finance-research-quant",
+      "path": "mcps/sec-edgar-mcp",
+      "summary": "MCP server for querying US SEC EDGAR company filings, XBRL financial statements, and Form 3/4/5 insider transactions.",
+      "tags": [
+        "sec-edgar",
+        "xbrl",
+        "financial-filings",
+        "python",
+        "stdio"
+      ],
+      "upstream_url": "https://github.com/stefanoamorelli/sec-edgar-mcp",
+      "upstream_repo": "stefanoamorelli/sec-edgar-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "86646eb0e23f84eb2b2d1a793c888ad63a8a82bc",
+      "license_spdx": "GPL-family",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 390,
+        "pushed_at": "2026-11-01T10:09:28Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.1.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean Python MCP server for SEC EDGAR filings, XBRL financials, and Form 3/4/5 insider trades. Zero preflight findings; requires SEC_EDGAR_USER_AGENT."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "SEC EDGAR MCP",
+          "summary": "用于查询和解析美国 SEC EDGAR 财报文件、XBRL 财务数据及内部人交易的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "SEC EDGAR MCP",
+          "summary": "SEC EDGAR の企業開示書類、XBRL 財務諸表、インサイダー取引を取得・解析する MCP サーバー。"
+        },
+        "ko": {
+          "name": "SEC EDGAR MCP",
+          "summary": "SEC EDGAR 기업 공시, XBRL 재무제표 및 내부자 거래 데이터를 조회하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "comfy-mcp",
+      "name": "Comfy MCP",
+      "kind": "mcp",
+      "category": "multimodal-media-generation",
+      "path": "mcps/comfy-mcp",
+      "summary": "Official Comfy-Org MCP server wrapping comfy-cli to run workflows, manage jobs, and inspect models in ComfyUI.",
+      "tags": [
+        "comfyui",
+        "image-generation",
+        "video-generation",
+        "audio",
+        "python"
+      ],
+      "upstream_url": "https://github.com/Comfy-Org/comfy-mcp",
+      "upstream_repo": "Comfy-Org/comfy-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "42cf0d1ccec128c9c4c2056b8efa0317d30dc73e",
+      "license_spdx": "AGPL-family",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 385,
+        "pushed_at": "2026-12-02T06:47:10Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.11.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Official Comfy-Org stdio wrapper over comfy-cli. All 6 preflight hits are false positives (anti-hallucination docstrings, test mocks, SECURITY.md). Requires local comfy-cli>=1.14.0."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Comfy MCP",
+          "summary": "Comfy-Org 官方 MCP 服务器，通过 comfy-cli 驱动本地或远程 ComfyUI 执行图像、视频与音频工作流。"
+        },
+        "ja": {
+          "name": "Comfy MCP",
+          "summary": "ローカルまたはリモートの ComfyUI を操作し、画像・動画・音声ワークフローを実行する公式 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Comfy MCP",
+          "summary": "로컬 및 원격 ComfyUI를 제어해 이미지·비디오·오디오 워크플로를 실행하는 공식 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "xcode-mcp-server",
+      "name": "Xcode MCP Server",
+      "kind": "mcp",
+      "category": "mobile-app-development",
+      "path": "mcps/xcode-mcp-server",
+      "summary": "MCP server for macOS Xcode project management, builds, tests, iOS simulator control, SPM, and CocoaPods.",
+      "tags": [
+        "xcode",
+        "ios",
+        "macos",
+        "swift",
+        "simulator"
+      ],
+      "upstream_url": "https://github.com/r-huijts/xcode-mcp-server",
+      "upstream_repo": "r-huijts/xcode-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "11f8d6bacadd153beee649f92a78a9dad761f56f",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 385,
+        "pushed_at": "2026-02-02T11:23:41Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.0.3"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "macOS Xcode/iOS MCP server using execFile arg arrays across tools. npm prepare runs tsc build. Minor caveat: openInXcode interpolates validated path into osascript literal."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Xcode MCP Server",
+          "summary": "用于在 macOS 上管理 Xcode 项目、构建测试、操作 iOS 模拟器及 SPM/CocoaPods 的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Xcode MCP Server",
+          "summary": "macOS 上で Xcode プロジェクト管理、ビルド、テスト、iOS シミュレータ、SPM/CocoaPods 操作を行う MCP サーバー。"
+        },
+        "ko": {
+          "name": "Xcode MCP Server",
+          "summary": "macOS에서 Xcode 프로젝트 관리, 빌드, 테스트, iOS 시뮬레이터 및 SPM/CocoaPods 작업을 지원하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "evm-mcp-server",
+      "name": "EVM MCP Server",
+      "kind": "mcp",
+      "category": "blockchain-web3",
+      "path": "mcps/evm-mcp-server",
+      "summary": "MCP server for 60+ EVM blockchains supporting RPC queries, ENS resolution, Etherscan ABI lookup, contract calls, and signing.",
+      "tags": [
+        "ethereum",
+        "evm",
+        "web3",
+        "smart-contracts",
+        "typescript"
+      ],
+      "upstream_url": "https://github.com/mcpdotdirect/evm-mcp-server",
+      "upstream_repo": "mcpdotdirect/evm-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "128ac3d4b1ea96084d55a9578306d017006e709d",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 381,
+        "pushed_at": "2026-10-03T16:56:41Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.0.4"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Multi-chain EVM MCP server (60+ chains). bin/cli.js spawn uses shell: false. Read ops need no keys; write/signing ops use EVM_PRIVATE_KEY or EVM_MNEMONIC. HTTP mode has no auth."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "EVM MCP Server",
+          "summary": "支持 60+ EVM 网络的 MCP 服务器，提供链上查询、ENS 解析、ABI 获取、合约交互与签名转账工具。"
+        },
+        "ja": {
+          "name": "EVM MCP Server",
+          "summary": "60 以上の EVM ネットワークで残高照会、ENS 解決、ABI 取得、コントラクト実行、署名を行える MCP サーバー。"
+        },
+        "ko": {
+          "name": "EVM MCP Server",
+          "summary": "60개 이상의 EVM 네트워크에서 잔액 조회, ENS 해석, ABI 조회, 컨트랙트 실행 및 서명을 지원하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "plane-mcp-server",
+      "name": "Plane MCP Server",
+      "kind": "mcp",
+      "category": "git-project-management",
+      "path": "mcps/plane-mcp-server",
+      "summary": "Official Plane MCP server with 33 tools to manage projects, work items, cycles, modules, releases, and PQL queries.",
+      "tags": [
+        "plane",
+        "project-management",
+        "issue-tracking",
+        "fastmcp",
+        "python"
+      ],
+      "upstream_url": "https://github.com/makeplane/plane-mcp-server",
+      "upstream_repo": "makeplane/plane-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "78abc8e8e40e7db850513ce2fd9713d0726db2d2",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 379,
+        "pushed_at": "2026-11-30T08:54:33Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.3.7"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 4,
+        "notes": "Official Plane MCP server (v0.3.7). All 4 high preflight hits are SSRF/AWS metadata test fixtures in tests/. Requires PLANE_API_KEY and PLANE_WORKSPACE_SLUG for stdio."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Plane MCP Server",
+          "summary": "Plane 官方 MCP 服务器，用于管理项目、工作项、迭代周期、模块与发布等研发协作流程。"
+        },
+        "ja": {
+          "name": "Plane MCP Server",
+          "summary": "Plane のプロジェクト、作業項目、サイクル、モジュール、リリース等を管理する公式 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Plane MCP Server",
+          "summary": "Plane의 프로젝트, 작업 항목, 사이클, 모듈 및 릴리스를 관리하는 공식 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "graphlit-mcp-server",
+      "name": "Graphlit MCP Server",
+      "kind": "mcp",
+      "category": "agent-memory-context",
+      "path": "mcps/graphlit-mcp-server",
+      "summary": "Official Graphlit MCP server for ingesting Slack, Discord, Notion, Drive, and repo data into a RAG-ready knowledge base.",
+      "tags": [
+        "mcp",
+        "rag",
+        "knowledge-graph",
+        "ingestion",
+        "memory",
+        "search"
+      ],
+      "upstream_url": "https://github.com/graphlit/graphlit-mcp-server",
+      "upstream_repo": "graphlit/graphlit-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "1b94b887ba1692f7226ebc306b9ab7a02ce8b0f4",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 377,
+        "pushed_at": "2026-01-12T19:10:52Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.0.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean TypeScript MCP server (@modelcontextprotocol/sdk) for Graphlit RAG/knowledge platform; 0 preflight findings; requires Graphlit API credentials."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Graphlit MCP 服务器",
+          "summary": "官方 Graphlit MCP 服务器，可将 Slack、Discord、Notion、云盘、网页与代码库接入支持 RAG 与知识图谱检索的知识库。"
+        },
+        "ja": {
+          "name": "Graphlit MCP サーバー",
+          "summary": "Slack、Discord、Notion、Google Drive、Web、リポジトリ等をRAG対応ナレッジベースへ取り込み検索する公式Graphlit MCPサーバー。"
+        },
+        "ko": {
+          "name": "Graphlit MCP 서버",
+          "summary": "Slack, Discord, Notion, Google Drive, 웹, 리포지토리 데이터를 RAG 기반 지식 베이스로 수집·검색하는 공식 Graphlit MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mikrotik-mcp",
+      "name": "MikroTik MCP Server",
+      "kind": "mcp",
+      "category": "smart-home-iot",
+      "path": "mcps/mikrotik-mcp",
+      "summary": "SSH-based MCP server for managing MikroTik RouterOS devices, firewall, VLANs, DNS, DHCP, WireGuard, and multi-router fleets.",
+      "tags": [
+        "mcp",
+        "mikrotik",
+        "routeros",
+        "networking",
+        "ssh",
+        "infrastructure"
+      ],
+      "upstream_url": "https://github.com/wiresage/mikrotik-mcp",
+      "upstream_repo": "wiresage/mikrotik-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "9161d0eacecd722c8d90b422069cedc8bb119974",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 366,
+        "pushed_at": "2026-11-30T17:34:27Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.14.1.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 4,
+        "notes": "Clean Python/FastMCP RouterOS SSH server; preflight alerts are docs SSH examples and unit-test redaction fixtures. Supports read-only and secret-redaction flags."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MikroTik MCP 服务器",
+          "summary": "通过 SSH 管理 MikroTik RouterOS 设备的 MCP 服务器，支持防火墙、VLAN、DNS、DHCP、WireGuard 及多设备清单管理。"
+        },
+        "ja": {
+          "name": "MikroTik MCP サーバー",
+          "summary": "SSH経由でMikroTik RouterOSのファイアウォール、VLAN、DNS、DHCP、WireGuard等を管理するMCPサーバー。"
+        },
+        "ko": {
+          "name": "MikroTik MCP 서버",
+          "summary": "SSH를 통해 MikroTik RouterOS 장비의 방화벽, VLAN, DNS, DHCP, WireGuard 및 다중 장비 플릿을 관리하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "photoshop-python-api-mcp-server",
+      "name": "Photoshop MCP Server",
+      "kind": "mcp",
+      "category": "image-generation-design",
+      "path": "mcps/photoshop-python-api-mcp-server",
+      "summary": "Windows-only MCP server controlling Adobe Photoshop via COM APIs for document, layer, adjustment, and JSX script automation.",
+      "tags": [
+        "mcp",
+        "photoshop",
+        "image-editing",
+        "windows",
+        "automation",
+        "com"
+      ],
+      "upstream_url": "https://github.com/loonghao/photoshop-python-api-mcp-server",
+      "upstream_repo": "loonghao/photoshop-python-api-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "058c11ee6954c2049609d0a820fa728567b42308",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 363,
+        "pushed_at": "2026-10-17T22:24:01Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.14"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Clean Python/FastMCP Windows COM server for Adobe Photoshop; preflight hits are CI emoji and test fixtures. Windows-only and includes execute_jsx tool."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Photoshop Python API MCP 服务器",
+          "summary": "基于 Windows COM 接口控制 Adobe Photoshop 的 MCP 服务器，支持文档、图层操作与 JSX 脚本自动化。"
+        },
+        "ja": {
+          "name": "Photoshop Python API MCP サーバー",
+          "summary": "WindowsのCOMインターフェース経由でAdobe Photoshopを操作し、ドキュメント・レイヤー編集やJSXスクリプト実行を行うMCPサーバー。"
+        },
+        "ko": {
+          "name": "Photoshop Python API MCP 서버",
+          "summary": "Windows COM 인터페이스를 통해 Adobe Photoshop 문서·레이어 조작 및 JSX 스크립트 자동화를 지원하는 Windows 전용 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "doris-mcp-server",
+      "name": "Apache Doris MCP Server",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/doris-mcp-server",
+      "summary": "Official read-only Apache Doris MCP server exposing catalog, bounded SQL query, cluster, pipeline, and governance tools.",
+      "tags": [
+        "mcp",
+        "apache-doris",
+        "database",
+        "sql",
+        "analytics",
+        "olap"
+      ],
+      "upstream_url": "https://github.com/apache/doris-mcp-server",
+      "upstream_repo": "apache/doris-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "37f26e542ea476b6da81ae66e48d41dd2284d8f4",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 361,
+        "pushed_at": "2026-11-26T08:37:36Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.0.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 2,
+        "notes": "Official Apache Doris 1.0.0 MCP server (Apache-2.0); preflight findings are loopback/SSRF security unit tests. Read-only domain catalog with strong safeguards."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Apache Doris MCP 服务器",
+          "summary": "Apache Doris 官方只读 MCP 服务器，提供目录浏览、受限 SQL 查询与诊断、集群监控、数据湖与治理工具。"
+        },
+        "ja": {
+          "name": "Apache Doris MCP サーバー",
+          "summary": "Apache Doris公式の読み取り専用MCPサーバー。カタログ探索、クエリ診断、クラスタ監視、ガバナンス等のツールを提供します。"
+        },
+        "ko": {
+          "name": "Apache Doris MCP 서버",
+          "summary": "카탈로그 탐색, 제한된 SQL 쿼리·진단, 클러스터 모니터링 및 거버넌스 도구를 제공하는 공식 읽기 전용 Apache Doris MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-macos-use",
+      "name": "mcp-server-macos-use",
+      "kind": "mcp",
+      "category": "desktop-gui-automation",
+      "path": "mcps/mcp-server-macos-use",
+      "summary": "Native Swift MCP server for macOS GUI automation via Accessibility APIs, supporting app launch, clicks, typing, and scrolling.",
+      "tags": [
+        "mcp",
+        "macos",
+        "gui-automation",
+        "accessibility",
+        "computer-use",
+        "swift"
+      ],
+      "upstream_url": "https://github.com/mediar-ai/mcp-server-macos-use",
+      "upstream_repo": "mediar-ai/mcp-server-macos-use",
+      "upstream_path": ".",
+      "pinned_commit": "205c8880e8c06fa96a3e3a859e6edca728eb6c47",
+      "license_spdx": "NOASSERTION",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 361,
+        "pushed_at": "2026-09-30T11:08:18Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.18"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 2,
+        "notes": "Legitimate Swift macOS Accessibility MCP server; postinstall compiles local Swift binary. Note BSL 1.1 license in LICENSE vs MIT in package.json, and full macOS GUI control."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "macOS Use MCP 服务器",
+          "summary": "基于 Swift 与 Apple 辅助功能 API 的 macOS 桌面自动化 MCP 服务器，支持打开应用、点击、输入、滚动与界面树遍历。"
+        },
+        "ja": {
+          "name": "macOS Use MCP サーバー",
+          "summary": "Apple Accessibility APIを用いてmacOSアプリ起動、クリック、入力、スクロール、画面要素取得を行うSwift製MCPサーバー。"
+        },
+        "ko": {
+          "name": "macOS Use MCP 서버",
+          "summary": "Apple 손쉬운 사용(Accessibility) API를 통해 macOS 앱 실행, 클릭, 텍스트 입력, 스크롤 및 UI 트리 탐색을 수행하는 Swift MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "ace-mcp-node",
+      "name": "Ace-Mcp-Node Codebase Search MCP",
+      "kind": "mcp",
+      "category": "codebase-search-indexing",
+      "path": "mcps/ace-mcp-node",
+      "summary": "MCP server for incremental codebase indexing and semantic code search with cross-platform Windows, Unix, and WSL path normalization plus an optional local Web management UI.",
+      "tags": [
+        "mcp",
+        "codebase-search",
+        "semantic-search",
+        "indexing",
+        "wsl",
+        "typescript"
+      ],
+      "upstream_url": "https://github.com/yeuxuan/Ace-Mcp-Node",
+      "upstream_repo": "yeuxuan/Ace-Mcp-Node",
+      "upstream_path": ".",
+      "pinned_commit": "ed9f87e144c5aa7334716b3b844ef0c918312e38",
+      "license_spdx": "NOASSERTION",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 360,
+        "pushed_at": "2026-04-20T07:33:02Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.8"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "PASS_WITH_NOTES: Real stdio MCP server; source code is uploaded to user-configured BASE_URL and optional --web-port binds 0.0.0.0."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Ace-Mcp-Node 代码库语义搜索 MCP",
+          "summary": "支持增量索引、跨平台与 WSL 路径规范化以及可选本地 Web 管理界面的代码库语义搜索 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Ace-Mcp-Node コードベース検索 MCP",
+          "summary": "増分インデックスとクロスプラットフォーム／WSL パス正規化に対応したセマンティックコードベース検索 MCP サーバー。オプションで管理用 Web UI も利用可能。"
+        },
+        "ko": {
+          "name": "Ace-Mcp-Node 코드베이스 검색 MCP",
+          "summary": "증분 인덱싱과 Windows·Unix·WSL 경로 정규화를 지원하며 선택적 웹 관리 UI를 제공하는 시맨틱 코드베이스 검색 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "tw-legal-rag-mcp",
+      "name": "Taiwan Legal RAG MCP Server",
+      "kind": "mcp",
+      "category": "legal-research-law",
+      "path": "mcps/tw-legal-rag-mcp",
+      "summary": "Hosted Taiwan legal RAG MCP server and CLI for searching 22M+ court judgments, statutes, and agency rulings with citation checks.",
+      "tags": [
+        "mcp",
+        "legal-research",
+        "taiwan-law",
+        "rag",
+        "citations",
+        "streamable-http"
+      ],
+      "upstream_url": "https://github.com/aa0101181514/tw-legal-rag",
+      "upstream_repo": "aa0101181514/tw-legal-rag",
+      "upstream_path": ".",
+      "pinned_commit": "55092e24b17bcde5b9a51d0b9325000b645da1d6",
+      "license_spdx": "NOASSERTION",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 360,
+        "pushed_at": "2026-12-02T05:29:34Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.3.4"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Legitimate hosted Taiwan legal RAG MCP server (Streamable HTTP + OAuth) and CLI; preflight zero-width hit is benign text normalization. Proprietary server backend, Elastic-2.0 client."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "台湾法律检索 RAG MCP 服务器",
+          "summary": "连接法律侦探远程服务的台湾法律 MCP 服务器与 CLI，支持语义检索 2285 万余份裁判文书、法条与函释并附引用核查。"
+        },
+        "ja": {
+          "name": "Taiwan Legal RAG MCP サーバー",
+          "summary": "2,285万件以上の台湾裁判例・現行法条・行政解釈をセマンティック検索し、引用検証を提供するホスト型台灣法律MCPサーバー＆CLI。"
+        },
+        "ko": {
+          "name": "Taiwan Legal RAG MCP 서버",
+          "summary": "2,285만 건 이상의 대만 판례, 현행 법령, 행정 해석을 검색하고 인용 검증을 제공하는 호스팅 대만 법률 MCP 서버 및 CLI입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-omnisearch",
+      "name": "MCP Omnisearch",
+      "kind": "mcp",
+      "category": "web-search-scraping",
+      "path": "mcps/mcp-omnisearch",
+      "summary": "Unified MCP server exposing Tavily, Brave, Kagi, Exa, GitHub, Linkup, and Firecrawl search and extraction APIs through an isolated QuickJS Code Mode sandbox.",
+      "tags": [
+        "mcp",
+        "web-search",
+        "tavily",
+        "exa",
+        "firecrawl",
+        "kagi"
+      ],
+      "upstream_url": "https://github.com/spences10/mcp-omnisearch",
+      "upstream_repo": "spences10/mcp-omnisearch",
+      "upstream_path": ".",
+      "pinned_commit": "03bb264b8edd72dac96f45ffdfe582682eca96ee",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 359,
+        "pushed_at": "2026-12-01T02:03:26Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.3.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "PASS: Clean QuickJS sandboxed multi-provider search MCP; medium execFileSync findings are confined to maintainer scripts under tools/."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP Omnisearch 多引擎搜索",
+          "summary": "通过隔离的 QuickJS Code Mode 沙箱统一接入 Tavily、Brave、Kagi、Exa、GitHub、Linkup 与 Firecrawl 的搜索与抓取 MCP 服务器。"
+        },
+        "ja": {
+          "name": "MCP Omnisearch",
+          "summary": "Tavily・Brave・Kagi・Exa・GitHub・Linkup・Firecrawl の検索・抽出 API を隔離された QuickJS サンドボックス経由で提供する統合 MCP サーバー。"
+        },
+        "ko": {
+          "name": "MCP Omnisearch",
+          "summary": "Tavily, Brave, Kagi, Exa, GitHub, Linkup, Firecrawl 검색 및 추출 API를 격리된 QuickJS 샌드박스에서 제공하는 통합 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-apple-shortcuts",
+      "name": "Apple Shortcuts MCP Server",
+      "kind": "mcp",
+      "category": "desktop-os-automation",
+      "path": "mcps/mcp-server-apple-shortcuts",
+      "summary": "macOS MCP server for listing and executing Apple Shortcuts automations by name with optional input parameters via the local shortcuts CLI.",
+      "tags": [
+        "mcp",
+        "macos",
+        "apple-shortcuts",
+        "automation",
+        "desktop"
+      ],
+      "upstream_url": "https://github.com/recursechat/mcp-server-apple-shortcuts",
+      "upstream_repo": "recursechat/mcp-server-apple-shortcuts",
+      "upstream_path": ".",
+      "pinned_commit": "910a56d4965c1a39d4afb9890f21580f02f3f71d",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 358,
+        "pushed_at": "2024-12-22T03:27:15Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.0.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "PASS_WITH_NOTES: Legitimate macOS Apple Shortcuts MCP; run_shortcut uses execSync string interpolation without shell-escaping args.name or args.input."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Apple Shortcuts MCP 服务器",
+          "summary": "基于 macOS 本地 shortcuts CLI 按名称列出并执行 Apple 快捷指令自动化的 MCP 服务器，支持可选输入参数。"
+        },
+        "ja": {
+          "name": "Apple Shortcuts MCP サーバー",
+          "summary": "ローカルの shortcuts CLI を使い、名前指定と任意の入力パラメーターで Apple Shortcuts の一覧取得と実行を行える macOS 向け MCP サーバー。"
+        },
+        "ko": {
+          "name": "Apple Shortcuts MCP 서버",
+          "summary": "로컬 shortcuts CLI를 통해 이름과 선택적 입력 매개변수로 Apple Shortcuts 자동화를 조회하고 실행할 수 있는 macOS용 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "whatsapp-mcp",
+      "name": "WhatsApp MCP Server",
+      "kind": "mcp",
+      "category": "knowledge-base-notes",
+      "path": "mcps/whatsapp-mcp",
+      "summary": "Local WhatsApp MCP server and Go bridge enabling AI assistants to search contacts, read chat history, transcribe voice notes, and send messages or media.",
+      "tags": [
+        "mcp",
+        "whatsapp",
+        "messaging",
+        "chat",
+        "voice-transcription",
+        "sqlite"
+      ],
+      "upstream_url": "https://github.com/verygoodplugins/whatsapp-mcp",
+      "upstream_repo": "verygoodplugins/whatsapp-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "26c695714eac2e0227b0dfd29a218edd0cf68e5b",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 354,
+        "pushed_at": "2026-11-20T13:14:10Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.7.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 3,
+        "notes": "PASS: Thoroughly hardened WhatsApp MCP + Go bridge; all 3 high sensitive-credential-path findings are defensive security comments/controls."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "WhatsApp MCP 服务器",
+          "summary": "通过本地 Go 桥接器让 AI 助手搜索联系人、检索聊天记录、转录语音并发送 WhatsApp 消息与媒体文件的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "WhatsApp MCP サーバー",
+          "summary": "連絡先検索、チャット履歴閲覧、音声文字起こし、メッセージ・メディア送信をローカル Go ブリッジ経由で行う WhatsApp 向け MCP サーバー。"
+        },
+        "ko": {
+          "name": "WhatsApp MCP 서버",
+          "summary": "로컬 Go 브리지를 통해 연락처 검색, 채팅 기록 조회, 음성 메시지 전사, 메시지 및 미디어 전송을 지원하는 WhatsApp MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "hass-mcp",
+      "name": "Hass-MCP (Home Assistant)",
+      "kind": "mcp",
+      "category": "smart-home-iot",
+      "path": "mcps/hass-mcp",
+      "summary": "Home Assistant MCP server to query device states, control smart home entities, troubleshoot automations, inspect recorder statistics, and edit Lovelace dashboards.",
+      "tags": [
+        "mcp",
+        "home-assistant",
+        "smart-home",
+        "iot",
+        "lovelace",
+        "automation"
+      ],
+      "upstream_url": "https://github.com/voska/hass-mcp",
+      "upstream_repo": "voska/hass-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "583ccdaa14c6b950936b2344b29ccad00083dbe5",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 353,
+        "pushed_at": "2026-11-20T14:39:06Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.6.2"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "PASS: Clean Python Home Assistant MCP server with zero preflight findings, identifier validation, and dashboard backup protections."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Hass-MCP 智能家居助手",
+          "summary": "用于查询设备状态、控制智能家居实体、排查自动化故障、查看统计数据并支持实时编辑 Lovelace 仪表盘的 Home Assistant MCP 服务器。"
+        },
+        "ja": {
+          "name": "Hass-MCP (Home Assistant MCP)",
+          "summary": "デバイス状態の照会、スマートホーム機器の制御、自動化の診断、統計確認、Lovelace ダッシュボード編集が行える Home Assistant 用 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Hass-MCP (Home Assistant MCP)",
+          "summary": "기기 상태 조회, 스마트홈 제어, 자동화 문제 해결, 통계 확인 및 Lovelace 대시보드 편집을 지원하는 Home Assistant MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "reddit-mcp-server",
+      "name": "Reddit MCP Server",
+      "kind": "mcp",
+      "category": "social-media-marketing",
+      "path": "mcps/reddit-mcp-server",
+      "summary": "Reddit MCP server supporting keyless reads via RSS and Arctic Shift plus OAuth-authenticated browsing, search, and rate-limited posting with bot-disclosure safeguards.",
+      "tags": [
+        "mcp",
+        "reddit",
+        "social-media",
+        "community",
+        "oauth",
+        "arctic-shift"
+      ],
+      "upstream_url": "https://github.com/jordanburke/reddit-mcp-server",
+      "upstream_repo": "jordanburke/reddit-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "2d898ab3f6e2df1ad03c76ed1ff4957e55dcb683",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 352,
+        "pushed_at": "2026-11-27T00:51:41Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.0.3"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "PASS_WITH_NOTES: Clean TypeScript Reddit MCP; medium finding is an 18.6MB mcp-publisher binary in git root (excluded from npm dist). Note Reddit API/RSS sunset timelines."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Reddit MCP 服务器",
+          "summary": "支持无密钥 RSS/Arctic Shift 浏览与检索，以及 OAuth 认证发帖、评论、防刷屏安全模式和机器人声明的 Reddit MCP 服务器。"
+        },
+        "ja": {
+          "name": "Reddit MCP サーバー",
+          "summary": "RSS・Arctic Shift によるキーレス閲覧と、OAuth 認証による投稿・検索・レート制限付き書き込み・ボット明示機能を備えた Reddit MCP サーバー。"
+        },
+        "ko": {
+          "name": "Reddit MCP 서버",
+          "summary": "RSS 및 Arctic Shift 기반 키리스 조회와 OAuth 인증 검색·스팸 방지 글 작성·봇 표시 기능을 지원하는 Reddit MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-documentation-server",
+      "name": "MCP Documentation Server",
+      "kind": "mcp",
+      "category": "knowledge-base-notes",
+      "path": "mcps/mcp-documentation-server",
+      "summary": "Local-first MCP knowledge base server with Orama hybrid search, local embeddings, PDF/MD/TXT ingestion, built-in Web UI, and optional Gemini AI search.",
+      "tags": [
+        "mcp",
+        "documentation",
+        "knowledge-base",
+        "semantic-search",
+        "orama",
+        "rag"
+      ],
+      "upstream_url": "https://github.com/andrea9293/mcp-documentation-server",
+      "upstream_repo": "andrea9293/mcp-documentation-server",
+      "upstream_path": ".",
+      "pinned_commit": "9a75899000ad0e77ba30ef28f471c7ae8d71fafb",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 347,
+        "pushed_at": "2026-08-27T13:13:02Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.15.3"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Genuine local-first FastMCP documentation server with Orama + Transformers.js; minor version lag in server.json (1.15.1 vs package.json 1.15.3) and optional Web UI/Gemini upload caveats."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP 文档知识库服务器",
+          "summary": "基于 Orama 向量检索与本地嵌入的本地优先 MCP 文档知识库服务器，支持 PDF/MD/TXT 导入、Web 管理界面及可选的 Gemini AI 检索。"
+        },
+        "ja": {
+          "name": "MCP ドキュメントサーバー",
+          "summary": "Orama ベクトル検索、ローカル埋め込み、PDF/MD/TXT 取り込み、Web UI、任意の Gemini AI 検索を備えたローカルファーストの MCP ナレッジベースサーバーです。"
+        },
+        "ko": {
+          "name": "MCP 문서 서버",
+          "summary": "Orama 벡터 검색, 로컬 임베딩, PDF/MD/TXT 수집, 웹 UI 및 선택적 Gemini AI 검색을 제공하는 로컬 우선 MCP 지식 베이스 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "affine-mcp-server",
+      "name": "AFFiNE MCP Server",
+      "kind": "mcp",
+      "category": "knowledge-base-notes",
+      "path": "mcps/affine-mcp-server",
+      "summary": "Model Context Protocol server for AFFiNE workspaces, documents, databases, and collaboration APIs over stdio or HTTP, supporting Cloud and self-hosted instances.",
+      "tags": [
+        "mcp",
+        "affine",
+        "knowledge-base",
+        "documents",
+        "collaboration"
+      ],
+      "upstream_url": "https://github.com/DAWNCR0W/affine-mcp-server",
+      "upstream_repo": "DAWNCR0W/affine-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "ab80fd65e8ca582ae637df01fa1da15ea2d20471",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 339,
+        "pushed_at": "2026-11-30T07:15:09Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "3.16.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Clean, well-tested AFFiNE MCP server (v3.16.0) supporting stdio and HTTP transports with strong loopback/SSRF protections; all preflight findings are in test/build scripts."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "AFFiNE MCP 服务器",
+          "summary": "面向 AFFiNE 的 MCP 服务器，支持通过 stdio 或 HTTP 连接 AFFiNE Cloud 与自托管实例的文档、数据库、工作区及协作 API。"
+        },
+        "ja": {
+          "name": "AFFiNE MCP サーバー",
+          "summary": "AFFiNE Cloud やセルフホスト環境に対応し、ワークスペース・ドキュメント・データベース・コラボ API を stdio / HTTP で操作できる公式準拠 MCP サーバーです。"
+        },
+        "ko": {
+          "name": "AFFiNE MCP 서버",
+          "summary": "AFFiNE Cloud 및 자체 호스팅 환경의 워크스페이스, 문서, 데이터베이스, 협업 API를 stdio/HTTP로 연결하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "funplay-unity-mcp",
+      "name": "Funplay MCP for Unity",
+      "kind": "mcp",
+      "category": "game-engine-3d-dev",
+      "path": "mcps/funplay-unity-mcp",
+      "summary": "MIT-licensed Unity Editor HTTP MCP server (v0.7.9) providing 185 tools for scene authoring, UI audits, Play Mode input simulation, video capture, and guarded C# execution.",
+      "tags": [
+        "unity",
+        "game-dev",
+        "mcp",
+        "editor-automation",
+        "csharp"
+      ],
+      "upstream_url": "https://github.com/FunplayAI/funplay-unity-mcp",
+      "upstream_repo": "FunplayAI/funplay-unity-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "4e0e53cd949cb315b63158300d6b097488358ada",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 339,
+        "pushed_at": "2026-12-02T06:55:21Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.7.9"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Genuine Unity Editor UPM HTTP MCP server (v0.7.9) with 185 tools and safety guards; caveat that execute_code is not OS-sandboxed and the optional NuGet stdio wrapper lives outside this repo."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Funplay Unity MCP",
+          "summary": "内置于 Unity 编辑器的 HTTP MCP 服务器（v0.7.9），提供 185 个工具用于场景编辑、UI 审计、Play Mode 输入模拟、视频录制与受护栏保护的 C# 执行。"
+        },
+        "ja": {
+          "name": "Funplay Unity MCP",
+          "summary": "シーン編集、UI 監査、Play Mode 入力シミュレーション、録画、C# 実行を含む 185 ツールを備えた Unity Editor 組み込みの HTTP MCP サーバー（v0.7.9）です。"
+        },
+        "ko": {
+          "name": "Funplay Unity MCP",
+          "summary": "씬 편집, UI 감사, Play Mode 입력 시뮬레이션, 녹화 및 가드된 C# 실행을 포함한 185개 도구를 제공하는 Unity Editor 내장 HTTP MCP 서버(v0.7.9)입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-server-tauri",
+      "name": "MCP Server Tauri",
+      "kind": "mcp",
+      "category": "debugging-testing",
+      "path": "mcps/mcp-server-tauri",
+      "summary": "MCP server for Tauri v2 application development enabling UI automation, screenshots, DOM inspection, real-time IPC monitoring, and mobile/system log streaming.",
+      "tags": [
+        "mcp",
+        "tauri",
+        "debugging",
+        "ui-automation",
+        "mobile",
+        "ipc"
+      ],
+      "upstream_url": "https://github.com/hypothesi/mcp-server-tauri",
+      "upstream_repo": "hypothesi/mcp-server-tauri",
+      "upstream_path": ".",
+      "pinned_commit": "519313fc669437fa01dc6f7466a312e8f94b418d",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 339,
+        "pushed_at": "2026-11-25T16:26:30Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.13.2"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 2,
+        "notes": "Clean TypeScript Tauri v2 MCP server (@hypothesi/tauri-mcp-server v0.13.2) for UI automation, IPC monitoring, and mobile/console logs; preflight findings are dev/test artifacts."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Tauri v2 MCP 服务器",
+          "summary": "面向 Tauri v2 应用开发的 MCP 服务器，支持 UI 自动化交互、截图、IPC 调用实时监控以及移动端与控制台日志排查。"
+        },
+        "ja": {
+          "name": "MCP Server Tauri",
+          "summary": "Tauri v2 アプリの UI 自動化、スクリーンショット、IPC 監視、モバイルエミュレータやコンソールログ取得を行う MCP サーバーです。"
+        },
+        "ko": {
+          "name": "MCP Server Tauri",
+          "summary": "Tauri v2 앱의 UI 자동화, 스크린샷, IPC 모니터링 및 모바일·콘솔 로그 수집을 지원하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "kite-mcp-server",
+      "name": "Kite MCP Server",
+      "kind": "mcp",
+      "category": "finance-research-quant",
+      "path": "mcps/kite-mcp-server",
+      "summary": "Official Zerodha Kite Connect MCP server for retrieving Indian market quotes, portfolio holdings, margins, and managing orders and GTT trades.",
+      "tags": [
+        "zerodha",
+        "kite-connect",
+        "trading",
+        "market-data",
+        "portfolio",
+        "go"
+      ],
+      "upstream_url": "https://github.com/zerodha/kite-mcp-server",
+      "upstream_repo": "zerodha/kite-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "5e044dc11c0846794af1a3f1e74bf50701cf44e3",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 338,
+        "pushed_at": "2026-11-23T09:52:12Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "5e044dc11c0846794af1a3f1e74bf50701cf44e3"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean Go MCP server for Zerodha Kite Connect API; requires API key/secret and supports EXCLUDED_TOOLS to disable live trading tools."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Kite MCP 服务器",
+          "summary": "Zerodha Kite Connect 官方 MCP 服务器，支持查询印度市场实时与历史行情、持仓保证金及管理普通订单和 GTT 条件单。"
+        },
+        "ja": {
+          "name": "Kite MCP サーバー",
+          "summary": "インド市場の相場データ、保有資産・証拠金照会、注文および GTT 取引管理を行う Zerodha Kite Connect 公式 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Kite MCP 서버",
+          "summary": "인도 증시 시세, 포트폴리오 보유 현황, 증거금 조회 및 주문·GTT 거래 관리를 지원하는 공식 Zerodha Kite Connect MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "nuphus-mcp",
+      "name": "Nuphus MCP",
+      "kind": "mcp",
+      "category": "desktop-computer-use",
+      "path": "mcps/nuphus-mcp",
+      "summary": "Rust stdio MCP server for computer use with 45 tools covering desktop windows, mouse/keyboard, UIA/AX accessibility, local OCR, BYOK vision, and Chrome CDP automation.",
+      "tags": [
+        "mcp",
+        "desktop-automation",
+        "computer-use",
+        "browser-automation",
+        "ocr",
+        "rust"
+      ],
+      "upstream_url": "https://github.com/mrpulor-gh/nuphus-mcp",
+      "upstream_repo": "mrpulor-gh/nuphus-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "7b688e9bed41e9bdfda3c7d892cefc0064efabf6",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 338,
+        "pushed_at": "2026-11-12T02:08:50Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.3.4"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 3,
+        "notes": "Genuine Rust stdio desktop & Chrome CDP automation MCP server (v0.3.4); preflight findings are SSRF unit tests, platform-binary check postinstall, and Chromium process management."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Nuphus MCP 桌面自动化服务器",
+          "summary": "基于 Rust 的 stdio 桌面与浏览器自动化 MCP 服务器，提供 45 个工具实现屏幕截图、窗口与键鼠控制、UIA/AX 语义操作、本地 OCR 及 Chrome CDP 控制。"
+        },
+        "ja": {
+          "name": "Nuphus MCP",
+          "summary": "画面・ウィンドウ・マウス/キーボード操作（UIA/AX・ローカル OCR 対応）と Chrome CDP 自動化（45 ツール）を提供する Rust 製 stdio デスクトップ自動化 MCP サーバーです。"
+        },
+        "ko": {
+          "name": "Nuphus MCP",
+          "summary": "화면·창·마우스/키보드 제어(UIA/AX 및 로컬 OCR 지원)와 Chrome CDP 자동화(45개 도구)를 제공하는 Rust 기반 stdio 데스크톱 자동화 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "postman-mcp-server",
+      "name": "Postman MCP Server",
+      "kind": "mcp",
+      "category": "api-integration-testing",
+      "path": "mcps/postman-mcp-server",
+      "summary": "Official Postman MCP server connecting AI agents to Postman workspaces, collections, environments, OpenAPI specs, and API test execution.",
+      "tags": [
+        "postman",
+        "openapi",
+        "rest-api",
+        "api-testing",
+        "collections",
+        "typescript"
+      ],
+      "upstream_url": "https://github.com/postmanlabs/postman-mcp-server",
+      "upstream_repo": "postmanlabs/postman-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "f6999e9d8ea7bda9515106eaafdd6222edf7e1df",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 336,
+        "pushed_at": "2026-11-20T12:55:25Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.15.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 2,
+        "notes": "Reviewed preinstall only-allow pnpm hook and release.js execSync findings (benign); telemetry is opt-in and off by default."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Postman MCP 服务器",
+          "summary": "Postman 官方 MCP 服务器，将 AI 智能体连接至 Postman 工作区、集合、环境变量、OpenAPI 规范及 API 测试执行。"
+        },
+        "ja": {
+          "name": "Postman MCP サーバー",
+          "summary": "AI エージェントを Postman のワークスペース、コレクション、環境、OpenAPI 仕様、API テスト実行に接続する公式 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Postman MCP 서버",
+          "summary": "AI 에이전트를 Postman 워크스페이스, 컬렉션, 환경, OpenAPI 사양 및 API 테스트 실행에 연결하는 공식 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "qanat-mcp",
+      "name": "Qanat MCP",
+      "kind": "mcp",
+      "category": "finance-research-quant",
+      "path": "mcps/qanat-mcp",
+      "summary": "Point-in-time SEC EDGAR financial data platform and DuckDB/Parquet MCP server for computing company filing metrics and historical stock screens.",
+      "tags": [
+        "sec-edgar",
+        "financial-filings",
+        "point-in-time",
+        "duckdb",
+        "investment-research",
+        "python"
+      ],
+      "upstream_url": "https://github.com/fidetolabs/qanat",
+      "upstream_repo": "fidetolabs/qanat",
+      "upstream_path": ".",
+      "pinned_commit": "1fbe05222318359467fb105ead1f6393dc358b6a",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 336,
+        "pushed_at": "2026-11-14T14:48:48Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.12.3"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Verified 2 critical preflight hits as false positives in DuckDB timestamp comments/docs; requires SEC_USER_AGENT and project init."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Qanat MCP",
+          "summary": "基于 DuckDB/Parquet 的时点（Point-in-Time）投研数据平台与 MCP 服务器，支持解析 SEC EDGAR 财报并回测历史筛选指标。"
+        },
+        "ja": {
+          "name": "Qanat MCP",
+          "summary": "SEC EDGAR の企業開示書類から時点ベース（Point-in-Time）の財務指標を算出し、DuckDB/Parquet で銘柄スクリーニングを行う MCP サーバー。"
+        },
+        "ko": {
+          "name": "Qanat MCP",
+          "summary": "SEC EDGAR 공시 자료를 기반으로 시점 기준(Point-in-Time) 재무 지표를 계산하고 DuckDB/Parquet로 기업을 스크리닝하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-ical",
+      "name": "MCP iCal Server",
+      "kind": "mcp",
+      "category": "knowledge-base-notes",
+      "path": "mcps/mcp-ical",
+      "summary": "macOS Calendar MCP server built with PyObjC EventKit for listing calendars, searching schedules, and creating or updating calendar events.",
+      "tags": [
+        "macos",
+        "calendar",
+        "ical",
+        "eventkit",
+        "scheduling",
+        "python"
+      ],
+      "upstream_url": "https://github.com/Omar-V2/mcp-ical",
+      "upstream_repo": "Omar-V2/mcp-ical",
+      "upstream_path": ".",
+      "pinned_commit": "6746f872e8c26ec4f404a2af7a5dc897603d541d",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 335,
+        "pushed_at": "2025-04-21T16:18:24Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean Python EventKit MCP server for macOS Calendar; macOS-only and requires Calendar privacy permission."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP iCal 服务器",
+          "summary": "基于 PyObjC EventKit 的 macOS 日历 MCP 服务器，支持列出日历、查询日程以及创建和更新日历事件。"
+        },
+        "ja": {
+          "name": "MCP iCal サーバー",
+          "summary": "PyObjC EventKit を使用して macOS カレンダーの一覧取得、予定検索、イベントの作成・更新を行う MCP サーバー。"
+        },
+        "ko": {
+          "name": "MCP iCal 서버",
+          "summary": "PyObjC EventKit을 통해 macOS 캘린더 목록 조회, 일정 검색 및 이벤트 생성·수정을 지원하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "linux-mcp-server",
+      "name": "Linux MCP Server",
+      "kind": "mcp",
+      "category": "os-system-utilities",
+      "path": "mcps/linux-mcp-server",
+      "summary": "Official RHEL Lightspeed MCP server for read-only Linux diagnostics, systemd, logs, network, and PCP metrics over SSH.",
+      "tags": [
+        "linux",
+        "rhel",
+        "ssh",
+        "system-diagnostics",
+        "systemd",
+        "mcp"
+      ],
+      "upstream_url": "https://github.com/rhel-lightspeed/linux-mcp-server",
+      "upstream_repo": "rhel-lightspeed/linux-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "472459d98bb5ca8f264d02583f0a59cb379e1698",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 330,
+        "pushed_at": "2026-12-02T04:07:25Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "1.9.0"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 48,
+        "notes": "PASS_WITH_NOTES: Official RHEL Lightspeed Linux diagnostics MCP server; 2 criticals are gatekeeper negative testcases and 48 highs are expected SSH key docs/config paths."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Linux MCP Server",
+          "summary": "RHEL Lightspeed 出品的只读 Linux 系统诊断、SSH 远程巡检与排错 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Linux MCP Server",
+          "summary": "RHEL Lightspeed による読み取り専用の Linux システム管理・SSH 診断・トラブルシューティング用 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Linux MCP Server",
+          "summary": "RHEL Lightspeed의 읽기 전용 Linux 시스템 관리, SSH 진단 및 문제 해결용 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "paws-on-mcp",
+      "name": "Paws-on-MCP",
+      "kind": "mcp",
+      "category": "mcp-server-development",
+      "path": "mcps/paws-on-mcp",
+      "summary": "FastMCP reference server implementing MCP 2025-03-26 tools, resources, prompts, roots, and sampling with HackerNews/GitHub APIs.",
+      "tags": [
+        "mcp-spec",
+        "fastmcp",
+        "sampling",
+        "hackernews",
+        "github",
+        "reference-server"
+      ],
+      "upstream_url": "https://github.com/hemanth/paws-on-mcp",
+      "upstream_repo": "hemanth/paws-on-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "4714b37d81d343f339bde711f15697d0456ea511",
+      "license_spdx": "NOASSERTION",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 327,
+        "pushed_at": "2025-06-22T05:40:34Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "4714b37d81d343f339bde711f15697d0456ea511"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "PASS_WITH_NOTES: Runnable FastMCP 2025-03-26 reference server (HackerNews/GitHub/sampling); unpinned requirements.txt and HTTP-only default entrypoint."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Paws-on-MCP",
+          "summary": "实现 MCP 2025-03-26 规范（工具、资源、提示词、Roots 与采样）并集成 HackerNews/GitHub 的参考服务端。"
+        },
+        "ja": {
+          "name": "Paws-on-MCP",
+          "summary": "MCP 2025-03-26 仕様（ツール・リソース・プロンプト・Roots・Sampling）と HackerNews/GitHub 連携を実装した参照用 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Paws-on-MCP",
+          "summary": "MCP 2025-03-26 사양(도구, 리소스, 프롬프트, Roots, Sampling)과 HackerNews/GitHub 연동을 구현한 참조 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "hf-mcp-server",
+      "name": "Hugging Face MCP Server",
+      "kind": "mcp",
+      "category": "ai-ml-model-ops",
+      "path": "mcps/hf-mcp-server",
+      "summary": "Official Hugging Face MCP server connecting LLMs to Hub models, datasets, papers, Gradio Spaces, and Jobs.",
+      "tags": [
+        "huggingface",
+        "ml-hub",
+        "gradio",
+        "datasets",
+        "models",
+        "mcp"
+      ],
+      "upstream_url": "https://github.com/huggingface/hf-mcp-server",
+      "upstream_repo": "huggingface/hf-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "a8e6cb6a1e772c5357307cc1507065ca0331416b",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 326,
+        "pushed_at": "2026-12-01T23:51:40Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.5.3"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 2,
+        "notes": "PASS: Official Hugging Face MCP Server (@llmindset/hf-mcp-server 0.5.3); preflight hits are UI doc strings, SSRF test cases, and dev scripts."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Hugging Face MCP Server",
+          "summary": "Hugging Face 官方 MCP 服务器，支持检索与操作 Hub 模型、数据集、Spaces、论文及 Jobs。"
+        },
+        "ja": {
+          "name": "Hugging Face MCP Server",
+          "summary": "Hugging Face Hub のモデル・データセット・Spaces・論文・Jobs に接続する公式 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Hugging Face MCP Server",
+          "summary": "Hugging Face Hub의 모델, 데이터셋, Spaces, 논문 및 Jobs를 연동하는 공식 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "elasticsearch-mcp-server",
+      "name": "Elasticsearch / OpenSearch MCP Server",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/elasticsearch-mcp-server",
+      "summary": "FastMCP server for Elasticsearch (7.x-9.x) and OpenSearch search, indexing, alias, analyzer, and cluster operations.",
+      "tags": [
+        "elasticsearch",
+        "opensearch",
+        "search-engine",
+        "database",
+        "fastmcp"
+      ],
+      "upstream_url": "https://github.com/cr7258/elasticsearch-mcp-server",
+      "upstream_repo": "cr7258/elasticsearch-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "893fa137d90ec0c67f6f9b43490d4275577517bb",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 324,
+        "pushed_at": "2026-11-11T14:34:11Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.1.9"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "PASS: Clean Python FastMCP server for Elasticsearch/OpenSearch (v2.1.9); single high finding is a companion Spring AI example gradle-wrapper.jar."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Elasticsearch / OpenSearch MCP Server",
+          "summary": "支持 Elasticsearch（7.x–9.x）与 OpenSearch 索引管理、文档检索及集群监控的 Python MCP 服务器。"
+        },
+        "ja": {
+          "name": "Elasticsearch / OpenSearch MCP Server",
+          "summary": "Elasticsearch（7.x–9.x）および OpenSearch のインデックス・ドキュメント検索・クラスター管理を行う Python MCP サーバー。"
+        },
+        "ko": {
+          "name": "Elasticsearch / OpenSearch MCP Server",
+          "summary": "Elasticsearch(7.x–9.x) 및 OpenSearch의 인덱스·문서 검색과 클러스터 관리를 지원하는 Python MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "mcp-neovim-server",
+      "name": "Neovim MCP Server",
+      "kind": "mcp",
+      "category": "ide-editor-automation",
+      "path": "mcps/mcp-neovim-server",
+      "summary": "MCP server connecting LLMs to Neovim via socket for buffer editing, regex search/replace, tabs, and Vim commands.",
+      "tags": [
+        "neovim",
+        "vim",
+        "editor",
+        "ide",
+        "mcp"
+      ],
+      "upstream_url": "https://github.com/bigcodegen/mcp-neovim-server",
+      "upstream_repo": "bigcodegen/mcp-neovim-server",
+      "upstream_path": ".",
+      "pinned_commit": "9076bbb34a08f44a743ad66c78638ef22da58ab0",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 324,
+        "pushed_at": "2025-10-11T22:10:01Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.5.5"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "PASS_WITH_NOTES: Legitimate TypeScript MCP server for Neovim (v0.5.5); prepare hook runs tsc build and optional ALLOW_SHELL_COMMANDS enables ! shell execution."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Neovim MCP Server",
+          "summary": "通过套接字连接 Neovim 会话的 MCP 服务器，支持缓冲区读写、正则替换、窗口管理与 Vim 命令执行。"
+        },
+        "ja": {
+          "name": "Neovim MCP Server",
+          "summary": "ソケット経由で Neovim セッションに接続し、バッファ編集・検索置換・Vim コマンド実行を行う MCP サーバー。"
+        },
+        "ko": {
+          "name": "Neovim MCP Server",
+          "summary": "소켓을 통해 Neovim 세션에 연결하여 버퍼 편집, 검색·치환, Vim 명령 실행을 지원하는 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "burpmcp-ultra",
+      "name": "BurpMCP-Ultra",
+      "kind": "mcp",
+      "category": "penetration-testing",
+      "path": "mcps/burpmcp-ultra",
+      "summary": "Native Kotlin MCP server extension for Burp Suite Pro exposing 149+ authorized web pentesting, fuzzing, and OOB tools.",
+      "tags": [
+        "burp-suite",
+        "pentesting",
+        "web-security",
+        "fuzzer",
+        "kotlin",
+        "mcp"
+      ],
+      "upstream_url": "https://github.com/Cy-S3c/BurpMCP-Ultra",
+      "upstream_repo": "Cy-S3c/BurpMCP-Ultra",
+      "upstream_path": ".",
+      "pinned_commit": "0f1b9afdc079a5b853c2671fe655c0886d74df71",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 322,
+        "pushed_at": "2026-09-28T03:59:31Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "2.3.2"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "PASS_WITH_NOTES: Native Kotlin Burp Suite Pro MCP extension (v2.3.2) with loopback/token/scope controls; single high is standard gradle-wrapper.jar."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "BurpMCP-Ultra",
+          "summary": "面向 Burp Suite Pro 的原生 Kotlin MCP 扩展，提供代理、扫描、模糊测试、JWT/IDOR 与 OOB 等 149 个安全测试工具。"
+        },
+        "ja": {
+          "name": "BurpMCP-Ultra",
+          "summary": "プロキシ・スキャナー・ファザー・JWT/IDOR・Collaborator 等149ツールを備える Burp Suite Pro 向け Kotlin 製 MCP 拡張機能。"
+        },
+        "ko": {
+          "name": "BurpMCP-Ultra",
+          "summary": "프록시·스캐너·퍼저·JWT/IDOR·Collaborator 등 149개 도구를 제공하는 Burp Suite Pro용 Kotlin MCP 확장."
+        }
+      }
+    },
+    {
+      "id": "mcp-git-ingest",
+      "name": "MCP Git Ingest",
+      "kind": "mcp",
+      "category": "git-project-management",
+      "path": "mcps/mcp-git-ingest",
+      "summary": "MCP server that clones Git repositories to inspect directory trees and read repository files with symlink-escape and host-allowlist hardening.",
+      "tags": [
+        "git",
+        "github",
+        "repository-analysis",
+        "fastmcp",
+        "code-ingestion"
+      ],
+      "upstream_url": "https://github.com/adhikasp/mcp-git-ingest",
+      "upstream_repo": "adhikasp/mcp-git-ingest",
+      "upstream_path": ".",
+      "pinned_commit": "f57343ff29f7166ac296887d56aa8f837a54025e",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 315,
+        "pushed_at": "2026-11-10T00:11:26Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "0.1.1"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "PASS_WITH_NOTES: Genuine FastMCP server; README SSH path finding is a false positive, but git_directory_structure skips validate_repo_url."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP Git Ingest",
+          "summary": "通过克隆 Git 仓库来读取目录树与关键文件内容的 MCP 服务器，具备路径防逃逸与主机白名单限制。"
+        },
+        "ja": {
+          "name": "MCP Git Ingest",
+          "summary": "Git リポジトリをクローンしてディレクトリ構造や主要ファイルを取得する MCP サーバー（シンボリックリンク脱出対策およびホスト許可リスト対応）。"
+        },
+        "ko": {
+          "name": "MCP Git Ingest",
+          "summary": "Git 저장소를 클론하여 디렉터리 구조와 주요 파일을 읽어오는 MCP 서버로, 심볼릭 링크 탈출 차단 및 호스트 허용 목록 기능을 지원합니다."
+        }
+      }
+    },
+    {
+      "id": "facebook-ads-library-mcp",
+      "name": "Facebook Ad Library MCP",
+      "kind": "mcp",
+      "category": "digital-marketing-ads",
+      "path": "mcps/facebook-ads-library-mcp",
+      "summary": "Self-hosted MCP server using Crawl4AI and headless Chromium to scrape public Facebook Ad Library listings and creatives without an API token.",
+      "tags": [
+        "facebook-ads",
+        "meta-ad-library",
+        "ad-research",
+        "crawl4ai",
+        "competitive-intelligence"
+      ],
+      "upstream_url": "https://github.com/RamsesAguirre777/facebook-ads-library-mcp",
+      "upstream_repo": "RamsesAguirre777/facebook-ads-library-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "ea3c877855c16fb4594f640634d06f85e414eadb",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 311,
+        "pushed_at": "2026-08-29T15:25:19Z",
+        "fetched_at": "2026-12-02",
+        "package_version": "ea3c8778"
+      },
+      "audit": {
+        "date": "2026-12-02",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "PASS_WITH_NOTES: Genuine FastMCP scraper server; minor caveats around startup stdout print, substring URL check, and unpinned dependencies."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Facebook Ad Library MCP",
+          "summary": "无需 API 令牌，使用 Crawl4AI 与无头 Chromium 抓取公开 Facebook 广告资料库中的广告文案、落地页与创意数据的 MCP 服务器。"
+        },
+        "ja": {
+          "name": "Facebook Ad Library MCP",
+          "summary": "APIトークン不要でCrawl4AIとヘッドレスChromiumを使い、公開Facebook広告ライブラリをスクレイピングして広告クリエイティブや配信データを取得するMCPサーバー。"
+        },
+        "ko": {
+          "name": "Facebook Ad Library MCP",
+          "summary": "API 토큰 없이 Crawl4AI와 헤드리스 Chromium으로 공개 Facebook 광고 라이브러리를 스크래핑해 광고 소재와 랜딩 페이지 정보를 수집하는 MCP 서버입니다."
         }
       }
     }

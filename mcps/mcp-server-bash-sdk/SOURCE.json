@@ -1,0 +1,48 @@
+{
+  "id": "mcp-server-bash-sdk",
+  "name": "MCP Server Bash SDK",
+  "kind": "mcp",
+  "category": "mcp-server-development",
+  "summary": "Pure Bash MCP server SDK and runnable stdio/HTTP servers implementing the stateless 2026-07-28 MCP specification with only jq.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP Server Bash SDK",
+      "summary": "仅依赖 Bash 与 jq 的零重型运行时 MCP（2026-07-28 规范）服务端 SDK 及可运行示例服务器。"
+    },
+    "ja": {
+      "name": "MCP Server Bash SDK",
+      "summary": "Node.jsやPythonランタイム不要で、Bashとjqのみで構築されたMCP（2026-07-28仕様）サーバーSDKおよび実行可能サーバー。"
+    },
+    "ko": {
+      "name": "MCP Server Bash SDK",
+      "summary": "무거운 런타임 없이 순수 Bash와 jq만으로 구현된 MCP(2026-07-28 규격) 서버 SDK 및 실행 가능 예제 서버입니다."
+    }
+  },
+  "tags": [
+    "bash",
+    "shell",
+    "mcp-sdk",
+    "mcp-server",
+    "jq"
+  ],
+  "upstream_url": "https://github.com/muthuishere/mcp-server-bash-sdk",
+  "upstream_repo": "muthuishere/mcp-server-bash-sdk",
+  "upstream_path": ".",
+  "pinned_commit": "059ec6ca45cd11f31cc0cd3a2fa233a0c8743341",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 517,
+    "pushed_at": "2026-09-09T17:19:10Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.3.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Clean pure-Bash MCP SDK and runnable example servers; preflight credential-path hits are defensive path-traversal comments."
+  }
+}

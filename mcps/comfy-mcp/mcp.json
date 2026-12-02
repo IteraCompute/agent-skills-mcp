@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "comfy-mcp": {
+      "command": "uvx",
+      "args": [
+        "comfy-mcp==0.11.0"
+      ],
+      "env": {
+        "COMFY_BIN": "/path/to/comfy",
+        "COMFY_API_KEY": "your-comfy-api-key-optional"
+      }
+    }
+  }
+}

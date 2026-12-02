@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "solidworks": {
+      "command": "python",
+      "args": [
+        "/path/to/mcp-server-solidworks/adapters/claude/server.py"
+      ],
+      "env": {
+        "EXECUTION_BASE_URL": "http://localhost:5000",
+        "EXECUTION_EXE_PATH": "/path/to/mcp-server-solidworks/execution/solidworks/SolidworksExecution/bin/Debug/SolidworksExecution.exe"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "django-mcp-server",
+  "name": "Django MCP Server",
+  "kind": "mcp",
+  "category": "mcp-server-development",
+  "summary": "Django extension exposing ORM models, custom toolsets, and DRF APIs as MCP tools over WSGI/ASGI HTTP or stdio.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Django MCP Server",
+      "summary": "通过 WSGI/ASGI 和 stdio 将 Django 模型与 DRF API 暴露为 MCP 工具的扩展。"
+    },
+    "ja": {
+      "name": "Django MCP Server",
+      "summary": "Django モデルや DRF API を WSGI/ASGI および stdio 経由の MCP ツールとして公開する拡張機能。"
+    },
+    "ko": {
+      "name": "Django MCP Server",
+      "summary": "Django 모델과 DRF API를 WSGI/ASGI 및 stdio 기반 MCP 도구로 노출하는 확장 모듈."
+    }
+  },
+  "tags": [
+    "django",
+    "python",
+    "drf",
+    "streamable-http",
+    "stdio"
+  ],
+  "upstream_url": "https://github.com/gts360/django-mcp-server",
+  "upstream_repo": "gts360/django-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "0599c7d45a242519b6bdb63775bd07228c5f70d6",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 392,
+    "pushed_at": "2026-03-10T10:38:28Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.5.6"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Django app extension that mounts an MCP server (/mcp HTTP or manage.py stdio_server); .gitignore .pypirc finding is benign. Requires Django project setup and auth config for non-public data."
+  }
+}

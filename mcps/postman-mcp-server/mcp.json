@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "postman": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@postman/postman-mcp-server@2.15.0"
+      ],
+      "env": {
+        "POSTMAN_API_KEY": "your_postman_api_key"
+      }
+    }
+  }
+}

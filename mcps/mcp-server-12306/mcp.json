@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "12306": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-12306==0.5.0.post20261123"
+      ]
+    }
+  }
+}

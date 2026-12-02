@@ -1,0 +1,48 @@
+{
+  "id": "nanobanana-mcp-server",
+  "name": "Nano Banana MCP Server",
+  "kind": "mcp",
+  "category": "image-generation-design",
+  "summary": "Gemini-powered MCP server for AI image generation and editing with smart model selection, 4K output, Google Search grounding, and Files API support.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Nano Banana MCP Server",
+      "summary": "基于 Google Gemini 的 AI 图像生成与编辑 MCP 服务器，支持智能模型选择、4K 输出、Google 搜索增强及 Files API 文件管理。"
+    },
+    "ja": {
+      "name": "Nano Banana MCP Server",
+      "summary": "Google Gemini を利用した AI 画像生成・編集 MCP サーバー。スマートモデル選択、4K 出力、Google 検索グラウンディング、Files API に対応。"
+    },
+    "ko": {
+      "name": "Nano Banana MCP Server",
+      "summary": "Google Gemini 기반 AI 이미지 생성 및 편집 MCP 서버로, 스마트 모델 선택, 4K 출력, Google 검색 그라운딩, Files API를 지원합니다."
+    }
+  },
+  "tags": [
+    "gemini",
+    "image-generation",
+    "image-editing",
+    "fastmcp",
+    "4k"
+  ],
+  "upstream_url": "https://github.com/zhongweili/nanobanana-mcp-server",
+  "upstream_repo": "zhongweili/nanobanana-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "f2e4867b40eb842f410b466f3556262bf87efe25",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 408,
+    "pushed_at": "2026-11-20T16:23:03Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.4.7"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 16,
+    "notes": "PASS_WITH_NOTES: Genuine FastMCP image server; critical/high preflight hits are strictly in docs and PyPI maintainer scripts (`build.py`/`upload.py`), not runtime code."
+  }
+}

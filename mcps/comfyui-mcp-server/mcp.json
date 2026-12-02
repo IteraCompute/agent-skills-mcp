@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "comfyui-mcp-server": {
+      "command": "python",
+      "args": [
+        "/path/to/comfyui-mcp-server/server.py",
+        "--stdio"
+      ],
+      "env": {
+        "COMFYUI_URL": "http://127.0.0.1:8188",
+        "COMFY_MCP_WORKFLOW_DIR": "/path/to/comfyui-mcp-server/workflows",
+        "COMFY_MCP_ASSET_TTL_HOURS": "24"
+      }
+    }
+  }
+}

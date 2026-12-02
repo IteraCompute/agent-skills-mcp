@@ -1,0 +1,48 @@
+{
+  "id": "elasticsearch-mcp-server",
+  "name": "Elasticsearch / OpenSearch MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "FastMCP server for Elasticsearch (7.x-9.x) and OpenSearch search, indexing, alias, analyzer, and cluster operations.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Elasticsearch / OpenSearch MCP Server",
+      "summary": "支持 Elasticsearch（7.x–9.x）与 OpenSearch 索引管理、文档检索及集群监控的 Python MCP 服务器。"
+    },
+    "ja": {
+      "name": "Elasticsearch / OpenSearch MCP Server",
+      "summary": "Elasticsearch（7.x–9.x）および OpenSearch のインデックス・ドキュメント検索・クラスター管理を行う Python MCP サーバー。"
+    },
+    "ko": {
+      "name": "Elasticsearch / OpenSearch MCP Server",
+      "summary": "Elasticsearch(7.x–9.x) 및 OpenSearch의 인덱스·문서 검색과 클러스터 관리를 지원하는 Python MCP 서버."
+    }
+  },
+  "tags": [
+    "elasticsearch",
+    "opensearch",
+    "search-engine",
+    "database",
+    "fastmcp"
+  ],
+  "upstream_url": "https://github.com/cr7258/elasticsearch-mcp-server",
+  "upstream_repo": "cr7258/elasticsearch-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "893fa137d90ec0c67f6f9b43490d4275577517bb",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 324,
+    "pushed_at": "2026-11-11T14:34:11Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.1.9"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "PASS: Clean Python FastMCP server for Elasticsearch/OpenSearch (v2.1.9); single high finding is a companion Spring AI example gradle-wrapper.jar."
+  }
+}

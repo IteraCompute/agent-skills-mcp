@@ -1,0 +1,49 @@
+{
+  "id": "whatsapp-mcp",
+  "name": "WhatsApp MCP Server",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "Local WhatsApp MCP server and Go bridge enabling AI assistants to search contacts, read chat history, transcribe voice notes, and send messages or media.",
+  "i18n": {
+    "zh-CN": {
+      "name": "WhatsApp MCP 服务器",
+      "summary": "通过本地 Go 桥接器让 AI 助手搜索联系人、检索聊天记录、转录语音并发送 WhatsApp 消息与媒体文件的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "WhatsApp MCP サーバー",
+      "summary": "連絡先検索、チャット履歴閲覧、音声文字起こし、メッセージ・メディア送信をローカル Go ブリッジ経由で行う WhatsApp 向け MCP サーバー。"
+    },
+    "ko": {
+      "name": "WhatsApp MCP 서버",
+      "summary": "로컬 Go 브리지를 통해 연락처 검색, 채팅 기록 조회, 음성 메시지 전사, 메시지 및 미디어 전송을 지원하는 WhatsApp MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "whatsapp",
+    "messaging",
+    "chat",
+    "voice-transcription",
+    "sqlite"
+  ],
+  "upstream_url": "https://github.com/verygoodplugins/whatsapp-mcp",
+  "upstream_repo": "verygoodplugins/whatsapp-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "26c695714eac2e0227b0dfd29a218edd0cf68e5b",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 354,
+    "pushed_at": "2026-11-20T13:14:10Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.7.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 3,
+    "notes": "PASS: Thoroughly hardened WhatsApp MCP + Go bridge; all 3 high sensitive-credential-path findings are defensive security comments/controls."
+  }
+}

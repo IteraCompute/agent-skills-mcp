@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "plane": {
+      "command": "uvx",
+      "args": [
+        "plane-mcp-server==0.3.7",
+        "stdio"
+      ],
+      "env": {
+        "PLANE_API_KEY": "your-plane-api-key",
+        "PLANE_WORKSPACE_SLUG": "your-workspace-slug",
+        "PLANE_BASE_URL": "https://api.plane.so"
+      }
+    }
+  }
+}

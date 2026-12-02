@@ -1,0 +1,48 @@
+{
+  "id": "mcp-server-12306",
+  "name": "MCP Server 12306",
+  "kind": "mcp",
+  "category": "travel-transportation",
+  "summary": "MCP server for querying China Railway 12306 train tickets, fares, stations, routes, and transfers.",
+  "i18n": {
+    "zh-CN": {
+      "name": "12306 火车票查询 MCP 服务器",
+      "summary": "基于官方 12306 接口的 MCP 服务器，提供余票、票价、车站搜索、经停站与中转换乘查询。"
+    },
+    "ja": {
+      "name": "12306 鉄道チケット MCP サーバー",
+      "summary": "中国鉄路 12306 の残席・運賃・駅検索・停車駅・乗換案内を取得できる MCP サーバー。"
+    },
+    "ko": {
+      "name": "12306 기차표 MCP 서버",
+      "summary": "중국 철도 12306의 잔여 좌석, 운임, 역 검색, 경유역 및 환승 경로를 조회하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "12306",
+    "railway",
+    "tickets",
+    "travel"
+  ],
+  "upstream_url": "https://github.com/drfccv/mcp-server-12306",
+  "upstream_repo": "drfccv/mcp-server-12306",
+  "upstream_path": ".",
+  "pinned_commit": "e13e001d8dd110d26090cadbe9013ac8eda8d7df",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 428,
+    "pushed_at": "2026-11-23T03:51:14Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.5.0.post20261123"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Genuine 12306 rail MCP server; note verify=False TLS setting in ticket_service.py and 0.0.0.0 HTTP default."
+  }
+}

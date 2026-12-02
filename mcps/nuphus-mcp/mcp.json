@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "nuphus-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@nuphus/nuphus-mcp@0.3.4",
+        "--confirm-write"
+      ],
+      "env": {
+        "NUPHUS_MCP_CONFIRM_WRITE": "1",
+        "NUPHUS_MCP_VISION_API_KEY": "your-vision-api-key-optional",
+        "NUPHUS_MCP_VISION_MODEL": "gpt-4o-mini"
+      }
+    }
+  }
+}

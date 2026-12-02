@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "mcp-reddit": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/adhikasp/mcp-reddit.git@5dcae6742a5246a33dee6da2ad77e7b703715491",
+        "mcp-reddit"
+      ],
+      "env": {
+        "REDDIT_CLIENT_ID": "your_reddit_client_id",
+        "REDDIT_CLIENT_SECRET": "your_reddit_client_secret",
+        "REDDIT_REFRESH_TOKEN": "your_reddit_refresh_token"
+      }
+    }
+  }
+}

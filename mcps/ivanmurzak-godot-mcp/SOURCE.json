@@ -1,0 +1,48 @@
+{
+  "id": "ivanmurzak-godot-mcp",
+  "name": "Godot MCP",
+  "kind": "mcp",
+  "category": "game-engine-3d-dev",
+  "summary": "Godot 4.3+ .NET Editor MCP addon and CLI enabling AI agents to query and edit scenes, run RQL, compile C#, capture viewports, and inspect runtime logs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Godot MCP",
+      "summary": "适用于 Godot 4.3+ .NET 编辑器的 MCP 插件与 CLI，支持 AI 代理通过 RQL 查询和修改场景节点、编写编译脚本并截取视口画面。"
+    },
+    "ja": {
+      "name": "Godot MCP",
+      "summary": "Godot 4.3+ .NET エディタ向け MCP アドオンおよび CLI。RQL によるシーン・ノード操作、GDScript/C# 編集とビルド、ビューポート撮影、ランタイムログ検証が可能です。"
+    },
+    "ko": {
+      "name": "Godot MCP",
+      "summary": "Godot 4.3+ .NET 에디터용 MCP 애드온 및 CLI로, AI 에이전트가 RQL로 씬과 노드를 조회·편집하고 C# 빌드 및 뷰포트 스크린샷을 수행하도록 지원합니다."
+    }
+  },
+  "tags": [
+    "godot",
+    "game-engine",
+    "csharp",
+    "gdscript",
+    "rql"
+  ],
+  "upstream_url": "https://github.com/IvanMurzak/Godot-MCP",
+  "upstream_repo": "IvanMurzak/Godot-MCP",
+  "upstream_path": ".",
+  "pinned_commit": "422e70b46bec4972543e1955394d2ac4ac452352",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 395,
+    "pushed_at": "2026-12-02T04:12:00Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.45.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 253,
+    "notes": "Genuine Godot 4.3+ .NET MCP addon/CLI v0.45.1; preflight hits are benign (comment in Runtime.cs, Farsi RTL/ZWNJ Unicode marks, CI script); note default ai-game.dev cloud relay and C# exec."
+  }
+}

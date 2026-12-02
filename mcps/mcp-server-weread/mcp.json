@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mcp-server-weread": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-server-weread@0.2.2"
+      ],
+      "env": {
+        "WEREAD_COOKIE": "YOUR_WEREAD_COOKIE"
+      }
+    }
+  }
+}

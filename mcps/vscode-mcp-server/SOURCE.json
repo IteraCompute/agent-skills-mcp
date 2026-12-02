@@ -1,0 +1,48 @@
+{
+  "id": "vscode-mcp-server",
+  "name": "VS Code MCP Server",
+  "kind": "mcp",
+  "category": "ide-code-editor",
+  "summary": "VS Code extension exposing workspace file operations, code editing, diagnostics, symbol search, and integrated terminal commands over Streamable HTTP MCP.",
+  "i18n": {
+    "zh-CN": {
+      "name": "VS Code MCP 服务器",
+      "summary": "通过 Streamable HTTP MCP 暴露工作区文件操作、代码编辑、诊断信息、符号检索与集成终端执行能力的 VS Code 扩展。"
+    },
+    "ja": {
+      "name": "VS Code MCP サーバー",
+      "summary": "Streamable HTTP MCP 経由でワークスペースのファイル操作、コード編集、診断情報、シンボル検索、統合ターミナル実行を提供する VS Code 拡張機能です。"
+    },
+    "ko": {
+      "name": "VS Code MCP 서버",
+      "summary": "Streamable HTTP MCP를 통해 작업 영역 파일 조작, 코드 편집, 진단, 심볼 검색 및 통합 터미널 명령 실행을 제공하는 VS Code 확장입니다."
+    }
+  },
+  "tags": [
+    "vscode",
+    "ide",
+    "lsp-symbols",
+    "diagnostics",
+    "streamable-http"
+  ],
+  "upstream_url": "https://github.com/juehang/vscode-mcp-server",
+  "upstream_repo": "juehang/vscode-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "4f5162f4881ec02d03c65cd1ff029ae70fc468dc",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 396,
+    "pushed_at": "2026-01-07T15:40:49Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.4.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean VS Code extension MCP server v0.4.0 (0 preflight hits); PASS_WITH_NOTES because local HTTP server has no auth and permits terminal shell execution when enabled."
+  }
+}

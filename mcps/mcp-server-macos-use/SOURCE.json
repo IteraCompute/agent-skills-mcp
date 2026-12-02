@@ -1,0 +1,49 @@
+{
+  "id": "mcp-server-macos-use",
+  "name": "mcp-server-macos-use",
+  "kind": "mcp",
+  "category": "desktop-gui-automation",
+  "summary": "Native Swift MCP server for macOS GUI automation via Accessibility APIs, supporting app launch, clicks, typing, and scrolling.",
+  "i18n": {
+    "zh-CN": {
+      "name": "macOS Use MCP 服务器",
+      "summary": "基于 Swift 与 Apple 辅助功能 API 的 macOS 桌面自动化 MCP 服务器，支持打开应用、点击、输入、滚动与界面树遍历。"
+    },
+    "ja": {
+      "name": "macOS Use MCP サーバー",
+      "summary": "Apple Accessibility APIを用いてmacOSアプリ起動、クリック、入力、スクロール、画面要素取得を行うSwift製MCPサーバー。"
+    },
+    "ko": {
+      "name": "macOS Use MCP 서버",
+      "summary": "Apple 손쉬운 사용(Accessibility) API를 통해 macOS 앱 실행, 클릭, 텍스트 입력, 스크롤 및 UI 트리 탐색을 수행하는 Swift MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "macos",
+    "gui-automation",
+    "accessibility",
+    "computer-use",
+    "swift"
+  ],
+  "upstream_url": "https://github.com/mediar-ai/mcp-server-macos-use",
+  "upstream_repo": "mediar-ai/mcp-server-macos-use",
+  "upstream_path": ".",
+  "pinned_commit": "205c8880e8c06fa96a3e3a859e6edca728eb6c47",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 361,
+    "pushed_at": "2026-09-30T11:08:18Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.18"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Legitimate Swift macOS Accessibility MCP server; postinstall compiles local Swift binary. Note BSL 1.1 license in LICENSE vs MIT in package.json, and full macOS GUI control."
+  }
+}

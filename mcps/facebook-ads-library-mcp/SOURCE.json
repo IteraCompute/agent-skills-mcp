@@ -1,0 +1,48 @@
+{
+  "id": "facebook-ads-library-mcp",
+  "name": "Facebook Ad Library MCP",
+  "kind": "mcp",
+  "category": "digital-marketing-ads",
+  "summary": "Self-hosted MCP server using Crawl4AI and headless Chromium to scrape public Facebook Ad Library listings and creatives without an API token.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Facebook Ad Library MCP",
+      "summary": "无需 API 令牌，使用 Crawl4AI 与无头 Chromium 抓取公开 Facebook 广告资料库中的广告文案、落地页与创意数据的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Facebook Ad Library MCP",
+      "summary": "APIトークン不要でCrawl4AIとヘッドレスChromiumを使い、公開Facebook広告ライブラリをスクレイピングして広告クリエイティブや配信データを取得するMCPサーバー。"
+    },
+    "ko": {
+      "name": "Facebook Ad Library MCP",
+      "summary": "API 토큰 없이 Crawl4AI와 헤드리스 Chromium으로 공개 Facebook 광고 라이브러리를 스크래핑해 광고 소재와 랜딩 페이지 정보를 수집하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "facebook-ads",
+    "meta-ad-library",
+    "ad-research",
+    "crawl4ai",
+    "competitive-intelligence"
+  ],
+  "upstream_url": "https://github.com/RamsesAguirre777/facebook-ads-library-mcp",
+  "upstream_repo": "RamsesAguirre777/facebook-ads-library-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "ea3c877855c16fb4594f640634d06f85e414eadb",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 311,
+    "pushed_at": "2026-08-29T15:25:19Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "ea3c8778"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Genuine FastMCP scraper server; minor caveats around startup stdout print, substring URL check, and unpinned dependencies."
+  }
+}

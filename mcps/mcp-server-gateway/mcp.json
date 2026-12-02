@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "mcp-server-gateway-artifactory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@0.1.38",
+        "http://localhost:8090/artifactory/mcp"
+      ]
+    }
+  }
+}

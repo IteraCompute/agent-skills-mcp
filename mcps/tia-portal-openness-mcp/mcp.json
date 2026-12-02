@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tia-portal": {
+      "command": "C:\\path\\to\\TIA_Portal_Openness_MCP\\runtime\\v21\\TiaMcpServer.exe",
+      "args": [
+        "--tia-major-version",
+        "21"
+      ],
+      "env": {
+        "TIA_MCP_READ_ONLY": "0"
+      }
+    }
+  }
+}

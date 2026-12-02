@@ -1,0 +1,49 @@
+{
+  "id": "mcp-google-map",
+  "name": "Google Maps MCP Server",
+  "kind": "mcp",
+  "category": "maps-geospatial",
+  "summary": "MCP server and CLI exposing 18 Google Maps tools for place search, geocoding, routing, weather, air quality, and local SEO.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Google Maps MCP 服务器",
+      "summary": "提供地理编码、地点检索、路径规划、天气与空气质量及本地 SEO 排名追踪等 18 项 Google Maps 工具的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Google Maps MCP サーバー",
+      "summary": "ジオコーディング、場所検索、ルート案内、天気・大気質、ローカルSEO順位追跡など18種類のGoogle Mapsツールを提供するMCPサーバー。"
+    },
+    "ko": {
+      "name": "Google Maps MCP 서버",
+      "summary": "지오코딩, 장소 검색, 경로 안내, 날씨/대기질 조회, 로컬 SEO 순위 추적 등 18가지 Google Maps 도구를 제공하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "google-maps",
+    "geocoding",
+    "geospatial",
+    "routing",
+    "places",
+    "mcp-server"
+  ],
+  "upstream_url": "https://github.com/cablate/mcp-google-map",
+  "upstream_repo": "cablate/mcp-google-map",
+  "upstream_path": ".",
+  "pinned_commit": "47248eadd98c70daea4a2cbbe6493ecc41ebe2c8",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 506,
+    "pushed_at": "2026-10-22T07:11:22Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.0.69"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Clean, well-structured Google Maps MCP server and CLI; preflight findings are .dockerignore and test-only child_process calls."
+  }
+}

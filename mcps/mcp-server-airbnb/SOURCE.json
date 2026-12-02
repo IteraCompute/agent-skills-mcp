@@ -1,0 +1,48 @@
+{
+  "id": "mcp-server-airbnb",
+  "name": "Airbnb Search MCP Server",
+  "kind": "mcp",
+  "category": "travel-transportation",
+  "summary": "MCP server for searching Airbnb listings and retrieving property details, amenities, and pricing with robots.txt compliance.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Airbnb 搜索与房源详情 MCP 服务器",
+      "summary": "用于搜索 Airbnb 房源并获取详细设施与价格信息的 MCP 服务器，默认遵循 robots.txt 规范。"
+    },
+    "ja": {
+      "name": "Airbnb 検索・物件詳細 MCP サーバー",
+      "summary": "Airbnbの宿泊施設検索や詳細・設備・料金情報を取得できる、robots.txt準拠のMCPサーバー。"
+    },
+    "ko": {
+      "name": "Airbnb 검색 및 숙소 상세 MCP 서버",
+      "summary": "robots.txt 준수 하에 Airbnb 숙소 검색 및 상세 정보, 편의시설, 요금을 조회하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "airbnb",
+    "travel",
+    "lodging",
+    "search",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/openbnb-org/mcp-server-airbnb",
+  "upstream_repo": "openbnb-org/mcp-server-airbnb",
+  "upstream_path": ".",
+  "pinned_commit": "d5a8f18f5978b0a33dea4b3ec130c389bad845cc",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 569,
+    "pushed_at": "2026-08-06T05:21:57Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.3.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Clean MIT-licensed Node/TypeScript MCP server. Benign prepare build hook and test-only spawn calls; respects robots.txt by default."
+  }
+}

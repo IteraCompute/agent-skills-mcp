@@ -1,0 +1,49 @@
+{
+  "id": "mcp-server-odoo",
+  "name": "Odoo ERP MCP Server",
+  "kind": "mcp",
+  "category": "crm-sales-ops",
+  "summary": "MCP server for Odoo ERP enabling record search, CRUD, server-side aggregation, attachments, and workflow actions.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Odoo ERP MCP 服务器",
+      "summary": "对接 Odoo ERP 系统的 MCP 服务器，支持记录检索、创建更新、服务端聚合与业务流程操作。"
+    },
+    "ja": {
+      "name": "Odoo ERP MCP サーバー",
+      "summary": "Odoo ERP と連携し、レコード検索・作成・更新・集計や業務ワークフローを実行する MCP サーバー。"
+    },
+    "ko": {
+      "name": "Odoo ERP MCP 서버",
+      "summary": "Odoo ERP와 연동해 레코드 조회·생성·수정·집계 및 비즈니스 워크플로우를 실행하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "odoo",
+    "erp",
+    "crm",
+    "xmlrpc",
+    "invoicing"
+  ],
+  "upstream_url": "https://github.com/ivnvxd/mcp-server-odoo",
+  "upstream_repo": "ivnvxd/mcp-server-odoo",
+  "upstream_path": ".",
+  "pinned_commit": "64b52df7ae3bb13cd6e07bebaf36913a1141ac48",
+  "license_spdx": "MPL-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 423,
+    "pushed_at": "2026-11-29T08:23:25Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.9.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Odoo ERP MCP server; preflight findings are README uv install text and test-harness os.environ usage."
+  }
+}

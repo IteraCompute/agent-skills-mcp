@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "facebook-ads": {
+      "command": "/path/to/facebook-ads-library-mcp/venv/bin/python",
+      "args": [
+        "/path/to/facebook-ads-library-mcp/facebook_ads_mcp_complete.py"
+      ]
+    }
+  }
+}

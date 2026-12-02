@@ -1,0 +1,49 @@
+{
+  "id": "graphlit-mcp-server",
+  "name": "Graphlit MCP Server",
+  "kind": "mcp",
+  "category": "agent-memory-context",
+  "summary": "Official Graphlit MCP server for ingesting Slack, Discord, Notion, Drive, and repo data into a RAG-ready knowledge base.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Graphlit MCP 服务器",
+      "summary": "官方 Graphlit MCP 服务器，可将 Slack、Discord、Notion、云盘、网页与代码库接入支持 RAG 与知识图谱检索的知识库。"
+    },
+    "ja": {
+      "name": "Graphlit MCP サーバー",
+      "summary": "Slack、Discord、Notion、Google Drive、Web、リポジトリ等をRAG対応ナレッジベースへ取り込み検索する公式Graphlit MCPサーバー。"
+    },
+    "ko": {
+      "name": "Graphlit MCP 서버",
+      "summary": "Slack, Discord, Notion, Google Drive, 웹, 리포지토리 데이터를 RAG 기반 지식 베이스로 수집·검색하는 공식 Graphlit MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "rag",
+    "knowledge-graph",
+    "ingestion",
+    "memory",
+    "search"
+  ],
+  "upstream_url": "https://github.com/graphlit/graphlit-mcp-server",
+  "upstream_repo": "graphlit/graphlit-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "1b94b887ba1692f7226ebc306b9ab7a02ce8b0f4",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 377,
+    "pushed_at": "2026-01-12T19:10:52Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean TypeScript MCP server (@modelcontextprotocol/sdk) for Graphlit RAG/knowledge platform; 0 preflight findings; requires Graphlit API credentials."
+  }
+}

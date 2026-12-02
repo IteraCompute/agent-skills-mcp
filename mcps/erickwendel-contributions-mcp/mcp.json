@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "erickwendel-contributions": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@erickwendel/contributions-mcp@1.1.4"
+      ]
+    }
+  }
+}

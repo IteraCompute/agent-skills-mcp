@@ -1196,6 +1196,329 @@
         "ja": "顧客関係管理（CRM）、営業パイプライン、リード、連絡先、アカウント、請求書発行、およびキャンペーン運用。",
         "ko": "고객 관계 관리(CRM), 영업 파이프라인, 리드, 연락처, 계정, 청구서 발행 및 캠페인 운영 워크플로."
       }
+    },
+    {
+      "id": "health-fitness-tracking",
+      "icon": "hear",
+      "order": 710,
+      "names": {
+        "en": "Health, Fitness & Biometrics",
+        "zh-CN": "健康、运动与生物数据",
+        "ja": "健康・フィットネス・生体データ",
+        "ko": "건강·피트니스·생체 데이터"
+      },
+      "descriptions": {
+        "en": "Personal health metrics, Apple Health/wearable exports, sleep, workout, nutrition, and biometric analytics tools.",
+        "zh-CN": "个人健康指标、Apple Health 与可穿戴设备导出数据、睡眠、运动及生物特征分析工具。",
+        "ja": "個人の健康指標、Apple Health・ウェアラブルデータ、睡眠・ワークアウト・栄養・生体データ分析ツール。",
+        "ko": "개인 건강 지표, Apple Health·웨어러블 내보내기, 수면·운동·영양·생체 데이터 분석 도구."
+      }
+    },
+    {
+      "id": "secops-threat-intelligence",
+      "icon": "shie",
+      "order": 720,
+      "names": {
+        "en": "SecOps & Threat Intelligence",
+        "zh-CN": "安全运营与威胁情报",
+        "ja": "SecOps・脅威インテリジェンス",
+        "ko": "SecOps 및 위협 인텔리전스"
+      },
+      "descriptions": {
+        "en": "Security operations centers (SIEM/SOAR), cloud security posture management, alert triage, and cyber threat intelligence integrations.",
+        "zh-CN": "安全运营中心（SIEM/SOAR）、云安全态势管理、告警研判与网络威胁情报集成。",
+        "ja": "セキュリティ運用センター（SIEM/SOAR）、クラウドセキュリティ態勢管理、アラートトリアージ、サイバー脅威インテリジェンス連携。",
+        "ko": "보안 운영 센터(SIEM/SOAR), 클라우드 보안 태세 관리, 경보 트리아지 및 사이버 위협 인텔리전스 연동입니다."
+      }
+    },
+    {
+      "id": "workflow-automation",
+      "icon": "work",
+      "order": 730,
+      "names": {
+        "en": "Workflow Automation & iPaaS",
+        "zh-CN": "工作流自动化与 iPaaS",
+        "ja": "ワークフロー自動化・iPaaS",
+        "ko": "워크플로 자동화 및 iPaaS"
+      },
+      "descriptions": {
+        "en": "No-code and low-code workflow automation platforms, iPaaS connectors, triggers, and automated task pipelines.",
+        "zh-CN": "无代码/低代码工作流自动化平台、iPaaS 连接器、触发器与自动化任务流水线。",
+        "ja": "ノーコード・ローコードのワークフロー自動化プラットフォーム、iPaaS コネクタ、トリガー、自動タスクパイプライン。",
+        "ko": "노코드/로우코드 워크플로 자동화 플랫폼, iPaaS 커넥터, 트리거 및 자동화 작업 파이프라인입니다."
+      }
+    },
+    {
+      "id": "code-search-intelligence",
+      "icon": "code",
+      "order": 740,
+      "names": {
+        "en": "Code Search & Intelligence",
+        "zh-CN": "代码搜索与智能分析",
+        "ja": "コード検索・コードインテリジェンス",
+        "ko": "코드 검색 및 인텔리전스"
+      },
+      "descriptions": {
+        "en": "Semantic code search, AST structural code querying, symbol dependency graphs, and codebase intelligence tools for developers and AI agents.",
+        "zh-CN": "语义代码搜索、AST 结构化查询、符号依赖图谱与面向开发者及 AI 智能体的代码库智能分析工具。",
+        "ja": "セマンティックコード検索、AST 構造クエリ、シンボル依存グラフ、開発者・AI エージェント向けコードベース解析ツール。",
+        "ko": "시맨틱 코드 검색, AST 구조 쿼리, 심볼 의존성 그래프 및 개발자·AI 에이전트용 코드베이스 인텔리전스 도구입니다."
+      }
+    },
+    {
+      "id": "maps-geospatial",
+      "icon": "map-",
+      "order": 750,
+      "names": {
+        "en": "Maps & Geospatial",
+        "zh-CN": "地图与地理空间",
+        "ja": "地図・地理空間",
+        "ko": "지도 및 지리공간"
+      },
+      "descriptions": {
+        "en": "Geocoding, place search, routing, elevation, timezone, air quality, and geospatial location services.",
+        "zh-CN": "地理编码、地点检索、路径规划、海拔、时区、空气质量及地理空间位置服务。",
+        "ja": "ジオコーディング、場所検索、ルート案内、標高、タイムゾーン、大気質、地理空間ロケーションサービス。",
+        "ko": "지오코딩, 장소 검색, 경로 안내, 고도, 시간대, 대기질 및 지리공간 위치 서비스."
+      }
+    },
+    {
+      "id": "industrial-automation-plc",
+      "icon": "cpu",
+      "order": 760,
+      "names": {
+        "en": "Industrial Automation & PLC",
+        "zh-CN": "工业自动化与 PLC",
+        "ja": "産業オートメーション・PLC",
+        "ko": "산업 자동화 및 PLC"
+      },
+      "descriptions": {
+        "en": "Industrial automation, PLC/SCADA programming, HMI engineering, and fieldbus/OPC UA control tools such as Siemens TIA Portal.",
+        "zh-CN": "工业自动化、PLC/SCADA 编程、HMI 组态工程及现场总线/OPC UA 控制工具（如西门子 TIA Portal）。",
+        "ja": "産業オートメーション、PLC/SCADA プログラミング、HMI エンジニアリング、およびフィールドバス/OPC UA 制御ツール。",
+        "ko": "산업 자동화, PLC/SCADA 프로그래밍, HMI 엔지니어링 및 필드버스/OPC UA 제어 도구입니다."
+      }
+    },
+    {
+      "id": "accounting-bookkeeping",
+      "icon": "rece",
+      "order": 770,
+      "names": {
+        "en": "Accounting & Bookkeeping",
+        "zh-CN": "会计与财务记账",
+        "ja": "会計・簿記",
+        "ko": "회계 및 부기"
+      },
+      "descriptions": {
+        "en": "Accounting, bookkeeping, invoicing, expense tracking, general ledger, and financial reporting integrations.",
+        "zh-CN": "会计记账、发票账单、费用管理、总账核算与财务报表集成工具。",
+        "ja": "会計、簿記、請求書発行、経費管理、総勘定元帳、財務レポート連携のためのツール。",
+        "ko": "회계, 부기, 청구서 발행, 비용 추적, 총계정원장 및 재무 보고 연동을 위한 도구."
+      }
+    },
+    {
+      "id": "personal-finance-budgeting",
+      "icon": "wall",
+      "order": 780,
+      "names": {
+        "en": "Personal Finance & Budgeting",
+        "zh-CN": "个人理财与预算管理",
+        "ja": "個人財務・家計管理",
+        "ko": "개인 재무 및 예산 관리"
+      },
+      "descriptions": {
+        "en": "Personal banking, household budgeting, expense tracking, net worth, and personal wealth management tools.",
+        "zh-CN": "个人银行账户、家庭预算、收支追踪、净资产统计与个人理财管理工具。",
+        "ja": "個人向け銀行口座・家計簿・支出管理・資産追跡およびパーソナルファイナンス関連ツール。",
+        "ko": "개인 은행 계좌, 가계부 예산, 지출 추적, 순자산 및 개인 자산 관리 도구입니다."
+      }
+    },
+    {
+      "id": "sms-phone-verification",
+      "icon": "smar",
+      "order": 790,
+      "names": {
+        "en": "SMS & Phone Verification",
+        "zh-CN": "短信接码与号码验证",
+        "ja": "SMS・電話番号認証",
+        "ko": "SMS 및 전화번호 인증"
+      },
+      "descriptions": {
+        "en": "Virtual phone number rental, SMS OTP verification code retrieval, and two-factor authentication utilities.",
+        "zh-CN": "虚拟手机号码租用、短信 OTP 验证码接收与双因素认证工具。",
+        "ja": "仮想電話番号の取得、SMS 認証コード（OTP）受信、および二要素認証ユーティリティ。",
+        "ko": "가상 전화번호 임대, SMS OTP 인증 코드 수신 및 2단계 인증 유틸리티입니다."
+      }
+    },
+    {
+      "id": "desktop-gui-automation",
+      "icon": "moni",
+      "order": 800,
+      "names": {
+        "en": "Desktop & GUI Automation",
+        "zh-CN": "桌面与 GUI 自动化",
+        "ja": "デスクトップ・GUI 自動化",
+        "ko": "데스크톱 및 GUI 자동화"
+      },
+      "descriptions": {
+        "en": "OS-level computer use, screen capture, accessibility tree inspection, OCR, and mouse/keyboard GUI automation across desktop applications.",
+        "zh-CN": "跨桌面应用的系统级计算机操控、屏幕截图、无障碍树读取、OCR 识别与鼠标键盘 GUI 自动化。",
+        "ja": "デスクトップアプリ全体を対象とした OS レベルの画面操作、スクリーンショット、アクセシビリティツリー解析、OCR、マウス・キーボード GUI 自動化。",
+        "ko": "데스크톱 애플리케이션 전반을 대상으로 하는 OS 수준 컴퓨터 제어, 화면 캡처, 접근성 트리 분석, OCR 및 마우스·키보드 GUI 자동화."
+      }
+    },
+    {
+      "id": "health-fitness-sports",
+      "icon": "acti",
+      "order": 810,
+      "names": {
+        "en": "Health, Fitness & Sports",
+        "zh-CN": "健康运动与体能训练",
+        "ja": "ヘルス・フィットネス・スポーツ",
+        "ko": "건강·피트니스·스포츠"
+      },
+      "descriptions": {
+        "en": "Athletic training logs, endurance sports telemetry, fitness tracking, workouts, and personal health/wellness APIs.",
+        "zh-CN": "运动训练记录、耐力运动遥测、体能健身追踪、训练计划与个人健康数据接口。",
+        "ja": "トレーニング記録、持久系スポーツのテレメトリ、フィットネス管理、ワークアウトおよびウェルネス API 連携。",
+        "ko": "운동 훈련 기록, 지구력 스포츠 텔레메트리, 피트니스 추적, 워크아웃 및 개인 웰니스 API 연동."
+      }
+    },
+    {
+      "id": "ide-code-editor",
+      "icon": "code",
+      "order": 820,
+      "names": {
+        "en": "IDE & Code Editor Integration",
+        "zh-CN": "IDE 与代码编辑器集成",
+        "ja": "IDE・コードエディタ連携",
+        "ko": "IDE 및 코드 편집기 연동"
+      },
+      "descriptions": {
+        "en": "IDE extensions and code editor integrations exposing workspace diagnostics, AST/LSP symbols, refactoring, and editor automation.",
+        "zh-CN": "提供工作区诊断、LSP 符号检索、重构与编辑器自动化能力的 IDE 扩展与代码编辑器集成工具。",
+        "ja": "ワークスペースの診断、LSP シンボル、リファクタリング、エディタ自動化を公開する IDE 拡張およびコードエディタ連携。",
+        "ko": "작업 영역 진단, LSP 심볼, 리팩토링 및 편집기 자동화를 제공하는 IDE 확장 및 코드 편집기 연동."
+      }
+    },
+    {
+      "id": "blockchain-web3",
+      "icon": "bloc",
+      "order": 830,
+      "names": {
+        "en": "Blockchain & Web3",
+        "zh-CN": "区块链与 Web3",
+        "ja": "ブロックチェーン・Web3",
+        "ko": "블록체인 & Web3"
+      },
+      "descriptions": {
+        "en": "EVM and multi-chain RPC querying, smart contract ABI interaction, token/NFT transfers, and on-chain wallet operations.",
+        "zh-CN": "EVM 及多链 RPC 查询、智能合约 ABI 交互、代币/NFT 转账与链上钱包操作。",
+        "ja": "EVM およびマルチチェーンの RPC 照会、スマートコントラクト ABI 操作、トークン/NFT 転送、オンチェーンウォレット操作。",
+        "ko": "EVM 및 멀티체인 RPC 조회, 스마트 컨트랙트 ABI 상호작용, 토큰/NFT 전송, 온체인 지갑 작업."
+      }
+    },
+    {
+      "id": "codebase-search-indexing",
+      "icon": "file",
+      "order": 840,
+      "names": {
+        "en": "Codebase Search & Indexing",
+        "zh-CN": "代码库检索与索引",
+        "ja": "コードベース検索・インデックス",
+        "ko": "코드베이스 검색 및 인덱싱"
+      },
+      "descriptions": {
+        "en": "Semantic codebase indexing, code search, symbol retrieval, and repository context MCP servers and skills.",
+        "zh-CN": "面向代码库增量索引、语义代码检索、符号查找与仓库上下文理解的工具。",
+        "ja": "コードベースのセマンティックインデックス、コード検索、シンボル取得、リポジトリコンテキスト管理向けのツール。",
+        "ko": "코드베이스 시맨틱 인덱싱, 코드 검색, 심볼 조회 및 저장소 컨텍스트 탐색을 위한 도구입니다."
+      }
+    },
+    {
+      "id": "desktop-os-automation",
+      "icon": "work",
+      "order": 850,
+      "names": {
+        "en": "Desktop & OS Automation",
+        "zh-CN": "桌面与系统自动化",
+        "ja": "デスクトップ・OS 自動化",
+        "ko": "데스크톱 및 OS 자동화"
+      },
+      "descriptions": {
+        "en": "Local desktop operating system workflow automation, shortcuts, window management, and GUI/OS scripting tools.",
+        "zh-CN": "面向桌面操作系统本地工作流自动化、快捷指令、窗口控制与系统脚本联动工具。",
+        "ja": "デスクトップ OS のローカルワークフロー自動化、ショートカット実行、ウィンドウ操作、OS スクリプト連携ツール。",
+        "ko": "데스크톱 OS 로컬 워크플로 자동화, 단축어 실행, 창 관리 및 OS 스크립팅 도구입니다."
+      }
+    },
+    {
+      "id": "desktop-computer-use",
+      "icon": "moni",
+      "order": 860,
+      "names": {
+        "en": "Desktop & Computer-Use Automation",
+        "zh-CN": "桌面与计算机操作自动化",
+        "ja": "デスクトップ・コンピュータ操作自動化",
+        "ko": "데스크톱 및 컴퓨터 제어 자동화"
+      },
+      "descriptions": {
+        "en": "Desktop GUI automation, computer-use agents, accessibility tree control, screen OCR, and OS-level input/window orchestration.",
+        "zh-CN": "桌面 GUI 自动化、Computer-Use 智能体、无障碍树语义控制、屏幕 OCR 与操作系统级键鼠及窗口编排。",
+        "ja": "デスクトップ GUI 自動化、コンピュータ操作エージェント、アクセシビリティツリー制御、画面 OCR、OS レベルの入力・ウィンドウ制御。",
+        "ko": "데스크톱 GUI 자동화, 컴퓨터 사용 에이전트, 접근성 트리 제어, 화면 OCR 및 OS 수준 입력·창 제어."
+      }
+    },
+    {
+      "id": "api-integration-testing",
+      "icon": "flas",
+      "order": 870,
+      "names": {
+        "en": "API Integration & Testing",
+        "zh-CN": "API 集成与测试",
+        "ja": "API 統合・テスト",
+        "ko": "API 통합 및 테스트"
+      },
+      "descriptions": {
+        "en": "API collection management, OpenAPI/REST/GraphQL request execution, contract validation, and automated API integration testing.",
+        "zh-CN": "API 集合管理、OpenAPI/REST/GraphQL 请求调试、契约校验与自动化 API 集成测试。",
+        "ja": "API コレクション管理、OpenAPI/REST/GraphQL リクエスト実行、コントラクト検証、および自動 API 結合テスト。",
+        "ko": "API 컬렉션 관리, OpenAPI/REST/GraphQL 요청 실행, 계약 검증 및 자동화 API 통합 테스트."
+      }
+    },
+    {
+      "id": "secrets-password-management",
+      "icon": "key-",
+      "order": 880,
+      "names": {
+        "en": "Secrets & Password Management",
+        "zh-CN": "密钥与密码管理",
+        "ja": "シークレット・パスワード管理",
+        "ko": "시크릿 및 비밀번호 관리"
+      },
+      "descriptions": {
+        "en": "Password managers, encrypted vaults, secrets lifecycle management, TOTP/credential retrieval, and organization access administration.",
+        "zh-CN": "密码管理器、加密凭据库、密钥生命周期管理、TOTP 与凭据检索及企业组织访问控制管理。",
+        "ja": "パスワードマネージャー、暗号化ボルト、シークレット管理、TOTP/認証情報取得、および組織アクセス管理。",
+        "ko": "비밀번호 관리자, 암호화 볼트, 시크릿 수명 주기 관리, TOTP/자격 증명 조회 및 조직 접근 관리."
+      }
+    },
+    {
+      "id": "ide-editor-automation",
+      "icon": "code",
+      "order": 890,
+      "names": {
+        "en": "IDE & Code Editor Automation",
+        "zh-CN": "IDE 与代码编辑器自动化",
+        "ja": "IDE・コードエディタ自動化",
+        "ko": "IDE 및 코드 에디터 자동화"
+      },
+      "descriptions": {
+        "en": "MCP servers and skills that control IDEs, code editors, buffers, tabs, and editor workflows such as Neovim, VS Code, or JetBrains.",
+        "zh-CN": "用于控制 Neovim、VS Code、JetBrains 等 IDE 与代码编辑器缓冲区、标签页及编辑工作流的 MCP 服务器与技能。",
+        "ja": "Neovim、VS Code、JetBrains などの IDE やコードエディタのバッファ、タブ、編集ワークフローを制御する MCP サーバーおよびスキル。",
+        "ko": "Neovim, VS Code, JetBrains 등 IDE 및 코드 에디터의 버퍼, 탭, 편집 워크플로를 제어하는 MCP 서버와 스킬."
+      }
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "id": "puppeteer-mcp-server",
+  "name": "Puppeteer MCP Server",
+  "kind": "mcp",
+  "category": "browser-automation",
+  "summary": "Puppeteer-based MCP server for browser automation, screenshots, DOM interaction, JS evaluation, and active Chrome tab attachment.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Puppeteer MCP 服务器",
+      "summary": "基于 Puppeteer 的浏览器自动化 MCP 服务器，支持新建浏览器或连接现有 Chrome 标签页执行导航、点击、填表、截图及 JS 求值。"
+    },
+    "ja": {
+      "name": "Puppeteer MCP サーバー",
+      "summary": "Puppeteerを用いて新規ブラウザや既存のChromeタブを操作し、遷移・クリック・入力・スクリーンショット・JS実行を行うMCPサーバー。"
+    },
+    "ko": {
+      "name": "Puppeteer MCP 서버",
+      "summary": "Puppeteer를 통해 새 브라우저나 실행 중인 Chrome 탭에 연결해 탐색, 클릭, 입력, 스크린샷 및 JS 실행을 수행하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "puppeteer",
+    "browser-automation",
+    "chrome",
+    "screenshots",
+    "mcp-server"
+  ],
+  "upstream_url": "https://github.com/merajmehrabi/puppeteer-mcp-server",
+  "upstream_repo": "merajmehrabi/puppeteer-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "41d656953cba033d6d993ccca589be72c2e1db3f",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 492,
+    "pushed_at": "2025-03-14T00:12:50Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.7.2"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Functional Puppeteer browser-automation MCP server; note --disable-web-security browser flags and JS evaluation capabilities."
+  }
+}

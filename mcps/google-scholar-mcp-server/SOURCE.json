@@ -1,0 +1,48 @@
+{
+  "id": "google-scholar-mcp-server",
+  "name": "Google Scholar MCP Server",
+  "kind": "mcp",
+  "category": "academic-research-papers",
+  "summary": "MCP server for searching Google Scholar papers, advanced filters, and author citation profiles.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Google Scholar MCP 服务器",
+      "summary": "用于检索 Google Scholar 学术论文、高级条件筛选及作者引用信息的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Google Scholar MCP サーバー",
+      "summary": "Google Scholar の論文検索、詳細フィルタ検索、著者プロフィール取得を行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "Google Scholar MCP 서버",
+      "summary": "Google Scholar 논문 검색, 고급 필터 검색 및 저자 프로필 조회를 지원하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "google-scholar",
+    "academic-research",
+    "papers",
+    "python"
+  ],
+  "upstream_url": "https://github.com/JackKuo666/Google-Scholar-MCP-Server",
+  "upstream_repo": "JackKuo666/Google-Scholar-MCP-Server",
+  "upstream_path": ".",
+  "pinned_commit": "738d60a4d69464731e7c5b3a61767c06ff2cec0d",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 436,
+    "pushed_at": "2025-03-25T06:53:57Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Google Scholar FastMCP server; note missing LICENSE, README entrypoint mismatch, and direct HTML scraping."
+  }
+}

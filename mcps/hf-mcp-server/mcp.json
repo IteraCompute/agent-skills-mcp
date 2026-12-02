@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "hf-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@llmindset/hf-mcp-server@0.5.3"
+      ],
+      "env": {
+        "DEFAULT_HF_TOKEN": "<YOUR_HF_TOKEN>"
+      }
+    }
+  }
+}

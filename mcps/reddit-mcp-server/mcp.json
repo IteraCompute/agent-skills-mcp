@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "reddit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "reddit-mcp-server@2.0.3"
+      ],
+      "env": {
+        "REDDIT_CLIENT_ID": "your-reddit-client-id",
+        "REDDIT_CLIENT_SECRET": "your-reddit-client-secret",
+        "REDDIT_USERNAME": "your-reddit-username",
+        "REDDIT_PASSWORD": "your-reddit-password",
+        "REDDIT_SAFE_MODE": "standard"
+      }
+    }
+  }
+}

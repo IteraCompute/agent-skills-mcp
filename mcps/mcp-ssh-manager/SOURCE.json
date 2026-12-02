@@ -1,0 +1,48 @@
+{
+  "id": "mcp-ssh-manager",
+  "name": "MCP SSH Manager",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "MCP server for executing commands, transferring files, managing databases, and monitoring servers over SSH with approval gates.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP SSH 管理器",
+      "summary": "支持人工审批、加密凭证库和实时审计日志的 SSH MCP 服务器，可安全执行远程命令与文件传输。"
+    },
+    "ja": {
+      "name": "MCP SSH マネージャー",
+      "summary": "承認ゲート・暗号化ボルト・監査ログ付きでSSH経由のコマンド実行やファイル転送を行えるMCPサーバー。"
+    },
+    "ko": {
+      "name": "MCP SSH 매니저",
+      "summary": "승인 게이트, 암호화 볼트, 감사 로그를 갖추고 SSH로 명령 실행 및 파일 전송을 수행하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "ssh",
+    "sftp",
+    "devops",
+    "server-management",
+    "audit-trail"
+  ],
+  "upstream_url": "https://github.com/bvisible/mcp-ssh-manager",
+  "upstream_repo": "bvisible/mcp-ssh-manager",
+  "upstream_path": ".",
+  "pinned_commit": "8d20f27f724c4acb1c71ba6b8ed36b5f3ad577d5",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 559,
+    "pushed_at": "2026-12-02T05:35:04Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "4.4.5"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 47,
+    "notes": "Genuine SSH MCP server with AES-256-GCM vault & approval gates. Preflight hits are docs/changelog references and ~/.ssh key path configs."
+  }
+}

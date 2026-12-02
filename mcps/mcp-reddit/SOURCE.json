@@ -1,0 +1,48 @@
+{
+  "id": "mcp-reddit",
+  "name": "MCP Reddit Server",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "MCP server for fetching hot Reddit threads, post details, and comment trees via redditwarp.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP Reddit 服务器",
+      "summary": "基于 redditwarp 的 MCP 服务器，用于获取 Reddit 热门帖子、正文详情及评论树。"
+    },
+    "ja": {
+      "name": "MCP Reddit サーバー",
+      "summary": "redditwarp を利用して Reddit の人気スレッド、投稿詳細、コメントツリーを取得する MCP サーバー。"
+    },
+    "ko": {
+      "name": "MCP Reddit 서버",
+      "summary": "redditwarp를 통해 Reddit 인기 스레드, 게시물 상세 내용 및 댓글 트리를 조회하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "reddit",
+    "fastmcp",
+    "social-data",
+    "python"
+  ],
+  "upstream_url": "https://github.com/adhikasp/mcp-reddit",
+  "upstream_repo": "adhikasp/mcp-reddit",
+  "upstream_path": ".",
+  "pinned_commit": "5dcae6742a5246a33dee6da2ad77e7b703715491",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 439,
+    "pushed_at": "2025-05-11T12:18:01Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean FastMCP Reddit reader; optional OAuth env vars; pinned to commit in uvx config."
+  }
+}

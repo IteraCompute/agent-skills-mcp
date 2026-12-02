@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "hass-mcp": {
+      "command": "uvx",
+      "args": [
+        "hass-mcp==0.6.2"
+      ],
+      "env": {
+        "HA_URL": "http://homeassistant.local:8123",
+        "HA_TOKEN": "your-home-assistant-long-lived-token"
+      }
+    }
+  }
+}

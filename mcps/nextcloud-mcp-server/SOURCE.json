@@ -1,0 +1,49 @@
+{
+  "id": "nextcloud-mcp-server",
+  "name": "Nextcloud MCP Server",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "MCP server connecting AI assistants to Nextcloud Notes, Calendar, Contacts, Files, Deck, Mail, and Collectives via 110+ tools.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Nextcloud MCP 服务器",
+      "summary": "连接 Nextcloud 实例的 MCP 服务器，覆盖笔记、日历、联系人、文件、Deck、邮件等 110 余项协作工具。"
+    },
+    "ja": {
+      "name": "Nextcloud MCP サーバー",
+      "summary": "Nextcloud のノート、カレンダー、連絡先、ファイル、Deck、メール等 110 以上のツールを AI に公開する MCP サーバー。"
+    },
+    "ko": {
+      "name": "Nextcloud MCP 서버",
+      "summary": "Nextcloud 노트, 캘린더, 연락처, 파일, Deck, 메일 등 110개 이상의 도구를 AI에 연동하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "nextcloud",
+    "webdav",
+    "caldav",
+    "notes",
+    "workspace"
+  ],
+  "upstream_url": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+  "upstream_repo": "cbcoutinho/nextcloud-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "69bfe39a1054172acefdcdd05902260af1b529bd",
+  "license_spdx": "GPL-family",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 427,
+    "pushed_at": "2026-12-02T06:47:54Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.235.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 4,
+    "notes": "Clean Nextcloud MCP server; all 13 preflight findings are documentation examples, error text, PDF.js WASM, or unit test fixtures."
+  }
+}

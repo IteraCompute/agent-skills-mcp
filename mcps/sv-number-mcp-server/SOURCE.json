@@ -1,0 +1,48 @@
+{
+  "id": "sv-number-mcp-server",
+  "name": "SV Number MCP Server",
+  "kind": "mcp",
+  "category": "sms-phone-verification",
+  "summary": "MCP server for renting virtual SMS verification numbers across 200+ countries and local TOTP.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SV Number MCP 服务器",
+      "summary": "支持 200+ 国家虚拟短信接码、获取验证码及本地计算 TOTP 动态口令的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "SV Number MCP サーバー",
+      "summary": "200 以上の国で仮想 SMS 認証番号を取得し、認証コード受信やローカル TOTP 計算を行う MCP サーバー。"
+    },
+    "ko": {
+      "name": "SV Number MCP 서버",
+      "summary": "200개 이상의 국가에서 가상 SMS 인증 번호를 발급받아 인증 코드를 수신하고 로컬 TOTP를 계산하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "sms",
+    "otp",
+    "totp",
+    "phone-verification"
+  ],
+  "upstream_url": "https://github.com/sv-number/mcp-server",
+  "upstream_repo": "sv-number/mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "a8ac936bf962538d5b2319e7eff25d4c22089089",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 428,
+    "pushed_at": "2026-11-29T11:58:33Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.3"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Legitimate SMS verification MCP server; npm prepare hook is benign tsc build; paid API key in query param."
+  }
+}

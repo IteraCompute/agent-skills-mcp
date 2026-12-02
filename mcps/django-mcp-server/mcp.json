@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "django-mcp-server": {
+      "command": "/path/to/venv/bin/python",
+      "args": [
+        "/path/to/your/django-project/manage.py",
+        "stdio_server"
+      ],
+      "env": {
+        "DJANGO_SETTINGS_MODULE": "your_project.settings"
+      }
+    }
+  }
+}

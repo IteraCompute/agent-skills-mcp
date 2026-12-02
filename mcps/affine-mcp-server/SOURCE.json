@@ -1,0 +1,48 @@
+{
+  "id": "affine-mcp-server",
+  "name": "AFFiNE MCP Server",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "Model Context Protocol server for AFFiNE workspaces, documents, databases, and collaboration APIs over stdio or HTTP, supporting Cloud and self-hosted instances.",
+  "i18n": {
+    "zh-CN": {
+      "name": "AFFiNE MCP 服务器",
+      "summary": "面向 AFFiNE 的 MCP 服务器，支持通过 stdio 或 HTTP 连接 AFFiNE Cloud 与自托管实例的文档、数据库、工作区及协作 API。"
+    },
+    "ja": {
+      "name": "AFFiNE MCP サーバー",
+      "summary": "AFFiNE Cloud やセルフホスト環境に対応し、ワークスペース・ドキュメント・データベース・コラボ API を stdio / HTTP で操作できる公式準拠 MCP サーバーです。"
+    },
+    "ko": {
+      "name": "AFFiNE MCP 서버",
+      "summary": "AFFiNE Cloud 및 자체 호스팅 환경의 워크스페이스, 문서, 데이터베이스, 협업 API를 stdio/HTTP로 연결하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "affine",
+    "knowledge-base",
+    "documents",
+    "collaboration"
+  ],
+  "upstream_url": "https://github.com/DAWNCR0W/affine-mcp-server",
+  "upstream_repo": "DAWNCR0W/affine-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "ab80fd65e8ca582ae637df01fa1da15ea2d20471",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 339,
+    "pushed_at": "2026-11-30T07:15:09Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "3.16.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Clean, well-tested AFFiNE MCP server (v3.16.0) supporting stdio and HTTP transports with strong loopback/SSRF protections; all preflight findings are in test/build scripts."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "doris-mcp-server",
+  "name": "Apache Doris MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Official read-only Apache Doris MCP server exposing catalog, bounded SQL query, cluster, pipeline, and governance tools.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Apache Doris MCP 服务器",
+      "summary": "Apache Doris 官方只读 MCP 服务器，提供目录浏览、受限 SQL 查询与诊断、集群监控、数据湖与治理工具。"
+    },
+    "ja": {
+      "name": "Apache Doris MCP サーバー",
+      "summary": "Apache Doris公式の読み取り専用MCPサーバー。カタログ探索、クエリ診断、クラスタ監視、ガバナンス等のツールを提供します。"
+    },
+    "ko": {
+      "name": "Apache Doris MCP 서버",
+      "summary": "카탈로그 탐색, 제한된 SQL 쿼리·진단, 클러스터 모니터링 및 거버넌스 도구를 제공하는 공식 읽기 전용 Apache Doris MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "apache-doris",
+    "database",
+    "sql",
+    "analytics",
+    "olap"
+  ],
+  "upstream_url": "https://github.com/apache/doris-mcp-server",
+  "upstream_repo": "apache/doris-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "37f26e542ea476b6da81ae66e48d41dd2284d8f4",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 361,
+    "pushed_at": "2026-11-26T08:37:36Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "1.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Official Apache Doris 1.0.0 MCP server (Apache-2.0); preflight findings are loopback/SSRF security unit tests. Read-only domain catalog with strong safeguards."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mcp-security",
+  "name": "Google Security MCP Servers",
+  "kind": "mcp",
+  "category": "secops-threat-intelligence",
+  "summary": "Official Google Security MCP servers for Chronicle SecOps, SOAR, Google Threat Intelligence (GTI), and Security Command Center.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Google 安全运营 MCP 服务器套件",
+      "summary": "官方 Google 安全 MCP 服务器套件，覆盖 Chronicle SecOps、SOAR 编排、Google 威胁情报 (GTI) 与云安全中心 (SCC)。"
+    },
+    "ja": {
+      "name": "Google セキュリティ MCP サーバー群",
+      "summary": "Google SecOps (Chronicle)、SOAR、Google Threat Intelligence、Security Command Center 連携用の公式 MCP サーバー群。"
+    },
+    "ko": {
+      "name": "Google 보안 MCP 서버 모음",
+      "summary": "Chronicle SecOps, SOAR, Google Threat Intelligence(GTI), Security Command Center용 Google 공식 MCP 서버 모음입니다."
+    }
+  },
+  "tags": [
+    "google-secops",
+    "chronicle",
+    "soar",
+    "threat-intelligence",
+    "cloud-security"
+  ],
+  "upstream_url": "https://github.com/google/mcp-security",
+  "upstream_repo": "google/mcp-security",
+  "upstream_path": ".",
+  "pinned_commit": "7dceed2998e84d274c01314e1ad8b386c93c5398",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 551,
+    "pushed_at": "2026-11-20T18:34:55Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.7.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Official Google SecOps/GTI/SCC/SOAR Python MCP monorepo. Preflight hits are doc examples & a uv curl hint in a skill; note hardcoded fallback sample IDs in secops_mcp."
+  }
+}

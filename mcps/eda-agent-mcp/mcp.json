@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "eda-agent": {
+      "command": "uvx",
+      "args": [
+        "eda-agent==0.8.3"
+      ],
+      "env": {
+        "EDA_AGENT_BACKEND": "altium",
+        "EDA_AGENT_TOOLSET": "full"
+      }
+    }
+  }
+}

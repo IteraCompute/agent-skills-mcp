@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "local-rag": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-local-rag@0.23.4"
+      ],
+      "env": {
+        "BASE_DIR": "/path/to/your/documents",
+        "DB_PATH": "/path/to/lancedb",
+        "CACHE_DIR": "/path/to/models"
+      }
+    }
+  }
+}

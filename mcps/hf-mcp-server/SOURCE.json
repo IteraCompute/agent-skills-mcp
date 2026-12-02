@@ -1,0 +1,49 @@
+{
+  "id": "hf-mcp-server",
+  "name": "Hugging Face MCP Server",
+  "kind": "mcp",
+  "category": "ai-ml-model-ops",
+  "summary": "Official Hugging Face MCP server connecting LLMs to Hub models, datasets, papers, Gradio Spaces, and Jobs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Hugging Face MCP Server",
+      "summary": "Hugging Face 官方 MCP 服务器，支持检索与操作 Hub 模型、数据集、Spaces、论文及 Jobs。"
+    },
+    "ja": {
+      "name": "Hugging Face MCP Server",
+      "summary": "Hugging Face Hub のモデル・データセット・Spaces・論文・Jobs に接続する公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Hugging Face MCP Server",
+      "summary": "Hugging Face Hub의 모델, 데이터셋, Spaces, 논문 및 Jobs를 연동하는 공식 MCP 서버."
+    }
+  },
+  "tags": [
+    "huggingface",
+    "ml-hub",
+    "gradio",
+    "datasets",
+    "models",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/huggingface/hf-mcp-server",
+  "upstream_repo": "huggingface/hf-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "a8e6cb6a1e772c5357307cc1507065ca0331416b",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 326,
+    "pushed_at": "2026-12-01T23:51:40Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.5.3"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "PASS: Official Hugging Face MCP Server (@llmindset/hf-mcp-server 0.5.3); preflight hits are UI doc strings, SSRF test cases, and dev scripts."
+  }
+}

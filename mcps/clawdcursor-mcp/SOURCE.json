@@ -1,0 +1,49 @@
+{
+  "id": "clawdcursor-mcp",
+  "name": "Clawd Cursor MCP Server",
+  "kind": "mcp",
+  "category": "desktop-gui-automation",
+  "summary": "Cross-OS desktop control MCP server prioritizing accessibility trees, OCR, and browser CDP before screenshots.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Clawd Cursor MCP 服务器",
+      "summary": "跨 Windows、macOS 与 Linux 的本地桌面控制 MCP 服务器，优先通过无障碍树与 OCR 操控界面。"
+    },
+    "ja": {
+      "name": "Clawd Cursor MCP サーバー",
+      "summary": "アクセシビリティツリー・OCR・ブラウザ・スクリーンショットを活用し、Windows/macOS/Linux のデスクトップを操作する MCP サーバー。"
+    },
+    "ko": {
+      "name": "Clawd Cursor MCP 서버",
+      "summary": "접근성 트리, OCR, 브라우저, 스크린샷을 활용해 Windows/macOS/Linux 데스크톱을 제어하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "desktop-automation",
+    "computer-use",
+    "accessibility",
+    "ocr",
+    "gui-automation"
+  ],
+  "upstream_url": "https://github.com/AmrDab/clawdcursor",
+  "upstream_repo": "AmrDab/clawdcursor",
+  "upstream_path": ".",
+  "pinned_commit": "f1ab0f5ee0a4d8514be40f27b003a61970a50018",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 409,
+    "pushed_at": "2026-12-02T01:33:39Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.3.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 8,
+    "notes": "Cross-OS desktop automation MCP; postinstall & prompt findings verified benign, but default anonymous telemetry & full OS control require notes."
+  }
+}

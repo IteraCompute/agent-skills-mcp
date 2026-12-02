@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "darknet-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "darknet-mcp-server@0.1.1"
+      ],
+      "env": {
+        "HIBP_API_KEY": "your-hibp-api-key",
+        "INTELX_API_KEY": "your-intelx-api-key",
+        "OTX_API_KEY": "your-otx-api-key",
+        "ABUSEIPDB_API_KEY": "your-abuseipdb-api-key",
+        "ABUSECH_AUTH_KEY": "your-abusech-auth-key",
+        "PULSEDIVE_API_KEY": "your-pulsedive-api-key",
+        "HUDSONROCK_API_KEY": "your-hudsonrock-api-key",
+        "VULNERS_API_KEY": "your-vulners-api-key",
+        "HYBRID_API_KEY": "your-hybrid-api-key",
+        "PHISHTANK_API_KEY": "your-phishtank-api-key",
+        "TOR_SOCKS_HOST": "127.0.0.1",
+        "TOR_SOCKS_PORT": "9050"
+      }
+    }
+  }
+}

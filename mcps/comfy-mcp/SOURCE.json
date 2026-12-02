@@ -1,0 +1,48 @@
+{
+  "id": "comfy-mcp",
+  "name": "Comfy MCP",
+  "kind": "mcp",
+  "category": "multimodal-media-generation",
+  "summary": "Official Comfy-Org MCP server wrapping comfy-cli to run workflows, manage jobs, and inspect models in ComfyUI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Comfy MCP",
+      "summary": "Comfy-Org 官方 MCP 服务器，通过 comfy-cli 驱动本地或远程 ComfyUI 执行图像、视频与音频工作流。"
+    },
+    "ja": {
+      "name": "Comfy MCP",
+      "summary": "ローカルまたはリモートの ComfyUI を操作し、画像・動画・音声ワークフローを実行する公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Comfy MCP",
+      "summary": "로컬 및 원격 ComfyUI를 제어해 이미지·비디오·오디오 워크플로를 실행하는 공식 MCP 서버."
+    }
+  },
+  "tags": [
+    "comfyui",
+    "image-generation",
+    "video-generation",
+    "audio",
+    "python"
+  ],
+  "upstream_url": "https://github.com/Comfy-Org/comfy-mcp",
+  "upstream_repo": "Comfy-Org/comfy-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "42cf0d1ccec128c9c4c2056b8efa0317d30dc73e",
+  "license_spdx": "AGPL-family",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 385,
+    "pushed_at": "2026-12-02T06:47:10Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.11.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Official Comfy-Org stdio wrapper over comfy-cli. All 6 preflight hits are false positives (anti-hallucination docstrings, test mocks, SECURITY.md). Requires local comfy-cli>=1.14.0."
+  }
+}

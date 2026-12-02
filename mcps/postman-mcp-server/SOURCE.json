@@ -1,0 +1,49 @@
+{
+  "id": "postman-mcp-server",
+  "name": "Postman MCP Server",
+  "kind": "mcp",
+  "category": "api-integration-testing",
+  "summary": "Official Postman MCP server connecting AI agents to Postman workspaces, collections, environments, OpenAPI specs, and API test execution.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Postman MCP 服务器",
+      "summary": "Postman 官方 MCP 服务器，将 AI 智能体连接至 Postman 工作区、集合、环境变量、OpenAPI 规范及 API 测试执行。"
+    },
+    "ja": {
+      "name": "Postman MCP サーバー",
+      "summary": "AI エージェントを Postman のワークスペース、コレクション、環境、OpenAPI 仕様、API テスト実行に接続する公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Postman MCP 서버",
+      "summary": "AI 에이전트를 Postman 워크스페이스, 컬렉션, 환경, OpenAPI 사양 및 API 테스트 실행에 연결하는 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "postman",
+    "openapi",
+    "rest-api",
+    "api-testing",
+    "collections",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/postmanlabs/postman-mcp-server",
+  "upstream_repo": "postmanlabs/postman-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "f6999e9d8ea7bda9515106eaafdd6222edf7e1df",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 336,
+    "pushed_at": "2026-11-20T12:55:25Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.15.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Reviewed preinstall only-allow pnpm hook and release.js execSync findings (benign); telemetry is opt-in and off by default."
+  }
+}

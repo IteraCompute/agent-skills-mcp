@@ -1,0 +1,49 @@
+{
+  "id": "kite-mcp-server",
+  "name": "Kite MCP Server",
+  "kind": "mcp",
+  "category": "finance-research-quant",
+  "summary": "Official Zerodha Kite Connect MCP server for retrieving Indian market quotes, portfolio holdings, margins, and managing orders and GTT trades.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Kite MCP 服务器",
+      "summary": "Zerodha Kite Connect 官方 MCP 服务器，支持查询印度市场实时与历史行情、持仓保证金及管理普通订单和 GTT 条件单。"
+    },
+    "ja": {
+      "name": "Kite MCP サーバー",
+      "summary": "インド市場の相場データ、保有資産・証拠金照会、注文および GTT 取引管理を行う Zerodha Kite Connect 公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Kite MCP 서버",
+      "summary": "인도 증시 시세, 포트폴리오 보유 현황, 증거금 조회 및 주문·GTT 거래 관리를 지원하는 공식 Zerodha Kite Connect MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "zerodha",
+    "kite-connect",
+    "trading",
+    "market-data",
+    "portfolio",
+    "go"
+  ],
+  "upstream_url": "https://github.com/zerodha/kite-mcp-server",
+  "upstream_repo": "zerodha/kite-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "5e044dc11c0846794af1a3f1e74bf50701cf44e3",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 338,
+    "pushed_at": "2026-11-23T09:52:12Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "5e044dc11c0846794af1a3f1e74bf50701cf44e3"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Go MCP server for Zerodha Kite Connect API; requires API key/secret and supports EXCLUDED_TOOLS to disable live trading tools."
+  }
+}

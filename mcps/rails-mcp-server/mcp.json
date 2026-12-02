@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "rails-mcp-server": {
+      "command": "rails-mcp-server",
+      "args": [
+        "--single-project"
+      ],
+      "env": {
+        "RAILS_MCP_PROJECT_PATH": "/path/to/your/rails/project"
+      }
+    }
+  }
+}
