@@ -14,13 +14,19 @@ A public, security-audited collection of high-rated **AI Agent Skills** and **Mo
 ### Vetted Agent Skills
 
 <!-- CATALOG:SKILLS:START -->
-_No skills published yet. First daily curation PR is pending review._
+| Name | Summary | License | Stars | Audit | Path |
+| --- | --- | --- | ---: | --- | --- |
+| [Superpowers Brainstorming](skills/brainstorming) | Structured pre-implementation design & brainstorming workflow with optional local browser visual companion. | `MIT` | 330,752 | `PASS_WITH_NOTES` (2026-12-02) | `skills/brainstorming` |
+| [Superpowers Systematic Debugging](skills/systematic-debugging) | Four-phase root-cause debugging methodology with stack tracing, defense-in-depth, condition-based waiting, and test-polluter bisection. | `MIT` | 330,752 | `PASS` (2026-12-02) | `skills/systematic-debugging` |
 <!-- CATALOG:SKILLS:END -->
 
 ### Vetted MCP Servers
 
 <!-- CATALOG:MCPS:START -->
-_No MCP servers published yet. First daily curation PR is pending review._
+| Name | Summary | License | Stars | Audit | Path |
+| --- | --- | --- | ---: | --- | --- |
+| [Playwright MCP](mcps/playwright-mcp) | Official Microsoft Playwright MCP server enabling browser automation via structured accessibility snapshots. | `Apache-2.0` | 40,401 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/playwright-mcp` |
+| [Firecrawl MCP Server](mcps/firecrawl-mcp) | Official Firecrawl MCP server for web search, Markdown scraping, crawling, mapping, and document parsing. | `MIT` | 7,972 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/firecrawl-mcp` |
 <!-- CATALOG:MCPS:END -->
 
 ## How to Use

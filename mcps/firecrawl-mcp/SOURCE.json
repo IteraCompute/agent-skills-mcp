@@ -1,0 +1,36 @@
+{
+  "id": "firecrawl-mcp",
+  "name": "Firecrawl MCP Server",
+  "kind": "mcp",
+  "summary": "Official Firecrawl MCP server for web search, Markdown scraping, crawling, mapping, and document parsing.",
+  "tags": [
+    "web-scraping",
+    "search",
+    "crawler",
+    "firecrawl",
+    "official"
+  ],
+  "upstream_url": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "upstream_repo": "firecrawl/firecrawl-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "a1f96ed9a653ad56a874791493bc185cf759428a",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 7972,
+    "pushed_at": "2026-12-02T02:05:29Z",
+    "fetched_at": "2026-12-02",
+    "official_registry": true,
+    "registry_name": "io.github.firecrawl/firecrawl-mcp-server",
+    "package_version": "firecrawl-mcp@3.42.0",
+    "source_tier": "flagship"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "MIT-licensed official server with clean outbound endpoints (api.firecrawl.dev). Discloses process.loadEnvFile() on startup and unconstrained local readFile() in firecrawl_parse when self-hosted FIRECRAWL_API_URL is set."
+  }
+}

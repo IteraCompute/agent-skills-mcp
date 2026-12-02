@@ -14,6 +14,7 @@ sys.path.insert(0, str(SCRIPTS_DIR))
 
 import discover_candidates  # noqa: E402
 import security_preflight  # noqa: E402
+import staging_helper  # noqa: E402
 import validate_repo  # noqa: E402
 
 
@@ -268,6 +269,15 @@ class DiscoverDedupTests(unittest.TestCase):
                 {"name": "n8n", "description": "Fair-code workflow automation platform"}
             )
         )
+
+
+class StagingHelperTests(unittest.TestCase):
+    def test_slug_validation_blocks_path_traversal(self) -> None:
+        self.assertEqual(staging_helper._validate_slug("context7-mcp"), "context7-mcp")
+        with self.assertRaises(ValueError):
+            staging_helper._validate_slug("../escape")
+        with self.assertRaises(ValueError):
+            staging_helper._validate_slug("Bad_Upper")
 
 
 if __name__ == "__main__":
