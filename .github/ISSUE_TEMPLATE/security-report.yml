@@ -1,0 +1,30 @@
+name: Report a Security Issue or Suspicious Entry
+description: Flag prompt injection, credential exfiltration, supply-chain compromise, or license violation in an entry.
+title: "[Security]: "
+labels: ["audit:block"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Affected Entry Path or PR Number
+      placeholder: skills/<slug> or mcps/<slug> or #123
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Suspected Severity
+      options:
+        - Critical (Credential theft / RCE / Prompt injection)
+        - High (Supply-chain risk / Undisclosed exfiltration)
+        - Medium (Excessive permissions / License mismatch)
+        - Low (Stale metadata / Broken reference)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Evidence & Reproduction Details
+      description: Include file paths, line numbers, suspicious commands/URLs, or upstream advisories.
+    validations:
+      required: true

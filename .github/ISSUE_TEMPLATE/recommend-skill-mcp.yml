@@ -1,0 +1,42 @@
+name: Recommend a Skill or MCP Server
+description: Suggest a high-rated AI Agent Skill or MCP server for security audit and inclusion.
+title: "[Recommend]: "
+labels: ["community-submission"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Category
+      options:
+        - Agent Skill
+        - MCP Server
+    validations:
+      required: true
+  - type: input
+    id: upstream_url
+    attributes:
+      label: Upstream Repository / Package URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Open-Source License (SPDX)
+      placeholder: MIT / Apache-2.0 / BSD-3-Clause
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why should this be included?
+      description: Share popularity signals (stars, downloads, official registry status), key use cases, and why it is useful.
+    validations:
+      required: true
+  - type: checkboxes
+    id: ack
+    attributes:
+      label: Review Policy
+      options:
+        - label: I understand every entry must pass automated + AI security and license review before inclusion.
+          required: true
