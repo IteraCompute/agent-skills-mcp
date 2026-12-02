@@ -1,0 +1,48 @@
+{
+  "id": "reverify-mcp",
+  "name": "Reverify MCP Server",
+  "kind": "mcp",
+  "category": "reverse-engineering",
+  "summary": "Deterministic binary reverse-engineering MCP server that verifies structural claims against PE/ELF/Mach-O bytes with a durable ledger.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Reverify MCP 服务器",
+      "summary": "面向二进制逆向工程的确定性验证 MCP 服务器，对照 PE/ELF/Mach-O 实际字节核验 AI 假设并将已验证事实持久化至账本。"
+    },
+    "ja": {
+      "name": "Reverify MCP サーバー",
+      "summary": "PE/ELF/Mach-O バイナリの逆アセンブルや構造的仮説を実バイト列に対して決定論的に検証し、台帳へ永続化するリバースエンジニアリング用 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Reverify MCP 서버",
+      "summary": "PE/ELF/Mach-O 바이너리의 실제 바이트를 기준으로 구조적 가설을 결정론적으로 검증하고 영구 원장에 기록하는 리버스 엔지니어링 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "reverse-engineering",
+    "binary-analysis",
+    "disassembly",
+    "verification"
+  ],
+  "upstream_url": "https://github.com/2akouwu/reverify",
+  "upstream_repo": "2akouwu/reverify",
+  "upstream_path": ".",
+  "pinned_commit": "f32ea84ccd6bb2aff90eca711ccfdbf04e6b8923",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1358,
+    "pushed_at": "2026-11-01T11:28:54Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.11.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Legitimate MIT-licensed binary reverse-engineering MCP server (reverify-mcp). Preflight findings are in boundary self-tests/unit tests and the optional CLI rollover_harness UX prompts; MCP server itself does not invoke rollover_harness."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mcp-nixos",
+  "name": "MCP-NixOS",
+  "kind": "mcp",
+  "category": "devops-cloud-infra",
+  "summary": "FastMCP server querying live NixOS packages, options, Home Manager, nix-darwin, FlakeHub, NixOS Wiki, and NixHub version history.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP-NixOS",
+      "summary": "实时查询 NixOS 软件包、配置选项、Home Manager、nix-darwin、FlakeHub 及 NixHub 版本历史的 FastMCP 服务器。"
+    },
+    "ja": {
+      "name": "MCP-NixOS",
+      "summary": "NixOS パッケージ、オプション、Home Manager、nix-darwin、FlakeHub、NixHub バージョン履歴を照会する FastMCP サーバー。"
+    },
+    "ko": {
+      "name": "MCP-NixOS",
+      "summary": "NixOS 패키지, 옵션, Home Manager, nix-darwin, FlakeHub 및 NixHub 버전 이력을 조회하는 FastMCP 서버입니다."
+    }
+  },
+  "tags": [
+    "nixos",
+    "nix",
+    "home-manager",
+    "nix-darwin",
+    "flakes",
+    "devops"
+  ],
+  "upstream_url": "https://github.com/utensils/mcp-nixos",
+  "upstream_repo": "utensils/mcp-nixos",
+  "upstream_path": ".",
+  "pinned_commit": "2b0b86ceda72ec5c5d0d78ac3130ccf024f6a7ff",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 893,
+    "pushed_at": "2026-11-16T19:10:35Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "3.1.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "PASS_WITH_NOTES: Genuine FastMCP server (v3.1.1); both preflight findings are benign (.gitignore .pypirc entry and Pi extension Python spawn). Optional local /nix/store reads and nix CLI calls when Nix is installed."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "working-notes": {
+      "command": "uvx",
+      "args": [
+        "mcp-sequential-thinking@0.7.0"
+      ],
+      "env": {
+        "MCP_STORAGE_DIR": "/path/to/working-notes"
+      }
+    }
+  }
+}

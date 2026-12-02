@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "wenyan-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@wenyan-md/mcp@2.0.5"
+      ],
+      "env": {
+        "WECHAT_APP_ID": "your_wechat_app_id",
+        "WECHAT_APP_SECRET": "your_wechat_app_secret"
+      }
+    }
+  }
+}

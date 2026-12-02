@@ -1,0 +1,48 @@
+{
+  "id": "mcp-notion-server",
+  "name": "Notion MCP Server",
+  "kind": "mcp",
+  "category": "knowledge-base-notes",
+  "summary": "Official-API Notion MCP server supporting page reading, schema-aware data source queries, editing, and interactive MCP Apps.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Notion MCP 服务器",
+      "summary": "支持 Notion 页面读写、数据结构感知查询及交互式 MCP Apps 的官方 API 集成服务器。"
+    },
+    "ja": {
+      "name": "Notion MCP サーバー",
+      "summary": "ページ閲覧・編集、スキーマ対応データソース検索、インタラクティブ MCP Apps を備えた Notion API 連携サーバー。"
+    },
+    "ko": {
+      "name": "Notion MCP 서버",
+      "summary": "페이지 읽기/편집, 스키마 기반 데이터 소스 조회 및 대화형 MCP Apps를 지원하는 Notion API MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "notion",
+    "knowledge-base",
+    "productivity",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/suekou/mcp-notion-server",
+  "upstream_repo": "suekou/mcp-notion-server",
+  "upstream_path": ".",
+  "pinned_commit": "efa09a200932ca62b6eda5aa194e654c80cef6d0",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 926,
+    "pushed_at": "2026-07-31T07:14:56Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.2"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Clean Notion MCP server; prepare script runs tsc and Vite singlefile app build."
+  }
+}

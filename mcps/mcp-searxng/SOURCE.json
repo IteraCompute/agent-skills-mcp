@@ -1,0 +1,48 @@
+{
+  "id": "mcp-searxng",
+  "name": "SearXNG MCP Server",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Privacy-respecting MCP server for SearXNG web search, pagination, and URL/PDF content extraction with SSRF protections.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SearXNG MCP 服务器",
+      "summary": "基于 SearXNG 的隐私友好型网页搜索、分页检索与 URL/PDF 内容提取 MCP 服务器，内置 SSRF 与凭据脱敏保护。"
+    },
+    "ja": {
+      "name": "SearXNG MCP サーバー",
+      "summary": "SSRF 保護を備え、SearXNG による Web 検索・ページネーション・URL/PDF コンテンツ抽出を行うプライバシー重視の MCP サーバー。"
+    },
+    "ko": {
+      "name": "SearXNG MCP 서버",
+      "summary": "SSRF 보호 기능을 갖추고 SearXNG 기반 웹 검색, 페이지네이션 및 URL/PDF 콘텐츠 추출을 제공하는 개인정보 보호형 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "searxng",
+    "web-search",
+    "url-reader",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/ihor-sokoliuk/mcp-searxng",
+  "upstream_repo": "ihor-sokoliuk/mcp-searxng",
+  "upstream_path": ".",
+  "pinned_commit": "4b3f5c48e16803509db87d5a62da4897c0990d59",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1400,
+    "pushed_at": "2026-11-30T05:54:20Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.12.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 4,
+    "notes": "Clean MIT-licensed SearXNG MCP server. All 26 preflight findings are in __tests__/ and scripts/ (test runners, SSRF unit tests, isolated temp npmrc checks); src/ is clean with SSRF and credential redaction guards."
+  }
+}

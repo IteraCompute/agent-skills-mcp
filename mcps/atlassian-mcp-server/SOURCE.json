@@ -1,0 +1,48 @@
+{
+  "id": "atlassian-mcp-server",
+  "name": "Atlassian MCP Server",
+  "kind": "mcp",
+  "category": "git-project-management",
+  "summary": "Official remote Atlassian MCP server connecting Jira, Confluence, JSM, Bitbucket, Compass, and Loom via OAuth 2.1 or API tokens.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Atlassian MCP Server",
+      "summary": "官方远程 MCP 服务器，通过 OAuth 2.1 或 API 令牌安全连接 Jira、Confluence、JSM、Bitbucket、Compass 与 Loom。"
+    },
+    "ja": {
+      "name": "Atlassian MCP Server",
+      "summary": "Jira、Confluence、JSM、Bitbucket、Compass、Loom に OAuth 2.1 または API トークンで接続する公式リモート MCP サーバー。"
+    },
+    "ko": {
+      "name": "Atlassian MCP Server",
+      "summary": "OAuth 2.1 또는 API 토큰으로 Jira, Confluence, JSM, Bitbucket, Compass, Loom에 연결하는 공식 원격 MCP 서버."
+    }
+  },
+  "tags": [
+    "atlassian",
+    "jira",
+    "confluence",
+    "bitbucket",
+    "remote-mcp"
+  ],
+  "upstream_url": "https://github.com/atlassian/atlassian-mcp-server",
+  "upstream_repo": "atlassian/atlassian-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "e7b96a35085bcfcf1f7e62368b2069caee492fa4",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1204,
+    "pushed_at": "2026-12-01T23:49:43Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.0.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official Atlassian remote Streamable HTTP MCP server (v2.0.0) for Jira, Confluence, Bitbucket, Compass, and Loom."
+  }
+}

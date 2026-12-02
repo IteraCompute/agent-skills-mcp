@@ -1,0 +1,48 @@
+{
+  "id": "reverse-engineer-marketing-mcp",
+  "name": "Reverse Engineer Marketing MCP",
+  "kind": "mcp",
+  "category": "marketing-growth",
+  "summary": "Collect public marketing evidence (ads, pixels, SEO, social, Wayback, founders) from any URL via MCP to build evidence-cited growth playbooks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Reverse Engineer Marketing MCP",
+      "summary": "通过单个链接抓取竞品广告库、社媒、SEO、创始人动态与转化漏斗的公开证据，生成带引证的增长策略 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Reverse Engineer Marketing MCP",
+      "summary": "1つのリンクから競合の広告ライブラリ、SNS、SEO、ファネルの公開証拠を収集し、根拠付きの成長プレイブックを作成する MCP サーバー。"
+    },
+    "ko": {
+      "name": "Reverse Engineer Marketing MCP",
+      "summary": "링크 하나로 경쟁사의 유료 광고, 오가닉 소셜, SEO, 퍼널 공개 증거를 수집해 근거 기반 마케팅 플레이북을 작성하는 MCP 서버."
+    }
+  },
+  "tags": [
+    "marketing",
+    "competitive-intelligence",
+    "seo",
+    "ads",
+    "growth"
+  ],
+  "upstream_url": "https://github.com/dansugc/reverse-engineer-marketing",
+  "upstream_repo": "dansugc/reverse-engineer-marketing",
+  "upstream_path": ".",
+  "pinned_commit": "5b78198b2578997412853ab0858b10670fa74984",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1316,
+    "pushed_at": "2026-10-18T19:26:54Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.1.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Legitimate TypeScript MCP server (v0.1.0); 1 high test-only SSRF check and 7 medium CLI/setup spawn calls verified safe."
+  }
+}

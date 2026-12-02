@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "nixos": {
+      "command": "uvx",
+      "args": [
+        "mcp-nixos==3.1.1"
+      ]
+    }
+  }
+}

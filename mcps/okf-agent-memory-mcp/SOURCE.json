@@ -1,0 +1,49 @@
+{
+  "id": "okf-agent-memory-mcp",
+  "name": "OKF Agent Memory MCP",
+  "kind": "mcp",
+  "category": "agent-memory-context",
+  "summary": "Git-native Go MCP server implementing Open Knowledge Format (OKF) persistent memory with sub-millisecond BM25 search.",
+  "i18n": {
+    "zh-CN": {
+      "name": "OKF Agent Memory MCP",
+      "summary": "基于 Go 与 Git 原生 Open Knowledge Format (OKF) 的持久记忆 MCP 服务器，支持亚毫秒级 BM25 检索。"
+    },
+    "ja": {
+      "name": "OKF Agent Memory MCP",
+      "summary": "Open Knowledge Format (OKF) 永続メモリとサブミリ秒の BM25 検索を実装した Git ネイティブな Go 製 MCP サーバー。"
+    },
+    "ko": {
+      "name": "OKF Agent Memory MCP",
+      "summary": "서브밀리초 BM25 검색과 Open Knowledge Format(OKF) 영구 메모리를 구현한 Git 네이티브 Go 기반 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "okf",
+    "agent-memory",
+    "bm25",
+    "knowledge-graph",
+    "golang",
+    "git-native"
+  ],
+  "upstream_url": "https://github.com/okf-memory/okf-agent-memory",
+  "upstream_repo": "okf-memory/okf-agent-memory",
+  "upstream_path": ".",
+  "pinned_commit": "3e9d4c8e10683accd9bc76ed9087977133e680ad",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 880,
+    "pushed_at": "2026-11-29T09:09:08Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "v0.9.1"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 4,
+    "notes": "PASS: Clean Go stdio MCP server (v0.9.1); all 4 high preflight findings are false positives from security documentation and unit tests verifying path-traversal rejection."
+  }
+}

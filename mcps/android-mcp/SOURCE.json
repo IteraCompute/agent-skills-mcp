@@ -1,0 +1,48 @@
+{
+  "id": "android-mcp",
+  "name": "Android MCP",
+  "kind": "mcp",
+  "category": "mobile-app-development",
+  "summary": "MCP server enabling AI agents to inspect UI trees, capture screenshots, and automate Android devices or emulators over ADB.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Android MCP",
+      "summary": "通过 ADB 让 AI 智能体检查界面元素树、截取屏幕并自动化操作 Android 真机或模拟器的 MCP 服务器。"
+    },
+    "ja": {
+      "name": "Android MCP",
+      "summary": "ADB経由でUIツリーの取得、スクリーンショット撮影、Android端末・エミュレータの操作自動化を行うFastMCPサーバー。"
+    },
+    "ko": {
+      "name": "Android MCP",
+      "summary": "ADB를 통해 Android 기기나 에뮬레이터의 UI 트리를 검사하고 스크린샷 캡처 및 터치·입력 자동화를 수행하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "android",
+    "adb",
+    "mobile-automation",
+    "ui-testing",
+    "fastmcp"
+  ],
+  "upstream_url": "https://github.com/CursorTouch/Android-MCP",
+  "upstream_repo": "CursorTouch/Android-MCP",
+  "upstream_path": ".",
+  "pinned_commit": "b5fd1b56de0eaa5b46d98361155548914b0fe6ac",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 941,
+    "pushed_at": "2026-11-22T10:43:15Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.3.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean preflight (0 findings). Genuine FastMCP Python server v0.3.0 automating Android via ADB with argument-list subprocess calls and shlex-quoted device shell input."
+  }
+}

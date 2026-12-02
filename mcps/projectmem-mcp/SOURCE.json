@@ -1,0 +1,49 @@
+{
+  "id": "projectmem-mcp",
+  "name": "projectmem MCP",
+  "kind": "mcp",
+  "category": "agent-memory-context",
+  "summary": "Local-first MCP memory server for coding agents that tracks issues, fix attempts, and decisions to warn before repeated dead ends.",
+  "i18n": {
+    "zh-CN": {
+      "name": "projectmem MCP",
+      "summary": "面向编程智能体的本地优先 MCP 记忆服务器，记录问题、尝试、修复与决策并在重复踩坑前发出警告。"
+    },
+    "ja": {
+      "name": "projectmem MCP",
+      "summary": "コーディングエージェント向けに課題・修正試行・決定事項をローカル記録し、過去の失敗の繰り返しを事前に警告する MCP サーバー。"
+    },
+    "ko": {
+      "name": "projectmem MCP",
+      "summary": "코딩 에이전트를 위해 이슈, 수정 시도, 의사결정을 로컬에 기록하고 실패한 접근의 반복을 사전에 경고하는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "agent-memory",
+    "coding-agents",
+    "local-first",
+    "git-hooks",
+    "issue-tracking",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/riponcm/projectmem",
+  "upstream_repo": "riponcm/projectmem",
+  "upstream_path": ".",
+  "pinned_commit": "d0d6f29d26e580d39640ed6c82a88f61d99eb739",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 886,
+    "pushed_at": "2026-11-28T08:12:13Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.3.7"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Clean local-first Python MCP memory server (v0.3.7) with 19 tools; single medium preflight finding is a benign README screenshot excluded from PyPI builds."
+  }
+}

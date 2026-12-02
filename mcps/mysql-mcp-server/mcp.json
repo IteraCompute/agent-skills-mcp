@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "mysql": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "mysql-mcp-server==0.4.5",
+        "mysql_mcp_server"
+      ],
+      "env": {
+        "MYSQL_HOST": "localhost",
+        "MYSQL_PORT": "3306",
+        "MYSQL_USER": "your_mysql_user",
+        "MYSQL_PASSWORD": "your_mysql_password",
+        "MYSQL_DATABASE": "your_mysql_database"
+      }
+    }
+  }
+}

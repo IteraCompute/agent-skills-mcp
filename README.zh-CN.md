@@ -5,7 +5,7 @@
 由 [IteraCompute](https://github.com/IteraCompute) 每日维护的公开、经安全审计的高评分 **AI Agent Skills** 与 **MCP（Model Context Protocol）服务** 精选目录。所有人均可自由克隆、下载使用、提 Issue 推荐或提交 PR。
 
 <!-- CATALOG:STATS:START -->
-**实时收录统计**：`422` 个已审计 Skills · `82` 个已审计 MCP Servers · `63` 个已启用细分领域（共注册 `65` 个细分分类，支持按需自动扩类）
+**实时收录统计**：`422` 个已审计 Skills · `105` 个已审计 MCP Servers · `63` 个已启用细分领域（共注册 `65` 个细分分类，支持按需自动扩类）
 <!-- CATALOG:STATS:END -->
 
 > **安全优先承诺**：每一个进入本仓库的 Skill 或 MCP，均在**锁定上游精确 Commit / 版本号**的前提下，先后通过确定性静态安全扫描（`scripts/security_preflight.py`）与逐文件 AI 安全审计，并由维护者人工审核合并。未经扫描与附带 `AUDIT.md` / `SOURCE.json` 的条目一律禁止入库。
@@ -1052,30 +1052,35 @@ _商业计划编制、首日运营流程、SOP、供应商寻源、定价策略�
 - [🏗️ 架构设计与方案规划 (`2`)](#mcps-architecture-planning) — 需求拆解、头脑风暴、系统架构设计与实施计划制定。
 - [🐛 调试排错与测试验证 (`1`)](#mcps-debugging-testing) — 根因定位、测试驱动开发、不稳定测试排查与质量回归验证。
 - [🔍 代码评审与重构优化 (`1`)](#mcps-code-review-refactoring) — 代码审查、结构重构、性能剖析与可维护性提升。
-- [🎨 前端开发与界面设计 (`6`)](#mcps-frontend-ui-design) — Web 与移动端界面构建、设计系统、响应式排版、无障碍与交互原型。
+- [🎨 前端开发与界面设计 (`7`)](#mcps-frontend-ui-design) — Web 与移动端界面构建、设计系统、响应式排版、无障碍与交互原型。
 - [🌐 浏览器自动化 (`6`)](#mcps-browser-automation) — 无头或可视浏览器控制、页面交互、表单流程与端到端自动化。
-- [🔎 网页检索与内容抓取 (`10`)](#mcps-web-search-scraping) — 实时联网检索、网页转 Markdown、整站爬取映射与结构化信息抽取。
+- [🔎 网页检索与内容抓取 (`12`)](#mcps-web-search-scraping) — 实时联网检索、网页转 Markdown、整站爬取映射与结构化信息抽取。
+- [🎬 视频创作与剪辑 (`2`)](#mcps-video-creation) — AI 视频生成、分镜脚本、剪辑转码、字幕处理与短视频制作工作流。
 - [🖼️ 图像生成与视觉素材 (`3`)](#mcps-image-generation-design) — AI 绘画生成、图表/SVG 渲染、图片批处理与品牌视觉素材制作。
 - [🎙️ 音频语音与音乐处理 (`1`)](#mcps-audio-speech-music) — 语音转写、语音合成（TTS）、播客剪辑与音频处理工具。
 - [📝 文档办公与内容发布 (`3`)](#mcps-document-writing-publishing) — PDF/Word/PPT/Excel 读写生成、技术写作、多语言翻译与内容发布。
-- [📚 知识库与团队协作 (`3`)](#mcps-knowledge-base-notes) — 企业知识库、笔记软件、日程邮件、即时通讯与团队协作接入。
-- [📊 数据分析与图表可视化 (`2`)](#mcps-data-analysis-visualization) — 表格/SQL 探索分析、商业智能报表、统计建模与多维图表可视化。
-- [🗄️ 数据库与云端存储 (`3`)](#mcps-database-storage) — 关系型与非关系型数据库、向量检索库、对象存储与云盘管理。
-- [☁️ 运维部署与云基础设施 (`4`)](#mcps-devops-cloud-infra) — 容器化、Kubernetes、边缘与云平台、监控告警及发布运维工具。
-- [🌿 代码托管与项目管理 (`2`)](#mcps-git-project-management) — GitHub/GitLab 仓库协作、工单看板、迭代管理与版本发布协同。
+- [📚 知识库与团队协作 (`4`)](#mcps-knowledge-base-notes) — 企业知识库、笔记软件、日程邮件、即时通讯与团队协作接入。
+- [📊 数据分析与图表可视化 (`3`)](#mcps-data-analysis-visualization) — 表格/SQL 探索分析、商业智能报表、统计建模与多维图表可视化。
+- [🗄️ 数据库与云端存储 (`4`)](#mcps-database-storage) — 关系型与非关系型数据库、向量检索库、对象存储与云盘管理。
+- [☁️ 运维部署与云基础设施 (`5`)](#mcps-devops-cloud-infra) — 容器化、Kubernetes、边缘与云平台、监控告警及发布运维工具。
+- [🌿 代码托管与项目管理 (`3`)](#mcps-git-project-management) — GitHub/GitLab 仓库协作、工单看板、迭代管理与版本发布协同。
 - [🛡️ 安全扫描与合规审计 (`3`)](#mcps-security-compliance-audit) — 静态安全审计、供应链风险检测、密钥泄漏防护与漏洞排查。
 - [📈 金融投研与市场分析 (`3`)](#mcps-finance-research-quant) — 财报解析、估值建模、行情数据获取与行业投研报告。
 - [work 智能体工作流与编排 (`4`)](#mcps-agent-workflow-orchestration) — 技能路由规范、多宿主工具映射以及智能体执行编排工作流。
 - [plug MCP 服务器开发 (`4`)](#mcps-mcp-server-development) — 专注于 Model Context Protocol (MCP) 服务器的架构设计、SDK 实现、Schema 规范与评测工具构建。
-- [smar 移动应用开发 (`2`)](#mcps-mobile-app-development) — iOS、Android、React Native、Expo 等跨平台移动应用开发与性能优化。
-- [book 学术研究与论文 (`1`)](#mcps-academic-research-papers) — 学术论文检索、arXiv/PDF/Markdown 阅读、引文元数据查询及科研文献工作流。
+- [smar 移动应用开发 (`3`)](#mcps-mobile-app-development) — iOS、Android、React Native、Expo 等跨平台移动应用开发与性能优化。
+- [book 学术研究与论文 (`2`)](#mcps-academic-research-papers) — 学术论文检索、arXiv/PDF/Markdown 阅读、引文元数据查询及科研文献工作流。
+- [tren 营销与增长运营 (`1`)](#mcps-marketing-growth) — 涵盖 B2B 冷启动外联、社区增长、竞品情报分析、SEO 优化、文案撰写与增长营销的工作流。
+- [serv 后端与 API 开发 (`1`)](#mcps-backend-api-development) — 后端服务脚手架、REST/GraphQL API 设计、路由校验与服务端框架实践。
 - [hard 系统工具与磁盘维护 (`1`)](#mcps-os-system-utilities) — 本地操作系统诊断、磁盘存储分析、缓存清理与桌面环境维护工具。
-- [shie 渗透测试与红队评估 (`1`)](#mcps-penetration-testing) — 授权渗透测试、红队评估方法论、攻防演练工具手册与对抗模拟。
+- [shar 社交媒体与内容分发 (`1`)](#mcps-social-media-marketing) — 社交媒体账号管理、视频与图文发布、定时排期及创作者内容分发工作流。
+- [shie 渗透测试与红队评估 (`2`)](#mcps-penetration-testing) — 授权渗透测试、红队评估方法论、攻防演练工具手册与对抗模拟。
 - [Sear SEO 与增长营销 (`1`)](#mcps-seo-growth-marketing) — 关键词研究、排名追踪、技术 SEO 审计、Search Console 数据分析及自然搜索与付费广告协同优化。
+- [📣 数字营销与广告投放 (`1`)](#mcps-digital-marketing-ads) — 面向 Google、Meta 等效果营销平台的广告账户结构审计、广告文案变体生成、附加信息核查与 A/B 测试分析。
 - [fold 本地文件系统操作 (`1`)](#mcps-local-filesystem-ops) — 受目录权限约束的本地文件系统读写、文本编辑、目录遍历与文件管理工具。
-- [brai 智能体记忆与知识图谱 (`1`)](#mcps-agent-memory-context) — 持久化 AI 助手记忆、知识图谱、实体关系存储与跨会话上下文保持工具。
+- [brai 智能体记忆与知识图谱 (`5`)](#mcps-agent-memory-context) — 持久化 AI 助手记忆、知识图谱、实体关系存储与跨会话上下文保持工具。
 - [Cloc 时间与时区工具 (`1`)](#mcps-time-timezone-utilities) — 提供当前时间查询、日期时间计算及 IANA 时区转换工具。
-- [bina 逆向工程与二进制分析 (`5`)](#mcps-reverse-engineering) — 原生可执行文件的反汇编、反编译、固件分析、调试与二进制逆向工程工作流。
+- [bina 逆向工程与二进制分析 (`7`)](#mcps-reverse-engineering) — 原生可执行文件的反汇编、反编译、固件分析、调试与二进制逆向工程工作流。
 - [cpu EDA 与 PCB 设计 (`1`)](#mcps-eda-pcb-design) — 电子设计自动化（EDA）、原理图绘制、PCB 布局布线、DRC/ERC 验证与硬件 CAD 工作流。
 - [scal 法律法规与判例检索 (`1`)](#mcps-legal-research-law) — 法律法规检索、判例查询、合规研究及法律条文引用核验工作流。
 - [trai 出行与交通票务 (`1`)](#mcps-travel-transportation) — 铁路、航班与公共交通时刻表、余票查询、换乘规划及出行检索工具。
@@ -1118,7 +1123,7 @@ _代码审查、结构重构、性能剖析与可维护性提升。_
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-frontend-ui-design"></a>
-#### 🎨 前端开发与界面设计 (6)
+#### 🎨 前端开发与界面设计 (7)
 
 _Web 与移动端界面构建、设计系统、响应式排版、无障碍与交互原型。_
 
@@ -1130,6 +1135,7 @@ _Web 与移动端界面构建、设计系统、响应式排版、无障碍与交
 | [shadcn/ui v4 MCP 服务器](mcps/shadcn-ui-mcp-server) | 为 AI 助手提供 React、Svelte、Vue 和 React Native 版 shadcn/ui v4 组件源码、示例、区块与元数据的 MCP 服务器。 | `MIT` | 3,114 | `PASS` (2026-12-02) | `mcps/shadcn-ui-mcp-server` |
 | [Figma MCP Server（官方远程服务与指南）](mcps/mcp-server-guide) | Figma 官方远程 Streamable HTTP MCP 服务，为 AI 编码助手提供设计上下文、变量令牌、组件映射及配套工作流技能。 | `NOASSERTION` | 2,252 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-guide` |
 | [Figwright MCP](mcps/figwright-mcp) | 免费双向 Figma MCP 服务器，配合本地 Figma 插件实现设计转代码与画布直接编排。 | `MIT` | 1,615 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/figwright-mcp` |
+| [Figma MCP Bridge](mcps/figma-mcp-bridge) | 通过本地 WebSocket 实时传输 Figma 和 FigJam 文档数据的桌面插件与 MCP 服务器，可绕过官方 REST API 速率限制。 | `MIT` | 981 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/figma-mcp-bridge` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
@@ -1150,7 +1156,7 @@ _无头或可视浏览器控制、页面交互、表单流程与端到端自动�
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-web-search-scraping"></a>
-#### 🔎 网页检索与内容抓取 (10)
+#### 🔎 网页检索与内容抓取 (12)
 
 _实时联网检索、网页转 Markdown、整站爬取映射与结构化信息抽取。_
 
@@ -1166,6 +1172,20 @@ _实时联网检索、网页转 Markdown、整站爬取映射与结构化信息�
 | [Grounded Docs MCP 文档服务器](mcps/docs-mcp-server) | 开源文档抓取与检索 MCP 服务器，支持索引网站、GitHub、npm/PyPI 及本地文档并提供全文与向量检索。 | `MIT` | 1,931 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/docs-mcp-server` |
 | [Brave Search MCP Server](mcps/brave-search-mcp-server) | Brave 官方搜索 MCP 服务器，提供网页、本地商户、新闻、图片、视频检索及 LLM 上下文与 Answers 能力。 | `MIT` | 1,604 | `PASS` (2026-12-02) | `mcps/brave-search-mcp-server` |
 | [DuckDuckGo MCP Server](mcps/duckduckgo-mcp-server) | 基于 DuckDuckGo 的 MCP 服务器，提供带限流与 SSRF 防护的网页搜索、正文抓取及 Markdown 解析。 | `MIT` | 1,598 | `PASS` (2026-12-02) | `mcps/duckduckgo-mcp-server` |
+| [SearXNG MCP 服务器](mcps/mcp-searxng) | 基于 SearXNG 的隐私友好型网页搜索、分页检索与 URL/PDF 内容提取 MCP 服务器，内置 SSRF 与凭据脱敏保护。 | `MIT` | 1,400 | `PASS` (2026-12-02) | `mcps/mcp-searxng` |
+| [Ref Tools MCP](mcps/ref-tools-mcp) | 面向编程智能体的高效文档检索与网页 Markdown 读取 MCP 服务器，支持公开与私有技术文档以减少上下文冗余。 | `MIT` | 1,188 | `PASS` (2026-12-02) | `mcps/ref-tools-mcp` |
+
+[↑ 返回 MCP Servers 分类导航](#catalog-mcps)
+
+<a id="mcps-video-creation"></a>
+#### 🎬 视频创作与剪辑 (2)
+
+_AI 视频生成、分镜脚本、剪辑转码、字幕处理与短视频制作工作流。_
+
+| 名称 | 简介 | 开源协议 | Stars | 安全审计 | 目录 |
+| --- | --- | --- | ---: | --- | --- |
+| [After Effects MCP Server](mcps/after-effects-mcp) | 通过本地 ExtendScript 面板桥接控制 Adobe After Effects 合成、图层、关键帧、表达式和特效的 MCP 服务器。 | `MIT` | 971 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/after-effects-mcp` |
+| [Flow MCP（Google Flow 视频自动化）](mcps/flow-mcp) | 通过 Chrome CDP 驱动 Google Flow 的本地 MCP 服务器，支持 AI 视频与图像生成、本地配音及 FFmpeg 剪辑合成。 | `NOASSERTION` | 912 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/flow-mcp` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
@@ -1207,7 +1227,7 @@ _PDF/Word/PPT/Excel 读写生成、技术写作、多语言翻译与内容发布
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-knowledge-base-notes"></a>
-#### 📚 知识库与团队协作 (3)
+#### 📚 知识库与团队协作 (4)
 
 _企业知识库、笔记软件、日程邮件、即时通讯与团队协作接入。_
 
@@ -1216,11 +1236,12 @@ _企业知识库、笔记软件、日程邮件、即时通讯与团队协作接�
 | [Google Workspace MCP 服务器](mcps/google-workspace-mcp) | 功能全面的 Google Workspace MCP 服务器，支持通过 OAuth 控制 Gmail、云端硬盘、日历、文档、表格、幻灯片与 Chat。 | `MIT` | 3,612 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/google-workspace-mcp` |
 | [Slack MCP 服务器](mcps/slack-mcp-server) | 基于 Go 的 Slack MCP 服务器，支持 stdio/SSE/HTTP、OAuth 或会话令牌认证、智能历史拉取、私信检索与受控发帖。 | `MIT` | 1,909 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/slack-mcp-server` |
 | [Arkon MCP 知识库服务器](mcps/arkon-mcp) | 自托管企业级 AI 知识库与 FastMCP 服务器，可将团队文档编译为支持部门隔离、RBAC、OAuth 2.1 与 pgvector 语义检索的结构化 Wiki。 | `NOASSERTION` | 1,533 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/arkon-mcp` |
+| [Notion MCP 服务器](mcps/mcp-notion-server) | 支持 Notion 页面读写、数据结构感知查询及交互式 MCP Apps 的官方 API 集成服务器。 | `MIT` | 926 | `PASS` (2026-12-02) | `mcps/mcp-notion-server` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-data-analysis-visualization"></a>
-#### 📊 数据分析与图表可视化 (2)
+#### 📊 数据分析与图表可视化 (3)
 
 _表格/SQL 探索分析、商业智能报表、统计建模与多维图表可视化。_
 
@@ -1228,11 +1249,12 @@ _表格/SQL 探索分析、商业智能报表、统计建模与多维图表可�
 | --- | --- | --- | ---: | --- | --- |
 | [AntV 图表 MCP 服务器](mcps/mcp-server-chart) | 基于 AntV 的图表生成 MCP 服务器，支持 stdio/SSE/Streamable HTTP 与 26+ 种图表、流程图及透视表。 | `MIT` | 4,423 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-chart` |
 | [data.gouv.fr MCP 服务](mcps/datagouv-mcp) | 法国国家开放数据平台 data.gouv.fr 官方 MCP 服务器，支持检索公开数据集、查询表格数据、查看 API 规范与统计指标。 | `MIT` | 1,644 | `PASS` (2026-12-02) | `mcps/datagouv-mcp` |
+| [Jupyter MCP Server](mcps/jupyter-mcp-server) | 让 AI 智能体实时连接并操控 Jupyter Notebook 的 MCP 服务器，支持单元格读写、代码执行与多云沙盒扩展。 | `BSD-3-Clause` | 1,336 | `PASS` (2026-12-02) | `mcps/jupyter-mcp-server` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-database-storage"></a>
-#### 🗄️ 数据库与云端存储 (3)
+#### 🗄️ 数据库与云端存储 (4)
 
 _关系型与非关系型数据库、向量检索库、对象存储与云盘管理。_
 
@@ -1241,11 +1263,12 @@ _关系型与非关系型数据库、向量检索库、对象存储与云盘管�
 | [DBHub 数据库 MCP 服务器](mcps/dbhub-mcp) | 高 Token 效率的多数据库 MCP 服务器，支持 PostgreSQL、MySQL、SQLite 等，具备只读护栏与 SSH 隧道功能。 | `MIT` | 4,036 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/dbhub-mcp` |
 | [MySQL MCP Server (@benborla29/mcp-server-mysql)](mcps/mcp-server-mysql) | 支持默认只读查询、按库粒度读写控制、PII 敏感列脱敏及 SSL/SSH 隧道连接的 MySQL MCP 服务器。 | `MIT` | 2,232 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-mysql` |
 | [pg-aiguide MCP Server](mcps/pg-aiguide-mcp) | TigerData 开发的 PostgreSQL MCP 服务器，提供 PostgreSQL、TimescaleDB 与 PostGIS 文档语义检索及精选最佳实践技能。 | `Apache-2.0` | 1,890 | `PASS` (2026-12-02) | `mcps/pg-aiguide-mcp` |
+| [MySQL MCP 服务器](mcps/mysql-mcp-server) | 支持通过 STDIO 或 SSE 安全连接 MySQL 数据库、查看表结构、采样数据及执行 SQL 查询的 MCP 服务器。 | `MIT` | 1,423 | `PASS` (2026-12-02) | `mcps/mysql-mcp-server` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-devops-cloud-infra"></a>
-#### ☁️ 运维部署与云基础设施 (4)
+#### ☁️ 运维部署与云基础设施 (5)
 
 _容器化、Kubernetes、边缘与云平台、监控告警及发布运维工具。_
 
@@ -1255,11 +1278,12 @@ _容器化、Kubernetes、边缘与云平台、监控告警及发布运维工具
 | [Kubernetes MCP Server](mcps/kubernetes-mcp-server) | 原生 Go 实现的 MCP 服务器，用于管理 Kubernetes 与 OpenShift 集群、Pod、Helm Chart、Tekton 流水线及 OpenTelemetry 可观测性。 | `Apache-2.0` | 2,298 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/kubernetes-mcp-server` |
 | [MCP Server Kubernetes](mcps/mcp-server-kubernetes) | 基于 TypeScript 的 Kubernetes 与 Helm 管理 MCP 服务，提供资源查询、部署变更、Pod 诊断、端口转发，并支持只读与非破坏性安全模式。 | `MIT` | 1,617 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-server-kubernetes` |
 | [Terraform MCP 服务器](mcps/terraform-mcp-server) | HashiCorp 官方 Terraform MCP 服务器，支持 Registry 检索、IaC 模块/Provider 文档查询以及 HCP Terraform / Enterprise 工作区自动化管理。 | `MPL-2.0` | 1,564 | `PASS` (2026-12-02) | `mcps/terraform-mcp-server` |
+| [MCP-NixOS](mcps/mcp-nixos) | 实时查询 NixOS 软件包、配置选项、Home Manager、nix-darwin、FlakeHub 及 NixHub 版本历史的 FastMCP 服务器。 | `MIT` | 893 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-nixos` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-git-project-management"></a>
-#### 🌿 代码托管与项目管理 (2)
+#### 🌿 代码托管与项目管理 (3)
 
 _GitHub/GitLab 仓库协作、工单看板、迭代管理与版本发布协同。_
 
@@ -1267,6 +1291,7 @@ _GitHub/GitLab 仓库协作、工单看板、迭代管理与版本发布协同�
 | --- | --- | --- | ---: | --- | --- |
 | [Git 仓库操作 MCP 服务器](mcps/git-mcp) | 官方 Git 仓库管理 MCP 服务器，支持状态查询、Diff 对比、提交历史、分支与远程仓库查看，以及暂存、提交、切换分支和合并操作。 | `MIT` | 92,428 | `PASS` (2026-12-02) | `mcps/git-mcp` |
 | [GitLab MCP Server (@zereight/mcp-gitlab)](mcps/gitlab-mcp) | 提供 291 个 GitLab REST/GraphQL 工具的 MCP 服务器，支持项目、合并请求、议题、CI 流水线与 Wiki 管理及按需工具发现。 | `MIT` | 2,133 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/gitlab-mcp` |
+| [Atlassian MCP Server](mcps/atlassian-mcp-server) | 官方远程 MCP 服务器，通过 OAuth 2.1 或 API 令牌安全连接 Jira、Confluence、JSM、Bitbucket、Compass 与 Loom。 | `Apache-2.0` | 1,204 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/atlassian-mcp-server` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
@@ -1325,7 +1350,7 @@ _专注于 Model Context Protocol (MCP) 服务器的架构设计、SDK 实现、
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-mobile-app-development"></a>
-#### smar 移动应用开发 (2)
+#### smar 移动应用开发 (3)
 
 _iOS、Android、React Native、Expo 等跨平台移动应用开发与性能优化。_
 
@@ -1333,17 +1358,41 @@ _iOS、Android、React Native、Expo 等跨平台移动应用开发与性能优�
 | --- | --- | --- | ---: | --- | --- |
 | [Mobile MCP](mcps/mobile-mcp) | 跨平台移动设备自动化 MCP 服务器，通过无障碍树与截图驱动 iOS/Android 模拟器及真机。 | `Apache-2.0` | 11,053 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mobile-mcp` |
 | [MobileBuildMCP](mcps/mobilebuildmcp) | Sentry 官方维护的 MCP 服务器与 CLI，为 AI 智能体提供 iOS 和 macOS Xcode 项目构建、模拟器管理及应用调试工具。 | `MIT` | 6,619 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mobilebuildmcp` |
+| [Android MCP](mcps/android-mcp) | 通过 ADB 让 AI 智能体检查界面元素树、截取屏幕并自动化操作 Android 真机或模拟器的 MCP 服务器。 | `MIT` | 941 | `PASS` (2026-12-02) | `mcps/android-mcp` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-academic-research-papers"></a>
-#### book 学术研究与论文 (1)
+#### book 学术研究与论文 (2)
 
 _学术论文检索、arXiv/PDF/Markdown 阅读、引文元数据查询及科研文献工作流。_
 
 | 名称 | 简介 | 开源协议 | Stars | 安全审计 | 目录 |
 | --- | --- | --- | ---: | --- | --- |
 | [arXiv MCP Server](mcps/arxiv-mcp-server) | 本地 arXiv 学术文献 MCP 服务器，支持论文检索、全文下载、原始 LaTeX 分节阅读与 BibTeX 引用导出。 | `Apache-2.0` | 3,317 | `PASS` (2026-12-02) | `mcps/arxiv-mcp-server` |
+| [Zotero MCP](mcps/zotero-mcp) | 内置 Streamable HTTP MCP 服务器的 Zotero 7+ 插件，支持文献检索、PDF 全文提取、批注分析、语义搜索与引文生成。 | `MIT` | 1,302 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/zotero-mcp` |
+
+[↑ 返回 MCP Servers 分类导航](#catalog-mcps)
+
+<a id="mcps-marketing-growth"></a>
+#### tren 营销与增长运营 (1)
+
+_涵盖 B2B 冷启动外联、社区增长、竞品情报分析、SEO 优化、文案撰写与增长营销的工作流。_
+
+| 名称 | 简介 | 开源协议 | Stars | 安全审计 | 目录 |
+| --- | --- | --- | ---: | --- | --- |
+| [Reverse Engineer Marketing MCP](mcps/reverse-engineer-marketing-mcp) | 通过单个链接抓取竞品广告库、社媒、SEO、创始人动态与转化漏斗的公开证据，生成带引证的增长策略 MCP 服务器。 | `MIT` | 1,316 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/reverse-engineer-marketing-mcp` |
+
+[↑ 返回 MCP Servers 分类导航](#catalog-mcps)
+
+<a id="mcps-backend-api-development"></a>
+#### serv 后端与 API 开发 (1)
+
+_后端服务脚手架、REST/GraphQL API 设计、路由校验与服务端框架实践。_
+
+| 名称 | 简介 | 开源协议 | Stars | 安全审计 | 目录 |
+| --- | --- | --- | ---: | --- | --- |
+| [OpenAPI MCP 服务器](mcps/openapi-mcp-server) | 基于 Cloudflare Workers 的 Streamable HTTP MCP 服务器，可通过 openapisearch.com 检索与摘要 OpenAPI 规范。 | `MIT` | 906 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/openapi-mcp-server` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
@@ -1358,14 +1407,26 @@ _本地操作系统诊断、磁盘存储分析、缓存清理与桌面环境维�
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
+<a id="mcps-social-media-marketing"></a>
+#### shar 社交媒体与内容分发 (1)
+
+_社交媒体账号管理、视频与图文发布、定时排期及创作者内容分发工作流。_
+
+| 名称 | 简介 | 开源协议 | Stars | 安全审计 | 目录 |
+| --- | --- | --- | ---: | --- | --- |
+| [文颜 MCP 服务器](mcps/wenyan-mcp) | 支持使用内置或自定义主题自动排版 Markdown 文章，并上传图片及发布草稿至微信公众号的 MCP 服务器。 | `Apache-2.0` | 1,366 | `PASS` (2026-12-02) | `mcps/wenyan-mcp` |
+
+[↑ 返回 MCP Servers 分类导航](#catalog-mcps)
+
 <a id="mcps-penetration-testing"></a>
-#### shie 渗透测试与红队评估 (1)
+#### shie 渗透测试与红队评估 (2)
 
 _授权渗透测试、红队评估方法论、攻防演练工具手册与对抗模拟。_
 
 | 名称 | 简介 | 开源协议 | Stars | 安全审计 | 目录 |
 | --- | --- | --- | ---: | --- | --- |
 | [HexStrike AI MCP](mcps/hexstrike-ai-mcp) | 基于 FastMCP 的网络安全自动化服务器，将 AI 智能体桥接至 150 余款本地渗透测试、侦察、Web、云安全及 CTF 工具。 | `MIT` | 14,084 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/hexstrike-ai-mcp` |
+| [MCP Kali Server](mcps/mcp-kali-server) | 用于授权渗透测试与 CTF 场景的 FastMCP 桥接工具，将 AI 智能体连接至 Kali Linux 工具 API 服务。 | `MIT` | 889 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/mcp-kali-server` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
@@ -1377,6 +1438,17 @@ _关键词研究、排名追踪、技术 SEO 审计、Search Console 数据分�
 | 名称 | 简介 | 开源协议 | Stars | 安全审计 | 目录 |
 | --- | --- | --- | ---: | --- | --- |
 | [Google Search Console MCP Server](mcps/mcp-gsc) | 连接 Google Search Console 与 AI 助手的 MCP 服务器，支持搜索分析、URL 索引检查与站点地图管理。 | `MIT` | 2,320 | `PASS` (2026-12-02) | `mcps/mcp-gsc` |
+
+[↑ 返回 MCP Servers 分类导航](#catalog-mcps)
+
+<a id="mcps-digital-marketing-ads"></a>
+#### 📣 数字营销与广告投放 (1)
+
+_面向 Google、Meta 等效果营销平台的广告账户结构审计、广告文案变体生成、附加信息核查与 A/B 测试分析。_
+
+| 名称 | 简介 | 开源协议 | Stars | 安全审计 | 目录 |
+| --- | --- | --- | ---: | --- | --- |
+| [Meta Ads MCP 服务器](mcps/meta-ads-mcp) | 用于 Meta Ads（Facebook 与 Instagram）广告系列管理、创意测试、受众定向及效果洞察分析的 MCP 服务器。 | `Apache-2.0` | 1,395 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/meta-ads-mcp` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
@@ -1392,13 +1464,17 @@ _受目录权限约束的本地文件系统读写、文本编辑、目录遍历�
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-agent-memory-context"></a>
-#### brai 智能体记忆与知识图谱 (1)
+#### brai 智能体记忆与知识图谱 (5)
 
 _持久化 AI 助手记忆、知识图谱、实体关系存储与跨会话上下文保持工具。_
 
 | 名称 | 简介 | 开源协议 | Stars | 安全审计 | 目录 |
 | --- | --- | --- | ---: | --- | --- |
 | [Memory 知识图谱记忆 MCP 服务器](mcps/memory-mcp) | 官方持久化记忆 MCP 服务器，基于本地 JSONL 知识图谱存储实体、关系与观察记录，支持多进程文件锁与跨会话上下文记忆。 | `MIT` | 92,428 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/memory-mcp` |
+| [MCP Sequential Thinking](mcps/mcp-sequential-thinking) | 基于 SQLite 持久化存储的本地 MCP 工作笔记服务器，支持可恢复会话、决策记录、证据追踪与后续行动管理。 | `MIT` | 961 | `PASS` (2026-12-02) | `mcps/mcp-sequential-thinking` |
+| [Memory Bank MCP 服务器](mcps/memory-bank-mcp) | 支持多项目隔离与路径安全校验的远程记忆库（Memory Bank）MCP 服务器。 | `MIT` | 926 | `PASS` (2026-12-02) | `mcps/memory-bank-mcp` |
+| [projectmem MCP](mcps/projectmem-mcp) | 面向编程智能体的本地优先 MCP 记忆服务器，记录问题、尝试、修复与决策并在重复踩坑前发出警告。 | `MIT` | 886 | `PASS` (2026-12-02) | `mcps/projectmem-mcp` |
+| [OKF Agent Memory MCP](mcps/okf-agent-memory-mcp) | 基于 Go 与 Git 原生 Open Knowledge Format (OKF) 的持久记忆 MCP 服务器，支持亚毫秒级 BM25 检索。 | `MIT` | 880 | `PASS` (2026-12-02) | `mcps/okf-agent-memory-mcp` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
@@ -1414,7 +1490,7 @@ _提供当前时间查询、日期时间计算及 IANA 时区转换工具。_
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-reverse-engineering"></a>
-#### bina 逆向工程与二进制分析 (5)
+#### bina 逆向工程与二进制分析 (7)
 
 _原生可执行文件的反汇编、反编译、固件分析、调试与二进制逆向工程工作流。_
 
@@ -1425,6 +1501,8 @@ _原生可执行文件的反汇编、反编译、固件分析、调试与二进�
 | [JS 逆向工程 MCP 服务器](mcps/js-reverse-mcp) | 面向 AI Agent 的 JavaScript 逆向工程 MCP 服务器，支持有头 Chrome 调试、断点、网络/WebSocket 分析及 Patchright 反检测。 | `Apache-2.0` | 3,112 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/js-reverse-mcp` |
 | [x64dbg-MCP Server](mcps/x64dbg-mcp-server) | 基于 Zig 的 x64dbg 原生 MCP 插件，通过 Streamable HTTP/SSE 与 Bearer 认证提供 80 项逆向分析与调试控制工具。 | `MIT` | 2,937 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/x64dbg-mcp-server` |
 | [Cheat Engine MCP Bridge](mcps/cheatengine-mcp-bridge) | 将 AI 智能体连接到 Cheat Engine 的 Windows MCP 桥接服务器，用于内存扫描、指针链解析、反汇编与逆向调试。 | `MIT` | 1,883 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/cheatengine-mcp-bridge` |
+| [Reverify MCP 服务器](mcps/reverify-mcp) | 面向二进制逆向工程的确定性验证 MCP 服务器，对照 PE/ELF/Mach-O 实际字节核验 AI 假设并将已验证事实持久化至账本。 | `MIT` | 1,358 | `PASS_WITH_NOTES` (2026-12-02) | `mcps/reverify-mcp` |
+| [IDA Pro MCP 服务器 (ida-mcp-rs)](mcps/ida-mcp-rs) | 基于 Rust 开发的无头 IDA Pro MCP 服务器，支持 Hex-Rays 反编译、Apple DSC 加载、工作进程池与 IDAPython 脚本。 | `MIT` | 917 | `PASS` (2026-12-02) | `mcps/ida-mcp-rs` |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
@@ -1496,11 +1574,10 @@ _政府开放数据、立法司法公开、政务透明、人口统计与公共�
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <details>
-<summary>更多已注册的细分领域分类（待收录 32 个，点击展开 / 欢迎推荐）</summary>
+<summary>更多已注册的细分领域分类（待收录 27 个，点击展开 / 欢迎推荐）</summary>
 
 新收录的条目经安全审计合并后会自动归入对应细分分类；若现有分类不够细，定时任务或贡献者会在 `catalog/categories.json` 中自动创建更细的新分类。欢迎 [通过 Issue 推荐](https://github.com/IteraCompute/agent-skills-mcp/issues/new?template=recommend-skill-mcp.yml)。
 
-- 🎬 **视频创作与剪辑** (`video-creation`) — AI 视频生成、分镜脚本、剪辑转码、字幕处理与短视频制作工作流。
 - 🤖 **AI 模型与训练评测** (`ai-ml-model-ops`) — 模型仓库、数据集管理、微调训练、评测基准与推理服务接入。
 - 🧩 **Agent 技能编写与测试** (`agent-skill-authoring`) — AI Agent 技能规范编写、结构设计、检索发现优化与行为测试方法。
 - 🎓 **教学引导与学习资源** (`education-learning-guides`) — 产品新手引导、交互式教程推荐、课程检索与学习资源导航。
@@ -1512,18 +1589,14 @@ _政府开放数据、立法司法公开、政务透明、人口统计与公共�
 - 📣 **数字营销与增长运营** (`digital-marketing-growth`) — 付费广告投放、联合营销合作、客户留存、流失挽回及增长策略运营。
 - 🧭 **搜索引擎与 AI/应用商店优化** (`seo-search-marketing`) — 搜索引擎优化、AI 回答引用可见性（AEO/GEO）以及应用商店列表优化。
 - 📈 **营销分析与归因追踪** (`marketing-analytics`) — 事件埋点规划、GA4/GTM/PostHog 追踪实施、UTM 规范治理及营销归因建模。
-- tren **营销与增长运营** (`marketing-growth`) — 涵盖 B2B 冷启动外联、社区增长、竞品情报分析、SEO 优化、文案撰写与增长营销的工作流。
 - chec **个人效率与专注辅助** (`personal-productivity`) — 认知无障碍、ADHD 友好排版、专注力辅助与个人任务执行工作流。
-- serv **后端与 API 开发** (`backend-api-development`) — 后端服务脚手架、REST/GraphQL API 设计、路由校验与服务端框架实践。
 - comp **产品管理与战略** (`product-management`) — 产品战略规划、PRD 撰写、OKR 制定、JTBD 需求洞察与产品全周期执行。
-- shar **社交媒体与内容分发** (`social-media-marketing`) — 社交媒体账号管理、视频与图文发布、定时排期及创作者内容分发工作流。
 - term **CLI 与终端工具开发** (`cli-terminal-tooling`) — 命令行框架、终端交互界面、参数解析、Shell 自动补全及跨平台 CLI 应用开发。
 - cpu **系统编程与原生开发** (`systems-programming`) — 底层系统编程、现代 C/C++ 与原生代码开发、内存管理、SIMD 优化、并发编程及原生构建工具链。
 - shie **渗透测试与红队评估** (`penetration-testing-red-team`) — 红队评估、渗透测试剧本、攻击面枚举及授权对抗演练方法论。
 - rock **产品定位、品牌与上线发布** (`product-marketing-launch`) — 用户反馈调研、产品定位、命名与品牌重塑、定价策略、着陆页及应用商店上线发布工作流。
 - grad **升学与职业规划** (`career-education-advising`) — 高考志愿、专业选择、考研深造与务实职业路径规划建议。
 - book **小说创作与故事写作** (`creative-writing-fiction`) — 网络小说与虚构文学创作、文本润色去AI味、剧情人物追踪及叙事结构分析。
-- 📣 **数字营销与广告投放** (`digital-marketing-ads`) — 面向 Google、Meta 等效果营销平台的广告账户结构审计、广告文案变体生成、附加信息核查与 A/B 测试分析。
 - 🧭 **产品管理与探索验证** (`product-management-discovery`) — 产品探索、Lean UX、假设验证、风险评估、竞品战斗卡与轻量验证实验工作流。
 - targ **产品管理与战略** (`product-management-strategy`) — 产品定位、假设验证、发现画布、风险评估与商业化策略等产品管理框架。
 - brie **创业评估与商业策略** (`startup-business-strategy`) — 商业创意压力测试、市场定位、定价策略、竞品分析与创业冷启动规划。

@@ -1,0 +1,49 @@
+{
+  "id": "figma-mcp-bridge",
+  "name": "Figma MCP Bridge",
+  "kind": "mcp",
+  "category": "frontend-ui-design",
+  "summary": "Figma desktop plugin and MCP server streaming live Figma and FigJam document data over local WebSocket, bypassing REST API rate limits.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Figma MCP Bridge",
+      "summary": "通过本地 WebSocket 实时传输 Figma 和 FigJam 文档数据的桌面插件与 MCP 服务器，可绕过官方 REST API 速率限制。"
+    },
+    "ja": {
+      "name": "Figma MCP Bridge",
+      "summary": "ローカルWebSocket経由でFigmaおよびFigJamのライブデータをAIツールに連携し、REST APIのレート制限を回避するプラグイン兼MCPサーバー。"
+    },
+    "ko": {
+      "name": "Figma MCP Bridge",
+      "summary": "로컬 WebSocket으로 실시간 Figma 및 FigJam 문서 데이터를 스트리밍하여 REST API 요청 제한을 우회하는 플러그인 및 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "figma",
+    "figjam",
+    "ui-design",
+    "design-tokens",
+    "prototyping",
+    "websocket"
+  ],
+  "upstream_url": "https://github.com/gethopp/figma-mcp-bridge",
+  "upstream_repo": "gethopp/figma-mcp-bridge",
+  "upstream_path": ".",
+  "pinned_commit": "17c62e44236aed32e1f180f35549287a7b17f253",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 981,
+    "pushed_at": "2026-11-25T22:58:26Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "0.0.29"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Benign dev-only husky prepare hook in root package.json; published server enforces loopback RPC, workspace path checks, SSRF image filtering, and opt-in run_script gating."
+  }
+}

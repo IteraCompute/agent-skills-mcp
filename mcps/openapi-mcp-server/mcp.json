@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "openapi-mcp-server": {
+      "url": "https://openapi-mcp.openapisearch.com/mcp"
+    }
+  }
+}

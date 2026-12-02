@@ -1,0 +1,49 @@
+{
+  "id": "openapi-mcp-server",
+  "name": "OpenAPI MCP Server",
+  "kind": "mcp",
+  "category": "backend-api-development",
+  "summary": "Streamable HTTP MCP server on Cloudflare Workers for exploring and summarizing OpenAPI specifications via openapisearch.com.",
+  "i18n": {
+    "zh-CN": {
+      "name": "OpenAPI MCP 服务器",
+      "summary": "基于 Cloudflare Workers 的 Streamable HTTP MCP 服务器，可通过 openapisearch.com 检索与摘要 OpenAPI 规范。"
+    },
+    "ja": {
+      "name": "OpenAPI MCP サーバー",
+      "summary": "Cloudflare Workers 上で動作する Streamable HTTP 対応 MCP サーバー。openapisearch.com 経由で OpenAPI 仕様を検索・要約します。"
+    },
+    "ko": {
+      "name": "OpenAPI MCP 서버",
+      "summary": "openapisearch.com을 통해 OpenAPI 명세를 탐색하고 요약하는 Cloudflare Workers 기반 Streamable HTTP MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "openapi",
+    "swagger",
+    "api-docs",
+    "cloudflare-workers",
+    "streamable-http",
+    "mcp"
+  ],
+  "upstream_url": "https://github.com/janwilmake/openapi-mcp-server",
+  "upstream_repo": "janwilmake/openapi-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "7350f0c9c1892c4633e1846cdbb8de198975fec0",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 906,
+    "pushed_at": "2026-07-07T15:21:11Z",
+    "fetched_at": "2026-12-02",
+    "package_version": "2.2.0"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS_WITH_NOTES: Genuine Cloudflare Workers Streamable HTTP MCP server (v2.2.0); no secrets or injection, but relies on external openapisearch.com and converter.swagger.io endpoints and lacks a version field in package.json."
+  }
+}
