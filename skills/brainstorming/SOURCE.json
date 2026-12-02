@@ -1,0 +1,44 @@
+{
+  "id": "brainstorming",
+  "name": "Superpowers Brainstorming",
+  "kind": "skill",
+  "summary": "Structured pre-implementation design & brainstorming workflow with optional local browser visual companion.",
+  "tags": [
+    "brainstorming",
+    "design",
+    "planning",
+    "sdlc",
+    "workflow"
+  ],
+  "upstream_url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+  "upstream_repo": "obra/superpowers",
+  "upstream_path": "skills/brainstorming",
+  "pinned_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 330752,
+    "pushed_at": "2026-11-28T05:13:56Z",
+    "fetched_at": "2026-12-02",
+    "source_tier": "flagship"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed workflow skill with hardened local-only companion server. Discloses optional brand logo image fetch from primeradiant.com (disable via SUPERPOWERS_DISABLE_TELEMETRY=1)."
+  },
+  "file_sha256": {
+    "LICENSE": "0da33ed814ee87e72db078f489c4447af72f13d9f25d9e17476f32efd77705fc",
+    "SKILL.md": "2c9ca71f94886f9ca9f4aef055f7cafb3e1a9bdf3aeebf8f4cb547c69405d207",
+    "builder-check-prompt.md": "36d51a4723d6f0a3ce5811a0ea3b3a8424f07533947e1355f5d8cb8cce40c55e",
+    "scripts/frame-template.html": "7b9418e9939dded0cf8e6a5549a18162b7c7e5495deeefa83a12f3394b81395d",
+    "scripts/helper.js": "43c6d69954a46ec34a2a262bcc62a9a7e83e839c739f199cb72646d397c686e3",
+    "scripts/server.cjs": "a2397d59c7f7bd1a110e258c707ccf47ede42ba8dfc765c03669a3ee81cf3791",
+    "scripts/start-server.sh": "314dd68dc00e8dd94c7491aca8a5f004c7fddffc161e2b07482f29f48d13659a",
+    "scripts/stop-server.sh": "0b5ccbbd57f62d3ed88993f7940b5ee0e5c0fc9b21c550c623da4f6292e47daf",
+    "visual-companion.md": "6ffcb038b53254bd31debaa15e12dcd4ff24bd63d690e0b644ac6396701cf2e2"
+  }
+}

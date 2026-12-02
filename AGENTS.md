@@ -36,11 +36,11 @@ This repository (`IteraCompute/agent-skills-mcp`) is a public, security-audited 
    - Run `python -X utf8 scripts/discover_candidates.py --limit 10` to gather top-rated, actively maintained Skills and MCP candidates not yet in `catalog/index.json` or `catalog/rejected.json`.
    - Select up to **2–4** highest-value candidates per day (quality over volume; skip low-signal wrappers or duplicates).
 4. **Phase C — Stage, Scan & Audit Every Candidate**:
-   - Clone/fetch each candidate at a pinned commit SHA into a clean temp folder under `%TEMP%\agent-skills-mcp-stage`.
-   - Run `python -X utf8 scripts/security_preflight.py <dir>` and read the full report + actual source/prompt files.
-   - Reject anything failing security, license, or practical usefulness checks (log security rejections in `catalog/rejected.json`).
-   - For passing items, write `skills/<slug>/` or `mcps/<slug>/` with complete `SOURCE.json` and `AUDIT.md`.
-   - Clean up `%TEMP%\agent-skills-mcp-stage`.
+   - Stage each candidate at a pinned commit SHA into `.staging/<slug>` via `python -X utf8 scripts/staging_helper.py clone <slug> <https_repo_url>` (timeout-protected shallow clone strictly scoped inside gitignored `.staging/`).
+   - Run `python -X utf8 scripts/security_preflight.py .staging/<slug>` and read the full report + actual source/prompt files.
+   - Reject anything failing security, license, maintenance, or practical usefulness checks (log rejections in `catalog/rejected.json`).
+   - For passing Skills, copy vetted files & compute SHA-256 via `python -X utf8 scripts/staging_helper.py copy-skill <slug> <upstream_path> <dest_slug>`, then write `SOURCE.json` and `AUDIT.md`. For passing MCPs, write `mcps/<slug>/{mcp.json,README.md,SOURCE.json,AUDIT.md}`.
+   - Clean up `.staging/` immediately via `python -X utf8 scripts/staging_helper.py clean`.
 5. **Phase D — Validate, Sync Index & Open PR**:
    - Run `python -X utf8 scripts/validate_repo.py --sync-index` and `python -X utf8 scripts/validate_repo.py` (must exit 0).
    - If there are vetted additions/updates, push branch `curation/YYYY-MM-DD` and open (or update) today's PR with a clear table summarizing each candidate, source stars/rating, pinned commit, license, scan summary, and rejected items.

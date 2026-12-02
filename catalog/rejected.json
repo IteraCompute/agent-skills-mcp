@@ -1,4 +1,25 @@
 {
   "schema_version": 1,
-  "entries": []
+  "entries": [
+    {
+      "date": "2026-12-02",
+      "kind": "skill",
+      "upstream_repo": "huggingface/skills",
+      "upstream_path": "skills/hf-cli",
+      "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/hf-cli",
+      "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by security preflight critical rule rce-pipe-shell: SKILL.md:6 instructs unpinned remote script pipe execution (`curl -LsSf https://hf.co/cli/install.sh | bash -s`) rather than pinned package-manager installation."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "mcp",
+      "upstream_repo": "makenotion/notion-mcp-server",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/makenotion/notion-mcp-server",
+      "pinned_commit": "cf16e5c20bfbfb98ecec1227f210ef0ae3abebe5",
+      "reason_code": "upstream-deprecated",
+      "reason": "Excluded on maintenance quality gate: upstream README.md explicitly announces this self-hosted local MCP server is no longer actively maintained or supported and may be sunset in favor of Remote Notion MCP."
+    }
+  ]
 }
