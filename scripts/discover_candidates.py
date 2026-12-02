@@ -3,7 +3,9 @@
 
 Uses authenticated `gh api` (GitHub REST API) and optionally checks official MCP
 Registry (`registry.modelcontextprotocol.io`). Deduplicates against
-`catalog/index.json` and `catalog/rejected.json`.
+`catalog/index.json` and `catalog/rejected.json`, and surfaces taxonomy coverage
+gaps from `catalog/categories.json` so daily curation builds diverse fine-grained
+domains (including video, design, docs, data, devops, coding, security, etc.).
 """
 
 from __future__ import annotations
@@ -22,7 +24,7 @@ from security_preflight import PERMISSIVE_LICENSES
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
-# Dedicated, high-signal Skill collections worth inspecting for reusable SKILL.md folders.
+# Dedicated, high-signal Skill collections spanning engineering, media, docs, UI, and AI/ML.
 FLAGSHIP_SKILL_REPOS = [
     "anthropics/skills",
     "vercel-labs/agent-skills",
@@ -30,20 +32,25 @@ FLAGSHIP_SKILL_REPOS = [
     "huggingface/skills",
     "expo/skills",
     "stripe/ai",
+    "remotion-dev/skills",
+    "supabase/agent-skills",
 ]
 
-# Dedicated, high-signal official & widely-adopted MCP Server repositories.
+# Dedicated, high-signal official & widely-adopted MCP Server repositories across diverse domains.
 FLAGSHIP_MCP_REPOS = [
     "modelcontextprotocol/servers",
     "upstash/context7",
     "microsoft/playwright-mcp",
     "github/github-mcp-server",
     "firecrawl/firecrawl-mcp-server",
-    "makenotion/notion-mcp-server",
     "cloudflare/mcp-server-cloudflare",
     "supabase-community/supabase-mcp",
     "tavily-ai/tavily-mcp",
     "oraios/serena",
+    "blender-mcp/blender-mcp",
+    "ahujasid/blender-mcp",
+    "GLips/Figma-Context-MCP",
+    "motherduckdb/mcp-server-motherduck",
 ]
 
 # Skip meta-lists/aggregators when discovering runnable MCP servers.
@@ -117,6 +124,34 @@ def load_known_sets(repo_root: Path) -> tuple[set[str], set[str]]:
     return indexed, rejected
 
 
+def load_taxonomy_summary(repo_root: Path) -> dict:
+    cat_path = repo_root / "catalog" / "categories.json"
+    idx_path = repo_root / "catalog" / "index.json"
+    registered: list[str] = []
+    if cat_path.is_file():
+        data = json.loads(cat_path.read_text(encoding="utf-8"))
+        registered = [c["id"] for c in data.get("categories", []) if isinstance(c, dict) and c.get("id")]
+
+    skill_counts: dict[str, int] = {cid: 0 for cid in registered}
+    mcp_counts: dict[str, int] = {cid: 0 for cid in registered}
+    if idx_path.is_file():
+        idx = json.loads(idx_path.read_text(encoding="utf-8"))
+        for s in idx.get("skills", []):
+            cid = s.get("category")
+            if cid:
+                skill_counts[cid] = skill_counts.get(cid, 0) + 1
+        for m in idx.get("mcps", []):
+            cid = m.get("category")
+            if cid:
+                mcp_counts[cid] = mcp_counts.get(cid, 0) + 1
+
+    return {
+        "registered_categories": registered,
+        "empty_skill_categories": [cid for cid, n in skill_counts.items() if n == 0],
+        "empty_mcp_categories": [cid for cid, n in mcp_counts.items() if n == 0],
+    }
+
+
 def is_known(repo: str, upstream_path: str, url: str, known: set[str]) -> bool:
     r = repo.lower()
     p = upstream_path.strip("/").lower() or "."
@@ -182,6 +217,7 @@ def discover_skills(
     queries = [
         f"topic:agent-skills stars:>={min_stars} pushed:>={pushed_after} fork:false archived:false",
         f"topic:claude-skills stars:>={min_stars} pushed:>={pushed_after} fork:false archived:false",
+        f"video OR design OR pdf OR ffmpeg topic:agent-skills stars:>=50 pushed:>={pushed_after} fork:false archived:false",
     ]
     for q in queries:
         encoded = urllib.parse.quote(q, safe="")
@@ -209,6 +245,7 @@ def discover_skills(
         default_branch = repo.get("default_branch") or "main"
         html_url = repo.get("html_url") or f"https://github.com/{full_name}"
         pushed_at = repo.get("pushed_at") or ""
+        size_kb = int(repo.get("size", 0))
         is_skill_repo = tier == "flagship" or "skill" in (repo.get("name") or "").lower()
 
         skill_paths = list_skill_paths_in_repo(
@@ -235,6 +272,7 @@ def discover_skills(
                     "upstream_url": entry_url,
                     "default_branch": default_branch,
                     "stars": stars,
+                    "size_kb": size_kb,
                     "pushed_at": pushed_at,
                     "license_spdx": spdx,
                     "permissive_license": spdx in PERMISSIVE_LICENSES,
@@ -275,6 +313,7 @@ def discover_mcps(
     queries = [
         f"topic:mcp-server stars:>={min_stars} pushed:>={pushed_after} fork:false archived:false",
         f"topic:model-context-protocol stars:>={min_stars} pushed:>={pushed_after} fork:false archived:false",
+        f"video OR figma OR audio OR database OR blender topic:mcp-server stars:>=200 pushed:>={pushed_after} fork:false archived:false",
     ]
     for q in queries:
         encoded = urllib.parse.quote(q, safe="")
@@ -311,6 +350,7 @@ def discover_mcps(
                 "upstream_url": html_url,
                 "default_branch": repo.get("default_branch") or "main",
                 "stars": int(repo.get("stargazers_count", 0)),
+                "size_kb": int(repo.get("size", 0)),
                 "pushed_at": repo.get("pushed_at") or "",
                 "license_spdx": spdx,
                 "permissive_license": spdx in PERMISSIVE_LICENSES,
@@ -372,6 +412,7 @@ def main(argv: list[str] | None = None) -> int:
             "mcp_min_stars": args.mcp_min_stars,
             "pushed_after": pushed_after,
         },
+        "taxonomy": load_taxonomy_summary(REPO_ROOT),
         "community_recommendation_issues": list_community_recommendation_issues(args.repo_slug),
         "skills": discover_skills(
             indexed=indexed,

@@ -2,7 +2,22 @@
   "id": "firecrawl-mcp",
   "name": "Firecrawl MCP Server",
   "kind": "mcp",
+  "category": "web-search-scraping",
   "summary": "Official Firecrawl MCP server for web search, Markdown scraping, crawling, mapping, and document parsing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Firecrawl MCP（网页检索与抓取）",
+      "summary": "Firecrawl 官方 MCP 服务，支持联网搜索、网页转 Markdown、整站爬取映射与文档解析。"
+    },
+    "ja": {
+      "name": "Firecrawl MCP サーバー",
+      "summary": "Web検索・Markdown抽出・サイトクロール・ドキュメント解析を提供するFirecrawl公式MCPサーバー。"
+    },
+    "ko": {
+      "name": "Firecrawl MCP 서버",
+      "summary": "웹 검색·마크다운 스크래핑·크롤링·문서 파싱을 제공하는 Firecrawl 공식 MCP 서버."
+    }
+  },
   "tags": [
     "web-scraping",
     "search",

@@ -263,11 +263,12 @@ RULES: list[tuple[str, str, re.Pattern[str], str]] = [
 
 
 def sha256_file(path: Path) -> str:
-    h = hashlib.sha256()
-    with path.open("rb") as f:
-        for chunk in iter(lambda: f.read(65536), b""):
-            h.update(chunk)
-    return h.hexdigest()
+    raw = path.read_bytes()
+    # Canonicalize CRLF -> LF for non-binary text files so SHA-256 checks stay
+    # invariant across Windows/macOS/Linux Git checkouts.
+    if b"\x00" not in raw[:8192]:
+        raw = raw.replace(b"\r\n", b"\n")
+    return hashlib.sha256(raw).hexdigest()
 
 
 def is_likely_text(path: Path, raw: bytes) -> bool:
@@ -443,7 +444,8 @@ def scan_directory(
         raw = fpath.read_bytes()
         size = len(raw)
         total_bytes += size
-        digest = hashlib.sha256(raw).hexdigest()
+        digest_bytes = raw.replace(b"\r\n", b"\n") if b"\x00" not in raw[:8192] else raw
+        digest = hashlib.sha256(digest_bytes).hexdigest()
         files_manifest[rel] = {"sha256": digest, "bytes": size}
 
         ext = fpath.suffix.lower()

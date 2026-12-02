@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""Validate repository schema, licenses, SHA-256 integrity, and static security gates.
+"""Validate repository schema, fine-grained categories, licenses, SHA-256 integrity,
+and static security gates.
 
-Optionally synchronizes catalog/index.json and README.md catalog tables (`--sync-index`).
+With `--sync-index`, deterministically regenerates `catalog/index.json` and all
+localized README catalog sections (`README.md`, `README.zh-CN.md`, `README.ja.md`,
+`README.ko.md`). Without `--sync-index`, fails if any README or index is out of sync.
 """
 
 from __future__ import annotations
@@ -21,10 +24,101 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 VALID_VERDICTS = {"PASS", "PASS_WITH_NOTES"}
 MCP_ALLOWED_FILES = {"mcp.json", "README.md", "SOURCE.json", "AUDIT.md", "LICENSE"}
 
+FORBIDDEN_GENERIC_CATEGORIES = {
+    "other",
+    "others",
+    "misc",
+    "miscellaneous",
+    "general",
+    "uncategorized",
+    "unknown",
+    "default",
+}
+
+LOCALE_READMES: list[tuple[str, str]] = [
+    ("en", "README.md"),
+    ("zh-CN", "README.zh-CN.md"),
+    ("ja", "README.ja.md"),
+    ("ko", "README.ko.md"),
+]
+
+STATS_START = "<!-- CATALOG:STATS:START -->"
+STATS_END = "<!-- CATALOG:STATS:END -->"
 SKILLS_START = "<!-- CATALOG:SKILLS:START -->"
 SKILLS_END = "<!-- CATALOG:SKILLS:END -->"
 MCPS_START = "<!-- CATALOG:MCPS:START -->"
 MCPS_END = "<!-- CATALOG:MCPS:END -->"
+
+RECOMMEND_ISSUE_URL = (
+    "https://github.com/IteraCompute/agent-skills-mcp/issues/new?template=recommend-skill-mcp.yml"
+)
+
+UI_STRINGS: dict[str, dict[str, str]] = {
+    "en": {
+        "stats": "**Live Catalog**: `{skills}` Audited Skills · `{mcps}` Audited MCP Servers · `{active_cats}` Active Sub-Categories (`{total_cats}` Registered Domains)",
+        "nav_title": "**Sub-Categories (click to jump):**",
+        "col_name": "Name",
+        "col_summary": "Summary",
+        "col_license": "License",
+        "col_stars": "Stars",
+        "col_audit": "Audit",
+        "col_path": "Directory",
+        "back_skill": "↑ Back to Agent Skills Index",
+        "back_mcp": "↑ Back to MCP Servers Index",
+        "empty_skill": "_No skills published yet. First daily curation PR is pending review._",
+        "empty_mcp": "_No MCP servers published yet. First daily curation PR is pending review._",
+        "more_cats_summary": "More registered fine-grained sub-categories ready for curation ({count}) — click to view or recommend",
+        "more_cats_hint": "New entries automatically appear under their sub-category once audited. Missing a domain? Add a fine-grained category in `catalog/categories.json` or [recommend one via Issue]({url}).",
+    },
+    "zh-CN": {
+        "stats": "**实时收录统计**：`{skills}` 个已审计 Skills · `{mcps}` 个已审计 MCP Servers · `{active_cats}` 个已启用细分领域（共注册 `{total_cats}` 个细分分类，支持按需自动扩类）",
+        "nav_title": "**细分领域导航（点击直达）：**",
+        "col_name": "名称",
+        "col_summary": "简介",
+        "col_license": "开源协议",
+        "col_stars": "Stars",
+        "col_audit": "安全审计",
+        "col_path": "目录",
+        "back_skill": "↑ 返回 Agent Skills 分类导航",
+        "back_mcp": "↑ 返回 MCP Servers 分类导航",
+        "empty_skill": "_暂未发布 Skills，等待最新每日精选 PR 合并。_",
+        "empty_mcp": "_暂未发布 MCP Servers，等待最新每日精选 PR 合并。_",
+        "more_cats_summary": "更多已注册的细分领域分类（待收录 {count} 个，点击展开 / 欢迎推荐）",
+        "more_cats_hint": "新收录的条目经安全审计合并后会自动归入对应细分分类；若现有分类不够细，定时任务或贡献者会在 `catalog/categories.json` 中自动创建更细的新分类。欢迎 [通过 Issue 推荐]({url})。",
+    },
+    "ja": {
+        "stats": "**収録状況**：監査済み Skills `{skills}` 件 · 監査済み MCP Servers `{mcps}` 件 · 掲載中サブカテゴリ `{active_cats}` 件（登録済み細分類 `{total_cats}` 件・自動拡張対応）",
+        "nav_title": "**細分類ナビゲーション（クリックで移動）：**",
+        "col_name": "名称",
+        "col_summary": "概要",
+        "col_license": "ライセンス",
+        "col_stars": "Stars",
+        "col_audit": "セキュリティ監査",
+        "col_path": "ディレクトリ",
+        "back_skill": "↑ Agent Skills カテゴリ一覧へ戻る",
+        "back_mcp": "↑ MCP Servers カテゴリ一覧へ戻る",
+        "empty_skill": "_公開済みの Skills はまだありません。_",
+        "empty_mcp": "_公開済みの MCP Servers はまだありません。_",
+        "more_cats_summary": "その他の登録済み細分類（未収録 {count} 件 — クリックで表示・推薦）",
+        "more_cats_hint": "新規エントリーは監査完了後に該当サブカテゴリへ自動追加されます。該当分類がない場合は `catalog/categories.json` に新しい細分類を作成できます（[Issue で推薦]({url})）。",
+    },
+    "ko": {
+        "stats": "**실시간 수록 현황**: 보안 감사 완료 Skills `{skills}`개 · MCP Servers `{mcps}`개 · 활성 세부 카테고리 `{active_cats}`개 (전체 등록 `{total_cats}`개 · 자동 확장 지원)",
+        "nav_title": "**세부 분야 바로가기 (클릭하여 이동):**",
+        "col_name": "이름",
+        "col_summary": "요약",
+        "col_license": "라이선스",
+        "col_stars": "Stars",
+        "col_audit": "보안 감사",
+        "col_path": "경로",
+        "back_skill": "↑ Agent Skills 분류 목차로 돌아가기",
+        "back_mcp": "↑ MCP Servers 분류 목차로 돌아가기",
+        "empty_skill": "_아직 게시된 Skill이 없습니다._",
+        "empty_mcp": "_아직 게시된 MCP 서버가 없습니다._",
+        "more_cats_summary": "추가 등록된 세부 카테고리 ({count}개 대기 중 — 펼쳐서 보기 및 추천)",
+        "more_cats_hint": "새 항목은 보안 감사를 통과하면 해당 세부 카테고리에 자동 반영됩니다. 적합한 분류가 없으면 `catalog/categories.json`에 새 세부 카테고리를 추가하거나 [Issue로 추천]({url})해 주세요.",
+    },
+}
 
 
 def _load_json(path: Path, errors: list[str]) -> dict | None:
@@ -39,8 +133,79 @@ def _load_json(path: Path, errors: list[str]) -> dict | None:
     return data
 
 
+def _load_categories(repo_root: Path, errors: list[str]) -> tuple[list[dict], dict[str, dict]]:
+    cat_path = repo_root / "catalog" / "categories.json"
+    if not cat_path.is_file():
+        errors.append("catalog/categories.json: missing file")
+        return [], {}
+    data = _load_json(cat_path, errors)
+    if data is None:
+        return [], {}
+
+    raw_cats = data.get("categories")
+    if not isinstance(raw_cats, list) or not raw_cats:
+        errors.append("catalog/categories.json: 'categories' must be a non-empty list")
+        return [], {}
+
+    required_locales = [loc for loc, _ in LOCALE_READMES]
+    cats: list[dict] = []
+    by_id: dict[str, dict] = {}
+    for idx, cat in enumerate(raw_cats):
+        if not isinstance(cat, dict):
+            errors.append(f"catalog/categories.json: categories[{idx}] must be an object")
+            continue
+        cid = cat.get("id")
+        if not isinstance(cid, str) or not SLUG_RE.match(cid):
+            errors.append(f"catalog/categories.json: invalid category id {cid!r}")
+            continue
+        if cid in FORBIDDEN_GENERIC_CATEGORIES:
+            errors.append(
+                f"catalog/categories.json: generic catch-all category '{cid}' is forbidden; create a fine-grained domain slug instead"
+            )
+            continue
+        if cid in by_id:
+            errors.append(f"catalog/categories.json: duplicate category id '{cid}'")
+            continue
+
+        names = cat.get("names")
+        descs = cat.get("descriptions")
+        if not isinstance(names, dict):
+            errors.append(f"catalog/categories.json: category '{cid}' missing 'names' object")
+        else:
+            for loc in required_locales:
+                if not isinstance(names.get(loc), str) or not names[loc].strip():
+                    errors.append(
+                        f"catalog/categories.json: category '{cid}' missing localized name for '{loc}'"
+                    )
+        if not isinstance(descs, dict):
+            errors.append(f"catalog/categories.json: category '{cid}' missing 'descriptions' object")
+        else:
+            for loc in required_locales:
+                if not isinstance(descs.get(loc), str) or not descs[loc].strip():
+                    errors.append(
+                        f"catalog/categories.json: category '{cid}' missing localized description for '{loc}'"
+                    )
+
+        norm = {
+            "id": cid,
+            "icon": str(cat.get("icon") or "•"),
+            "order": int(cat.get("order", 999)),
+            "names": names if isinstance(names, dict) else {},
+            "descriptions": descs if isinstance(descs, dict) else {},
+        }
+        cats.append(norm)
+        by_id[cid] = norm
+
+    cats.sort(key=lambda c: (c["order"], c["id"]))
+    return cats, by_id
+
+
 def _validate_source_common(
-    entry_dir: Path, kind: str, source: dict, errors: list[str]
+    entry_dir: Path,
+    kind: str,
+    source: dict,
+    categories_by_id: dict[str, dict],
+    errors: list[str],
 ) -> None:
     rel = entry_dir.relative_to(REPO_ROOT).as_posix()
     slug = entry_dir.name
@@ -49,6 +214,7 @@ def _validate_source_common(
         "id",
         "name",
         "kind",
+        "category",
         "summary",
         "upstream_url",
         "pinned_commit",
@@ -65,9 +231,37 @@ def _validate_source_common(
     if source.get("kind") != kind:
         errors.append(f"{rel}/SOURCE.json: 'kind' ({source.get('kind')!r}) must be {kind!r}")
 
+    category = source.get("category", "")
+    if isinstance(category, str) and category:
+        if category in FORBIDDEN_GENERIC_CATEGORIES:
+            errors.append(
+                f"{rel}/SOURCE.json: generic category '{category}' is forbidden; assign or create a fine-grained category in catalog/categories.json"
+            )
+        elif categories_by_id and category not in categories_by_id:
+            errors.append(
+                f"{rel}/SOURCE.json: category '{category}' is not registered in catalog/categories.json"
+            )
+
     summary = source.get("summary", "")
     if isinstance(summary, str) and len(summary) > 220:
         errors.append(f"{rel}/SOURCE.json: 'summary' exceeds 220 chars")
+
+    i18n = source.get("i18n")
+    if i18n is not None:
+        if not isinstance(i18n, dict):
+            errors.append(f"{rel}/SOURCE.json: 'i18n' must be an object keyed by locale")
+        else:
+            for loc, loc_val in i18n.items():
+                if not isinstance(loc_val, dict):
+                    errors.append(f"{rel}/SOURCE.json: i18n['{loc}'] must be an object")
+                    continue
+                for subk in ("name", "summary"):
+                    if subk in loc_val and (
+                        not isinstance(loc_val[subk], str) or not loc_val[subk].strip()
+                    ):
+                        errors.append(
+                            f"{rel}/SOURCE.json: i18n['{loc}']['{subk}'] must be a non-empty string"
+                        )
 
     url = source.get("upstream_url", "")
     if isinstance(url, str) and not url.startswith("https://"):
@@ -98,7 +292,12 @@ def _validate_source_common(
             errors.append(f"{rel}/SOURCE.json: 'audit.preflight_critical' must be 0")
 
 
-def _validate_entry(entry_dir: Path, kind: str, errors: list[str]) -> dict | None:
+def _validate_entry(
+    entry_dir: Path,
+    kind: str,
+    categories_by_id: dict[str, dict],
+    errors: list[str],
+) -> dict | None:
     rel = entry_dir.relative_to(REPO_ROOT).as_posix()
     slug = entry_dir.name
     if not SLUG_RE.match(slug):
@@ -116,7 +315,7 @@ def _validate_entry(entry_dir: Path, kind: str, errors: list[str]) -> dict | Non
     if source is None:
         return None
 
-    _validate_source_common(entry_dir, kind, source, errors)
+    _validate_source_common(entry_dir, kind, source, categories_by_id, errors)
     mode = source.get("distribution_mode")
     license_spdx = source.get("license_spdx", "")
     pinned = source.get("pinned_commit", "")
@@ -203,10 +402,11 @@ def _validate_entry(entry_dir: Path, kind: str, errors: list[str]) -> dict | Non
                     f"{rel}/{f['path']}:{f['line']}: CRITICAL static finding [{f['rule_id']}] {f['message']}"
                 )
 
-    return {
+    entry_obj = {
         "id": source.get("id", slug),
         "name": source.get("name", slug),
         "kind": kind,
+        "category": source.get("category", ""),
         "path": rel,
         "summary": source.get("summary", ""),
         "tags": source.get("tags", []),
@@ -219,37 +419,168 @@ def _validate_entry(entry_dir: Path, kind: str, errors: list[str]) -> dict | Non
         "rating_signals": source.get("rating_signals", {}),
         "audit": source.get("audit", {}),
     }
+    if isinstance(source.get("i18n"), dict):
+        entry_obj["i18n"] = source["i18n"]
+    return entry_obj
 
 
-def _render_markdown_table(entries: list[dict], kind: str) -> str:
-    if not entries:
-        label = "skills" if kind == "skill" else "MCP servers"
-        return f"_No {label} published yet. First daily curation PR is pending review._"
+def _localized_entry_field(entry: dict, locale: str, field: str) -> str:
+    i18n = entry.get("i18n")
+    if isinstance(i18n, dict):
+        loc_map = i18n.get(locale)
+        if isinstance(loc_map, dict) and isinstance(loc_map.get(field), str) and loc_map[field].strip():
+            return loc_map[field].strip()
+    return str(entry.get(field, ""))
 
-    lines = [
-        "| Name | Summary | License | Stars | Audit | Path |",
-        "| --- | --- | --- | ---: | --- | --- |",
-    ]
-    for e in entries:
-        stars = (e.get("rating_signals") or {}).get("github_stars")
-        stars_str = f"{stars:,}" if isinstance(stars, int) else "—"
-        audit = e.get("audit") or {}
-        audit_str = f"`{audit.get('verdict', 'PASS')}` ({audit.get('date', '')})"
-        summary = str(e.get("summary", "")).replace("|", "\\|").replace("\n", " ")
-        name = str(e.get("name", e["id"])).replace("|", "\\|")
-        path = e["path"]
-        lines.append(
-            f"| [{name}]({path}) | {summary} | `{e.get('license_spdx', 'unknown')}` | {stars_str} | {audit_str} | `{path}` |"
+
+def _render_stats_line(
+    *,
+    locale: str,
+    skills: list[dict],
+    mcps: list[dict],
+    categories: list[dict],
+) -> str:
+    ui = UI_STRINGS[locale]
+    active_cats = {e["category"] for e in skills + mcps if e.get("category")}
+    return ui["stats"].format(
+        skills=len(skills),
+        mcps=len(mcps),
+        active_cats=len(active_cats),
+        total_cats=len(categories),
+    )
+
+
+def _render_categorized_section(
+    *,
+    entries: list[dict],
+    kind: str,
+    locale: str,
+    categories: list[dict],
+) -> str:
+    ui = UI_STRINGS[locale]
+    anchor_prefix = "skills" if kind == "skill" else "mcps"
+    back_anchor = "#catalog-skills" if kind == "skill" else "#catalog-mcps"
+    back_label = ui["back_skill"] if kind == "skill" else ui["back_mcp"]
+
+    grouped: dict[str, list[dict]] = {}
+    for entry in entries:
+        cid = entry.get("category", "")
+        grouped.setdefault(cid, []).append(entry)
+
+    populated_cats = [c for c in categories if grouped.get(c["id"])]
+    empty_cats = [c for c in categories if not grouped.get(c["id"])]
+
+    blocks: list[str] = []
+
+    if not populated_cats:
+        blocks.append(ui["empty_skill"] if kind == "skill" else ui["empty_mcp"])
+    else:
+        nav_lines = [ui["nav_title"], ""]
+        for cat in populated_cats:
+            cid = cat["id"]
+            cname = cat["names"].get(locale) or cat["names"].get("en", cid)
+            cdesc = cat["descriptions"].get(locale) or cat["descriptions"].get("en", "")
+            cnt = len(grouped[cid])
+            nav_lines.append(
+                f"- [{cat['icon']} {cname} (`{cnt}`)](#{anchor_prefix}-{cid}) — {cdesc}"
+            )
+        blocks.append("\n".join(nav_lines))
+
+        for cat in populated_cats:
+            cid = cat["id"]
+            cname = cat["names"].get(locale) or cat["names"].get("en", cid)
+            cdesc = cat["descriptions"].get(locale) or cat["descriptions"].get("en", "")
+            items = grouped[cid]
+            sec_lines = [
+                f'<a id="{anchor_prefix}-{cid}"></a>',
+                f"#### {cat['icon']} {cname} ({len(items)})",
+                "",
+                f"_{cdesc}_",
+                "",
+                f"| {ui['col_name']} | {ui['col_summary']} | {ui['col_license']} | {ui['col_stars']} | {ui['col_audit']} | {ui['col_path']} |",
+                "| --- | --- | --- | ---: | --- | --- |",
+            ]
+            for e in items:
+                stars = (e.get("rating_signals") or {}).get("github_stars")
+                stars_str = f"{stars:,}" if isinstance(stars, int) else "—"
+                audit = e.get("audit") or {}
+                audit_str = f"`{audit.get('verdict', 'PASS')}` ({audit.get('date', '')})"
+                name = _localized_entry_field(e, locale, "name").replace("|", "\\|")
+                summary = _localized_entry_field(e, locale, "summary").replace("|", "\\|").replace("\n", " ")
+                path = e["path"]
+                sec_lines.append(
+                    f"| [{name}]({path}) | {summary} | `{e.get('license_spdx', 'unknown')}` | {stars_str} | {audit_str} | `{path}` |"
+                )
+            sec_lines.extend(["", f"[{back_label}]({back_anchor})"])
+            blocks.append("\n".join(sec_lines))
+
+    if empty_cats:
+        summary_text = ui["more_cats_summary"].format(count=len(empty_cats))
+        hint_text = ui["more_cats_hint"].format(url=RECOMMEND_ISSUE_URL)
+        cat_items = []
+        for cat in empty_cats:
+            cid = cat["id"]
+            cname = cat["names"].get(locale) or cat["names"].get("en", cid)
+            cdesc = cat["descriptions"].get(locale) or cat["descriptions"].get("en", "")
+            cat_items.append(f"- {cat['icon']} **{cname}** (`{cid}`) — {cdesc}")
+        details_block = "\n".join(
+            [
+                "<details>",
+                f"<summary>{summary_text}</summary>",
+                "",
+                hint_text,
+                "",
+                *cat_items,
+                "",
+                "</details>",
+            ]
         )
-    return "\n".join(lines)
+        blocks.append(details_block)
+
+    return "\n\n".join(blocks)
 
 
 def _replace_marker_block(text: str, start: str, end: str, replacement: str) -> str:
     pattern = re.compile(re.escape(start) + r".*?" + re.escape(end), re.DOTALL)
     new_block = f"{start}\n{replacement}\n{end}"
     if not pattern.search(text):
-        raise ValueError(f"Missing marker pair {start} .. {end} in README.md")
+        raise ValueError(f"Missing marker pair {start} .. {end}")
     return pattern.sub(lambda _: new_block, text, count=1)
+
+
+def _render_readme_content(
+    readme_text: str,
+    *,
+    locale: str,
+    skills: list[dict],
+    mcps: list[dict],
+    categories: list[dict],
+) -> str:
+    out = readme_text
+    if STATS_START in out and STATS_END in out:
+        out = _replace_marker_block(
+            out,
+            STATS_START,
+            STATS_END,
+            _render_stats_line(locale=locale, skills=skills, mcps=mcps, categories=categories),
+        )
+    out = _replace_marker_block(
+        out,
+        SKILLS_START,
+        SKILLS_END,
+        _render_categorized_section(
+            entries=skills, kind="skill", locale=locale, categories=categories
+        ),
+    )
+    out = _replace_marker_block(
+        out,
+        MCPS_START,
+        MCPS_END,
+        _render_categorized_section(
+            entries=mcps, kind="mcp", locale=locale, categories=categories
+        ),
+    )
+    return out
 
 
 def validate_repository(repo_root: Path = REPO_ROOT, sync_index: bool = False) -> tuple[list[str], dict]:
@@ -259,6 +590,8 @@ def validate_repository(repo_root: Path = REPO_ROOT, sync_index: bool = False) -
     errors: list[str] = []
 
     try:
+        categories, categories_by_id = _load_categories(REPO_ROOT, errors)
+
         rejected_path = REPO_ROOT / "catalog" / "rejected.json"
         if rejected_path.is_file():
             rej = _load_json(rejected_path, errors)
@@ -278,7 +611,7 @@ def validate_repository(repo_root: Path = REPO_ROOT, sync_index: bool = False) -
             for child in sorted(parent.iterdir()):
                 if not child.is_dir() or child.name.startswith("."):
                     continue
-                entry = _validate_entry(child, kind, errors)
+                entry = _validate_entry(child, kind, categories_by_id, errors)
                 if entry is not None:
                     bucket.append(entry)
 
@@ -289,20 +622,32 @@ def validate_repository(repo_root: Path = REPO_ROOT, sync_index: bool = False) -
         skills.sort(key=sort_key)
         mcps.sort(key=sort_key)
 
+        by_category = {
+            "skills": {},
+            "mcps": {},
+        }
+        for e in skills:
+            by_category["skills"].setdefault(e["category"], []).append(e["id"])
+        for e in mcps:
+            by_category["mcps"].setdefault(e["category"], []).append(e["id"])
+
         index_data = {
-            "schema_version": 1,
+            "schema_version": 2,
             "generated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "counts": {
                 "skills": len(skills),
                 "mcps": len(mcps),
                 "total": len(skills) + len(mcps),
+                "registered_categories": len(categories),
+                "active_categories": len({e["category"] for e in skills + mcps if e.get("category")}),
             },
+            "categories": categories,
+            "by_category": by_category,
             "skills": skills,
             "mcps": mcps,
         }
 
         index_path = REPO_ROOT / "catalog" / "index.json"
-        readme_path = REPO_ROOT / "README.md"
 
         if sync_index:
             index_path.parent.mkdir(parents=True, exist_ok=True)
@@ -310,25 +655,59 @@ def validate_repository(repo_root: Path = REPO_ROOT, sync_index: bool = False) -
                 json.dumps(index_data, indent=2, ensure_ascii=False) + "\n",
                 encoding="utf-8",
             )
-            if readme_path.is_file():
-                readme = readme_path.read_text(encoding="utf-8")
-                readme = _replace_marker_block(
-                    readme, SKILLS_START, SKILLS_END, _render_markdown_table(skills, "skill")
-                )
-                readme = _replace_marker_block(
-                    readme, MCPS_START, MCPS_END, _render_markdown_table(mcps, "mcp")
-                )
-                readme_path.write_text(readme, encoding="utf-8")
+            for locale, filename in LOCALE_READMES:
+                rpath = REPO_ROOT / filename
+                if not rpath.is_file():
+                    continue
+                try:
+                    updated = _render_readme_content(
+                        rpath.read_text(encoding="utf-8"),
+                        locale=locale,
+                        skills=skills,
+                        mcps=mcps,
+                        categories=categories,
+                    )
+                    rpath.write_text(updated, encoding="utf-8")
+                except ValueError as exc:
+                    errors.append(f"{filename}: {exc}")
         else:
             if not index_path.is_file():
                 errors.append("catalog/index.json: missing file (run with --sync-index)")
             else:
                 existing = _load_json(index_path, errors)
                 if existing is not None:
-                    if existing.get("skills") != skills or existing.get("mcps") != mcps:
+                    if (
+                        existing.get("skills") != skills
+                        or existing.get("mcps") != mcps
+                        or existing.get("categories") != categories
+                        or existing.get("by_category") != by_category
+                    ):
                         errors.append(
-                            "catalog/index.json is out of sync with skills/ and mcps/ (run --sync-index)"
+                            "catalog/index.json is out of sync with skills/, mcps/, or catalog/categories.json (run --sync-index)"
                         )
+
+            for locale, filename in LOCALE_READMES:
+                rpath = REPO_ROOT / filename
+                if not rpath.is_file():
+                    if filename == "README.md":
+                        errors.append("README.md: missing file")
+                    continue
+                current = rpath.read_text(encoding="utf-8")
+                try:
+                    expected = _render_readme_content(
+                        current,
+                        locale=locale,
+                        skills=skills,
+                        mcps=mcps,
+                        categories=categories,
+                    )
+                except ValueError as exc:
+                    errors.append(f"{filename}: {exc}")
+                    continue
+                if current != expected:
+                    errors.append(
+                        f"{filename} catalog sections are out of sync (run python -X utf8 scripts/validate_repo.py --sync-index)"
+                    )
     finally:
         REPO_ROOT = prev_root
 
@@ -340,7 +719,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--sync-index",
         action="store_true",
-        help="Regenerate catalog/index.json and README.md catalog tables",
+        help="Regenerate catalog/index.json and all localized README catalog sections",
     )
     parser.add_argument("--repo-root", default=str(REPO_ROOT), help="Repository root path")
     args = parser.parse_args(argv)
@@ -349,7 +728,8 @@ def main(argv: list[str] | None = None) -> int:
     counts = index_data["counts"]
     print(
         f"Validated skills={counts['skills']}, mcps={counts['mcps']}, "
-        f"total={counts['total']} | errors={len(errors)}"
+        f"total={counts['total']}, active_categories={counts['active_categories']}/{counts['registered_categories']} "
+        f"| errors={len(errors)}"
     )
     for err in errors:
         print(f"  ERROR: {err}")
