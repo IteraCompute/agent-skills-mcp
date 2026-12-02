@@ -1,0 +1,56 @@
+{
+  "id": "hf-cloud-sagemaker-iam-preflight",
+  "name": "SageMaker IAM Preflight",
+  "kind": "skill",
+  "category": "devops-cloud-infra",
+  "summary": "Discover, rank, and validate existing AWS SageMaker execution roles or create a least-privilege role before deployment.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SageMaker IAM 预检",
+      "summary": "在部署 SageMaker 前发现、排序并验证现有执行角色，仅在必要时创建最小权限执行角色。"
+    },
+    "ja": {
+      "name": "SageMaker IAM 事前チェック",
+      "summary": "SageMaker デプロイ前に既存の実行ロールを検出・検証し、必要な場合のみ最小権限の IAM ロールを作成します。"
+    },
+    "ko": {
+      "name": "SageMaker IAM 사전 점검",
+      "summary": "SageMaker 배포 전에 기존 실행 역할을 탐색·검증하고, 필요한 경우에만 최소 권한 IAM 역할을 생성합니다."
+    }
+  },
+  "tags": [
+    "aws",
+    "iam",
+    "sagemaker",
+    "least-privilege",
+    "preflight",
+    "huggingface"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/hf-cloud-sagemaker-iam-preflight",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/hf-cloud-sagemaker-iam-preflight",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 skill from huggingface/skills; 0 preflight findings. Enforces least-privilege SageMaker execution role checks before creation."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "references/minimum-permissions.json": "100c4dc345e69f5a7afc3104a17591d126ddff808a648cd3e84fd0a4054beb09",
+    "references/trust-policy.json": "bbc7c7b5775c8bb26d3e3d5eb4240d7e55f2d728a81c3b97ee42155f6a4746de",
+    "scripts/check_role.py": "567af89033ca686c8189302bc853b5c2ec0fc72d371ff86d0984a2de5541a962",
+    "scripts/create_role.py": "eb9e9b68f2f2020b9b87ec07fd862b5bb98b5e02bc2088f1194bffdc845a631a",
+    "SKILL.md": "a4ff26c2af2c0ce82a4ab34c5cf5eadce5db4573ed2525745c4ee7b21f1773e4"
+  }
+}

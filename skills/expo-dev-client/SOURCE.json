@@ -1,0 +1,53 @@
+{
+  "id": "expo-dev-client",
+  "name": "Expo Dev Client",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Configure, build, and distribute custom Expo development clients locally or via EAS Build and TestFlight for native device testing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 开发客户端",
+      "summary": "通过本地构建或 EAS Build 与 TestFlight 构建并分发 Expo 开发客户端，用于真机原生代码测试。"
+    },
+    "ja": {
+      "name": "Expo 開発クライアント",
+      "summary": "実機でのネイティブコード検証向けに、ローカルまたはEAS Build・TestFlight経由でExpo開発クライアントをビルド・配布します。"
+    },
+    "ko": {
+      "name": "Expo 개발 클라이언트",
+      "summary": "실기기 네이티브 코드 테스트를 위해 로컬 또는 EAS Build 및 TestFlight를 통해 Expo 개발 클라이언트를 빌드하고 배포합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "eas-build",
+    "dev-client",
+    "testflight",
+    "ios",
+    "android"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-dev-client",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-dev-client",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Expo dev-client workflow skill (MIT license, 0 preflight findings); EAS cloud builds and TestFlight require user accounts."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "5264dcf91147638731286e38421b65de4bd60858bba93707ab6b4f1f1ad854aa",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "SKILL.md": "088808364a5436f835332da4b251f90b42dc8c4248ba100bfef91073cf567211"
+  }
+}

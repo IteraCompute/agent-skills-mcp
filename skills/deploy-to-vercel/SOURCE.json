@@ -1,0 +1,47 @@
+{
+  "id": "deploy-to-vercel",
+  "name": "Deploy to Vercel",
+  "kind": "skill",
+  "category": "devops-cloud-infra",
+  "summary": "Deploy web apps and sites to Vercel using git integration, Vercel CLI, or temporary no-auth preview deployments.",
+  "i18n": {
+    "zh-CN": {
+      "name": "部署到 Vercel",
+      "summary": "通过 Git 推送、Vercel CLI 或免登录临时预览部署将应用与网站发布至 Vercel。"
+    },
+    "ja": {
+      "name": "Vercel デプロイガイド",
+      "summary": "Git 連携、Vercel CLI、または認証不要の一時プレビューデプロイでアプリを Vercel に公開するワークフロー。"
+    },
+    "ko": {
+      "name": "Vercel 배포 가이드",
+      "summary": "Git 연동, Vercel CLI 또는 인증 없는 임시 프리뷰 배포를 통해 애플리케이션을 Vercel에 배포하는 워크플로입니다."
+    }
+  },
+  "tags": [
+    "vercel",
+    "deployment",
+    "preview-deployments",
+    "ci-cd",
+    "frontend-hosting"
+  ],
+  "upstream_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel",
+  "upstream_repo": "vercel-labs/agent-skills",
+  "upstream_path": "skills/deploy-to-vercel",
+  "pinned_commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 35322,
+    "pushed_at": "2026-11-20T19:20:13Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official Vercel deployment guide; safe workflow with approval gates, notes unpinned npx fallback & missing root LICENSE."
+  }
+}

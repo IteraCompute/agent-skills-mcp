@@ -1,0 +1,65 @@
+{
+  "id": "huggingface-spaces",
+  "name": "Hugging Face Spaces",
+  "kind": "skill",
+  "category": "ai-ml-model-ops",
+  "summary": "Create, configure, deploy, and debug Gradio, Docker, and Static apps on Hugging Face Spaces with ZeroGPU, persistent buckets, and Inference Providers.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Hugging Face Spaces 开发与部署",
+      "summary": "结合 ZeroGPU、持久化存储桶与 Inference Providers，在 Hugging Face Spaces 上创建、配置、部署和调试 Gradio、Docker 与 Static 应用。"
+    },
+    "ja": {
+      "name": "Hugging Face Spaces 構築・運用",
+      "summary": "ZeroGPU、永続バケット、Inference Providers を活用して Hugging Face Spaces 上の Gradio / Docker / Static アプリを作成・設定・デプロイ・デバッグします。"
+    },
+    "ko": {
+      "name": "Hugging Face Spaces 구축 및 운영",
+      "summary": "ZeroGPU, 영구 버킷, Inference Providers를 활용해 Hugging Face Spaces의 Gradio, Docker, Static 앱을 생성·설정·배포·디버깅합니다."
+    }
+  },
+  "tags": [
+    "huggingface-spaces",
+    "zerogpu",
+    "gradio",
+    "deployment",
+    "3d-generation"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-spaces",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/huggingface-spaces",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 4,
+    "notes": "Benign documentation skill for HF Spaces; 4 high and 4 medium preflight findings are all illustrative 3D build/SSH docs."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "README.md": "7d478e2dee162aadab87d57969b25f9fb16166324e727b73bf7c8e23f80bfb42",
+    "references/3d-cuda-extensions.md": "9024bd891770d34c38c215e322bae1003859832e4edfb94a4d8acdfada327476",
+    "references/3d-generation.md": "884fd62a915bcd654959bc3ca1301fb5155826ddc8d45be9fa97518028bb843e",
+    "references/3d-gsplat.md": "323eb8dd108fb0bc2189f760194fca990dd8d7025e05b41f8a33f81c18ac218b",
+    "references/3d-models.md": "f472d6cac304ec903730ac3edc0ed921f396419b1e23cb7f9ffb0a5c406bcbe9",
+    "references/3d-outputs.md": "37d26a20e91c512d3061295c5671a8a890f017a42b6d0694c9ae7c40f7ac5334",
+    "references/buckets.md": "45a4faa48d5e04fe2255792da4d9c8b1f460eed1065605c56a3389d0a62dfe90",
+    "references/debugging.md": "98befd8ca23b178fefe93212888c9e1c0cf0399745a43e742a6d01919b37d95b",
+    "references/gradio.md": "ec341392222a05e903cf5c8a1419a64558e16c877af76646cd67d9abc525afe6",
+    "references/grants.md": "f87c6b70c075088fa3821c31bd658ef6530c92816ff183c97b543077d064e400",
+    "references/inference-providers.md": "c11c02f2c2679c1dccec684b9d5803493e912d45e44f11164c6cb8623ed73051",
+    "references/known-errors.md": "638cb9ea501c36695de31973b92674b5c97e40d1c0c02ca9373bb05a7de6229c",
+    "references/requirements.md": "556b834b6d31ed37fa2249e0bef34344ada98b75fe77078281846acc4f7b2385",
+    "references/zerogpu.md": "9364442337690bbf0d6f51276e57bed99e9ff12d51e79e0efd632a1de0abeb09",
+    "SKILL.md": "efa6506be823aaea03c31ef6cd06734485f7c451065aab43cfa5b5053c0df82b"
+  }
+}

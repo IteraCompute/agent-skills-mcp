@@ -1,0 +1,63 @@
+{
+  "id": "huggingface-vision-trainer",
+  "name": "Hugging Face Vision Trainer",
+  "kind": "skill",
+  "category": "ai-ml-model-ops",
+  "summary": "Train and fine-tune object detection, image classification, and SAM/SAM2 segmentation models on Hugging Face Jobs cloud GPUs using Transformers.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Hugging Face 视觉模型训练",
+      "summary": "借助 Transformers 在 Hugging Face Jobs 云端 GPU 上训练与微调目标检测、图像分类及 SAM/SAM2 分割模型。"
+    },
+    "ja": {
+      "name": "Hugging Face ビジョンモデル学習",
+      "summary": "TransformersとHugging Face JobsのクラウドGPUを使い、物体検出・画像分類・SAM/SAM2セグメンテーションモデルを学習・ファインチューニングします。"
+    },
+    "ko": {
+      "name": "Hugging Face 비전 모델 학습",
+      "summary": "Transformers와 Hugging Face Jobs 클라우드 GPU를 사용해 객체 탐지, 이미지 분류, SAM/SAM2 세그멘테이션 모델을 학습 및 파인튜닝합니다."
+    }
+  },
+  "tags": [
+    "huggingface",
+    "computer-vision",
+    "object-detection",
+    "image-classification",
+    "sam2",
+    "fine-tuning"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-vision-trainer",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/huggingface-vision-trainer",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Official HF vision fine-tuning skill (Apache-2.0) with 0 preflight findings. All 5 helper Python scripts inspected; clean HF Datasets/Hub/Trackio integration."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "references/finetune_sam2_trainer.md": "0d8f2efe145ccb00b41f2f433c1881ad6773cc8c0d37eaf16be0f973e13a6737",
+    "references/hub_saving.md": "b4fc7120ba3874d5118a28d81b6279daa169fb90846c20032784704a90535c03",
+    "references/image_classification_training_notebook.md": "df702e1c21f8ee160621ed370002b294f0b492a9db00a32dbd17c0b41ebf34db",
+    "references/object_detection_training_notebook.md": "ae88afa3af1cabcfd76a81d08c084b80c0ddb1d9f5481054970fea905753942c",
+    "references/reliability_principles.md": "9818dd7fa84003d4b088e11aea9887b8aa910ab4aeada0ac40b6b3a83817ab0d",
+    "references/timm_trainer.md": "e7bdc0985d28c46181f830d7c096939b3ef380192e724148d9d10ffb03d37fbb",
+    "scripts/dataset_inspector.py": "e46216b3818cb5e26febc2beccfedd17f501dec27d33293b0eea011dd9617594",
+    "scripts/estimate_cost.py": "ff865018557045576570040589efcf796e56f222c4784c8b2b86ed883cac4fa7",
+    "scripts/image_classification_training.py": "08db90dc053724a750c2a8bc282aa8f31d04d4193ce732fd0f49f389f70fe07f",
+    "scripts/object_detection_training.py": "e5ad30d2681fa8572c2f7aafdd21129a9fd00c60a37b0fcccbf49c272664dde8",
+    "scripts/sam_segmentation_training.py": "a9880d7b233dd2e3c9bbbcccb9d8b8f6615fc5002d23f7e37c5ebdff73a6e1a7",
+    "SKILL.md": "8eaf8c8112fafb7cd8542e18e6963ae607c37134aa4b644d2234b58f0e4988a0"
+  }
+}

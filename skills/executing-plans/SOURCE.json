@@ -1,0 +1,53 @@
+{
+  "id": "executing-plans",
+  "name": "Executing Plans",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Inline plan execution workflow with task-start and task-done scripts for TDD verification, ledger tracking, and whole-branch final review.",
+  "i18n": {
+    "zh-CN": {
+      "name": "计划内联执行",
+      "summary": "用于在当前会话中按任务顺序执行既定实现计划，结合 TDD 门禁、进度台账脚本与最终代码审查完成交付。"
+    },
+    "ja": {
+      "name": "実装計画のインライン実行",
+      "summary": "単一セッション内で実装計画をタスク単位で順次実行し、TDD 検証・進捗台帳記録・最終レビューまで行うスキルと補助スクリプト。"
+    },
+    "ko": {
+      "name": "구현 계획 인라인 실행",
+      "summary": "단일 세션에서 구현 계획을 작업별로 순차 실행하며 TDD 검증, 진행 원장 기록, 최종 리뷰를 수행하는 스킬과 보조 스크립트입니다."
+    }
+  },
+  "tags": [
+    "plan-execution",
+    "tdd",
+    "workflow",
+    "git",
+    "superpowers"
+  ],
+  "upstream_url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans",
+  "upstream_repo": "obra/superpowers",
+  "upstream_path": "skills/executing-plans",
+  "pinned_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 330792,
+    "pushed_at": "2026-11-28T05:13:56Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean inline plan execution skill and bash helpers; requires sibling superpowers skills/scripts (subagent-driven-development) on disk."
+  },
+  "file_sha256": {
+    "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "scripts/task-done": "ac0b5ebafc7d471507b7e94d88da77a11f187ba277c8d48fefaf8ff3e4fee50e",
+    "scripts/task-start": "4ae7ce3b6777c3240af786197836a6b4bbf3b0ee831c25f147c149ea8db54a21",
+    "SKILL.md": "deaf176fa179827e80f2ea3101db3ea90fdf562ebef340eba761e4687940f5f5"
+  }
+}

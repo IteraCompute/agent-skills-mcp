@@ -1,0 +1,48 @@
+{
+  "id": "remotion-render",
+  "name": "Remotion Render",
+  "kind": "skill",
+  "category": "video-creation",
+  "summary": "Instructions for rendering Remotion videos, image sequences, transparent ProRes/WebM outputs, and editable OpenTimelineIO (.otio) timelines for NLE handoff.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Remotion 渲染与时间线导出",
+      "summary": "使用 Remotion 导出视频、静态帧、透明通道 ProRes/WebM 视频以及面向 DaVinci Resolve/Premiere 的可编辑 OpenTimelineIO (.otio) 时间线指南。"
+    },
+    "ja": {
+      "name": "Remotion レンダー & タイムライン書き出し",
+      "summary": "Remotion で動画・静止画・透過 ProRes/WebM 動画、および編集ソフト向け OpenTimelineIO (.otio) タイムラインを書き出すための手順ガイド。"
+    },
+    "ko": {
+      "name": "Remotion 렌더링 및 타임라인 내보내기",
+      "summary": "Remotion에서 동영상, 정지 이미지, 투명 ProRes/WebM 출력 및 편집기용 OpenTimelineIO(.otio) 타임라인을 내보내는 가이드입니다."
+    }
+  },
+  "tags": [
+    "remotion",
+    "video-creation",
+    "rendering",
+    "opentimelineio",
+    "prores",
+    "webm"
+  ],
+  "upstream_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-render",
+  "upstream_repo": "remotion-dev/skills",
+  "upstream_path": "skills/remotion-render",
+  "pinned_commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8577,
+    "pushed_at": "2026-11-30T15:04:44Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean documentation-only official Remotion skill (0 preflight findings). Note: repo lacks top-level LICENSE (NOASSERTION / permissive_for_vendoring=false); commercial users may need a Remotion license key."
+  }
+}

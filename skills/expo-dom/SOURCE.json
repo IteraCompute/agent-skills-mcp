@@ -1,0 +1,53 @@
+{
+  "id": "expo-dom",
+  "name": "Expo DOM Components",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Run React web code and DOM-dependent libraries inside native WebViews on iOS/Android and as-is on web using Expo 'use dom' components.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo DOM 组件",
+      "summary": "使用 Expo 的 'use dom' 指令在原生 WebView 与 Web 端直接运行 React Web 代码及仅限 DOM 的库。"
+    },
+    "ja": {
+      "name": "Expo DOM コンポーネント",
+      "summary": "Expoの 'use dom' ディレクティブを使い、ネイティブのWebViewとWeb上でReactのWebコードをそのまま動作させます。"
+    },
+    "ko": {
+      "name": "Expo DOM 컴포넌트",
+      "summary": "Expo의 'use dom' 지시문을 사용해 네이티브 WebView와 웹에서 React 웹 코드를 동일하게 실행합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "react-native",
+    "webview",
+    "use-dom",
+    "expo-router",
+    "mobile"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-dom",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-dom",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean documentation-only Expo DOM components skill (MIT license, 0 preflight findings)."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "33cfd1779613514afc93a8eab23e1f5648499b20c8205e0e8aa524b5d761e06f",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "SKILL.md": "6b507ca56853c709d0ecd9005aac01f32153d0f61bee9653e2c9d1fa72038a4a"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "remotion-docs",
+  "name": "Remotion Docs",
+  "kind": "skill",
+  "category": "video-creation",
+  "summary": "Official Remotion skill for searching current Remotion documentation via Algolia and fetching Markdown API references.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Remotion 文档检索",
+      "summary": "官方 Remotion 技能，用于通过 Algolia 搜索最新 Remotion 文档并获取 Markdown 格式的 API 参考页面。"
+    },
+    "ja": {
+      "name": "Remotion ドキュメント検索",
+      "summary": "Algolia検索とMarkdownページ取得で最新のRemotion公式ドキュメントを参照するスキル。"
+    },
+    "ko": {
+      "name": "Remotion 문서 검색",
+      "summary": "Algolia 검색 및 Markdown 페이지 조회로 최신 Remotion 공식 문서를 찾아보는 공식 스킬입니다."
+    }
+  },
+  "tags": [
+    "remotion",
+    "documentation",
+    "algolia",
+    "reference",
+    "video-creation"
+  ],
+  "upstream_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-docs",
+  "upstream_repo": "remotion-dev/skills",
+  "upstream_path": "skills/remotion-docs",
+  "pinned_commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8577,
+    "pushed_at": "2026-11-30T15:04:44Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean official docs lookup skill; embeds public Algolia search-only key and NOASSERTION repo license."
+  }
+}

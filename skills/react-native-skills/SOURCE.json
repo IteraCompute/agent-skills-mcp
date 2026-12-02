@@ -1,0 +1,47 @@
+{
+  "id": "react-native-skills",
+  "name": "React Native & Expo Skills",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Best practices for React Native and Expo apps covering FlashList virtualization, Reanimated animations, navigation, and native UI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "React Native 与 Expo 最佳实践",
+      "summary": "面向 React Native 与 Expo 应用的性能与工程指南，涵盖 FlashList 虚拟列表、Reanimated 动画、原生导航与 UI 优化。"
+    },
+    "ja": {
+      "name": "React Native & Expo ベストプラクティス",
+      "summary": "FlashList 仮想化、Reanimated アニメーション、ネイティブナビゲーション、UI 最適化を扱う React Native / Expo ガイド。"
+    },
+    "ko": {
+      "name": "React Native & Expo 모범 사례",
+      "summary": "FlashList 가상화, Reanimated 애니메이션, 네이티브 내비게이션 및 모바일 UI 최적화를 다루는 React Native/Expo 가이드."
+    }
+  },
+  "tags": [
+    "react-native",
+    "expo",
+    "mobile-development",
+    "flashlist",
+    "reanimated"
+  ],
+  "upstream_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills",
+  "upstream_repo": "vercel-labs/agent-skills",
+  "upstream_path": "skills/react-native-skills",
+  "pinned_commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 35322,
+    "pushed_at": "2026-11-20T19:20:13Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown React Native/Expo best practices; safe content, notes repo-level NOASSERTION license."
+  }
+}

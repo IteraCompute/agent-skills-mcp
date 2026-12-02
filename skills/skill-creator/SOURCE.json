@@ -1,0 +1,47 @@
+{
+  "id": "skill-creator",
+  "name": "Skill Creator & Eval Optimizer",
+  "kind": "skill",
+  "category": "prompt-engineering-evals",
+  "summary": "Author, benchmark, and iteratively optimize Agent Skills with structured evals, blind comparison, HTML review viewer, and trigger tuning.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Agent Skill 创建与评测优化器",
+      "summary": "通过结构化评测、盲测对比、HTML 审阅器与触发描述调优，创建、基准测试并持续迭代优化 Agent Skill。"
+    },
+    "ja": {
+      "name": "Agent Skill 作成・評価オプティマイザー",
+      "summary": "構造化評価、ブラインド比較、HTML レビュービューア、トリガー説明チューニングを通じて Agent Skill を作成・ベンチマーク・継続改善するスキル。"
+    },
+    "ko": {
+      "name": "Agent Skill 제작 및 평가 최적화 도구",
+      "summary": "구조화된 평가, 블라인드 비교, HTML 리뷰 뷰어 및 트리거 설명 최적화를 통해 Agent Skill을 작성·벤치마킹·반복 개선하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "skill-authoring",
+    "evals",
+    "benchmarking",
+    "prompt-optimization",
+    "claude-code"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/skill-creator",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 skill from anthropics/skills; preflight 0 findings. Uses local claude CLI subprocesses and loopback 127.0.0.1 review server."
+  }
+}

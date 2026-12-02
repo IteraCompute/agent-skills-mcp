@@ -1,0 +1,52 @@
+{
+  "id": "hf-mem",
+  "name": "Hugging Face VRAM Estimator (hf-mem)",
+  "kind": "skill",
+  "category": "ai-ml-model-ops",
+  "summary": "Estimate GPU VRAM requirements and multi-GPU fit for Hugging Face models across Safetensors, GGUF, and ONNX without downloading weights.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Hugging Face 模型显存估算 (hf-mem)",
+      "summary": "无需下载模型权重，即可估算 Safetensors、GGUF 与 ONNX 模型所需的 GPU 显存及多卡适配情况。"
+    },
+    "ja": {
+      "name": "Hugging Face モデル VRAM 見積もり (hf-mem)",
+      "summary": "重みをダウンロードせずに、Safetensors・GGUF・ONNX 形式の Hugging Face モデルの必要 GPU VRAM とマルチ GPU 適合性を推定します。"
+    },
+    "ko": {
+      "name": "Hugging Face 모델 VRAM 추정 (hf-mem)",
+      "summary": "가중치를 다운로드하지 않고 Safetensors, GGUF, ONNX 형식의 Hugging Face 모델에 필요한 GPU VRAM과 다중 GPU 적합성을 추정합니다."
+    }
+  },
+  "tags": [
+    "huggingface",
+    "vram",
+    "gpu-memory",
+    "vllm",
+    "gguf",
+    "onnx"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/hf-mem",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/hf-mem",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean skill from huggingface/skills; 0 preflight findings. Uses unpinned `uvx hf-mem` CLI invocation and optional HF_TOKEN for gated models."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "SKILL.md": "f5e8976964d372b3c1f1fdf879317e6fdc00d04688d7ef2542ba78dd787bcbe1"
+  }
+}

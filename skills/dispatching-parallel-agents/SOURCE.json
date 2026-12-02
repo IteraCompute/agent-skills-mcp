@@ -1,0 +1,51 @@
+{
+  "id": "dispatching-parallel-agents",
+  "name": "Dispatching Parallel Agents",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Workflow guide for splitting 2+ independent tasks without shared state into focused, isolated subagent prompts executed concurrently.",
+  "i18n": {
+    "zh-CN": {
+      "name": "并行智能体任务分发",
+      "summary": "指导将无共享状态和顺序依赖的多个独立任务拆分，并在隔离上下文中并发分派给多个子智能体执行与汇总。"
+    },
+    "ja": {
+      "name": "並列エージェント実行ディスパッチ",
+      "summary": "共有状態や依存関係のない複数の独立タスクを、分離されたコンテキストで並列サブエージェントに割り振るワークフロー指針。"
+    },
+    "ko": {
+      "name": "병렬 에이전트 작업 분배",
+      "summary": "공유 상태나 순차 의존성이 없는 독립 작업들을 격리된 컨텍스트의 병렬 서브에이전트에 위임하는 워크플로 가이드입니다."
+    }
+  },
+  "tags": [
+    "parallel-agents",
+    "orchestration",
+    "subagents",
+    "task-planning",
+    "superpowers"
+  ],
+  "upstream_url": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents",
+  "upstream_repo": "obra/superpowers",
+  "upstream_path": "skills/dispatching-parallel-agents",
+  "pinned_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 330792,
+    "pushed_at": "2026-11-28T05:13:56Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean prompt-only workflow guidance for parallel subagent delegation; no scripts or external network activity."
+  },
+  "file_sha256": {
+    "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "SKILL.md": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c"
+  }
+}

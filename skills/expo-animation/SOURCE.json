@@ -1,0 +1,53 @@
+{
+  "id": "expo-animation",
+  "name": "Expo Animation",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Build UI-thread animations, gestures, sheets, transitions, and haptics in Expo and React Native apps using Reanimated and Gesture Handler.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 动画开发",
+      "summary": "使用 Reanimated、Gesture Handler、Expo Router 与 expo-haptics 构建流畅、可中断且支持无障碍的 Expo 移动应用动效。"
+    },
+    "ja": {
+      "name": "Expo アニメーション",
+      "summary": "Reanimated、Gesture Handler、Expo Router、expo-haptics を用いて滑らかな React Native / Expo モバイルアニメーションを実装します。"
+    },
+    "ko": {
+      "name": "Expo 애니메이션",
+      "summary": "Reanimated, Gesture Handler, Expo Router, expo-haptics를 활용해 부드러운 React Native 및 Expo 모바일 애니메이션을 구현합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "react-native",
+    "reanimated",
+    "animation",
+    "gestures"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-animation",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-animation",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure documentation and code-recipe skill from `expo/skills` with 0 preflight findings and no executable scripts."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "7667e1a159300ee640ffb6ed4f81281dfdc0e3a789d4f3e5179c32ab3565795a",
+    "LICENSE": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "RECIPES.md": "4db141cb346d49231c94a95aaa50844b85a71c47ec543e9f9f5a1f453abc9883",
+    "SKILL.md": "69709ea8089d17773983d0dd947cfefe7b5ec3636c8e357daca9a5b542fa9ed1"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "frontend-design",
+  "name": "Frontend Design",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Opinionated visual design guidance for building distinctive web UIs with intentional palette, typography, layout planning, and concise UX copywriting.",
+  "i18n": {
+    "zh-CN": {
+      "name": "前端视觉设计指南",
+      "summary": "强调独特视觉方向、刻意排版与配色规划、克制动效以及简洁 UX 文案的前端界面设计规范。"
+    },
+    "ja": {
+      "name": "フロントエンドデザイン指針",
+      "summary": "テンプレート感を排した独自の配色、タイポグラフィ、レイアウト設計と簡潔な UI コピーライティングを支援するフロントエンド設計ガイド。"
+    },
+    "ko": {
+      "name": "프론트엔드 디자인 가이드",
+      "summary": "천편일률적인 템플릿을 벗어나 의도적인 색상, 타이포그래피, 레이아웃 및 간결한 UX 카피를 설계하도록 돕는 프론트엔드 디자인 지침."
+    }
+  },
+  "tags": [
+    "frontend",
+    "ui-design",
+    "typography",
+    "css",
+    "copywriting"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/frontend-design",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 Markdown design guide; no scripts or external calls."
+  }
+}

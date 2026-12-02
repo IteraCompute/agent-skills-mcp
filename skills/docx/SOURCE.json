@@ -1,0 +1,47 @@
+{
+  "id": "docx",
+  "name": "DOCX Document Toolkit",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Create, edit, redline, comment, and validate Word (.docx/.dotx) documents with OOXML XSD checks, tracked-change verification, and LibreOffice rendering.",
+  "i18n": {
+    "zh-CN": {
+      "name": "DOCX 文档创建与编辑",
+      "summary": "支持 Word (.docx/.dotx) 创建、XML 解包编辑、批注插入、修订比对校验及 OOXML XSD 验证的完整工具集。"
+    },
+    "ja": {
+      "name": "DOCX 文書作成・編集・検証",
+      "summary": "OOXML XSD 検証、変更履歴の検査、コメント付与、LibreOffice 変換に対応した Word (.docx/.dotx) 作成・編集スキル。"
+    },
+    "ko": {
+      "name": "DOCX 문서 생성·편집·검증",
+      "summary": "OOXML XSD 검증, 변경 내용 추적 검사, 주석 추가, LibreOffice 변환을 지원하는 Word(.docx/.dotx) 작성 및 편집 스킬."
+    }
+  },
+  "tags": [
+    "docx",
+    "word",
+    "ooxml",
+    "redlining",
+    "libreoffice"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/docx",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 DOCX toolkit with defusedxml, zip-slip checks, and optional sandboxed LibreOffice helper."
+  }
+}

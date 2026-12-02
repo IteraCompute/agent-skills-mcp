@@ -1,0 +1,52 @@
+{
+  "id": "test-driven-development",
+  "name": "Test-Driven Development",
+  "kind": "skill",
+  "category": "debugging-testing",
+  "summary": "Enforce strict Red-Green-Refactor test-driven development with failing-test-first gates, real-behavior assertions, and mutation checks before shipping code.",
+  "i18n": {
+    "zh-CN": {
+      "name": "测试驱动开发 (TDD)",
+      "summary": "严格执行红-绿-重构测试驱动开发流程，包括先写失败测试门禁、真实行为断言及代码变异检查。"
+    },
+    "ja": {
+      "name": "テスト駆動開発 (TDD)",
+      "summary": "Red-Green-Refactorサイクルに基づき、失敗テスト先行・実挙動アサーション・ミューテーション確認を徹底するTDDスキル。"
+    },
+    "ko": {
+      "name": "테스트 주도 개발 (TDD)",
+      "summary": "실패하는 테스트 우선 작성, 실제 동작 검증, 변이 점검을 포함한 엄격한 Red-Green-Refactor TDD 워크플로우를 적용하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "tdd",
+    "testing",
+    "unit-tests",
+    "quality-assurance",
+    "superpowers"
+  ],
+  "upstream_url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+  "upstream_repo": "obra/superpowers",
+  "upstream_path": "skills/test-driven-development",
+  "pinned_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 330792,
+    "pushed_at": "2026-11-28T05:13:56Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure markdown methodology skill for Red-Green-Refactor TDD; no scripts, network calls, or security risks."
+  },
+  "file_sha256": {
+    "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "SKILL.md": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
+    "writing-good-tests.md": "51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1"
+  }
+}

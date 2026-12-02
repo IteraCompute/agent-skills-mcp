@@ -1,0 +1,47 @@
+{
+  "id": "remotion-elements",
+  "name": "Remotion Elements",
+  "kind": "skill",
+  "category": "video-creation",
+  "summary": "Official Remotion skill for discovering, registering, and installing reusable video Element components into Remotion compositions.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Remotion Elements 组件管理",
+      "summary": "官方 Remotion 技能，用于发现、注册组件库并将可复用的视频 Element 组件安装到 Remotion 合成中。"
+    },
+    "ja": {
+      "name": "Remotion Elements管理",
+      "summary": "再利用可能な動画コンポーネントElementの検索、ライブラリ登録、プロジェクトへの導入を行う公式Remotionスキル。"
+    },
+    "ko": {
+      "name": "Remotion Elements 관리",
+      "summary": "재사용 가능한 비디오 컴포넌트 Element를 검색하고 라이브러리를 등록·설치하는 공식 Remotion 스킬입니다."
+    }
+  },
+  "tags": [
+    "remotion",
+    "elements",
+    "components",
+    "video-creation",
+    "templates"
+  ],
+  "upstream_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-elements",
+  "upstream_repo": "remotion-dev/skills",
+  "upstream_path": "skills/remotion-elements",
+  "pinned_commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8577,
+    "pushed_at": "2026-11-30T15:04:44Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean official Element installer skill; executes remote Element code/packages only from trusted URLs; NOASSERTION license."
+  }
+}

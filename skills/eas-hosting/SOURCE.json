@@ -1,0 +1,53 @@
+{
+  "id": "eas-hosting",
+  "name": "EAS Hosting",
+  "kind": "skill",
+  "category": "devops-cloud-infra",
+  "summary": "Deploy Expo websites and Expo Router +api.ts routes to EAS Hosting (Cloudflare Workers) with secrets and custom domains.",
+  "i18n": {
+    "zh-CN": {
+      "name": "EAS Hosting 部署",
+      "summary": "将 Expo Web 应用与 Expo Router +api.ts 接口部署到 EAS Hosting（Cloudflare Workers），并管理环境变量与自定义域名。"
+    },
+    "ja": {
+      "name": "EAS Hosting デプロイ",
+      "summary": "Expo Web アプリと +api.ts ルートを EAS Hosting（Cloudflare Workers）へデプロイし、シークレットや独自ドメインを管理します。"
+    },
+    "ko": {
+      "name": "EAS Hosting 배포",
+      "summary": "Expo 웹 앱과 +api.ts 라우트를 EAS Hosting(Cloudflare Workers)에 배포하고 시크릿 및 커스텀 도메인을 관리합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "eas",
+    "cloudflare-workers",
+    "api-routes",
+    "web-hosting",
+    "deployment"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-hosting",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/eas-hosting",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official MIT-licensed Expo skill for EAS Hosting & +api.ts routes; enforces secret separation and input validation; 0 preflight findings."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "93069ed4886338c218109e130aee5982a23a172807d4f1ed64e40e40cc2a9221",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "SKILL.md": "8ef5368f022f5c807f6ed8697bbab86bfbb66ffaa7a2fe1587af258dca0a7a11"
+  }
+}

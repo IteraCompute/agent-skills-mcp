@@ -1,0 +1,54 @@
+{
+  "id": "huggingface-gradio",
+  "name": "Hugging Face Gradio",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Build interactive Python web UIs, ML demos, custom HTML components, workflows, and Gradio MCP servers using core Interface, Blocks, and ChatInterface APIs.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Hugging Face Gradio 界面开发",
+      "summary": "使用 Interface、Blocks、ChatInterface、自定义 HTML 组件、工作流与 MCP 服务模式构建交互式 Python Web 界面与机器学习演示。"
+    },
+    "ja": {
+      "name": "Hugging Face Gradio UI 開発",
+      "summary": "Interface、Blocks、ChatInterface、カスタム HTML コンポーネント、ワークフロー、MCP サーバー対応のインタラクティブな Python Web UI と ML デモを構築します。"
+    },
+    "ko": {
+      "name": "Hugging Face Gradio UI 개발",
+      "summary": "Interface, Blocks, ChatInterface, 커스텀 HTML 컴포넌트, 워크플로 및 MCP 서버를 활용해 Python 웹 UI와 ML 데모를 구축합니다."
+    }
+  },
+  "tags": [
+    "gradio",
+    "huggingface",
+    "python-ui",
+    "ml-demo",
+    "mcp-server"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-gradio",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/huggingface-gradio",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown-only Gradio UI engineering guide and API reference; zero preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "references/api-signatures.md": "283900b54761cf69a1a844dbdf4617d0f963393bd329d861dc562ddbae98ff4c",
+    "references/event-listeners.md": "519fba53e4bdd03873f9f18da445ad68acca57c13eaad5a80ec09f1f6bc1d94f",
+    "references/examples.md": "698503fbe17f8778c8117d8cb58e67a797d977410ac98ce8adc516e74cf8e7cf",
+    "SKILL.md": "63012146c9ca5f40e6bd3d941b1488ac092dfdb5ee6d876476a6e474c70b6a4c"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "mcp-builder",
+  "name": "MCP Server Builder",
+  "kind": "skill",
+  "category": "mcp-server-development",
+  "summary": "End-to-end guide and evaluation harness for designing, implementing, and testing TypeScript or Python MCP servers with best-practice tool schemas.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP 服务器开发与评测指南",
+      "summary": "指导使用 TypeScript (SDK v1/v2) 或 Python (FastMCP) 设计、实现并评测高质量 MCP 服务器的完整开发指南与评测脚本。"
+    },
+    "ja": {
+      "name": "MCP サーバー開発・評価ガイド",
+      "summary": "TypeScript (v1/v2) や Python (FastMCP) で高品質な MCP サーバーを設計・実装・評価するための開発ガイドと評価ハーネス。"
+    },
+    "ko": {
+      "name": "MCP 서버 개발 및 평가 가이드",
+      "summary": "TypeScript(v1/v2) 및 Python(FastMCP)으로 고품질 MCP 서버를 설계·구현·테스트하기 위한 개발 가이드와 평가 도구."
+    }
+  },
+  "tags": [
+    "mcp",
+    "fastmcp",
+    "typescript-sdk",
+    "evaluation",
+    "server-development"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/mcp-builder",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 MCP development guide & eval harness; eval script requires ANTHROPIC_API_KEY."
+  }
+}

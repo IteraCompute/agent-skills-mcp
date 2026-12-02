@@ -1,0 +1,61 @@
+{
+  "id": "eas-simulator",
+  "name": "Expo Simulators (EAS Simulator)",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Run and automate Expo apps on remote cloud iOS simulators and Android emulators with browser previews and live Fast Refresh.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 云端模拟器 (EAS Simulator)",
+      "summary": "在云端远程 iOS/Android 模拟器中运行与操控应用，支持浏览器实时预览和热更新调试。"
+    },
+    "ja": {
+      "name": "Expo Simulators (EAS Simulator)",
+      "summary": "クラウド上のリモート iOS/Android シミュレータでアプリを実行・操作し、ブラウザプレビューや Fast Refresh で検証します。"
+    },
+    "ko": {
+      "name": "Expo Simulators (EAS Simulator)",
+      "summary": "클라우드 원격 iOS/Android 시뮬레이터에서 앱을 실행·제어하며 브라우저 미리보기와 실시간 Fast Refresh를 지원합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "eas",
+    "simulator",
+    "emulator",
+    "ios",
+    "android"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-simulator",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/eas-simulator",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official MIT-licensed cloud simulator skill with strong untrusted-UI and token protections; notes tunnel exposure and @latest npx invocations."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "0fdf406890ca32746a8555cf10f9303a1cb8c9a271a90c7007029a1d2fdae0ce",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/commands.md": "9a4f14d124915a70126ca2142d7b3eb7a90f4bca4fb4af8f640590a645f75ae9",
+    "references/controllers.md": "040a26ba0db54a25590480587ade81b769b6f081724bac2ab4c1fbfd76f8d398",
+    "references/devices.md": "8c337dbcfd1a50e39f2a197a150be14df79f1502effda4a58d24ca3290e4bd35",
+    "references/logs-and-crashes.md": "8e08b2abac8b5e3419fb34905ce8ed0a3fdc343a528dc989f4b4df6fd7ab5a29",
+    "references/run-your-app.md": "acc86302a6acc658206dcaeb8cc0b137cf8fa6234c3e03f61accad919dce689b",
+    "references/session-names.md": "abb43517c7ec7bfa76fa8b7aa8064fa3ab0951225df5a3beb42d16af6d44bd74",
+    "references/simulator-actions.md": "cbbf35a07c76dcbc5fd43b5c503ba50676d9ef480d9ff8d654a0d03553c12ac7",
+    "references/troubleshooting.md": "540e2df47e4be0847c3a6a8a949c789c089f7af20d6ce1481660c9065c4a278e",
+    "SKILL.md": "7e544c90795915ce91e362822f9f581fe9c1d3e794b2f0594a6d3d019ae42e2b"
+  }
+}

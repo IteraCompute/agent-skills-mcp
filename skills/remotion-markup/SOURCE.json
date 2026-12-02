@@ -1,0 +1,48 @@
+{
+  "id": "remotion-markup",
+  "name": "Remotion Markup",
+  "kind": "skill",
+  "category": "video-creation",
+  "summary": "Best practices for writing deterministic Remotion React video markup, covering frame-driven animations, media components, visual effects, audio, fonts, and FFmpeg.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Remotion 标记与动画最佳实践",
+      "summary": "编写确定性 Remotion React 视频代码的最佳实践指南，涵盖帧驱动动画、媒体组件、视觉特效、音频、字体及 FFmpeg 工具用法。"
+    },
+    "ja": {
+      "name": "Remotion マークアップ・アニメーション指針",
+      "summary": "フレーム駆動アニメーション、メディア要素、エフェクト、音声・フォント設定、FFmpeg 連携など Remotion React マークアップのベストプラクティス集。"
+    },
+    "ko": {
+      "name": "Remotion 마크업 및 애니메이션 모범 사례",
+      "summary": "프레임 기반 애니메이션, 미디어 컴포넌트, 시각 효과, 오디오, 폰트 및 FFmpeg 사용을 포함한 Remotion React 마크업 작성 모범 사례 가이드입니다."
+    }
+  },
+  "tags": [
+    "remotion",
+    "video-creation",
+    "react",
+    "animation",
+    "ffmpeg",
+    "visual-effects"
+  ],
+  "upstream_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-markup",
+  "upstream_repo": "remotion-dev/skills",
+  "upstream_path": "skills/remotion-markup",
+  "pinned_commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 8577,
+    "pushed_at": "2026-11-30T15:04:44Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean official Remotion skill (0 preflight findings). Note: repo lacks top-level LICENSE (NOASSERTION / permissive_for_vendoring=false); embeds a copy of remotion-maps reference assets."
+  }
+}

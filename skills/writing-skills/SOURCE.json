@@ -1,0 +1,61 @@
+{
+  "id": "writing-skills",
+  "name": "Superpowers Writing Skills",
+  "kind": "skill",
+  "category": "agent-skill-authoring",
+  "summary": "Test-driven methodology for authoring, structuring, optimizing discovery, and subagent-testing AI agent skills, with an optional Graphviz flowchart renderer.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Superpowers 技能编写指南",
+      "summary": "基于测试驱动（TDD）理念编写、组织、优化检索与通过子智能体压力测试 AI 技能的方法论，附带可选 Graphviz 流程图渲染脚本。"
+    },
+    "ja": {
+      "name": "Superpowers スキル作成ガイド",
+      "summary": "テスト駆動手法による AI エージェント用スキルの設計・構造化・発見性最適化・サブエージェント検証ガイド（Graphviz 描画スクリプト付き）。"
+    },
+    "ko": {
+      "name": "Superpowers 스킬 작성 가이드",
+      "summary": "테스트 주도 방식(TDD)으로 AI 에이전트 스킬을 작성, 구조화, 검색 최적화 및 서브에이전트 검증하는 방법론(선택적 Graphviz 렌더러 포함)."
+    }
+  },
+  "tags": [
+    "agent-skills",
+    "tdd",
+    "documentation",
+    "graphviz",
+    "prompt-engineering",
+    "superpowers"
+  ],
+  "upstream_url": "https://github.com/obra/superpowers/tree/main/skills/writing-skills",
+  "upstream_repo": "obra/superpowers",
+  "upstream_path": "skills/writing-skills",
+  "pinned_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 330792,
+    "pushed_at": "2026-11-28T05:13:56Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Preflight medium finding in render-graphs.js (execFileSync) verified safe: uses fixed 'dot' binary without shell interpolation. Pure skill authoring methodology."
+  },
+  "file_sha256": {
+    "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "references/anthropic-best-practices.md": "217629b356c09c9bd11017c9788e8fc654ca1b32c92d4a51cd490e16dd65e59a",
+    "references/bulletproofing.md": "9397023e6bc85b556a57f3097371363bf03e28e755c57f403f470bcda90e0a23",
+    "references/CLAUDE_MD_TESTING.md": "0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0",
+    "references/discovery.md": "c6bbc74af3be90f693f7cbc986af6fa94e8df75f65109b52e96032587f5b92af",
+    "references/flowcharts.md": "8b1f542391f274f0d33f3457ac099a3d317d6877eaa3b8d3b1ebef151b55fda7",
+    "references/graphviz-conventions.dot": "e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694",
+    "references/persuasion-principles.md": "a51bc9bf75189ea73a27b3fb504a2fdfdb966fb1f7f1cdf03203230a216ccc03",
+    "references/testing-skills-with-subagents.md": "ed8a6862c085900135962390530d9dc7637ad6d650b4324ce3b051287a5c3f22",
+    "render-graphs.js": "c7f412cc629461c4d10287e668731874c0497707023e3e3f74a5355eb2cee196",
+    "SKILL.md": "8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe"
+  }
+}

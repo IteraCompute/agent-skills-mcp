@@ -1,0 +1,47 @@
+{
+  "id": "theme-factory",
+  "name": "Theme Factory",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Apply 10 curated color palette and typography themes—or generate custom themes—to consistently style slide decks, documents, and HTML artifacts.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Theme Factory 主题配色与排版工厂",
+      "summary": "提供 10 套精选配色与字体主题（或按需生成自定义主题），为幻灯片、文档及 HTML 网页产出应用一致的视觉风格。"
+    },
+    "ja": {
+      "name": "Theme Factory テーマ・スタイル適用スキル",
+      "summary": "10 種類の厳選された配色・フォントテーマの適用やカスタムテーマ生成により、スライド・ドキュメント・HTML 成果物を統一感のあるデザインに仕上げます。"
+    },
+    "ko": {
+      "name": "Theme Factory 테마 스타일링 툴킷",
+      "summary": "엄선된 10가지 색상 팔레트 및 타이포그래피 테마를 적용하거나 맞춤 테마를 생성해 슬라이드, 문서, HTML 아티팩트를 일관되게 스타일링합니다."
+    }
+  },
+  "tags": [
+    "themes",
+    "design-tokens",
+    "typography",
+    "color-palette",
+    "styling"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/theme-factory",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 documentation/theme-token skill from anthropics/skills; preflight 0 findings. Static Markdown theme specs and PDF showcase only."
+  }
+}

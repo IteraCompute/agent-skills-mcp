@@ -1,0 +1,51 @@
+{
+  "id": "stripe-stripe-implementation-planner",
+  "name": "Stripe Implementation Planner",
+  "kind": "skill",
+  "category": "payment-ecommerce",
+  "summary": "Plan Stripe product selection and integration architecture from business requirements using the `stripe tools plan` CLI.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Stripe 集成规划师",
+      "summary": "根据业务模式与支付需求，调用 `stripe tools plan` CLI 规划 Stripe 产品选型与集成架构。"
+    },
+    "ja": {
+      "name": "Stripe 実装プランナー",
+      "summary": "ビジネスモデルや決済要件に基づき、Stripe CLI の `stripe tools plan` を用いて最適な Stripe 製品構成と導入設計を立案するスキル。"
+    },
+    "ko": {
+      "name": "Stripe 구현 플래너",
+      "summary": "비즈니스 모델과 결제 요구사항에 맞춰 `stripe tools plan` CLI로 Stripe 제품 선택 및 연동 아키텍처를 설계하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "stripe",
+    "payments",
+    "architecture",
+    "integration-planning",
+    "cli"
+  ],
+  "upstream_url": "https://github.com/stripe/ai/tree/main/providers/antigravity/plugin/skills/stripe-implementation-planner",
+  "upstream_repo": "stripe/ai",
+  "upstream_path": "providers/antigravity/plugin/skills/stripe-implementation-planner",
+  "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 2107,
+    "pushed_at": "2026-12-01T22:07:02Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official Stripe implementation planner skill (PASS). Guides architecture planning via `stripe tools plan` CLI; may prompt to install `@stripe/cli` or create a test sandbox."
+  },
+  "file_sha256": {
+    "LICENSE": "04460ff88cf26c5801e062b9b2847bfebd3f08c1432f97dc0124edfbbb6d671b",
+    "SKILL.md": "93c80fe6ca118d1b5ff3356a3bc242e0152d69c71ff6dfd4049f8a64e75b7956"
+  }
+}

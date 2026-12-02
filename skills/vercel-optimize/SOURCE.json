@@ -1,0 +1,47 @@
+{
+  "id": "vercel-optimize",
+  "name": "Vercel Optimize",
+  "kind": "skill",
+  "category": "devops-cloud-infra",
+  "summary": "Observability-first cost and performance audit for Vercel apps (Next.js, SvelteKit, Nuxt, Astro) using Vercel CLI metrics and static scanners.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Vercel 成本与性能优化审计",
+      "summary": "基于 Vercel CLI 指标与静态扫描器，为 Next.js、SvelteKit、Nuxt、Astro 应用提供成本与性能优化审计。"
+    },
+    "ja": {
+      "name": "Vercel Optimize（コスト・パフォーマンス監査）",
+      "summary": "Vercel CLI のメトリクスと静的スキャナーを用い、Next.js/SvelteKit/Nuxt/Astro アプリのコストと性能を監査するスキル。"
+    },
+    "ko": {
+      "name": "Vercel Optimize(비용 및 성능 감사)",
+      "summary": "Vercel CLI 메트릭과 정적 스캐너를 활용해 Next.js, SvelteKit, Nuxt, Astro 앱의 비용과 성능을 감사하는 스킬."
+    }
+  },
+  "tags": [
+    "vercel",
+    "performance",
+    "cost-optimization",
+    "nextjs",
+    "observability"
+  ],
+  "upstream_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/vercel-optimize",
+  "upstream_repo": "vercel-labs/agent-skills",
+  "upstream_path": "skills/vercel-optimize",
+  "pinned_commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 35322,
+    "pushed_at": "2026-11-20T19:20:13Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "3 medium shell-exec-call preflight findings verified benign (direct execFile for vercel CLI and ripgrep, plus NODE_BUILTINS string list)."
+  }
+}

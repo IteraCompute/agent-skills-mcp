@@ -1,0 +1,58 @@
+{
+  "id": "using-superpowers",
+  "name": "Using Superpowers",
+  "kind": "skill",
+  "category": "agent-workflow-orchestration",
+  "summary": "Establish skill-first agent workflow routing and priority rules before responding, with tool mappings across Claude Code, Codex, Gemini CLI, Antigravity, Hermes, Muse, and Pi.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Superpowers 技能路由规范",
+      "summary": "定义响应前的技能优先调用与执行优先级规则，并提供 Claude Code、Codex、Gemini CLI、Antigravity 等宿主的映射指引。"
+    },
+    "ja": {
+      "name": "Superpowers スキルルーティング規約",
+      "summary": "応答前のスキル優先確認と実行順序を定義し、Claude Code・Codex・Gemini CLI・Antigravity等へのツールマッピングを提供するスキル。"
+    },
+    "ko": {
+      "name": "Superpowers 스킬 라우팅 규칙",
+      "summary": "응답 전 적용 가능한 스킬 호출과 우선순위를 규정하고 Claude Code·Codex·Gemini CLI·Antigravity 등 하네스별 도구 매핑을 제공하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "meta-skill",
+    "skill-routing",
+    "agent-harness",
+    "orchestration",
+    "superpowers"
+  ],
+  "upstream_url": "https://github.com/obra/superpowers/tree/main/skills/using-superpowers",
+  "upstream_repo": "obra/superpowers",
+  "upstream_path": "skills/using-superpowers",
+  "pinned_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 330792,
+    "pushed_at": "2026-11-28T05:13:56Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean meta-skill routing and harness tool-mapping docs; assertive skill-invocation framing explicitly yields to user instructions."
+  },
+  "file_sha256": {
+    "LICENSE": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "references/antigravity-tools.md": "4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0",
+    "references/claude-code-tools.md": "21479a3fee27448cab8748a3b5687e53bb257883bda9c070426f9a1ab5cebf1b",
+    "references/codex-tools.md": "1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
+    "references/gemini-tools.md": "62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965",
+    "references/hermes-tools.md": "e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
+    "references/muse-tools.md": "5a1da5c575fe18456ca71cd47ebfd8a38c745f8d82a67fe64d5b83080000eeb3",
+    "references/pi-tools.md": "703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5",
+    "SKILL.md": "82c5c8866ad7f5dd4440ce66bd7806ba48a2f13771beae5cf112e53f08fe36ba"
+  }
+}

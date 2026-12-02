@@ -1,0 +1,48 @@
+{
+  "id": "slack-gif-creator",
+  "name": "Slack GIF Creator",
+  "kind": "skill",
+  "category": "image-generation-design",
+  "summary": "Build and optimize animated GIFs and custom emojis for Slack using Pillow frame composition, easing curves, color quantization, and validators.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Slack 动态 GIF 与表情制作工具",
+      "summary": "利用 Pillow 帧绘制、缓动曲线、全局调色板量化与规格校验器，制作适配 Slack 的动态 GIF 与自定义表情。"
+    },
+    "ja": {
+      "name": "Slack アニメーション GIF・絵文字クリエーター",
+      "summary": "Pillow によるフレーム描画、イージング曲線、減色最適化、バリデーション機能を用いて Slack 向けのアニメーション GIF やカスタム絵文字を作成するスキル。"
+    },
+    "ko": {
+      "name": "Slack 애니메이션 GIF 및 이모지 생성기",
+      "summary": "Pillow 프레임 합성, 이징 곡선, 색상 양자화 및 검증기를 활용해 Slack에 최적화된 애니메이션 GIF와 커스텀 이모지를 제작합니다."
+    }
+  },
+  "tags": [
+    "gif",
+    "slack",
+    "animation",
+    "pillow",
+    "emoji",
+    "image-processing"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/slack-gif-creator",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 Python/Pillow GIF toolkit from anthropics/skills; preflight 0 findings. Local image processing only, no network calls."
+  }
+}

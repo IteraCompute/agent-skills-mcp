@@ -1,0 +1,58 @@
+{
+  "id": "expo-brownfield",
+  "name": "Expo Brownfield",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Integrate Expo and React Native into existing native iOS or Android apps via isolated AAR/XCFramework or integrated builds.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 原生混编集成",
+      "summary": "指导将 Expo 与 React Native 集成到现有原生 iOS/Android 应用中，覆盖独立 AAR/XCFramework 与直接嵌入两种方案。"
+    },
+    "ja": {
+      "name": "Expo ブラウンフィールド統合",
+      "summary": "既存の iOS / Android ネイティブアプリへ Expo と React Native を組み込むための設計・実装ガイド（分離型 AAR/XCFramework・統合型対応）。"
+    },
+    "ko": {
+      "name": "Expo 브라운필드 통합",
+      "summary": "기존 iOS/Android 네이티브 앱에 Expo 및 React Native를 통합하는 가이드를 제공합니다(분리형 AAR/XCFramework 및 통합형 지원)."
+    }
+  },
+  "tags": [
+    "expo",
+    "react-native",
+    "brownfield",
+    "ios",
+    "android"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-brownfield",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-brownfield",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean official Expo architecture/integration documentation skill with 0 preflight findings and no bundled scripts."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "1c3eb46ac47c96765f3894ac93df62eddbe73cd2afd7abcdc010b90be9d619c1",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/brownfield-integrated.md": "afdf08113777e4f876c5f0a6f8fb1c9466d0433a2a607efd3562490ec7317264",
+    "references/brownfield-isolated.md": "4031c32c08bab90850252a0945686fd8d438bcd63cb053ddfa1cfec76d034ada",
+    "references/comparison.md": "4ae5556acdc7339eea48da52fa323669ec9ebcc47d8307e417c1e7ccad825aaf",
+    "references/feature-integration.md": "375f163d1a43fcf2acef2f3b0ff6bbd9023263da0d472aa4033dc1cdc876a9ba",
+    "references/troubleshooting.md": "291853d91543a99fb603048ae347d277cee9032e59b1e886fd528cb152dbc24d",
+    "references/version-compatibility.md": "f8c26d9525d2b1e79bb5a683d6f1c4d41d9be5308c8ad4880b16f4833a75bb6b",
+    "SKILL.md": "c577634e6855372a08f7bc2c99d4c71b4b0ef65b1672f16fe48e913c046d862e"
+  }
+}

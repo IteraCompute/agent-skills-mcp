@@ -1,0 +1,51 @@
+{
+  "id": "huggingface-datasets",
+  "name": "Hugging Face Datasets",
+  "kind": "skill",
+  "category": "ai-ml-model-ops",
+  "summary": "Explore, search, filter, and paginate Hugging Face datasets via the Dataset Viewer API, discover Parquet shards, and upload datasets or agent traces.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Hugging Face 数据集浏览与上传",
+      "summary": "通过 Dataset Viewer API 检索、过滤、分页浏览 Hugging Face 数据集并获取 Parquet 分片，支持创建与上传数据集或会话轨迹。"
+    },
+    "ja": {
+      "name": "Hugging Face データセットビューア",
+      "summary": "Dataset Viewer API を用いて Hugging Face データセットの検索・フィルタ・ページングや Parquet 取得を行い、データセットやトレースの作成・アップロードを支援します。"
+    },
+    "ko": {
+      "name": "Hugging Face 데이터셋 뷰어",
+      "summary": "Dataset Viewer API로 Hugging Face 데이터셋을 탐색·검색·필터링·페이지네이션하고 Parquet 샤드를 조회하며 데이터셋 및 에이전트 트레이스를 업로드합니다."
+    }
+  },
+  "tags": [
+    "huggingface",
+    "datasets",
+    "parquet",
+    "dataset-viewer",
+    "data-pipeline"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/huggingface-datasets",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean documentation skill for HF Dataset Viewer API and dataset/trace uploads; includes privacy guidance."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "SKILL.md": "6bfb834457b6bc61c641dc91c4cf8ea3e0c196c3ef808d51804dbe4d2d9e7509"
+  }
+}

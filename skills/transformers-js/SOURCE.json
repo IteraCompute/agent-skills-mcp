@@ -1,0 +1,59 @@
+{
+  "id": "transformers-js",
+  "name": "Transformers.js",
+  "kind": "skill",
+  "category": "ai-ml-model-ops",
+  "summary": "Run NLP, vision, audio, and multimodal ML models directly in JavaScript/TypeScript across browsers and Node.js/Bun/Deno via WebGPU or WASM.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Transformers.js 前端与 JS 推理指南",
+      "summary": "使用 Transformers.js 在浏览器及 Node.js/Bun/Deno 中通过 WebGPU 或 WASM 直接运行文本、视觉、音频与多模态机器学习模型。"
+    },
+    "ja": {
+      "name": "Transformers.js ML 推論ガイド",
+      "summary": "Transformers.jsを用いてブラウザやNode.js/Bun/Deno上でWebGPUまたはWASMによりNLP・画像・音声・マルチモーダルMLモデルを実行するスキル。"
+    },
+    "ko": {
+      "name": "Transformers.js ML 추론 가이드",
+      "summary": "Transformers.js로 브라우저 및 Node.js/Bun/Deno 환경에서 WebGPU 또는 WASM 기반 NLP·비전·오디오·멀티모달 ML 모델을 실행하는 스킬."
+    }
+  },
+  "tags": [
+    "huggingface",
+    "transformers-js",
+    "javascript",
+    "webgpu",
+    "wasm",
+    "onnx"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/transformers-js",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/transformers-js",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "PASS: Official HF Transformers.js documentation skill (Apache-2.0) with 0 preflight findings. Pure Markdown guides for JS/TS ML inference via WebGPU/WASM."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "references/CACHE.md": "8f71ede1889bb16fcc3ef62aa803dc721a77a92fbfbdd5f1ab0c818db86f0c37",
+    "references/CONFIGURATION.md": "095273cf0d43faa3005eaa399411cdc04e48a1408888c026d43ce1f948bb6f6f",
+    "references/EXAMPLES.md": "3ba8931d4ef306f3942d338488153c928b426460efc5810f8c5bd8fbffe64d1c",
+    "references/MODEL_ARCHITECTURES.md": "5c2a5d83d9ba5826cc3a34ab99870692de215d7dfc9810e5af8188c8eab10c2b",
+    "references/MODEL_REGISTRY.md": "1baca18045eaeb09249e34a01abf0599f7e37e48cfcd877eeab12b22b93245b2",
+    "references/PIPELINE_OPTIONS.md": "808fcd24e24e29f0d5fb4abda5922ad0189ee7429c53fea2dff0a06e39007526",
+    "references/TEXT_GENERATION.md": "84382abc32a02ac96b8ceee989cef56b87ed8ab20328114e3de188de4cbf5c00",
+    "SKILL.md": "241ef15a39acbdf1d610acab683c0f76500d7c021c9c0303e6bb2c751ac3d395"
+  }
+}

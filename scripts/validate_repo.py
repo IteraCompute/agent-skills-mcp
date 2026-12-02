@@ -23,6 +23,7 @@ SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,62}$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 VALID_VERDICTS = {"PASS", "PASS_WITH_NOTES"}
 MCP_ALLOWED_FILES = {"mcp.json", "README.md", "SOURCE.json", "AUDIT.md", "LICENSE"}
+METADATA_ONLY_ALLOWED_FILES = {"README.md", "SOURCE.json", "AUDIT.md"}
 
 FORBIDDEN_GENERIC_CATEGORIES = {
     "other",
@@ -367,6 +368,17 @@ def _validate_entry(
                         errors.append(
                             f"{rel}: SHA-256 mismatch for {frel} (expected {expected[:12]}, got {actual_files[frel][:12]})"
                         )
+        elif mode == "metadata_only":
+            readme_path = entry_dir / "README.md"
+            if not readme_path.is_file() or len(readme_path.read_text(encoding="utf-8").strip()) < 40:
+                errors.append(f"{rel}: metadata_only skill missing substantive README.md")
+            for fpath in entry_dir.rglob("*"):
+                if fpath.is_dir():
+                    errors.append(f"{rel}: metadata_only skill must not contain subdirectories ({fpath.name})")
+                elif fpath.name not in METADATA_ONLY_ALLOWED_FILES:
+                    errors.append(
+                        f"{rel}: metadata_only skill must not vendor upstream file '{fpath.name}'"
+                    )
 
     elif kind == "mcp":
         if mode not in {"config_package", "metadata_only"}:

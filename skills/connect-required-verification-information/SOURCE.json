@@ -1,0 +1,51 @@
+{
+  "id": "connect-required-verification-information",
+  "name": "Stripe Connect Verification Requirements",
+  "kind": "skill",
+  "category": "payment-ecommerce",
+  "summary": "Query Stripe Connect onboarding and KYC verification requirements across platform countries, account countries, entity types, and capabilities.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Stripe Connect 认证资料查询",
+      "summary": "按平台国家、账户国家、主体类型和能力组合查询 Stripe Connect 入驻与 KYC 所需验证资料及限制。"
+    },
+    "ja": {
+      "name": "Stripe Connect 本人確認要件照会",
+      "summary": "プラットフォーム国、アカウント国、事業形態、ケイパビリティ別に Stripe Connect のオンボーディング・KYC 必要情報を照会します。"
+    },
+    "ko": {
+      "name": "Stripe Connect 인증 요구사항 조회",
+      "summary": "플랫폼 국가, 계정 국가, 사업자 유형 및 기능별로 Stripe Connect 온보딩과 KYC 필수 검증 항목을 조회합니다."
+    }
+  },
+  "tags": [
+    "stripe",
+    "stripe-connect",
+    "kyc",
+    "onboarding",
+    "compliance"
+  ],
+  "upstream_url": "https://github.com/stripe/ai/tree/main/providers/agent-plugins/plugin/skills/connect-required-verification-information",
+  "upstream_repo": "stripe/ai",
+  "upstream_path": "providers/agent-plugins/plugin/skills/connect-required-verification-information",
+  "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 2107,
+    "pushed_at": "2026-12-01T22:07:02Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official Stripe Connect KYC/verification requirements lookup skill; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "04460ff88cf26c5801e062b9b2847bfebd3f08c1432f97dc0124edfbbb6d671b",
+    "SKILL.md": "5cbe414a69857bc4572d02001ddae686c8931f9cb38418fa346ce1231f5060da"
+  }
+}

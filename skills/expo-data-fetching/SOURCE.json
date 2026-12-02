@@ -1,0 +1,54 @@
+{
+  "id": "expo-data-fetching",
+  "name": "Expo Data Fetching",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Implement and debug Expo data fetching with fetch, React Query, SecureStore auth, offline NetInfo handling, cancellation, and Router loaders.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 数据请求与联网",
+      "summary": "指导 Expo 应用中的网络请求实现与调试，涵盖 fetch、React Query、鉴权令牌管理、离线缓存、请求取消及路由数据加载器。"
+    },
+    "ja": {
+      "name": "Expo データ取得・通信",
+      "summary": "Expo アプリにおける fetch、React Query、認証トークン管理、オフライン対応、リクエストキャンセル、Expo Router ローダーの実装・デバッグを支援します。"
+    },
+    "ko": {
+      "name": "Expo 데이터 페칭",
+      "summary": "Expo 앱의 fetch, React Query, 인증 토큰 관리, 오프라인 지원, 요청 취소 및 Expo Router 데이터 로더 구현과 디버깅을 지원합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "react-query",
+    "networking",
+    "offline",
+    "expo-router"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-data-fetching",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-data-fetching",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean official Expo networking documentation skill with 0 preflight findings and strong secret-handling guidance."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "50254d420a1db8e631ee24aaf8463708a525049059ac391b0d219dce8ce82e0a",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/expo-router-loaders.md": "3e07880ea5c97a7260c8cdf63cf6160ec46704e17a43a217cf5ef5c02a8d846b",
+    "references/offline-and-cancellation.md": "750f7f25acc4e6143a6ff4daacffbcd5daf64370540a75e7b3a4f3b4b1aa462c",
+    "SKILL.md": "868f06c0254081ceb3bd74e42a4dd7ab8d75cb49e2f708ef31d5b14acce2c624"
+  }
+}

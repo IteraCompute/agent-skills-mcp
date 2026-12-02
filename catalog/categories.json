@@ -312,6 +312,176 @@
         "ja": "財務諸表分析、バリュエーション、市場データ取得、投資リサーチ。",
         "ko": "재무제표 분석, 밸류에이션, 시장 데이터 조회 및 투자 리서치."
       }
+    },
+    {
+      "id": "agent-workflow-orchestration",
+      "icon": "work",
+      "order": 190,
+      "names": {
+        "en": "Agent Workflow & Orchestration",
+        "zh-CN": "智能体工作流与编排",
+        "ja": "エージェントワークフロー・オーケストレーション",
+        "ko": "에이전트 워크플로우 및 오케스트레이션"
+      },
+      "descriptions": {
+        "en": "Skill-routing protocols, multi-harness tool mappings, and agent execution orchestration.",
+        "zh-CN": "技能路由规范、多宿主工具映射以及智能体执行编排工作流。",
+        "ja": "スキルルーティング規約、マルチハーネスツールマッピング、エージェント実行オーケストレーション。",
+        "ko": "스킬 라우팅 규칙, 멀티 하네스 도구 매핑 및 에이전트 실행 오케스트레이션."
+      }
+    },
+    {
+      "id": "agent-skill-authoring",
+      "icon": "🧩",
+      "order": 200,
+      "names": {
+        "en": "Agent Skill Authoring",
+        "zh-CN": "Agent 技能编写与测试",
+        "ja": "Agent スキル作成・テスト",
+        "ko": "에이전트 스킬 작성 및 테스트"
+      },
+      "descriptions": {
+        "en": "Authoring, structuring, discovery optimization, and behavioral testing of AI agent skills.",
+        "zh-CN": "AI Agent 技能规范编写、结构设计、检索发现优化与行为测试方法。",
+        "ja": "AI エージェント用スキルの設計・構造化・発見性最適化およびテスト手法。",
+        "ko": "AI 에이전트 스킬 작성, 구조 설계, 검색 최적화 및 동작 테스트 방법론."
+      }
+    },
+    {
+      "id": "education-learning-guides",
+      "icon": "🎓",
+      "order": 210,
+      "names": {
+        "en": "Education & Learning Guides",
+        "zh-CN": "教学引导与学习资源",
+        "ja": "教育・学習ガイド",
+        "ko": "교육 및 학습 가이드"
+      },
+      "descriptions": {
+        "en": "Product onboarding, interactive tutorials, course recommendations, and learning resource discovery.",
+        "zh-CN": "产品新手引导、交互式教程推荐、课程检索与学习资源导航。",
+        "ja": "製品オンボーディング、チュートリアル案内、コース推薦および学習リソース探索。",
+        "ko": "제품 온보딩, 인터랙티브 튜토리얼 추천, 강의 탐색 및 학습 리소스 안내."
+      }
+    },
+    {
+      "id": "critical-thinking-verification",
+      "icon": "🧐",
+      "order": 220,
+      "names": {
+        "en": "Critical Thinking & Verification",
+        "zh-CN": "批判性思考与事实验证",
+        "ja": "批判的思考・事実確認",
+        "ko": "비판적 사고 및 사실 검증"
+      },
+      "descriptions": {
+        "en": "Fact-checking prompts, assumption probing, reasoning audits, and AI output discernment.",
+        "zh-CN": "事实核查提示、推理假设质询、缺失上下文识别与 AI 输出审慎评估。",
+        "ja": "事実確認プロンプト、前提条件の検証、推論チェックおよびAI出力の吟味。",
+        "ko": "사실 확인 질문, 추론 가정 검증, 누락된 맥락 점검 및 AI 응답 비판적 검토."
+      }
+    },
+    {
+      "id": "mcp-server-development",
+      "icon": "plug",
+      "order": 230,
+      "names": {
+        "en": "MCP Server Development",
+        "zh-CN": "MCP 服务器开发",
+        "ja": "MCP サーバー開発",
+        "ko": "MCP 서버 개발"
+      },
+      "descriptions": {
+        "en": "Design, SDK implementation, schema validation, and evaluation harnesses for Model Context Protocol (MCP) servers.",
+        "zh-CN": "专注于 Model Context Protocol (MCP) 服务器的架构设计、SDK 实现、Schema 规范与评测工具构建。",
+        "ja": "Model Context Protocol (MCP) サーバーの設計、SDK 実装、スキーマ検証、評価ハーネス構築に関するスキル。",
+        "ko": "Model Context Protocol(MCP) 서버 설계, SDK 구현, 스키마 검증 및 평가 하네스 구축을 위한 스킬."
+      }
+    },
+    {
+      "id": "prompt-engineering-evals",
+      "icon": "spar",
+      "order": 240,
+      "names": {
+        "en": "Prompt Engineering & Evals",
+        "zh-CN": "提示词工程与评测优化",
+        "ja": "プロンプト設計・評価",
+        "ko": "프롬프트 엔지니어링 및 평가"
+      },
+      "descriptions": {
+        "en": "Authoring, benchmarking, evaluation harnesses, and trigger/prompt optimization for AI agents and skills.",
+        "zh-CN": "面向 AI 智能体与 Skill 的编写、基准评测、对比分析及提示词/触发描述优化工具。",
+        "ja": "AI エージェントおよびスキルの設計・ベンチマーク評価・プロンプト/トリガー最適化のためのツール群。",
+        "ko": "AI 에이전트 및 스킬의 작성, 벤치마킹 평가, 프롬프트·트리거 최적화를 위한 도구 모음입니다."
+      }
+    },
+    {
+      "id": "mobile-app-development",
+      "icon": "smar",
+      "order": 250,
+      "names": {
+        "en": "Mobile App Development",
+        "zh-CN": "移动应用开发",
+        "ja": "モバイルアプリ開発",
+        "ko": "모바일 앱 개발"
+      },
+      "descriptions": {
+        "en": "iOS, Android, React Native, Expo, and cross-platform mobile application engineering and performance.",
+        "zh-CN": "iOS、Android、React Native、Expo 等跨平台移动应用开发与性能优化。",
+        "ja": "iOS、Android、React Native、Expo などのモバイルアプリ開発とパフォーマンス最適化。",
+        "ko": "iOS, Android, React Native, Expo 등 모바일 앱 개발 및 성능 최적화."
+      }
+    },
+    {
+      "id": "academic-research-papers",
+      "icon": "book",
+      "order": 260,
+      "names": {
+        "en": "Academic Research & Papers",
+        "zh-CN": "学术研究与论文",
+        "ja": "学術研究・論文",
+        "ko": "학술 연구 및 논문"
+      },
+      "descriptions": {
+        "en": "Academic paper lookup, arXiv/PDF/Markdown reading, citation metadata, and research literature workflows.",
+        "zh-CN": "学术论文检索、arXiv/PDF/Markdown 阅读、引文元数据查询及科研文献工作流。",
+        "ja": "学術論文の検索、arXiv・PDF・Markdown 閲覧、書誌メタデータ取得、研究文献ワークフロー。",
+        "ko": "학술 논문 검색, arXiv·PDF·Markdown 읽기, 인용 메타데이터 조회 및 연구 문헌 워크플로."
+      }
+    },
+    {
+      "id": "monitoring-observability",
+      "icon": "acti",
+      "order": 270,
+      "names": {
+        "en": "Monitoring & Observability",
+        "zh-CN": "监控与可观测性",
+        "ja": "監視・オブザーバビリティ",
+        "ko": "모니터링 및 관측성"
+      },
+      "descriptions": {
+        "en": "Application performance monitoring, telemetry instrumentation, metrics querying, error tracking, and distributed tracing.",
+        "zh-CN": "应用性能监控（APM）、遥测埋点、指标查询、错误追踪与分布式链路追踪。",
+        "ja": "アプリケーション性能監視（APM）、テレメトリ計測、メトリクス照会、エラー追跡、分散トレーシング。",
+        "ko": "애플리케이션 성능 모니터링, 텔레메트리 계측, 메트릭 조회, 오류 추적 및 분산 트레이싱."
+      }
+    },
+    {
+      "id": "payment-ecommerce",
+      "icon": "cred",
+      "order": 280,
+      "names": {
+        "en": "Payments & E-Commerce",
+        "zh-CN": "支付与电商交易",
+        "ja": "決済・EC・課金基盤",
+        "ko": "결제 및 전자상거래"
+      },
+      "descriptions": {
+        "en": "Payment processing, billing, checkout, marketplace payouts, KYC onboarding, and e-commerce revenue workflows.",
+        "zh-CN": "支付接入、计费账单、结账流程、多边分账、KYC 认证及电商交易变现工作流。",
+        "ja": "決済処理、請求・課金、チェックアウト、マーケットプレイス送金、KYC 本人確認、EC 収益ワークフロー。",
+        "ko": "결제 처리, 청구 및 과금, 체크아웃, 마켓플레이스 정산, KYC 인증 및 전자상거래 수익 워크플로."
+      }
     }
   ]
 }

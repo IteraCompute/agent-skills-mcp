@@ -1,0 +1,59 @@
+{
+  "id": "connect-recommend",
+  "name": "Stripe Connect Recommend",
+  "kind": "skill",
+  "category": "payment-ecommerce",
+  "summary": "Analyze business models and codebases to recommend Stripe Connect configurations, charge patterns, liability settings, and embedded components.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Stripe Connect 方案推荐",
+      "summary": "分析业务模式与代码库，推荐合适的 Stripe Connect 账户配置、收款模式、负余额责任及嵌入式组件方案。"
+    },
+    "ja": {
+      "name": "Stripe Connect 構成レコメンド",
+      "summary": "ビジネスモデルとコードベースを分析し、Stripe Connect のアカウント構成、課金パターン、負債責任、埋め込みコンポーネントを提案します。"
+    },
+    "ko": {
+      "name": "Stripe Connect 구성 추천",
+      "summary": "비즈니스 모델과 코드베이스를 분석해 Stripe Connect 계정 구성, 결제 패턴, 손실 책임 및 임베디드 컴포넌트를 추천합니다."
+    }
+  },
+  "tags": [
+    "stripe",
+    "stripe-connect",
+    "payments",
+    "marketplace",
+    "saas-billing"
+  ],
+  "upstream_url": "https://github.com/stripe/ai/tree/main/providers/agent-plugins/plugin/skills/connect-recommend",
+  "upstream_repo": "stripe/ai",
+  "upstream_path": "providers/agent-plugins/plugin/skills/connect-recommend",
+  "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 2107,
+    "pushed_at": "2026-12-01T22:07:02Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official Stripe Connect architecture recommender with strict user confirmation gates; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "04460ff88cf26c5801e062b9b2847bfebd3f08c1432f97dc0124edfbbb6d671b",
+    "references/account-types.md": "f3020ad42eef30310cc63b8e406ac4d82ba0fd5ff70ce711069583ab8e7f4769",
+    "references/charge-patterns.md": "1930b910fc5eb91cb1a59cc22b5bad543ec013c3c18131e2241ae85775d48e9f",
+    "references/company-researcher.md": "8d00da0791a5151fd6fab6e87bd397160ff6c3d8198fc60e37cbaad5a877c28b",
+    "references/compatibility-matrix.md": "551e3ff78924eb89d375d4a6b3dbb4ba21ee6560a513b49ca0a6b2be10442afb",
+    "references/decision-matrix.md": "0e4b4700d4a8d2dc8f34a6ff3279a1dbb081419a05e51f0fc1c8105e08b44f24",
+    "references/discovery-questions.md": "0e6b815ff2d47ffaea482c9b183983c21728773ac064eae1d779822cda58e449",
+    "references/recommendation-template.md": "c1ec4a22f04b728c198383b2ecac4921e11d6e73c5c28bc7a8af44c591f2d3ab",
+    "references/terminology-rules.md": "dc89a0370ac4dc2f3803ec0eb2501e41075e06f45bb6be5b54e320cf6427816c",
+    "SKILL.md": "d6da822dc55b03fd163663c64ed2a0bfb8c317bc531842aed2942c5141079d91"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "composition-patterns",
+  "name": "React Composition Patterns",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "React component composition patterns for scalable APIs, compound components, context state decoupling, and React 19.",
+  "i18n": {
+    "zh-CN": {
+      "name": "React 组合设计模式",
+      "summary": "面向可扩展 React 组件架构的组合模式指南，涵盖复合组件、Context 状态解耦与 React 19 API 变更。"
+    },
+    "ja": {
+      "name": "React コンポジションパターン",
+      "summary": "コンパウンドコンポーネント、Context 状態分離、React 19 API を扱うスケーラブルな React コンポーネント設計ガイド。"
+    },
+    "ko": {
+      "name": "React 컴포지션 패턴",
+      "summary": "컴파운드 컴포넌트, 컨텍스트 상태 분리 및 React 19 API를 다루는 확장 가능한 React 컴포넌트 설계 가이드."
+    }
+  },
+  "tags": [
+    "react",
+    "react-19",
+    "composition",
+    "compound-components",
+    "frontend-architecture"
+  ],
+  "upstream_url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
+  "upstream_repo": "vercel-labs/agent-skills",
+  "upstream_path": "skills/composition-patterns",
+  "pinned_commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+  "license_spdx": "NOASSERTION",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 35322,
+    "pushed_at": "2026-11-20T19:20:13Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown React composition guidelines; safe content, but repo-level license_spdx is NOASSERTION (SKILL.md states MIT)."
+  }
+}

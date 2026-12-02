@@ -1,0 +1,54 @@
+{
+  "id": "expo-examples",
+  "name": "Expo Examples",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Find, inspect, and adapt official expo/examples integration templates or scaffold new Expo apps using @expo/agent-cli.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 官方示例",
+      "summary": "查找、查阅并适配官方 expo/examples 集成模板，或使用 @expo/agent-cli 基于示例脚手架创建新 Expo 应用。"
+    },
+    "ja": {
+      "name": "Expo サンプル集",
+      "summary": "公式 expo/examples の各種連携テンプレートを検索・参照して既存アプリへ安全に組み込み、または @expo/agent-cli で新規作成します。"
+    },
+    "ko": {
+      "name": "Expo 예제 모음",
+      "summary": "공식 expo/examples 통합 템플릿을 검색해 기존 앱에 안전하게 적용하거나 @expo/agent-cli로 새 프로젝트를 스캐폴딩합니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "examples",
+    "scaffolding",
+    "integrations",
+    "react-native",
+    "mobile"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-examples",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-examples",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Expo examples integration skill (MIT license, 0 preflight findings) with strong prompt-injection and secret-handling safeguards."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "efdcc54de3f666d0d3f5515ee38e0c07ecc2d302a3c9e9acd742ce8f2f42f52d",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/catalog.md": "a082860efad3940db0cd8f8fa8b5e1b5cf436fc382ce6262f8781bff57bfe37e",
+    "SKILL.md": "426040df7f2bd44497e7fa37c9488fe3e9758c0bb476fdd7a2ea4444ef1b5e2c"
+  }
+}

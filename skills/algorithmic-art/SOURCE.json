@@ -1,0 +1,48 @@
+{
+  "id": "algorithmic-art",
+  "name": "Algorithmic Art (p5.js)",
+  "kind": "skill",
+  "category": "image-generation-design",
+  "summary": "Creates seeded generative and algorithmic art in p5.js by pairing a computational aesthetic philosophy with a self-contained interactive HTML parameter viewer.",
+  "i18n": {
+    "zh-CN": {
+      "name": "算法艺术生成器 (p5.js)",
+      "summary": "结合计算美学理念与随机种子可复现的 p5.js 算法，生成可交互调节参数的独立 HTML 生成艺术作品。"
+    },
+    "ja": {
+      "name": "アルゴリズミック・アート (p5.js)",
+      "summary": "計算美学の理念とシード制御された p5.js アルゴリズムを組み合わせ、パラメータ探索可能な単一 HTML ジェネレーティブアートを生成します。"
+    },
+    "ko": {
+      "name": "알고리즘 아트 (p5.js)",
+      "summary": "시드 기반 p5.js 제너러티브 알고리즘과 미학적 철학을 결합해 파라미터를 실시간 탐색할 수 있는 단일 HTML 인터랙티브 아트를 제작합니다."
+    }
+  },
+  "tags": [
+    "p5js",
+    "generative-art",
+    "algorithmic-art",
+    "creative-coding",
+    "html-artifact",
+    "anthropic"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/algorithmic-art",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Zero preflight findings. Templates (viewer.html, generator_template.js) are clean p5.js scaffolds using standard cdnjs p5.js and Google Fonts CDNs."
+  }
+}

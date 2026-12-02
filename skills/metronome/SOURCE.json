@@ -1,0 +1,51 @@
+{
+  "id": "metronome",
+  "name": "Metronome Billing Integration",
+  "kind": "skill",
+  "category": "payment-ecommerce",
+  "summary": "Guide Metronome usage-based billing integrations, covering event ingestion, billable metrics, contracts, rate cards, credits, and Stripe invoice sync.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Metronome 用量计费与 Stripe 集成指南",
+      "summary": "指导 Metronome 用量计费集成，涵盖事件上报、计费指标、合同与费率卡、额度管理及 Stripe 账单同步。"
+    },
+    "ja": {
+      "name": "Metronome 従量課金・Stripe 連携ガイド",
+      "summary": "イベント取り込み、課金メトリクス、契約・レートカード、クレジット管理、Stripe 請求書同期まで Metronome の従量課金実装を支援します。"
+    },
+    "ko": {
+      "name": "Metronome 사용량 기반 과금 가이드",
+      "summary": "이벤트 수집, 과금 지표, 계약 및 요율표, 크레딧 관리, Stripe 인보이스 연동까지 Metronome 사용량 기반 빌링 통합을 안내합니다."
+    }
+  },
+  "tags": [
+    "metronome",
+    "stripe",
+    "usage-based-billing",
+    "metering",
+    "invoicing"
+  ],
+  "upstream_url": "https://github.com/stripe/ai/tree/main/providers/agent-plugins/plugin/skills/metronome",
+  "upstream_repo": "stripe/ai",
+  "upstream_path": "providers/agent-plugins/plugin/skills/metronome",
+  "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 2107,
+    "pushed_at": "2026-12-01T22:07:02Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official Stripe/Metronome billing integration guide with explicit write-confirmation safeguards; 0 preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "04460ff88cf26c5801e062b9b2847bfebd3f08c1432f97dc0124edfbbb6d671b",
+    "SKILL.md": "1aa0b126bd9eb301575aa17443d5ef50529852f534a7c1fa12ce5f3b6022a697"
+  }
+}

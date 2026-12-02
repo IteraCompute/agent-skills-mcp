@@ -1,0 +1,48 @@
+{
+  "id": "webapp-testing",
+  "name": "Webapp Testing (Playwright)",
+  "kind": "skill",
+  "category": "debugging-testing",
+  "summary": "Test and debug local web applications with Playwright, managing dev server lifecycles, DOM inspection, screenshots, and console log capture.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Playwright Web 应用测试工具包",
+      "summary": "使用 Playwright 对本地 Web 应用进行功能验证与 UI 调试，支持多服务生命周期管理、DOM 探测、截图与控制台日志捕获。"
+    },
+    "ja": {
+      "name": "Playwright Web アプリテストツールキット",
+      "summary": "Playwright を用いてローカル Web アプリのサーバー起動・終了管理、DOM 検査、スクリーンショット取得、コンソールログ収集を行うテストスキル。"
+    },
+    "ko": {
+      "name": "Playwright 웹 앱 테스팅 툴킷",
+      "summary": "Playwright로 로컬 웹 앱의 서버 수명 주기 관리, DOM 검사, 스크린샷 캡처 및 브라우저 콘솔 로그 수집을 자동화해 테스트·디버깅합니다."
+    }
+  },
+  "tags": [
+    "playwright",
+    "webapp-testing",
+    "e2e-testing",
+    "qa",
+    "dom-inspection",
+    "debugging"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/webapp-testing",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 Playwright local webapp testing skill from anthropics/skills; preflight 0 findings. Uses shell=True in with_server.py for local server commands."
+  }
+}

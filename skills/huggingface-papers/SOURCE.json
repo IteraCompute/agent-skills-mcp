@@ -1,0 +1,51 @@
+{
+  "id": "huggingface-papers",
+  "name": "Hugging Face Papers",
+  "kind": "skill",
+  "category": "academic-research-papers",
+  "summary": "Look up and read Hugging Face Paper Pages and arXiv papers in Markdown, query structured paper metadata, and link models, datasets, and Spaces.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Hugging Face 论文页面检索与分析",
+      "summary": "以 Markdown 格式读取 Hugging Face 论文页面与 arXiv 论文，查询结构化元数据并检索关联的模型、数据集与 Space。"
+    },
+    "ja": {
+      "name": "Hugging Face 論文ページ連携",
+      "summary": "Hugging Face Paper Pages や arXiv の論文を Markdown で取得し、構造化メタデータや関連モデル・データセット・Space を検索・照会します。"
+    },
+    "ko": {
+      "name": "Hugging Face 논문 페이지 연동",
+      "summary": "Hugging Face Paper Pages와 arXiv 논문을 Markdown으로 조회하고 구조화된 메타데이터 및 연결된 모델·데이터셋·Space를 검색합니다."
+    }
+  },
+  "tags": [
+    "huggingface",
+    "arxiv",
+    "research-papers",
+    "daily-papers",
+    "literature"
+  ],
+  "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-papers",
+  "upstream_repo": "huggingface/skills",
+  "upstream_path": "skills/huggingface-papers",
+  "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 11456,
+    "pushed_at": "2026-12-01T18:36:25Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean instruction-only skill for HF Paper Pages and arXiv paper lookup/metadata APIs; zero preflight findings."
+  },
+  "file_sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "SKILL.md": "985c2d5c7261aba2b157811cde0c2b30134663694a4ab701280de28f941eb3b2"
+  }
+}

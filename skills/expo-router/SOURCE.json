@@ -1,0 +1,58 @@
+{
+  "id": "expo-router",
+  "name": "Expo Router",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "File-based navigation and routing guide for Expo Router, covering native stacks, NativeTabs, link previews, context menus, modals, and sheets.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo Router 路由导航",
+      "summary": "Expo Router 导航与路由指南，涵盖文件路由、NativeTabs、原生 Stack、弹窗、表单页、上下文菜单与搜索栏。"
+    },
+    "ja": {
+      "name": "Expo Router ナビゲーション",
+      "summary": "Expo Router のファイルベースルーティング、NativeTabs、ネイティブ Stack、モーダル、フォームシート、ヘッダー検索バーの実装ガイドです。"
+    },
+    "ko": {
+      "name": "Expo Router 내비게이션",
+      "summary": "Expo Router의 파일 기반 라우팅, NativeTabs, 네이티브 Stack, 모달, 폼 시트, 헤더 및 검색 바 구성 가이드입니다."
+    }
+  },
+  "tags": [
+    "expo",
+    "expo-router",
+    "navigation",
+    "react-native",
+    "mobile-ui"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/expo-router",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo/skills/expo-router",
+  "pinned_commit": "a857fb5364531d58c6e702b3398acfbf40bbaf4b",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4278,
+    "pushed_at": "2026-12-01T14:45:51Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure documentation skill for Expo Router navigation; zero preflight findings or executable scripts."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "7b76d9331a33e06e61504db9af069bccc8ab4a02e2f8be92727e8e0f9ad7941d",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/form-sheet.md": "947de9cf35a15aacf3f02e96e45942b5e4826e536e529570886e5ddbb7ec8591",
+    "references/route-structure.md": "4c3d70edeb7e36d965c4d96fa150f23ee57e01be5f6c57dd3e34c6309aab7e87",
+    "references/search.md": "bb4785df4757d84f1aff09d34cdb84043e7099684b9731a24a1d79cc3c0df172",
+    "references/tabs.md": "c49081529a200bfc62c95d41229e5dd7368f2e35cd5775ccaaab3289ed1fd7eb",
+    "references/toolbar-and-headers.md": "14d9a71dd949bd2b28a5bd531f6b9c1b4f3fa847a86db8c5218fee67b5295769",
+    "references/zoom-transitions.md": "cacc1665e9f3044762765d2cd55fd1ead9627f06478f12dfa2280c6f9ae88ede",
+    "SKILL.md": "876ce36e44c6d8d63faf8ffe20eca460339f0157a78479afdcf8fae1b24dd678"
+  }
+}

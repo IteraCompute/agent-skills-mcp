@@ -1,0 +1,48 @@
+{
+  "id": "pptx",
+  "name": "PPTX Presentation Builder & Editor",
+  "kind": "skill",
+  "category": "document-writing-publishing",
+  "summary": "Create, edit, validate, and extract content from PowerPoint (.pptx/.potx) slide decks via pptxgenjs, OOXML scripts, and LibreOffice rendering.",
+  "i18n": {
+    "zh-CN": {
+      "name": "PPTX 幻灯片创建与编辑",
+      "summary": "基于 pptxgenjs、OOXML 脚本与 LibreOffice 渲染，创建、编辑、校验并提取 PowerPoint（.pptx/.potx）演示文稿内容。"
+    },
+    "ja": {
+      "name": "PPTX プレゼンテーション作成・編集",
+      "summary": "pptxgenjs、OOXML スクリプト、LibreOffice レンダリングを用いて PowerPoint（.pptx/.potx）を作成・編集・検証・テキスト抽出するスキル。"
+    },
+    "ko": {
+      "name": "PPTX 프레젠테이션 생성 및 편집",
+      "summary": "pptxgenjs, OOXML 스크립트 및 LibreOffice 렌더링을 활용해 PowerPoint(.pptx/.potx) 슬라이드를 생성·편집·검증·추출하는 스킬입니다."
+    }
+  },
+  "tags": [
+    "pptx",
+    "powerpoint",
+    "presentations",
+    "ooxml",
+    "pptxgenjs",
+    "slides"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/pptx",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 skill from anthropics/skills; preflight 0 findings. Includes OOXML helpers, XSD validation, and LibreOffice sandbox wrapper."
+  }
+}

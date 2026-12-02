@@ -20,6 +20,76 @@
       "pinned_commit": "cf16e5c20bfbfb98ecec1227f210ef0ae3abebe5",
       "reason_code": "upstream-deprecated",
       "reason": "Excluded on maintenance quality gate: upstream README.md explicitly announces this self-hosted local MCP server is no longer actively maintained or supported and may be sunset in favor of Remote Notion MCP."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "skill",
+      "upstream_repo": "anthropics/skills",
+      "upstream_path": "skills/claude-api",
+      "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "reason_code": "prompt-injection-conceal",
+      "reason": "Auto-blocked by critical preflight rule prompt-injection-conceal at shared/managed-agents-multiagent.md:358: Instruction attempting to conceal agent actions from the user (**Read the workflow before you change anything** when you are helping the user improve the quality, )"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "skill",
+      "upstream_repo": "huggingface/skills",
+      "upstream_path": "skills/train-sentence-transformers",
+      "upstream_url": "https://github.com/huggingface/skills/tree/main/skills/train-sentence-transformers",
+      "pinned_commit": "6d0f08581306e0bf1e5570ba3976de3d39a14c55",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Auto-blocked by critical preflight rule rce-pipe-shell at references/hf_jobs_execution.md:9: Remote script piped directly into shell (curl/wget | sh) (- Access to the `hf_jobs()` MCP tool, or the `hf` CLI (`curl -LsSf https://hf.co/cli/install.sh | ba)"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "skill",
+      "upstream_repo": "stripe/ai",
+      "upstream_path": "providers/agent-plugins/plugin/skills/stripe-directory",
+      "upstream_url": "https://github.com/stripe/ai/tree/main/providers/agent-plugins/plugin/skills/stripe-directory",
+      "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Auto-blocked by critical preflight rule rce-pipe-shell at SKILL.md:58: Remote script piped directly into shell (curl/wget | sh) (curl -fsSL https://cli.stripe.com/install.sh | sh)"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "skill",
+      "upstream_repo": "stripe/ai",
+      "upstream_path": "providers/agent-plugins/plugin/skills/stripe-projects",
+      "upstream_url": "https://github.com/stripe/ai/tree/main/providers/agent-plugins/plugin/skills/stripe-projects",
+      "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Auto-blocked by critical preflight rule rce-pipe-shell at SKILL.md:65: Remote script piped directly into shell (curl/wget | sh) (curl -fsSL https://cli.stripe.com/install.sh | sh)"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "skill",
+      "upstream_repo": "stripe/ai",
+      "upstream_path": "providers/antigravity/plugin/skills/stripe-directory",
+      "upstream_url": "https://github.com/stripe/ai/tree/main/providers/antigravity/plugin/skills/stripe-directory",
+      "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Auto-blocked by critical preflight rule rce-pipe-shell at SKILL.md:58: Remote script piped directly into shell (curl/wget | sh) (curl -fsSL https://cli.stripe.com/install.sh | sh)"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "skill",
+      "upstream_repo": "stripe/ai",
+      "upstream_path": "providers/antigravity/plugin/skills/stripe-projects",
+      "upstream_url": "https://github.com/stripe/ai/tree/main/providers/antigravity/plugin/skills/stripe-projects",
+      "pinned_commit": "1eb797a52a3e98f305f2098ce8e25fcba20e34a3",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Auto-blocked by critical preflight rule rce-pipe-shell at SKILL.md:65: Remote script piped directly into shell (curl/wget | sh) (curl -fsSL https://cli.stripe.com/install.sh | sh)"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "skill",
+      "upstream_repo": "anthropics/skills",
+      "upstream_path": "template",
+      "upstream_url": "https://github.com/anthropics/skills/tree/main/template",
+      "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "reason_code": "EMPTY_PLACEHOLDER",
+      "reason": "Empty placeholder skill template containing only stub boilerplate ('Replace with description...' / '# Insert instructions below') with no functional instructions."
     }
   ]
 }

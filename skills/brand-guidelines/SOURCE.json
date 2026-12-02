@@ -1,0 +1,48 @@
+{
+  "id": "brand-guidelines",
+  "name": "Anthropic Brand Guidelines",
+  "kind": "skill",
+  "category": "image-generation-design",
+  "summary": "Applies Anthropic's official color palette (#141413, #faf9f5, #d97757, #6a9bcc, #788c5d) and Poppins/Lora typography standards to documents and visual artifacts.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Anthropic 品牌视觉规范",
+      "summary": "为文档与各类视觉成果物应用 Anthropic 官方色彩体系及 Poppins/Lora 字体排版标准的品牌风格指南。"
+    },
+    "ja": {
+      "name": "Anthropic ブランドガイドライン",
+      "summary": "ドキュメントや視覚成果物に Anthropic 公式カラーパレットと Poppins/Lora タイポグラフィ基準を適用するスタイルガイド。"
+    },
+    "ko": {
+      "name": "Anthropic 브랜드 가이드라인",
+      "summary": "문서와 시각 자료에 Anthropic 공식 색상 팔레트 및 Poppins/Lora 타이포그래피 표준을 적용하는 브랜드 스타일 가이드입니다."
+    }
+  },
+  "tags": [
+    "branding",
+    "typography",
+    "color-palette",
+    "design-system",
+    "anthropic",
+    "visual-identity"
+  ],
+  "upstream_url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+  "upstream_repo": "anthropics/skills",
+  "upstream_path": "skills/brand-guidelines",
+  "pinned_commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "metadata_only",
+  "rating_signals": {
+    "github_stars": 203366,
+    "pushed_at": "2026-12-01T23:11:29Z",
+    "fetched_at": "2026-12-02"
+  },
+  "audit": {
+    "date": "2026-12-02",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Zero preflight findings; pure markdown style guide defining Anthropic brand colors and typography with no scripts or external calls."
+  }
+}
