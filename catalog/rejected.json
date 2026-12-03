@@ -2,6 +2,16 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-03",
+      "kind": "skill",
+      "upstream_repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "upstream_path": "skills/schema-markup",
+      "upstream_url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/main/skills/schema-markup",
+      "pinned_commit": "aed4de4e3beb80b812c82f628e5a40c36477f15c",
+      "reason_code": "prompt-injection-conceal",
+      "reason": "Blocked by critical preflight rule prompt-injection-conceal at SKILL.md:18 ('Never tell the user schema is *required* for AI visibility...'). Although semantically benign guidance citing Google's AI Optimization Guide, vendoring unmodified fails the mandatory zero-critical preflight gate (and upstream repo currently has 80 stars < 100 minimum threshold)."
+    },
+    {
       "date": "2026-12-02",
       "kind": "skill",
       "upstream_repo": "huggingface/skills",

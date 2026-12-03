@@ -1,0 +1,50 @@
+{
+  "id": "grafana-mcp",
+  "name": "Grafana MCP Server",
+  "kind": "mcp",
+  "category": "monitoring-observability",
+  "summary": "Official Grafana MCP server for querying Prometheus, Loki, Tempo, and Pyroscope, inspecting dashboards, and managing alerts and incidents.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Grafana 官方 MCP 服务器",
+      "summary": "Grafana 官方 MCP 服务器，支持查询 Prometheus/Loki/Tempo/Pyroscope 监控数据、检索与更新仪表盘以及管理告警和故障事件。"
+    },
+    "ja": {
+      "name": "Grafana 公式 MCP サーバー",
+      "summary": "Prometheus・Loki・Tempo・Pyroscope のクエリ実行、ダッシュボード検索・編集、アラートおよびインシデント管理を行う Grafana 公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Grafana 공식 MCP 서버",
+      "summary": "Prometheus·Loki·Tempo·Pyroscope 쿼리, 대시보드 조회·편집, 알림 및 인시던트 관리를 지원하는 Grafana 공식 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "grafana",
+    "prometheus",
+    "loki",
+    "observability",
+    "monitoring",
+    "alerting"
+  ],
+  "upstream_url": "https://github.com/grafana/mcp-grafana",
+  "upstream_repo": "grafana/mcp-grafana",
+  "upstream_path": ".",
+  "pinned_commit": "ddd197743dbe597849c73bdded8bdcd74d1aba62",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 3727,
+    "pushed_at": "2026-12-03T00:26:07Z",
+    "fetched_at": "2026-12-03",
+    "package_version": "v2.5.0"
+  },
+  "audit": {
+    "date": "2026-12-03",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Verified v2.5.0 (ddd19774). Upstream preflight criticals are false positives in prompt-injection defense tests and code comments; anonymous usage stats disabled in mcp.json via GRAFANA_USAGE_STATS=disabled and DO_NOT_TRACK=1."
+  }
+}

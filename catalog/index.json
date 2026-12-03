@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T12:22:19Z",
+  "generated_at": "2026-12-03T01:43:26Z",
   "counts": {
-    "skills": 422,
-    "mcps": 257,
-    "total": 679,
+    "skills": 424,
+    "mcps": 259,
+    "total": 683,
     "registered_categories": 81,
     "active_categories": 79
   },
@@ -1430,6 +1430,7 @@
       "git-project-management": [
         "finishing-a-development-branch",
         "using-git-worktrees",
+        "git-workflow-and-versioning",
         "atlassian-mcp",
         "commit-ko",
         "triage-issue-reports"
@@ -1529,6 +1530,7 @@
         "frontend-design",
         "theme-factory",
         "web-artifacts-builder",
+        "frontend-ui-engineering",
         "accessibility-engineering",
         "animate",
         "animation-performance",
@@ -2092,6 +2094,7 @@
       ],
       "database-storage": [
         "dbhub-mcp",
+        "supabase-mcp",
         "mcp-server-mysql",
         "pg-aiguide-mcp",
         "mysql-mcp-server",
@@ -2107,6 +2110,9 @@
         "mssql-mcp-server",
         "doris-mcp-server",
         "elasticsearch-mcp-server"
+      ],
+      "monitoring-observability": [
+        "grafana-mcp"
       ],
       "eda-pcb-design": [
         "kicad-mcp-server",
@@ -3892,6 +3898,104 @@
         "ko": {
           "name": "XLSX 스프레드시트 작성 및 편집",
           "summary": "openpyxl, pandas 및 LibreOffice 수식 재계산을 사용하여 .xlsx/.xlsm/.csv 스프레드시트를 생성·편집·검증합니다."
+        }
+      }
+    },
+    {
+      "id": "frontend-ui-engineering",
+      "name": "Frontend UI Engineering",
+      "kind": "skill",
+      "category": "frontend-ui-design",
+      "path": "skills/frontend-ui-engineering",
+      "summary": "Build production-quality, accessible (WCAG 2.1/2.2 AA), responsive UIs with design system adherence, composable components, and state management.",
+      "tags": [
+        "frontend",
+        "ui-engineering",
+        "accessibility",
+        "wcag",
+        "design-system",
+        "responsive-design"
+      ],
+      "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/frontend-ui-engineering",
+      "upstream_repo": "addyosmani/agent-skills",
+      "upstream_path": "skills/frontend-ui-engineering",
+      "pinned_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 122142,
+        "pushed_at": "2026-11-24T07:11:17Z",
+        "fetched_at": "2026-12-03"
+      },
+      "audit": {
+        "date": "2026-12-03",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean Markdown engineering skill (SKILL.md + references/shared/accessibility-checklist.md + MIT LICENSE) with zero preflight findings and pinned optional CLI examples."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "前端 UI 工程化实践",
+          "summary": "构建符合 WCAG 2.1/2.2 AA 无障碍标准与设计系统规范的生产级响应式界面，涵盖组件组合、状态分层、骨架屏加载与防 AI 同质化排版。"
+        },
+        "ja": {
+          "name": "フロントエンド UI エンジニアリング",
+          "summary": "デザインシステム準拠・WCAG 2.1/2.2 AA アクセシビリティ・レスポンシブ設計を備えた本番品質の UI コンポーネントを構築するスキル。"
+        },
+        "ko": {
+          "name": "프론트엔드 UI 엔지니어링",
+          "summary": "디자인 시스템 준수, WCAG 2.1/2.2 AA 접근성, 반응형 레이아웃 및 상태 관리를 갖춘 프로덕션 수준 UI 구축 스킬."
+        }
+      }
+    },
+    {
+      "id": "git-workflow-and-versioning",
+      "name": "Git Workflow and Versioning",
+      "kind": "skill",
+      "category": "git-project-management",
+      "path": "skills/git-workflow-and-versioning",
+      "summary": "Structures trunk-based git workflows, atomic commits, worktree isolation for parallel agents, semantic versioning, and human-readable changelogs.",
+      "tags": [
+        "git",
+        "versioning",
+        "semver",
+        "worktree",
+        "changelog",
+        "trunk-based-development"
+      ],
+      "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/git-workflow-and-versioning",
+      "upstream_repo": "addyosmani/agent-skills",
+      "upstream_path": "skills/git-workflow-and-versioning",
+      "pinned_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 122142,
+        "pushed_at": "2026-11-24T07:11:17Z",
+        "fetched_at": "2026-12-03"
+      },
+      "audit": {
+        "date": "2026-12-03",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Pure Markdown engineering discipline skill (SKILL.md + MIT LICENSE) with zero preflight findings, no scripts, and no external network or credential access."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Git 工作流与版本发布规范",
+          "summary": "规范基于主干的分支协作、原子化提交、多智能体 Git Worktree 隔离、语义化版本控制与人类可读的变更日志编写。"
+        },
+        "ja": {
+          "name": "Git ワークフロー・バージョニング",
+          "summary": "トランクベース開発、アトミックコミット、並行エージェント向け Worktree 分離、セマンティックバージョニング、変更履歴作成を体系化するスキル。"
+        },
+        "ko": {
+          "name": "Git 워크플로 및 버전 관리",
+          "summary": "트렁크 기반 브랜치 전략, 원자적 커밋, 병렬 에이전트용 Worktree 격리, 시맨틱 버저닝 및 체인지로그 작성을 구조화하는 스킬."
         }
       }
     },
@@ -24218,6 +24322,57 @@
       }
     },
     {
+      "id": "grafana-mcp",
+      "name": "Grafana MCP Server",
+      "kind": "mcp",
+      "category": "monitoring-observability",
+      "path": "mcps/grafana-mcp",
+      "summary": "Official Grafana MCP server for querying Prometheus, Loki, Tempo, and Pyroscope, inspecting dashboards, and managing alerts and incidents.",
+      "tags": [
+        "mcp",
+        "grafana",
+        "prometheus",
+        "loki",
+        "observability",
+        "monitoring",
+        "alerting"
+      ],
+      "upstream_url": "https://github.com/grafana/mcp-grafana",
+      "upstream_repo": "grafana/mcp-grafana",
+      "upstream_path": ".",
+      "pinned_commit": "ddd197743dbe597849c73bdded8bdcd74d1aba62",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 3727,
+        "pushed_at": "2026-12-03T00:26:07Z",
+        "fetched_at": "2026-12-03",
+        "package_version": "v2.5.0"
+      },
+      "audit": {
+        "date": "2026-12-03",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Verified v2.5.0 (ddd19774). Upstream preflight criticals are false positives in prompt-injection defense tests and code comments; anonymous usage stats disabled in mcp.json via GRAFANA_USAGE_STATS=disabled and DO_NOT_TRACK=1."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Grafana 官方 MCP 服务器",
+          "summary": "Grafana 官方 MCP 服务器，支持查询 Prometheus/Loki/Tempo/Pyroscope 监控数据、检索与更新仪表盘以及管理告警和故障事件。"
+        },
+        "ja": {
+          "name": "Grafana 公式 MCP サーバー",
+          "summary": "Prometheus・Loki・Tempo・Pyroscope のクエリ実行、ダッシュボード検索・編集、アラートおよびインシデント管理を行う Grafana 公式 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Grafana 공식 MCP 서버",
+          "summary": "Prometheus·Loki·Tempo·Pyroscope 쿼리, 대시보드 조회·편집, 알림 및 인시던트 관리를 지원하는 Grafana 공식 MCP 서버."
+        }
+      }
+    },
+    {
       "id": "kicad-mcp-server",
       "name": "KiCAD MCP Server",
       "kind": "mcp",
@@ -24664,6 +24819,57 @@
         "ko": {
           "name": "JS Reverse MCP 서버",
           "summary": "Chrome DevTools 디버깅, 중단점, 네트워크/WebSocket 분석 및 Patchright 안티 디텍션을 제공하는 JS 리버스 엔지니어링 MCP 서버."
+        }
+      }
+    },
+    {
+      "id": "supabase-mcp",
+      "name": "Supabase MCP Server",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/supabase-mcp",
+      "summary": "Official Supabase MCP server for querying Postgres databases, managing schema migrations, inspecting logs and advisors, and operating projects.",
+      "tags": [
+        "mcp",
+        "supabase",
+        "postgres",
+        "sql",
+        "database",
+        "migrations",
+        "edge-functions"
+      ],
+      "upstream_url": "https://github.com/supabase/mcp",
+      "upstream_repo": "supabase/mcp",
+      "upstream_path": ".",
+      "pinned_commit": "dedb5c25c9c24b1a0518471857c02a1316bb2afb",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 3032,
+        "pushed_at": "2026-12-02T20:38:47Z",
+        "fetched_at": "2026-12-03",
+        "package_version": "0.21.0"
+      },
+      "audit": {
+        "date": "2026-12-03",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Verified @supabase/mcp-server-supabase@0.21.0 (dedb5c25). Zero preflight criticals; 2 highs are CI npm publish .npmrc steps only. Configured with --read-only by default."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Supabase 官方 MCP 服务器",
+          "summary": "Supabase 官方 MCP 服务器，支持查询 Postgres 数据库、管理结构迁移与分支、查看日志与安全建议以及管理项目和边缘函数。"
+        },
+        "ja": {
+          "name": "Supabase 公式 MCP サーバー",
+          "summary": "Postgres データベースのクエリ実行、マイグレーション管理、ログ・アドバイザー確認、プロジェクト操作を行う Supabase 公式 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Supabase 공식 MCP 서버",
+          "summary": "Postgres 데이터베이스 쿼리, 마이그레이션 관리, 로그·보안 어드바이저 조회 및 프로젝트 운영을 지원하는 Supabase 공식 MCP 서버."
         }
       }
     },

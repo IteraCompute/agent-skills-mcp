@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "grafana": {
+      "command": "docker",
+      "args": [
+        "run",
+        "--rm",
+        "-i",
+        "-e",
+        "GRAFANA_URL",
+        "-e",
+        "GRAFANA_SERVICE_ACCOUNT_TOKEN",
+        "-e",
+        "GRAFANA_USAGE_STATS",
+        "-e",
+        "DO_NOT_TRACK",
+        "grafana/mcp-grafana:v2.5.0",
+        "-t",
+        "stdio"
+      ],
+      "env": {
+        "GRAFANA_URL": "http://localhost:3000",
+        "GRAFANA_SERVICE_ACCOUNT_TOKEN": "<YOUR_GRAFANA_SERVICE_ACCOUNT_TOKEN>",
+        "GRAFANA_USAGE_STATS": "disabled",
+        "DO_NOT_TRACK": "1"
+      }
+    }
+  }
+}
