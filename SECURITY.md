@@ -9,9 +9,9 @@ Every AI Agent Skill and MCP server listed in `IteraCompute/agent-skills-mcp` go
    - Flags remote-code-execution patterns (`curl | sh`, `powershell -enc`, obfuscated `eval`/`base64` loaders, suspicious `preinstall`/`postinstall` hooks).
    - Flags unexpected compiled binaries, suspicious external webhook egress, and missing/incompatible licenses.
    - Generates per-file SHA-256 checksums for tamper detection.
-2. **Mandatory AI + Human Line-by-Line Audit**:
+2. **Mandatory AI Line-by-Line Audit & PR Gate**:
    - An AI security auditor reads the actual `SKILL.md`, scripts, dependency manifests, and MCP server source code at a **pinned commit SHA / release version**, documenting concrete findings and required permissions in `AUDIT.md`.
-   - Every addition or update enters `main` exclusively through a Pull Request reviewed and merged by IteraCompute maintainers (`@K-3-LT`, `@aikevan`).
+   - Every addition or update enters `main` exclusively through a Pull Request. PRs that pass all deterministic preflight, validation, test, and AI line-by-line audit gates (`audit:pass` / `daily-curation`, scoped to catalog/README files) may be automatically squash-merged by the maintainer-authorized scheduled automation; any PR with warnings (`audit:warn`), blocks (`audit:block`), or changes to tooling/governance files is held for manual review by IteraCompute maintainers (`@K-3-LT`, `@aikevan`).
 
 ## Automatic Rejection Red Lines
 
