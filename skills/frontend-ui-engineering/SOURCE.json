@@ -1,0 +1,53 @@
+{
+  "id": "frontend-ui-engineering",
+  "name": "Frontend UI Engineering",
+  "kind": "skill",
+  "category": "frontend-ui-design",
+  "summary": "Build production-quality, accessible (WCAG 2.1/2.2 AA), responsive UIs with design system adherence, composable components, and state management.",
+  "i18n": {
+    "zh-CN": {
+      "name": "前端 UI 工程化实践",
+      "summary": "构建符合 WCAG 2.1/2.2 AA 无障碍标准与设计系统规范的生产级响应式界面，涵盖组件组合、状态分层、骨架屏加载与防 AI 同质化排版。"
+    },
+    "ja": {
+      "name": "フロントエンド UI エンジニアリング",
+      "summary": "デザインシステム準拠・WCAG 2.1/2.2 AA アクセシビリティ・レスポンシブ設計を備えた本番品質の UI コンポーネントを構築するスキル。"
+    },
+    "ko": {
+      "name": "프론트엔드 UI 엔지니어링",
+      "summary": "디자인 시스템 준수, WCAG 2.1/2.2 AA 접근성, 반응형 레이아웃 및 상태 관리를 갖춘 프로덕션 수준 UI 구축 스킬."
+    }
+  },
+  "tags": [
+    "frontend",
+    "ui-engineering",
+    "accessibility",
+    "wcag",
+    "design-system",
+    "responsive-design"
+  ],
+  "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/frontend-ui-engineering",
+  "upstream_repo": "addyosmani/agent-skills",
+  "upstream_path": "skills/frontend-ui-engineering",
+  "pinned_commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 122142,
+    "pushed_at": "2026-11-24T07:11:17Z",
+    "fetched_at": "2026-12-03"
+  },
+  "audit": {
+    "date": "2026-12-03",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Markdown engineering skill (SKILL.md + references/shared/accessibility-checklist.md + MIT LICENSE) with zero preflight findings and pinned optional CLI examples."
+  },
+  "file_sha256": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "f433fd2f53ed5310855e6c4135a0ba073818f2266e92f64b4ad561da046ff21a",
+    "references/shared/accessibility-checklist.md": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743"
+  }
+}

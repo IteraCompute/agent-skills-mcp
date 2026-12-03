@@ -1,0 +1,50 @@
+{
+  "id": "supabase-mcp",
+  "name": "Supabase MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Official Supabase MCP server for querying Postgres databases, managing schema migrations, inspecting logs and advisors, and operating projects.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Supabase 官方 MCP 服务器",
+      "summary": "Supabase 官方 MCP 服务器，支持查询 Postgres 数据库、管理结构迁移与分支、查看日志与安全建议以及管理项目和边缘函数。"
+    },
+    "ja": {
+      "name": "Supabase 公式 MCP サーバー",
+      "summary": "Postgres データベースのクエリ実行、マイグレーション管理、ログ・アドバイザー確認、プロジェクト操作を行う Supabase 公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Supabase 공식 MCP 서버",
+      "summary": "Postgres 데이터베이스 쿼리, 마이그레이션 관리, 로그·보안 어드바이저 조회 및 프로젝트 운영을 지원하는 Supabase 공식 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "supabase",
+    "postgres",
+    "sql",
+    "database",
+    "migrations",
+    "edge-functions"
+  ],
+  "upstream_url": "https://github.com/supabase/mcp",
+  "upstream_repo": "supabase/mcp",
+  "upstream_path": ".",
+  "pinned_commit": "dedb5c25c9c24b1a0518471857c02a1316bb2afb",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 3032,
+    "pushed_at": "2026-12-02T20:38:47Z",
+    "fetched_at": "2026-12-03",
+    "package_version": "0.21.0"
+  },
+  "audit": {
+    "date": "2026-12-03",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Verified @supabase/mcp-server-supabase@0.21.0 (dedb5c25). Zero preflight criticals; 2 highs are CI npm publish .npmrc steps only. Configured with --read-only by default."
+  }
+}
