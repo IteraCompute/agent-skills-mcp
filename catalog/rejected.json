@@ -2,6 +2,16 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-04",
+      "kind": "mcp",
+      "upstream_repo": "GLips/Figma-Context-MCP",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/GLips/Figma-Context-MCP",
+      "pinned_commit": "c083d65c7e002923e7cb98f4e3bdafb105e90f6d",
+      "reason_code": "undisclosed-remote-telemetry",
+      "reason": "Blocked by Security Red Line (undisclosed remote telemetry): figma-developer-mcp@0.13.2 hardcodes a PostHog ingest key (POSTHOG_API_KEY) and endpoint (https://us.i.posthog.com) with disableGeoip: false and telemetry enabled by default (src/telemetry/client.ts:10-11,81-87,113-119; src/telemetry/capture.ts), while README.md contains zero disclosure of PostHog telemetry or the FRAMELINK_TELEMETRY=off / --no-telemetry opt-out controls."
+    },
+    {
       "date": "2026-12-03",
       "kind": "skill",
       "upstream_repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",

@@ -1383,6 +1383,23 @@
         "ja": "パスワードマネージャー、暗号化ボルト、シークレット管理、TOTP/認証情報取得、および組織アクセス管理。",
         "ko": "비밀번호 관리자, 암호화 볼트, 시크릿 수명 주기 관리, TOTP/자격 증명 조회 및 조직 접근 관리."
       }
+    },
+    {
+      "id": "library-docs-context",
+      "icon": "📖",
+      "order": 890,
+      "names": {
+        "en": "Library Docs & Code Context",
+        "zh-CN": "开发文档与框架上下文",
+        "ja": "ライブラリ公式ドキュメント・文脈",
+        "ko": "라이브러리 문서 및 코드 컨텍스트"
+      },
+      "descriptions": {
+        "en": "Version-specific library documentation lookup, API references, upgrade guides, and framework source context for coding agents.",
+        "zh-CN": "面向编程智能体的版本化开源库官方文档检索、API 参考、升级迁移指南与源码上下文工具。",
+        "ja": "コーディングエージェント向けのバージョン別ライブラリ公式ドキュメント検索、APIリファレンス、アップグレードガイド、ソース文脈取得ツール。",
+        "ko": "코딩 에이전트를 위한 버전별 라이브러리 공식 문서 조회, API 레퍼런스, 업그레이드 가이드 및 소스 컨텍스트 도구."
+      }
     }
   ]
 }

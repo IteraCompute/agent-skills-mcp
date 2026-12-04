@@ -1,0 +1,50 @@
+{
+  "id": "github-mcp-server",
+  "name": "GitHub MCP Server",
+  "kind": "mcp",
+  "category": "git-project-management",
+  "summary": "Official GitHub MCP server for repository browsing, code search, issue and PR automation, GitHub Actions workflow diagnostics, and security alert triage.",
+  "i18n": {
+    "zh-CN": {
+      "name": "GitHub 官方 MCP 服务器",
+      "summary": "GitHub 官方开源 MCP 服务器，支持仓库浏览与代码检索、Issue/PR 自动化管理、GitHub Actions 工作流诊断及安全告警排查。"
+    },
+    "ja": {
+      "name": "GitHub MCP Server",
+      "summary": "リポジトリ閲覧、コード検索、Issue・PR 自動化、GitHub Actions ワークフロー分析、セキュリティアラート確認を提供する GitHub 公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "GitHub MCP Server",
+      "summary": "저장소 탐색, 코드 검색, 이슈·PR 자동화, GitHub Actions 워크플로 진단 및 보안 경고 분석을 지원하는 GitHub 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "github",
+    "git",
+    "pull-requests",
+    "issues",
+    "docker",
+    "go"
+  ],
+  "upstream_url": "https://github.com/github/github-mcp-server",
+  "upstream_repo": "github/github-mcp-server",
+  "upstream_path": ".",
+  "pinned_commit": "c6b62954c062b3ad779f4e208716e09cb4a723e0",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 34944,
+    "pushed_at": "2026-12-03T16:25:27Z",
+    "fetched_at": "2026-12-04",
+    "package_version": "v2.3.0"
+  },
+  "audit": {
+    "date": "2026-12-04",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official MIT-licensed Go MCP server pinned to release v2.3.0 (ghcr.io/github/github-mcp-server:v2.3.0); upstream preflight flags only dummy *_test.go tokens, one issues_test.go fixture, and dev-only script/lint."
+  }
+}

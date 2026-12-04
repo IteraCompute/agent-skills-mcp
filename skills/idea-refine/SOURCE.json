@@ -1,0 +1,55 @@
+{
+  "id": "idea-refine",
+  "name": "Idea Refine",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Structured divergent and convergent ideation skill that refines raw ideas into sharp concepts with HMW framing, hidden assumption audits, and an MVP one-pager.",
+  "i18n": {
+    "zh-CN": {
+      "name": "创意打磨与概念收敛",
+      "summary": "通过结构化发散与收敛思考，将模糊创意打磨为可落地概念的技能：包含 HMW 问题重构、隐藏假设审计、MVP 范围界定与“不做清单”单页产出。"
+    },
+    "ja": {
+      "name": "アイデア洗練・コンセプト収束",
+      "summary": "発散と収束の思考プロセスを通じて曖昧なアイデアを具体的なコンセプトへ磨き上げ、HMW整理・暗黙の前提監査・MVPワンページャーを作成するスキル。"
+    },
+    "ko": {
+      "name": "아이디어 구체화 및 수렴",
+      "summary": "구조화된 발산·수렴 사고를 통해 모호한 아이디어를 HMW 문제 정의, 숨은 가정 검증, MVP 범위 및 Not-Doing 목록이 담긴 원페이저로 다듬는 스킬."
+    }
+  },
+  "tags": [
+    "ideation",
+    "brainstorming",
+    "product-discovery",
+    "architecture-planning",
+    "mvp"
+  ],
+  "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/idea-refine",
+  "upstream_repo": "addyosmani/agent-skills",
+  "upstream_path": "skills/idea-refine",
+  "pinned_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 122455,
+    "pushed_at": "2026-12-03T05:46:19Z",
+    "fetched_at": "2026-12-04"
+  },
+  "audit": {
+    "date": "2026-12-04",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean ideation skill (SKILL.md + 3 Markdown references + 15-line mkdir helper script); 0 preflight findings; no network calls or credential access."
+  },
+  "file_sha256": {
+    "examples.md": "563204bfbf2f80a444151695205af4cb759e722b3d1e5460e08f278a69c89ba1",
+    "frameworks.md": "161ebc18fdf2d996bc62a87a2d747cf1bf53548354f8925de25c732c27f00309",
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "refinement-criteria.md": "1ca2973a4d01b5cb37ab7ddb2eff77fa4e792634a33d0ce44961c068fc88d51a",
+    "scripts/idea-refine.sh": "f02a52408a4218047c032d221483abfbb48d11f090bb4915965c7419bf2e0e47",
+    "SKILL.md": "c226c1cd369bef2671073f5fd1f4108731691f725ef28f8c8c01d247c214d0c3"
+  }
+}
