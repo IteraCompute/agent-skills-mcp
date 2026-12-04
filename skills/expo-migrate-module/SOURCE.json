@@ -1,0 +1,56 @@
+{
+  "id": "expo-migrate-module",
+  "name": "Expo Migrate Module",
+  "kind": "skill",
+  "category": "mobile-app-development",
+  "summary": "Migrates Apple/Swift Expo native modules from Expo Modules API 1.0 DSL to the 2.0 macro API (@ExpoModule, @JS, @Event, @SharedObject, @Record) while preserving JS/TS contracts.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Expo 原生模块宏迁移",
+      "summary": "将 Apple/Swift Expo 原生模块从 Modules API 1.0 DSL 平滑迁移至 2.0 宏 API（@ExpoModule、@JS、@Event、@SharedObject、@Record），同时严格保持 JS/TS 对外契约不变。"
+    },
+    "ja": {
+      "name": "Expo ネイティブモジュール移行",
+      "summary": "Apple/Swift 製 Expo ネイティブモジュールを Modules API 1.0 DSL から 2.0 マクロ API（@ExpoModule / @JS / @Event / @SharedObject / @Record）へ JS/TS 契約を保ったまま移行するスキル。"
+    },
+    "ko": {
+      "name": "Expo 네이티브 모듈 마이그레이션",
+      "summary": "Apple/Swift Expo 네이티브 모듈을 JS/TS 계약을 유지한 채 Expo Modules API 1.0 DSL에서 2.0 매크로 API(@ExpoModule, @JS, @Event, @SharedObject, @Record)로 마이그레이션하는 스킬."
+    }
+  },
+  "tags": [
+    "expo",
+    "swift",
+    "ios",
+    "react-native",
+    "native-modules",
+    "migration"
+  ],
+  "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo-experiments/skills/expo-migrate-module",
+  "upstream_repo": "expo/skills",
+  "upstream_path": "plugins/expo-experiments/skills/expo-migrate-module",
+  "pinned_commit": "1223b9b2e3e2081f6728369472601990515d9c58",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 4290,
+    "pushed_at": "2026-12-04T00:13:51Z",
+    "fetched_at": "2026-12-04"
+  },
+  "audit": {
+    "date": "2026-12-04",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown + YAML metadata skill with deep SDK 58 Swift macro compatibility and threading guidance; 0 preflight findings; no scripts or remote code execution."
+  },
+  "file_sha256": {
+    "agents/openai.yaml": "493a9937bd67eccbbcac3e2f25c6ced97645cb50ef417dd3ea89ee0b575fb8af",
+    "LICENSE": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93",
+    "references/compatibility.md": "9d19ea56ddbcad38e41921a4f322333b736a622441d8e2c258a8f3b7ce0e503d",
+    "references/example.md": "aacf0defd11a1cbfd33d964ec8491c6d04092d1fcb2b709eeabab0a122d70d1c",
+    "references/migration-map.md": "205211bbf3f9ff89948522168af11701bd342e8143f4ca48d5283fe789f323ac",
+    "SKILL.md": "7503998ad20beec199c9d361d6d0d8a09082267bba426fbaf0bb657d2b78aec4"
+  }
+}

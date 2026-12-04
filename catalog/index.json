@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T01:43:26Z",
+  "generated_at": "2026-12-04T01:42:00Z",
   "counts": {
-    "skills": 424,
-    "mcps": 259,
-    "total": 683,
-    "registered_categories": 81,
-    "active_categories": 79
+    "skills": 426,
+    "mcps": 261,
+    "total": 687,
+    "registered_categories": 82,
+    "active_categories": 80
   },
   "categories": [
     {
@@ -1385,6 +1385,23 @@
         "ja": "パスワードマネージャー、暗号化ボルト、シークレット管理、TOTP/認証情報取得、および組織アクセス管理。",
         "ko": "비밀번호 관리자, 암호화 볼트, 시크릿 수명 주기 관리, TOTP/자격 증명 조회 및 조직 접근 관리."
       }
+    },
+    {
+      "id": "library-docs-context",
+      "icon": "📖",
+      "order": 890,
+      "names": {
+        "en": "Library Docs & Code Context",
+        "zh-CN": "开发文档与框架上下文",
+        "ja": "ライブラリ公式ドキュメント・文脈",
+        "ko": "라이브러리 문서 및 코드 컨텍스트"
+      },
+      "descriptions": {
+        "en": "Version-specific library documentation lookup, API references, upgrade guides, and framework source context for coding agents.",
+        "zh-CN": "面向编程智能体的版本化开源库官方文档检索、API 参考、升级迁移指南与源码上下文工具。",
+        "ja": "コーディングエージェント向けのバージョン別ライブラリ公式ドキュメント検索、APIリファレンス、アップグレードガイド、ソース文脈取得ツール。",
+        "ko": "코딩 에이전트를 위한 버전별 라이브러리 공식 문서 조회, API 레퍼런스, 업그레이드 가이드 및 소스 컨텍스트 도구."
+      }
     }
   ],
   "by_category": {
@@ -1412,6 +1429,7 @@
         "subagent-driven-development",
         "writing-plans",
         "brainstorming",
+        "idea-refine",
         "api-and-interface-design",
         "deprecation-and-migration",
         "architecture-patterns",
@@ -1610,6 +1628,7 @@
         "react-native-skills",
         "appllama-app-design-skill",
         "appllama-usage",
+        "expo-migrate-module",
         "eas-app-stores",
         "eas-simulator",
         "eas-update",
@@ -1952,6 +1971,7 @@
       ],
       "git-project-management": [
         "git-mcp",
+        "github-mcp-server",
         "gitlab-mcp",
         "atlassian-mcp-server",
         "mcp-server-trello",
@@ -1976,6 +1996,9 @@
       ],
       "time-timezone-utilities": [
         "time-mcp"
+      ],
+      "library-docs-context": [
+        "context7-mcp"
       ],
       "browser-automation": [
         "chrome-devtools-mcp",
@@ -3898,6 +3921,54 @@
         "ko": {
           "name": "XLSX 스프레드시트 작성 및 편집",
           "summary": "openpyxl, pandas 및 LibreOffice 수식 재계산을 사용하여 .xlsx/.xlsm/.csv 스프레드시트를 생성·편집·검증합니다."
+        }
+      }
+    },
+    {
+      "id": "idea-refine",
+      "name": "Idea Refine",
+      "kind": "skill",
+      "category": "architecture-planning",
+      "path": "skills/idea-refine",
+      "summary": "Structured divergent and convergent ideation skill that refines raw ideas into sharp concepts with HMW framing, hidden assumption audits, and an MVP one-pager.",
+      "tags": [
+        "ideation",
+        "brainstorming",
+        "product-discovery",
+        "architecture-planning",
+        "mvp"
+      ],
+      "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/idea-refine",
+      "upstream_repo": "addyosmani/agent-skills",
+      "upstream_path": "skills/idea-refine",
+      "pinned_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 122455,
+        "pushed_at": "2026-12-03T05:46:19Z",
+        "fetched_at": "2026-12-04"
+      },
+      "audit": {
+        "date": "2026-12-04",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean ideation skill (SKILL.md + 3 Markdown references + 15-line mkdir helper script); 0 preflight findings; no network calls or credential access."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "创意打磨与概念收敛",
+          "summary": "通过结构化发散与收敛思考，将模糊创意打磨为可落地概念的技能：包含 HMW 问题重构、隐藏假设审计、MVP 范围界定与“不做清单”单页产出。"
+        },
+        "ja": {
+          "name": "アイデア洗練・コンセプト収束",
+          "summary": "発散と収束の思考プロセスを通じて曖昧なアイデアを具体的なコンセプトへ磨き上げ、HMW整理・暗黙の前提監査・MVPワンページャーを作成するスキル。"
+        },
+        "ko": {
+          "name": "아이디어 구체화 및 수렴",
+          "summary": "구조화된 발산·수렴 사고를 통해 모호한 아이디어를 HMW 문제 정의, 숨은 가정 검증, MVP 범위 및 Not-Doing 목록이 담긴 원페이저로 다듬는 스킬."
         }
       }
     },
@@ -20605,6 +20676,55 @@
       }
     },
     {
+      "id": "expo-migrate-module",
+      "name": "Expo Migrate Module",
+      "kind": "skill",
+      "category": "mobile-app-development",
+      "path": "skills/expo-migrate-module",
+      "summary": "Migrates Apple/Swift Expo native modules from Expo Modules API 1.0 DSL to the 2.0 macro API (@ExpoModule, @JS, @Event, @SharedObject, @Record) while preserving JS/TS contracts.",
+      "tags": [
+        "expo",
+        "swift",
+        "ios",
+        "react-native",
+        "native-modules",
+        "migration"
+      ],
+      "upstream_url": "https://github.com/expo/skills/tree/main/plugins/expo-experiments/skills/expo-migrate-module",
+      "upstream_repo": "expo/skills",
+      "upstream_path": "plugins/expo-experiments/skills/expo-migrate-module",
+      "pinned_commit": "1223b9b2e3e2081f6728369472601990515d9c58",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 4290,
+        "pushed_at": "2026-12-04T00:13:51Z",
+        "fetched_at": "2026-12-04"
+      },
+      "audit": {
+        "date": "2026-12-04",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Pure Markdown + YAML metadata skill with deep SDK 58 Swift macro compatibility and threading guidance; 0 preflight findings; no scripts or remote code execution."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Expo 原生模块宏迁移",
+          "summary": "将 Apple/Swift Expo 原生模块从 Modules API 1.0 DSL 平滑迁移至 2.0 宏 API（@ExpoModule、@JS、@Event、@SharedObject、@Record），同时严格保持 JS/TS 对外契约不变。"
+        },
+        "ja": {
+          "name": "Expo ネイティブモジュール移行",
+          "summary": "Apple/Swift 製 Expo ネイティブモジュールを Modules API 1.0 DSL から 2.0 マクロ API（@ExpoModule / @JS / @Event / @SharedObject / @Record）へ JS/TS 契約を保ったまま移行するスキル。"
+        },
+        "ko": {
+          "name": "Expo 네이티브 모듈 마이그레이션",
+          "summary": "Apple/Swift Expo 네이티브 모듈을 JS/TS 계약을 유지한 채 Expo Modules API 1.0 DSL에서 2.0 매크로 API(@ExpoModule, @JS, @Event, @SharedObject, @Record)로 마이그레이션하는 스킬."
+        }
+      }
+    },
+    {
       "id": "eas-app-stores",
       "name": "EAS App Stores",
       "kind": "skill",
@@ -23074,6 +23194,56 @@
       }
     },
     {
+      "id": "context7-mcp",
+      "name": "Context7 MCP",
+      "kind": "mcp",
+      "category": "library-docs-context",
+      "path": "mcps/context7-mcp",
+      "summary": "Official Upstash Context7 MCP server delivering up-to-date, version-specific documentation, code examples, and optional library source search directly into coding agent context.",
+      "tags": [
+        "mcp",
+        "context7",
+        "documentation",
+        "library-docs",
+        "upstash",
+        "typescript"
+      ],
+      "upstream_url": "https://github.com/upstash/context7",
+      "upstream_repo": "upstash/context7",
+      "upstream_path": "packages/mcp",
+      "pinned_commit": "87db9cee348f295c711a792586430bc3861e228d",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 65847,
+        "pushed_at": "2026-12-03T17:01:26Z",
+        "fetched_at": "2026-12-04",
+        "package_version": "4.9.3"
+      },
+      "audit": {
+        "date": "2026-12-04",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "MIT-licensed @upstash/context7-mcp@4.9.3; packages/mcp preflight had 0 critical/0 high; telemetry modules only wire local OpenTelemetry/Prometheus on 127.0.0.1:9464 in HTTP mode."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Context7 MCP",
+          "summary": "Upstash 官方 Context7 MCP 服务器，为编程智能体实时注入按版本精确匹配的开源库官方文档、代码示例及可选源码级检索上下文。"
+        },
+        "ja": {
+          "name": "Context7 MCP",
+          "summary": "コーディングエージェントに最新のバージョン別ライブラリ公式ドキュメント・コード例・任意のソース検索文脈を提供する Upstash 公式 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Context7 MCP",
+          "summary": "코딩 에이전트에 최신 버전별 라이브러리 공식 문서, 코드 예제 및 선택적 소스 검색 컨텍스트를 제공하는 Upstash 공식 MCP 서버입니다."
+        }
+      }
+    },
+    {
       "id": "chrome-devtools-mcp",
       "name": "Chrome DevTools MCP",
       "kind": "mcp",
@@ -23222,6 +23392,57 @@
         "ko": {
           "name": "Next AI Draw.io MCP",
           "summary": "실시간 브라우저 미리보기, 버전 기록 및 클라우드 아이콘을 지원하는 draw.io 다이어그램 생성·편집 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "github-mcp-server",
+      "name": "GitHub MCP Server",
+      "kind": "mcp",
+      "category": "git-project-management",
+      "path": "mcps/github-mcp-server",
+      "summary": "Official GitHub MCP server for repository browsing, code search, issue and PR automation, GitHub Actions workflow diagnostics, and security alert triage.",
+      "tags": [
+        "mcp",
+        "github",
+        "git",
+        "pull-requests",
+        "issues",
+        "docker",
+        "go"
+      ],
+      "upstream_url": "https://github.com/github/github-mcp-server",
+      "upstream_repo": "github/github-mcp-server",
+      "upstream_path": ".",
+      "pinned_commit": "c6b62954c062b3ad779f4e208716e09cb4a723e0",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 34944,
+        "pushed_at": "2026-12-03T16:25:27Z",
+        "fetched_at": "2026-12-04",
+        "package_version": "v2.3.0"
+      },
+      "audit": {
+        "date": "2026-12-04",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Official MIT-licensed Go MCP server pinned to release v2.3.0 (ghcr.io/github/github-mcp-server:v2.3.0); upstream preflight flags only dummy *_test.go tokens, one issues_test.go fixture, and dev-only script/lint."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "GitHub 官方 MCP 服务器",
+          "summary": "GitHub 官方开源 MCP 服务器，支持仓库浏览与代码检索、Issue/PR 自动化管理、GitHub Actions 工作流诊断及安全告警排查。"
+        },
+        "ja": {
+          "name": "GitHub MCP Server",
+          "summary": "リポジトリ閲覧、コード検索、Issue・PR 自動化、GitHub Actions ワークフロー分析、セキュリティアラート確認を提供する GitHub 公式 MCP サーバー。"
+        },
+        "ko": {
+          "name": "GitHub MCP Server",
+          "summary": "저장소 탐색, 코드 검색, 이슈·PR 자동화, GitHub Actions 워크플로 진단 및 보안 경고 분석을 지원하는 GitHub 공식 MCP 서버입니다."
         }
       }
     },
