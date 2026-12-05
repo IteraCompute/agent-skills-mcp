@@ -1,0 +1,49 @@
+{
+  "id": "scrapling-mcp",
+  "name": "Scrapling MCP Server",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "17-tool web scraping and stealth browser MCP server supporting TLS fingerprint impersonation, persistent sessions, ARIA snapshots, and sanitized Markdown extraction.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Scrapling MCP 服务器",
+      "summary": "Scrapling 官方 17 工具网页抓取与无头浏览器 MCP 服务，支持 TLS 指纹模拟、持久化会话、ARIA 快照交互与防注入 Markdown 提取。"
+    },
+    "ja": {
+      "name": "Scrapling MCP サーバー",
+      "summary": "TLS フィンガープリント偽装・永続ブラウザセッション・ARIA スナップショット操作・インジェクション対策済み Markdown 抽出を備えた 17 ツール MCP サーバー。"
+    },
+    "ko": {
+      "name": "Scrapling MCP 서버",
+      "summary": "TLS 핑거프린트 위장, 영구 브라우저 세션, ARIA 스냅샷 상호작용 및 프롬프트 인젝션 정화 마크다운 추출을 제공하는 17개 도구 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "web-scraping",
+    "playwright",
+    "browser-automation",
+    "markdown",
+    "python"
+  ],
+  "upstream_url": "https://github.com/D4Vinci/Scrapling",
+  "upstream_repo": "D4Vinci/Scrapling",
+  "upstream_path": ".",
+  "pinned_commit": "6c61f60fc4bed0e3c673cc425bb5cd29671f39a1",
+  "license_spdx": "BSD-3-Clause",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 108030,
+    "pushed_at": "2026-12-04T01:04:09Z",
+    "fetched_at": "2026-12-05",
+    "package_version": "0.5.2"
+  },
+  "audit": {
+    "date": "2026-12-05",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean BSD-3-Clause 17-tool MCP server (scrapling[ai]==0.5.2) with main_content_only sanitization, safe redirect SSRF checks, and mandatory bearer auth on --http; review browser_save_state/load_state CWD file paths and browser_evaluate JS execution."
+  }
+}

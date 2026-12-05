@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T01:42:00Z",
+  "generated_at": "2026-12-05T01:38:27Z",
   "counts": {
-    "skills": 426,
-    "mcps": 261,
-    "total": 687,
+    "skills": 428,
+    "mcps": 263,
+    "total": 691,
     "registered_categories": 82,
     "active_categories": 80
   },
@@ -1429,6 +1429,7 @@
         "subagent-driven-development",
         "writing-plans",
         "brainstorming",
+        "interview-me",
         "idea-refine",
         "api-and-interface-design",
         "deprecation-and-migration",
@@ -1456,6 +1457,7 @@
       "code-review-refactoring": [
         "receiving-code-review",
         "requesting-code-review",
+        "ponytail",
         "code-review-and-quality",
         "code-simplification",
         "multi-reviewer-patterns",
@@ -1934,22 +1936,15 @@
       ]
     },
     "mcps": {
-      "mcp-server-development": [
-        "everything-mcp",
-        "mcp-proxy",
-        "unla-mcp",
-        "mcptools",
-        "mcp-server-bash-sdk",
-        "django-mcp-server",
-        "paws-on-mcp"
-      ],
       "web-search-scraping": [
+        "scrapling-mcp",
         "fetch-mcp",
         "douyin-tiktok-download-api-mcp",
         "apify-mcp-server",
         "firecrawl-mcp",
         "exa-mcp-server",
         "deep-research-mcp",
+        "tavily-mcp",
         "webclaw-mcp",
         "docs-mcp-server",
         "brave-search-mcp-server",
@@ -1963,6 +1958,15 @@
         "ask-search-mcp",
         "mcp-reddit",
         "mcp-omnisearch"
+      ],
+      "mcp-server-development": [
+        "everything-mcp",
+        "mcp-proxy",
+        "unla-mcp",
+        "mcptools",
+        "mcp-server-bash-sdk",
+        "django-mcp-server",
+        "paws-on-mcp"
       ],
       "local-filesystem-ops": [
         "filesystem-mcp",
@@ -3052,6 +3056,55 @@
       }
     },
     {
+      "id": "ponytail",
+      "name": "Ponytail (YAGNI & Minimal Diff Mode)",
+      "kind": "skill",
+      "category": "code-review-refactoring",
+      "path": "skills/ponytail",
+      "summary": "Enforces minimal, YAGNI-first engineering discipline—solving tasks with the least new code, avoiding premature abstractions, and preserving validation and edge cases.",
+      "tags": [
+        "yagni",
+        "refactoring",
+        "code-review",
+        "simplicity",
+        "minimal-diff"
+      ],
+      "upstream_url": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail",
+      "upstream_repo": "DietrichGebert/ponytail",
+      "upstream_path": "skills/ponytail",
+      "pinned_commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 204896,
+        "pushed_at": "2026-11-22T02:31:58Z",
+        "fetched_at": "2026-12-05",
+        "source_tier": "github_search"
+      },
+      "audit": {
+        "date": "2026-12-05",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean single-file MIT-licensed coding and refactoring discipline skill; zero scripts, zero external calls, zero static findings."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Ponytail（极简开发与最小改动模式）",
+          "summary": "践行 YAGNI 与最小可用改动原则的编码与重构技能，杜绝过度抽象和冗余代码，同时严守边界校验与错误处理。"
+        },
+        "ja": {
+          "name": "Ponytail（YAGNI・最小差分モード）",
+          "summary": "最小限の変更と YAGNI 原則を徹底するコーディング・リファクタリングスキル。過剰な抽象化を抑えつつ境界検証と安全性は維持します。"
+        },
+        "ko": {
+          "name": "Ponytail (YAGNI·최소 변경 모드)",
+          "summary": "불필요한 추상화와 코드 비대화를 배제하고 가장 간결하고 안전한 최소 변경으로 문제를 해결하도록 이끄는 코딩·리팩토링 스킬."
+        }
+      }
+    },
+    {
       "id": "academy-guide",
       "name": "Claude Academy Guide",
       "kind": "skill",
@@ -3921,6 +3974,55 @@
         "ko": {
           "name": "XLSX 스프레드시트 작성 및 편집",
           "summary": "openpyxl, pandas 및 LibreOffice 수식 재계산을 사용하여 .xlsx/.xlsm/.csv 스프레드시트를 생성·편집·검증합니다."
+        }
+      }
+    },
+    {
+      "id": "interview-me",
+      "name": "Interview Me",
+      "kind": "skill",
+      "category": "architecture-planning",
+      "path": "skills/interview-me",
+      "summary": "Structured one-question-at-a-time intent extraction interview that surfaces user assumptions and produces a confirmed statement of intent before planning or coding.",
+      "tags": [
+        "requirements",
+        "interview",
+        "planning",
+        "intent-extraction",
+        "workflow"
+      ],
+      "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me",
+      "upstream_repo": "addyosmani/agent-skills",
+      "upstream_path": "skills/interview-me",
+      "pinned_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 122658,
+        "pushed_at": "2026-12-03T05:46:19Z",
+        "fetched_at": "2026-12-05",
+        "source_tier": "github_search"
+      },
+      "audit": {
+        "date": "2026-12-05",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Pure Markdown pre-implementation intent extraction workflow under MIT License; zero scripts, zero network calls, zero static findings."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Interview Me（需求澄清访谈）",
+          "summary": "在规划或编码前通过逐题假设式访谈澄清用户真实意图，提炼目标、边界与约束并输出经明确确认的需求陈述。"
+        },
+        "ja": {
+          "name": "Interview Me（要件明確化インタビュー）",
+          "summary": "計画や実装の前に1問ずつ仮説付きで深掘りし、本質的な意図・制約・スコープ外を明確化して合意形成する対話スキル。"
+        },
+        "ko": {
+          "name": "Interview Me (요구사항 명확화 인터뷰)",
+          "summary": "기획·구현 전에 한 번에 한 질문씩 가설을 붙여 인터뷰하여 실제 의도와 제약·범위 외 항목을 도출하고 명시적 합의를 이끌어내는 스킬."
         }
       }
     },
@@ -22850,6 +22952,56 @@
   ],
   "mcps": [
     {
+      "id": "scrapling-mcp",
+      "name": "Scrapling MCP Server",
+      "kind": "mcp",
+      "category": "web-search-scraping",
+      "path": "mcps/scrapling-mcp",
+      "summary": "17-tool web scraping and stealth browser MCP server supporting TLS fingerprint impersonation, persistent sessions, ARIA snapshots, and sanitized Markdown extraction.",
+      "tags": [
+        "mcp",
+        "web-scraping",
+        "playwright",
+        "browser-automation",
+        "markdown",
+        "python"
+      ],
+      "upstream_url": "https://github.com/D4Vinci/Scrapling",
+      "upstream_repo": "D4Vinci/Scrapling",
+      "upstream_path": ".",
+      "pinned_commit": "6c61f60fc4bed0e3c673cc425bb5cd29671f39a1",
+      "license_spdx": "BSD-3-Clause",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 108030,
+        "pushed_at": "2026-12-04T01:04:09Z",
+        "fetched_at": "2026-12-05",
+        "package_version": "0.5.2"
+      },
+      "audit": {
+        "date": "2026-12-05",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean BSD-3-Clause 17-tool MCP server (scrapling[ai]==0.5.2) with main_content_only sanitization, safe redirect SSRF checks, and mandatory bearer auth on --http; review browser_save_state/load_state CWD file paths and browser_evaluate JS execution."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Scrapling MCP 服务器",
+          "summary": "Scrapling 官方 17 工具网页抓取与无头浏览器 MCP 服务，支持 TLS 指纹模拟、持久化会话、ARIA 快照交互与防注入 Markdown 提取。"
+        },
+        "ja": {
+          "name": "Scrapling MCP サーバー",
+          "summary": "TLS フィンガープリント偽装・永続ブラウザセッション・ARIA スナップショット操作・インジェクション対策済み Markdown 抽出を備えた 17 ツール MCP サーバー。"
+        },
+        "ko": {
+          "name": "Scrapling MCP 서버",
+          "summary": "TLS 핑거프린트 위장, 영구 브라우저 세션, ARIA 스냅샷 상호작용 및 프롬프트 인젝션 정화 마크다운 추출을 제공하는 17개 도구 MCP 서버."
+        }
+      }
+    },
+    {
       "id": "everything-mcp",
       "name": "Everything MCP Server",
       "kind": "mcp",
@@ -25391,6 +25543,57 @@
         "ko": {
           "name": "CrossPaste MCP Server",
           "summary": "CrossPaste 데스크톱 클립보드 관리자 내장 로컬 MCP 서버로 HTTP/SSE를 통해 클립보드 기록 검색, 태그 조회, 통계 및 항목 추가를 제공합니다."
+        }
+      }
+    },
+    {
+      "id": "tavily-mcp",
+      "name": "Tavily MCP Server",
+      "kind": "mcp",
+      "category": "web-search-scraping",
+      "path": "mcps/tavily-mcp",
+      "summary": "Official Tavily MCP server exposing real-time AI web search, URL content extraction, site crawling, site mapping, and multi-source deep research over stdio.",
+      "tags": [
+        "mcp",
+        "tavily",
+        "web-search",
+        "crawl",
+        "extraction",
+        "research",
+        "typescript"
+      ],
+      "upstream_url": "https://github.com/tavily-ai/tavily-mcp",
+      "upstream_repo": "tavily-ai/tavily-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "d9284253d9c9137d13e0fffc12c5e57c277f5d9b",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 2511,
+        "pushed_at": "2026-11-18T12:15:06Z",
+        "fetched_at": "2026-12-05",
+        "package_version": "0.2.22"
+      },
+      "audit": {
+        "date": "2026-12-05",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 1,
+        "notes": "Verified published npm release tavily-mcp@0.2.22 (MIT); prepare hook only runs tsc build; all HTTP calls strictly target https://api.tavily.com with optional opt-in TAVILY_HUMAN_ID."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Tavily MCP 服务器",
+          "summary": "Tavily 官方 stdio MCP 服务器，提供实时 AI 联网搜索、网页正文提取、整站爬取、站点地图映射与深度研究工具。"
+        },
+        "ja": {
+          "name": "Tavily MCP サーバー",
+          "summary": "リアルタイム AI Web 検索、URL コンテンツ抽出、サイトクロール、サイトマップ生成、深層リサーチを提供する Tavily 公式 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Tavily MCP 서버",
+          "summary": "실시간 AI 웹 검색, URL 본문 추출, 사이트 크롤링, 사이트맵 생성 및 심층 리서치를 제공하는 Tavily 공식 stdio MCP 서버."
         }
       }
     },

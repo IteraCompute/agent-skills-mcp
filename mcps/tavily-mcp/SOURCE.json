@@ -1,0 +1,50 @@
+{
+  "id": "tavily-mcp",
+  "name": "Tavily MCP Server",
+  "kind": "mcp",
+  "category": "web-search-scraping",
+  "summary": "Official Tavily MCP server exposing real-time AI web search, URL content extraction, site crawling, site mapping, and multi-source deep research over stdio.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Tavily MCP 服务器",
+      "summary": "Tavily 官方 stdio MCP 服务器，提供实时 AI 联网搜索、网页正文提取、整站爬取、站点地图映射与深度研究工具。"
+    },
+    "ja": {
+      "name": "Tavily MCP サーバー",
+      "summary": "リアルタイム AI Web 検索、URL コンテンツ抽出、サイトクロール、サイトマップ生成、深層リサーチを提供する Tavily 公式 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Tavily MCP 서버",
+      "summary": "실시간 AI 웹 검색, URL 본문 추출, 사이트 크롤링, 사이트맵 생성 및 심층 리서치를 제공하는 Tavily 공식 stdio MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "tavily",
+    "web-search",
+    "crawl",
+    "extraction",
+    "research",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/tavily-ai/tavily-mcp",
+  "upstream_repo": "tavily-ai/tavily-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "d9284253d9c9137d13e0fffc12c5e57c277f5d9b",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 2511,
+    "pushed_at": "2026-11-18T12:15:06Z",
+    "fetched_at": "2026-12-05",
+    "package_version": "0.2.22"
+  },
+  "audit": {
+    "date": "2026-12-05",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 1,
+    "notes": "Verified published npm release tavily-mcp@0.2.22 (MIT); prepare hook only runs tsc build; all HTTP calls strictly target https://api.tavily.com with optional opt-in TAVILY_HUMAN_ID."
+  }
+}
