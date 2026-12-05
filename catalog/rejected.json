@@ -2,6 +2,26 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-05",
+      "kind": "mcp",
+      "upstream_repo": "CoplayDev/unity-mcp",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/CoplayDev/unity-mcp",
+      "pinned_commit": "19b66ecef4ac3a9be22a7a62ea21accb975c39e7",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 6 critical preflight findings): MCPForUnity/Editor/Dependencies/UvInstaller.cs:43,47 executes unpinned remote scripts piped directly into shell/PowerShell ('irm https://astral.sh/uv/install.ps1 | iex' and '/bin/sh -c \"curl -LsSf https://astral.sh/uv/install.sh | sh\"'), and PlatformDetectors/website docs instruct unpinned curl | sh / bash installs."
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "mcp",
+      "upstream_repo": "oraios/serena",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/oraios/serena",
+      "pinned_commit": "ea2578fd3a9e4c6e4ecd6ecabca5b303a5621950",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 5 critical preflight findings): Dockerfile:30,42,48 runs unpinned remote shell installers (curl | bash / curl | sh for nvm, uv, rustup) and src/solidlsp/language_servers/lean4_language_server.py:38 embeds unpinned 'curl ... | sh'."
+    },
+    {
       "date": "2026-12-04",
       "kind": "mcp",
       "upstream_repo": "GLips/Figma-Context-MCP",

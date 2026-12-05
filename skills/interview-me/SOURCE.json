@@ -1,0 +1,52 @@
+{
+  "id": "interview-me",
+  "name": "Interview Me",
+  "kind": "skill",
+  "category": "architecture-planning",
+  "summary": "Structured one-question-at-a-time intent extraction interview that surfaces user assumptions and produces a confirmed statement of intent before planning or coding.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Interview Me（需求澄清访谈）",
+      "summary": "在规划或编码前通过逐题假设式访谈澄清用户真实意图，提炼目标、边界与约束并输出经明确确认的需求陈述。"
+    },
+    "ja": {
+      "name": "Interview Me（要件明確化インタビュー）",
+      "summary": "計画や実装の前に1問ずつ仮説付きで深掘りし、本質的な意図・制約・スコープ外を明確化して合意形成する対話スキル。"
+    },
+    "ko": {
+      "name": "Interview Me (요구사항 명확화 인터뷰)",
+      "summary": "기획·구현 전에 한 번에 한 질문씩 가설을 붙여 인터뷰하여 실제 의도와 제약·범위 외 항목을 도출하고 명시적 합의를 이끌어내는 스킬."
+    }
+  },
+  "tags": [
+    "requirements",
+    "interview",
+    "planning",
+    "intent-extraction",
+    "workflow"
+  ],
+  "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/interview-me",
+  "upstream_repo": "addyosmani/agent-skills",
+  "upstream_path": "skills/interview-me",
+  "pinned_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 122658,
+    "pushed_at": "2026-12-03T05:46:19Z",
+    "fetched_at": "2026-12-05",
+    "source_tier": "github_search"
+  },
+  "audit": {
+    "date": "2026-12-05",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown pre-implementation intent extraction workflow under MIT License; zero scripts, zero network calls, zero static findings."
+  },
+  "file_sha256": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "SKILL.md": "ace4b675999bb504593d572e0f73f3d7e803ad6fddf318445598c82c11939db2"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "scrapling": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "scrapling[ai]==0.5.2",
+        "scrapling-mcp"
+      ]
+    }
+  }
+}
