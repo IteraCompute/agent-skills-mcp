@@ -8,15 +8,15 @@
 
 <!-- CATALOG:STATS:START -->
 <p align="center">
-  <a href="#catalog-skills"><img src="https://img.shields.io/badge/Agent_Skills-428-2563EB?style=for-the-badge" alt="Agent Skills"></a>
-  <a href="#catalog-mcps"><img src="https://img.shields.io/badge/MCP_Servers-263-7C3AED?style=for-the-badge" alt="MCP Servers"></a>
-  <a href="catalog/index.json"><img src="https://img.shields.io/badge/Total_Audited-691-10B981?style=for-the-badge" alt="Total Audited"></a>
+  <a href="#catalog-skills"><img src="https://img.shields.io/badge/Agent_Skills-430-2563EB?style=for-the-badge" alt="Agent Skills"></a>
+  <a href="#catalog-mcps"><img src="https://img.shields.io/badge/MCP_Servers-265-7C3AED?style=for-the-badge" alt="MCP Servers"></a>
+  <a href="catalog/index.json"><img src="https://img.shields.io/badge/Total_Audited-695-10B981?style=for-the-badge" alt="Total Audited"></a>
   <a href="catalog/categories.json"><img src="https://img.shields.io/badge/Sub--Categories-80-F59E0B?style=for-the-badge" alt="Sub-Categories"></a>
   <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security_Gate-Static_%2B_AI_Audit-0F172A?style=for-the-badge" alt="Security Audit"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748B?style=for-the-badge" alt="MIT License"></a>
 </p>
 
-**实时收录统计**：`428` 个已审计 Skills · `263` 个已审计 MCP Servers · `80` 个已启用细分领域（共注册 `82` 个细分分类，支持按需自动扩类）
+**实时收录统计**：`430` 个已审计 Skills · `265` 个已审计 MCP Servers · `80` 个已启用细分领域（共注册 `82` 个细分分类，支持按需自动扩类）
 <!-- CATALOG:STATS:END -->
 
 [浏览 Agent Skills](#catalog-skills) · [浏览 MCP Servers](#catalog-mcps) · [快速上手](#how-to-use) · [安全红线](SECURITY.md) · [推荐 / 提 PR](#contribute) · [IteraCompute 主页](https://github.com/IteraCompute/.github/blob/main/profile/README.zh-CN.md)
@@ -41,7 +41,7 @@
 <!-- CATALOG:SKILLS:START -->
 **细分领域导航（点击直达）：**
 
-[shar 社交媒体与内容分发 (`35`)](#skills-social-media-marketing) · [📝 文档办公与内容发布 (`28`)](#skills-document-writing-publishing) · [🛡️ 安全扫描与合规审计 (`26`)](#skills-security-compliance-audit) · [🎨 前端开发与界面设计 (`25`)](#skills-frontend-ui-design) · [smar 移动应用开发 (`23`)](#skills-mobile-app-development) · [🏗️ 架构设计与方案规划 (`21`)](#skills-architecture-planning) · [cred 支付与电商交易 (`17`)](#skills-payment-ecommerce) · [🐛 调试排错与测试验证 (`15`)](#skills-debugging-testing) · [🎬 视频创作与剪辑 (`14`)](#skills-video-creation) · [🔍 代码评审与重构优化 (`13`)](#skills-code-review-refactoring) · [🔎 网页检索与内容抓取 (`13`)](#skills-web-search-scraping) · [📚 知识库与团队协作 (`13`)](#skills-knowledge-base-notes) · [🤖 AI 模型与训练评测 (`13`)](#skills-ai-ml-model-ops) · [🧩 Agent 技能编写与测试 (`13`)](#skills-agent-skill-authoring) · [☁️ 运维部署与云基础设施 (`12`)](#skills-devops-cloud-infra) · [📈 金融投研与市场分析 (`12`)](#skills-finance-research-quant) · [work 智能体工作流与编排 (`12`)](#skills-agent-workflow-orchestration) · [📣 数字营销与广告投放 (`12`)](#skills-digital-marketing-ads) · [book 小说创作与故事写作 (`8`)](#skills-creative-writing-fiction) · [🌐 浏览器自动化 (`7`)](#skills-browser-automation) · [🖼️ 图像生成与视觉素材 (`7`)](#skills-image-generation-design) · [tren 营销与增长运营 (`7`)](#skills-marketing-growth) · [🗄️ 数据库与云端存储 (`6`)](#skills-database-storage) · [🌿 代码托管与项目管理 (`6`)](#skills-git-project-management) · [🧭 搜索引擎与 AI/应用商店优化 (`6`)](#skills-seo-search-marketing) · [📊 数据分析与图表可视化 (`5`)](#skills-data-analysis-visualization) · [shie 渗透测试与红队评估 (`5`)](#skills-penetration-testing-red-team) · [🧭 产品管理与探索验证 (`5`)](#skills-product-management-discovery) · [serv 后端与 API 开发 (`4`)](#skills-backend-api-development) · [Sear SEO 与增长营销 (`4`)](#skills-seo-growth-marketing) · [targ 产品管理与战略 (`4`)](#skills-product-management-strategy) · [rock 创业与商业验证 (`4`)](#skills-startup-business-validation) · [🧐 批判性思考与事实验证 (`3`)](#skills-critical-thinking-verification) · [comp 产品管理与战略 (`3`)](#skills-product-management) · [shie 渗透测试与红队评估 (`3`)](#skills-penetration-testing) · [rock 产品定位、品牌与上线发布 (`3`)](#skills-product-marketing-launch) · [brie 商业策略与运营规划 (`3`)](#skills-business-strategy-ops) · [🎓 教学引导与学习资源 (`2`)](#skills-education-learning-guides) · [spar 提示词工程与评测优化 (`2`)](#skills-prompt-engineering-evals) · [acti 监控与可观测性 (`2`)](#skills-monitoring-observability) · [📈 营销分析与归因追踪 (`2`)](#skills-marketing-analytics) · [mega 营销与品牌增长 (`2`)](#skills-marketing-brand-growth) · [plug MCP 服务器开发 (`1`)](#skills-mcp-server-development) · [book 学术研究与论文 (`1`)](#skills-academic-research-papers) · [chec 个人效率与专注辅助 (`1`)](#skills-personal-productivity) · [hard 系统工具与磁盘维护 (`1`)](#skills-os-system-utilities) · [term CLI 与终端工具开发 (`1`)](#skills-cli-terminal-tooling) · [cpu 系统编程与原生开发 (`1`)](#skills-systems-programming) · [grad 升学与职业规划 (`1`)](#skills-career-education-advising) · [brie 创业评估与商业策略 (`1`)](#skills-startup-business-strategy)
+[shar 社交媒体与内容分发 (`35`)](#skills-social-media-marketing) · [📝 文档办公与内容发布 (`28`)](#skills-document-writing-publishing) · [🛡️ 安全扫描与合规审计 (`26`)](#skills-security-compliance-audit) · [🎨 前端开发与界面设计 (`25`)](#skills-frontend-ui-design) · [smar 移动应用开发 (`23`)](#skills-mobile-app-development) · [🏗️ 架构设计与方案规划 (`21`)](#skills-architecture-planning) · [cred 支付与电商交易 (`17`)](#skills-payment-ecommerce) · [🐛 调试排错与测试验证 (`15`)](#skills-debugging-testing) · [🎬 视频创作与剪辑 (`14`)](#skills-video-creation) · [🤖 AI 模型与训练评测 (`14`)](#skills-ai-ml-model-ops) · [🔍 代码评审与重构优化 (`13`)](#skills-code-review-refactoring) · [🔎 网页检索与内容抓取 (`13`)](#skills-web-search-scraping) · [📚 知识库与团队协作 (`13`)](#skills-knowledge-base-notes) · [🧩 Agent 技能编写与测试 (`13`)](#skills-agent-skill-authoring) · [☁️ 运维部署与云基础设施 (`12`)](#skills-devops-cloud-infra) · [📈 金融投研与市场分析 (`12`)](#skills-finance-research-quant) · [work 智能体工作流与编排 (`12`)](#skills-agent-workflow-orchestration) · [📣 数字营销与广告投放 (`12`)](#skills-digital-marketing-ads) · [book 小说创作与故事写作 (`8`)](#skills-creative-writing-fiction) · [🌐 浏览器自动化 (`7`)](#skills-browser-automation) · [🖼️ 图像生成与视觉素材 (`7`)](#skills-image-generation-design) · [tren 营销与增长运营 (`7`)](#skills-marketing-growth) · [🗄️ 数据库与云端存储 (`6`)](#skills-database-storage) · [🌿 代码托管与项目管理 (`6`)](#skills-git-project-management) · [🧭 搜索引擎与 AI/应用商店优化 (`6`)](#skills-seo-search-marketing) · [📊 数据分析与图表可视化 (`5`)](#skills-data-analysis-visualization) · [shie 渗透测试与红队评估 (`5`)](#skills-penetration-testing-red-team) · [🧭 产品管理与探索验证 (`5`)](#skills-product-management-discovery) · [serv 后端与 API 开发 (`4`)](#skills-backend-api-development) · [Sear SEO 与增长营销 (`4`)](#skills-seo-growth-marketing) · [targ 产品管理与战略 (`4`)](#skills-product-management-strategy) · [rock 创业与商业验证 (`4`)](#skills-startup-business-validation) · [🧐 批判性思考与事实验证 (`3`)](#skills-critical-thinking-verification) · [acti 监控与可观测性 (`3`)](#skills-monitoring-observability) · [comp 产品管理与战略 (`3`)](#skills-product-management) · [shie 渗透测试与红队评估 (`3`)](#skills-penetration-testing) · [rock 产品定位、品牌与上线发布 (`3`)](#skills-product-marketing-launch) · [brie 商业策略与运营规划 (`3`)](#skills-business-strategy-ops) · [🎓 教学引导与学习资源 (`2`)](#skills-education-learning-guides) · [spar 提示词工程与评测优化 (`2`)](#skills-prompt-engineering-evals) · [📈 营销分析与归因追踪 (`2`)](#skills-marketing-analytics) · [mega 营销与品牌增长 (`2`)](#skills-marketing-brand-growth) · [plug MCP 服务器开发 (`1`)](#skills-mcp-server-development) · [book 学术研究与论文 (`1`)](#skills-academic-research-papers) · [chec 个人效率与专注辅助 (`1`)](#skills-personal-productivity) · [hard 系统工具与磁盘维护 (`1`)](#skills-os-system-utilities) · [term CLI 与终端工具开发 (`1`)](#skills-cli-terminal-tooling) · [cpu 系统编程与原生开发 (`1`)](#skills-systems-programming) · [grad 升学与职业规划 (`1`)](#skills-career-education-advising) · [brie 创业评估与商业策略 (`1`)](#skills-startup-business-strategy)
 
 <a id="skills-architecture-planning"></a>
 #### 🏗️ 架构设计与方案规划 (21)
@@ -369,7 +369,7 @@ _GitHub/GitLab 仓库协作、工单看板、迭代管理与版本发布协同�
 [↑ 返回 Agent Skills 分类导航](#catalog-skills)
 
 <a id="skills-ai-ml-model-ops"></a>
-#### 🤖 AI 模型与训练评测 (13)
+#### 🤖 AI 模型与训练评测 (14)
 
 _模型仓库、数据集管理、微调训练、评测基准与推理服务接入。_
 
@@ -388,6 +388,7 @@ _模型仓库、数据集管理、微调训练、评测基准与推理服务接�
 | [Hugging Face ZeroGPU 开发指南](skills/huggingface-zerogpu) | 面向 Hugging Face Spaces ZeroGPU Gradio 演示的工程指南，涵盖 @spaces.GPU、配额控制、Pickle 进程隔离、并发安全与 CUDA 依赖约束。 | `Apache-2.0` | 11,456 | [`PASS`](skills/huggingface-zerogpu/AUDIT.md) (2026-12-02) |
 | [Transformers.js 前端与 JS 推理指南](skills/transformers-js) | 使用 Transformers.js 在浏览器及 Node.js/Bun/Deno 中通过 WebGPU 或 WASM 直接运行文本、视觉、音频与多模态机器学习模型。 | `Apache-2.0` | 11,456 | [`PASS`](skills/transformers-js/AUDIT.md) (2026-12-02) |
 | [TRL 大模型后训练](skills/trl-training) | 使用 Hugging Face TRL 的 Python API 与 CLI 开展 SFT、DPO、GRPO、KTO、奖励模型训练及结合 vLLM 的强化学习微调。 | `Apache-2.0` | 11,456 | [`PASS`](skills/trl-training/AUDIT.md) (2026-12-02) |
+| [Inference Optimisation（本地大模型推理性能优化）](skills/inference-optimisation) | 面向本地 LLM 推理服务（vLLM、SGLang、llama.cpp 等）的硬件感知爬坡调优工作流与基准测试套件，涵盖理论上限计算、对照 A/B 实验、推测解码、KV 缓存与长上下文稳定性验证。 | `MIT` | 3,249 | [`PASS`](skills/inference-optimisation/AUDIT.md) (2026-12-06) |
 
 [↑ 返回 Agent Skills 分类导航](#catalog-skills)
 
@@ -587,12 +588,13 @@ _学术论文检索、arXiv/PDF/Markdown 阅读、引文元数据查询及科研
 [↑ 返回 Agent Skills 分类导航](#catalog-skills)
 
 <a id="skills-monitoring-observability"></a>
-#### acti 监控与可观测性 (2)
+#### acti 监控与可观测性 (3)
 
 _应用性能监控（APM）、遥测埋点、指标查询、错误追踪与分布式链路追踪。_
 
 | 名称 | 简介 | 开源协议 | Stars | 安全审计 |
 | --- | --- | --- | ---: | --- |
+| [Observability and Instrumentation（可观测性与监控埋点）](skills/observability-and-instrumentation) | 生产环境可观测性埋点指南，涵盖带关联 ID 的结构化 JSON 日志、RED/USE 指标设计、OpenTelemetry 分布式追踪与基于症状的告警及排障手册。 | `MIT` | 122,891 | [`PASS`](skills/observability-and-instrumentation/AUDIT.md) (2026-12-06) |
 | [Google Workspace 管理审计报告 (gws)](skills/gws-admin-reports) | 通过 gws CLI 调用 Google Workspace Admin SDK 查询活动审计日志、用量报告及管理推送通道的技能。 | `Apache-2.0` | 32,600 | [`PASS_WITH_NOTES`](skills/gws-admin-reports/AUDIT.md) (2026-12-02) |
 | [EAS Observe 可观测性](skills/eas-observe) | 为 Expo 项目接入 expo-observe，并通过 EAS CLI 查询启动、路由、自定义事件、报错与网络链路追踪数据。 | `MIT` | 4,278 | [`PASS`](skills/eas-observe/AUDIT.md) (2026-12-02) |
 
@@ -1022,7 +1024,7 @@ _商业计划编制、首日运营流程、SOP、供应商寻源、定价策略�
 <!-- CATALOG:MCPS:START -->
 **细分领域导航（点击直达）：**
 
-[🔎 网页检索与内容抓取 (`21`)](#mcps-web-search-scraping) · [📚 知识库与团队协作 (`17`)](#mcps-knowledge-base-notes) · [🗄️ 数据库与云端存储 (`17`)](#mcps-database-storage) · [☁️ 运维部署与云基础设施 (`15`)](#mcps-devops-cloud-infra) · [📈 金融投研与市场分析 (`11`)](#mcps-finance-research-quant) · [bina 逆向工程与二进制分析 (`10`)](#mcps-reverse-engineering) · [🌐 浏览器自动化 (`9`)](#mcps-browser-automation) · [work 智能体工作流与编排 (`9`)](#mcps-agent-workflow-orchestration) · [🎨 前端开发与界面设计 (`8`)](#mcps-frontend-ui-design) · [🌿 代码托管与项目管理 (`8`)](#mcps-git-project-management) · [brai 智能体记忆与知识图谱 (`8`)](#mcps-agent-memory-context) · [plug MCP 服务器开发 (`7`)](#mcps-mcp-server-development) · [smar 移动应用开发 (`7`)](#mcps-mobile-app-development) · [Game 游戏开发与 3D 引擎 (`7`)](#mcps-game-development) · [🖼️ 图像生成与视觉素材 (`6`)](#mcps-image-generation-design) · [🎬 视频创作与剪辑 (`5`)](#mcps-video-creation) · [📝 文档办公与内容发布 (`5`)](#mcps-document-writing-publishing) · [moni 桌面与 GUI 自动化 (`5`)](#mcps-desktop-gui-automation) · [📊 数据分析与图表可视化 (`4`)](#mcps-data-analysis-visualization) · [🛡️ 安全扫描与合规审计 (`4`)](#mcps-security-compliance-audit) · [book 学术研究与论文 (`4`)](#mcps-academic-research-papers) · [shar 社交媒体与内容分发 (`4`)](#mcps-social-media-marketing) · [Draf 3D 建模与 CAD 设计 (`4`)](#mcps-3d-modeling-cad) · [🏗️ 架构设计与方案规划 (`3`)](#mcps-architecture-planning) · [shie 渗透测试与红队评估 (`3`)](#mcps-penetration-testing) · [📣 数字营销与广告投放 (`3`)](#mcps-digital-marketing-ads) · [fold 本地文件系统操作 (`3`)](#mcps-local-filesystem-ops) · [trai 出行与交通票务 (`3`)](#mcps-travel-transportation) · [home 智能家居、物联网与网络硬件 (`3`)](#mcps-smart-home-iot) · [🐛 调试排错与测试验证 (`2`)](#mcps-debugging-testing) · [🎙️ 音频语音与音乐处理 (`2`)](#mcps-audio-speech-music) · [🎓 教学引导与学习资源 (`2`)](#mcps-education-learning-guides) · [serv 后端与 API 开发 (`2`)](#mcps-backend-api-development) · [hard 系统工具与磁盘维护 (`2`)](#mcps-os-system-utilities) · [Sear SEO 与增长营销 (`2`)](#mcps-seo-growth-marketing) · [cpu EDA 与 PCB 设计 (`2`)](#mcps-eda-pcb-design) · [scal 法律法规与判例检索 (`2`)](#mcps-legal-research-law) · [land 政府与公共开放数据 (`2`)](#mcps-government-public-data) · [spar 多模态媒体生成 (`2`)](#mcps-multimodal-media-generation) · [glob 开源情报与全球态势 (`2`)](#mcps-osint-global-intelligence) · [Brie CRM 与销售运营 (`2`)](#mcps-crm-sales-ops) · [rece 会计与财务记账 (`2`)](#mcps-accounting-bookkeeping) · [code IDE 与代码编辑器集成 (`2`)](#mcps-ide-code-editor) · [🔍 代码评审与重构优化 (`1`)](#mcps-code-review-refactoring) · [🤖 AI 模型与训练评测 (`1`)](#mcps-ai-ml-model-ops) · [🧐 批判性思考与事实验证 (`1`)](#mcps-critical-thinking-verification) · [acti 监控与可观测性 (`1`)](#mcps-monitoring-observability) · [cred 支付与电商交易 (`1`)](#mcps-payment-ecommerce) · [tren 营销与增长运营 (`1`)](#mcps-marketing-growth) · [chec 个人效率与专注辅助 (`1`)](#mcps-personal-productivity) · [cpu 系统编程与原生开发 (`1`)](#mcps-systems-programming) · [rock 创业与商业验证 (`1`)](#mcps-startup-business-validation) · [Cloc 时间与时区工具 (`1`)](#mcps-time-timezone-utilities) · [calc 科学计算与工程仿真 (`1`)](#mcps-scientific-engineering-computing) · [Pane CMS 与建站工具 (`1`)](#mcps-cms-website-management) · [hear 健康、运动与生物数据 (`1`)](#mcps-health-fitness-tracking) · [shie 安全运营与威胁情报 (`1`)](#mcps-secops-threat-intelligence) · [code 代码搜索与智能分析 (`1`)](#mcps-code-search-intelligence) · [map- 地图与地理空间 (`1`)](#mcps-maps-geospatial) · [cpu 工业自动化与 PLC (`1`)](#mcps-industrial-automation-plc) · [wall 个人理财与预算管理 (`1`)](#mcps-personal-finance-budgeting) · [smar 短信接码与号码验证 (`1`)](#mcps-sms-phone-verification) · [bloc 区块链与 Web3 (`1`)](#mcps-blockchain-web3) · [flas API 集成与测试 (`1`)](#mcps-api-integration-testing) · [📖 开发文档与框架上下文 (`1`)](#mcps-library-docs-context)
+[🔎 网页检索与内容抓取 (`21`)](#mcps-web-search-scraping) · [📚 知识库与团队协作 (`17`)](#mcps-knowledge-base-notes) · [🗄️ 数据库与云端存储 (`17`)](#mcps-database-storage) · [☁️ 运维部署与云基础设施 (`15`)](#mcps-devops-cloud-infra) · [📈 金融投研与市场分析 (`11`)](#mcps-finance-research-quant) · [bina 逆向工程与二进制分析 (`10`)](#mcps-reverse-engineering) · [🌐 浏览器自动化 (`9`)](#mcps-browser-automation) · [work 智能体工作流与编排 (`9`)](#mcps-agent-workflow-orchestration) · [🎨 前端开发与界面设计 (`8`)](#mcps-frontend-ui-design) · [🌿 代码托管与项目管理 (`8`)](#mcps-git-project-management) · [brai 智能体记忆与知识图谱 (`8`)](#mcps-agent-memory-context) · [plug MCP 服务器开发 (`7`)](#mcps-mcp-server-development) · [smar 移动应用开发 (`7`)](#mcps-mobile-app-development) · [Game 游戏开发与 3D 引擎 (`7`)](#mcps-game-development) · [🎬 视频创作与剪辑 (`6`)](#mcps-video-creation) · [🖼️ 图像生成与视觉素材 (`6`)](#mcps-image-generation-design) · [📝 文档办公与内容发布 (`5`)](#mcps-document-writing-publishing) · [moni 桌面与 GUI 自动化 (`5`)](#mcps-desktop-gui-automation) · [📊 数据分析与图表可视化 (`4`)](#mcps-data-analysis-visualization) · [🛡️ 安全扫描与合规审计 (`4`)](#mcps-security-compliance-audit) · [book 学术研究与论文 (`4`)](#mcps-academic-research-papers) · [shar 社交媒体与内容分发 (`4`)](#mcps-social-media-marketing) · [Draf 3D 建模与 CAD 设计 (`4`)](#mcps-3d-modeling-cad) · [🏗️ 架构设计与方案规划 (`3`)](#mcps-architecture-planning) · [shie 渗透测试与红队评估 (`3`)](#mcps-penetration-testing) · [📣 数字营销与广告投放 (`3`)](#mcps-digital-marketing-ads) · [fold 本地文件系统操作 (`3`)](#mcps-local-filesystem-ops) · [trai 出行与交通票务 (`3`)](#mcps-travel-transportation) · [home 智能家居、物联网与网络硬件 (`3`)](#mcps-smart-home-iot) · [🐛 调试排错与测试验证 (`2`)](#mcps-debugging-testing) · [🎙️ 音频语音与音乐处理 (`2`)](#mcps-audio-speech-music) · [🎓 教学引导与学习资源 (`2`)](#mcps-education-learning-guides) · [acti 监控与可观测性 (`2`)](#mcps-monitoring-observability) · [serv 后端与 API 开发 (`2`)](#mcps-backend-api-development) · [hard 系统工具与磁盘维护 (`2`)](#mcps-os-system-utilities) · [Sear SEO 与增长营销 (`2`)](#mcps-seo-growth-marketing) · [cpu EDA 与 PCB 设计 (`2`)](#mcps-eda-pcb-design) · [scal 法律法规与判例检索 (`2`)](#mcps-legal-research-law) · [land 政府与公共开放数据 (`2`)](#mcps-government-public-data) · [spar 多模态媒体生成 (`2`)](#mcps-multimodal-media-generation) · [glob 开源情报与全球态势 (`2`)](#mcps-osint-global-intelligence) · [Brie CRM 与销售运营 (`2`)](#mcps-crm-sales-ops) · [rece 会计与财务记账 (`2`)](#mcps-accounting-bookkeeping) · [code IDE 与代码编辑器集成 (`2`)](#mcps-ide-code-editor) · [🔍 代码评审与重构优化 (`1`)](#mcps-code-review-refactoring) · [🤖 AI 模型与训练评测 (`1`)](#mcps-ai-ml-model-ops) · [🧐 批判性思考与事实验证 (`1`)](#mcps-critical-thinking-verification) · [cred 支付与电商交易 (`1`)](#mcps-payment-ecommerce) · [tren 营销与增长运营 (`1`)](#mcps-marketing-growth) · [chec 个人效率与专注辅助 (`1`)](#mcps-personal-productivity) · [cpu 系统编程与原生开发 (`1`)](#mcps-systems-programming) · [rock 创业与商业验证 (`1`)](#mcps-startup-business-validation) · [Cloc 时间与时区工具 (`1`)](#mcps-time-timezone-utilities) · [calc 科学计算与工程仿真 (`1`)](#mcps-scientific-engineering-computing) · [Pane CMS 与建站工具 (`1`)](#mcps-cms-website-management) · [hear 健康、运动与生物数据 (`1`)](#mcps-health-fitness-tracking) · [shie 安全运营与威胁情报 (`1`)](#mcps-secops-threat-intelligence) · [code 代码搜索与智能分析 (`1`)](#mcps-code-search-intelligence) · [map- 地图与地理空间 (`1`)](#mcps-maps-geospatial) · [cpu 工业自动化与 PLC (`1`)](#mcps-industrial-automation-plc) · [wall 个人理财与预算管理 (`1`)](#mcps-personal-finance-budgeting) · [smar 短信接码与号码验证 (`1`)](#mcps-sms-phone-verification) · [bloc 区块链与 Web3 (`1`)](#mcps-blockchain-web3) · [flas API 集成与测试 (`1`)](#mcps-api-integration-testing) · [📖 开发文档与框架上下文 (`1`)](#mcps-library-docs-context)
 
 <a id="mcps-architecture-planning"></a>
 #### 🏗️ 架构设计与方案规划 (3)
@@ -1129,12 +1131,13 @@ _实时联网检索、网页转 Markdown、整站爬取映射与结构化信息�
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-video-creation"></a>
-#### 🎬 视频创作与剪辑 (5)
+#### 🎬 视频创作与剪辑 (6)
 
 _AI 视频生成、分镜脚本、剪辑转码、字幕处理与短视频制作工作流。_
 
 | 名称 | 简介 | 开源协议 | Stars | 安全审计 |
 | --- | --- | --- | ---: | --- |
+| [FFmpeg Skill MCP 服务器](mcps/ffmpeg-skill) | 本地 stdio MCP 服务器，基于机器可读契约暴露 41 项 FFmpeg 视频剪辑、字幕、响度标准化与渲染校验工具，媒体全程本地处理不上传云端。 | `MIT` | 14,523 | [`PASS_WITH_NOTES`](mcps/ffmpeg-skill/AUDIT.md) (2026-12-06) |
 | [Adobe Premiere Pro MCP](mcps/adobe-premiere-pro-mcp) | 本地 MCP 服务器与 CEP 桥接器，为 AI 助手提供 283 个工具以检查项目、剪辑时间线、处理音频并导出 Adobe Premiere Pro 视频。 | `MIT` | 974 | [`PASS_WITH_NOTES`](mcps/adobe-premiere-pro-mcp/AUDIT.md) (2026-12-02) |
 | [After Effects MCP Server](mcps/after-effects-mcp) | 通过本地 ExtendScript 面板桥接控制 Adobe After Effects 合成、图层、关键帧、表达式和特效的 MCP 服务器。 | `MIT` | 971 | [`PASS_WITH_NOTES`](mcps/after-effects-mcp/AUDIT.md) (2026-12-02) |
 | [Flow MCP（Google Flow 视频自动化）](mcps/flow-mcp) | 通过 Chrome CDP 驱动 Google Flow 的本地 MCP 服务器，支持 AI 视频与图像生成、本地配音及 FFmpeg 剪辑合成。 | `NOASSERTION` | 912 | [`PASS_WITH_NOTES`](mcps/flow-mcp/AUDIT.md) (2026-12-02) |
@@ -1434,12 +1437,13 @@ _学术论文检索、arXiv/PDF/Markdown 阅读、引文元数据查询及科研
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)
 
 <a id="mcps-monitoring-observability"></a>
-#### acti 监控与可观测性 (1)
+#### acti 监控与可观测性 (2)
 
 _应用性能监控（APM）、遥测埋点、指标查询、错误追踪与分布式链路追踪。_
 
 | 名称 | 简介 | 开源协议 | Stars | 安全审计 |
 | --- | --- | --- | ---: | --- |
+| [Nightingale (n9e) MCP 服务器](mcps/nightingale) | Nightingale（夜莺监控）内置的 Streamable HTTP MCP 服务器，基于调用方 RBAC 权限提供告警规则、历史告警、屏蔽策略、指标日志查询与仪表盘管理能力。 | `Apache-2.0` | 13,546 | [`PASS_WITH_NOTES`](mcps/nightingale/AUDIT.md) (2026-12-06) |
 | [Grafana 官方 MCP 服务器](mcps/grafana-mcp) | Grafana 官方 MCP 服务器，支持查询 Prometheus/Loki/Tempo/Pyroscope 监控数据、检索与更新仪表盘以及管理告警和故障事件。 | `Apache-2.0` | 3,727 | [`PASS_WITH_NOTES`](mcps/grafana-mcp/AUDIT.md) (2026-12-03) |
 
 [↑ 返回 MCP Servers 分类导航](#catalog-mcps)

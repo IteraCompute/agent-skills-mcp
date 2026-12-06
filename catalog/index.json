@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T01:38:27Z",
+  "generated_at": "2026-12-06T01:45:58Z",
   "counts": {
-    "skills": 428,
-    "mcps": 263,
-    "total": 691,
+    "skills": 430,
+    "mcps": 265,
+    "total": 695,
     "registered_categories": 82,
     "active_categories": 80
   },
@@ -1580,6 +1580,11 @@
         "skill-creator",
         "prompt-master"
       ],
+      "monitoring-observability": [
+        "observability-and-instrumentation",
+        "gws-admin-reports",
+        "eas-observe"
+      ],
       "devops-cloud-infra": [
         "ci-cd-and-automation",
         "deploy-to-vercel",
@@ -1685,10 +1690,6 @@
         "fastapi-templates",
         "csharp-developer",
         "replica-backend"
-      ],
-      "monitoring-observability": [
-        "gws-admin-reports",
-        "eas-observe"
       ],
       "database-storage": [
         "gws-drive",
@@ -1811,7 +1812,8 @@
         "huggingface-vision-trainer",
         "huggingface-zerogpu",
         "transformers-js",
-        "trl-training"
+        "trl-training",
+        "inference-optimisation"
       ],
       "academic-research-papers": [
         "huggingface-papers"
@@ -2023,6 +2025,14 @@
         "nanobanana-mcp-server",
         "photoshop-python-api-mcp-server"
       ],
+      "video-creation": [
+        "ffmpeg-skill",
+        "adobe-premiere-pro-mcp",
+        "after-effects-mcp",
+        "flow-mcp",
+        "manim-mcp-server",
+        "mcp-server-youtube-transcript"
+      ],
       "penetration-testing": [
         "hexstrike-ai-mcp",
         "mcp-kali-server",
@@ -2039,6 +2049,10 @@
         "ida-mcp-rs",
         "jadx-mcp-server",
         "ghidrassistmcp"
+      ],
+      "monitoring-observability": [
+        "nightingale",
+        "grafana-mcp"
       ],
       "agent-workflow-orchestration": [
         "pal-mcp-server",
@@ -2138,9 +2152,6 @@
         "doris-mcp-server",
         "elasticsearch-mcp-server"
       ],
-      "monitoring-observability": [
-        "grafana-mcp"
-      ],
       "eda-pcb-design": [
         "kicad-mcp-server",
         "eda-agent-mcp"
@@ -2237,13 +2248,6 @@
       "osint-global-intelligence": [
         "world-intel-mcp",
         "darknet-mcp-server"
-      ],
-      "video-creation": [
-        "adobe-premiere-pro-mcp",
-        "after-effects-mcp",
-        "flow-mcp",
-        "manim-mcp-server",
-        "mcp-server-youtube-transcript"
       ],
       "backend-api-development": [
         "openapi-mcp-server",
@@ -3974,6 +3978,56 @@
         "ko": {
           "name": "XLSX 스프레드시트 작성 및 편집",
           "summary": "openpyxl, pandas 및 LibreOffice 수식 재계산을 사용하여 .xlsx/.xlsm/.csv 스프레드시트를 생성·편집·검증합니다."
+        }
+      }
+    },
+    {
+      "id": "observability-and-instrumentation",
+      "name": "Observability and Instrumentation",
+      "kind": "skill",
+      "category": "monitoring-observability",
+      "path": "skills/observability-and-instrumentation",
+      "summary": "Production observability instrumentation guide covering structured JSON logging with correlation IDs, RED/USE metrics, OpenTelemetry tracing, and symptom-based alerting with runbooks.",
+      "tags": [
+        "observability",
+        "logging",
+        "metrics",
+        "opentelemetry",
+        "alerting",
+        "runbooks"
+      ],
+      "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/observability-and-instrumentation",
+      "upstream_repo": "addyosmani/agent-skills",
+      "upstream_path": "skills/observability-and-instrumentation",
+      "pinned_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 122891,
+        "pushed_at": "2026-12-03T05:46:19Z",
+        "fetched_at": "2026-12-06",
+        "source_tier": "github_search"
+      },
+      "audit": {
+        "date": "2026-12-06",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Pure Markdown observability workflow and checklist under MIT License; zero scripts, zero network calls, zero static findings."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Observability and Instrumentation（可观测性与监控埋点）",
+          "summary": "生产环境可观测性埋点指南，涵盖带关联 ID 的结构化 JSON 日志、RED/USE 指标设计、OpenTelemetry 分布式追踪与基于症状的告警及排障手册。"
+        },
+        "ja": {
+          "name": "Observability and Instrumentation（可観測性・計装）",
+          "summary": "本番環境向けの可観測性計装ガイド。相関 ID 付き構造化 JSON ログ、RED/USE メトリクス、OpenTelemetry 分散トレース、症状ベースのアラートとランブック設計を網羅。"
+        },
+        "ko": {
+          "name": "Observability and Instrumentation (관측성 및 계측)",
+          "summary": "상관 ID 기반 구조화 JSON 로깅, RED/USE 메트릭, OpenTelemetry 분산 트레이싱 및 증상 기반 알림·런북 설계를 다루는 프로덕션 관측성 계측 스킬."
         }
       }
     },
@@ -21991,6 +22045,57 @@
       }
     },
     {
+      "id": "inference-optimisation",
+      "name": "Inference Optimisation",
+      "kind": "skill",
+      "category": "ai-ml-model-ops",
+      "path": "skills/inference-optimisation",
+      "summary": "Hardware-aware hill-climbing workflow and benchmarking harness for optimizing local LLM serving speed (decode tok/s, speculative decoding, prefill, KV cache, TTFT, and startup) with theoretical ceilings and A/B controls.",
+      "tags": [
+        "llm-serving",
+        "inference",
+        "vllm",
+        "sglang",
+        "llama-cpp",
+        "benchmarking",
+        "speculative-decoding"
+      ],
+      "upstream_url": "https://github.com/sybil-solutions/inference-optimisation-skill/tree/main/skills/inference-optimisation",
+      "upstream_repo": "sybil-solutions/inference-optimisation-skill",
+      "upstream_path": "skills/inference-optimisation",
+      "pinned_commit": "fda968e7fc1996aa23c67139c755fe541c9d4be0",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 3249,
+        "pushed_at": "2026-12-04T23:01:33Z",
+        "fetched_at": "2026-12-06",
+        "source_tier": "github_search"
+      },
+      "audit": {
+        "date": "2026-12-06",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Self-contained Markdown skill, references, and stdlib-only Python/Bash benchmarking harness under MIT License; zero static findings, all HTTP calls target user-configured local OpenAI-compatible server base_url."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Inference Optimisation（本地大模型推理性能优化）",
+          "summary": "面向本地 LLM 推理服务（vLLM、SGLang、llama.cpp 等）的硬件感知爬坡调优工作流与基准测试套件，涵盖理论上限计算、对照 A/B 实验、推测解码、KV 缓存与长上下文稳定性验证。"
+        },
+        "ja": {
+          "name": "Inference Optimisation（ローカルLLM推論最適化）",
+          "summary": "ローカル LLM 推論サーバー（vLLM、SGLang、llama.cpp 等）向けのハードウェア別性能最適化ワークフローと計測ハーネス。理論上限算出、対照実験、投機的デコード、KV キャッシュ最適化を網羅。"
+        },
+        "ko": {
+          "name": "Inference Optimisation (로컬 LLM 추론 성능 최적화)",
+          "summary": "로컬 LLM 추론 서버(vLLM, SGLang, llama.cpp 등)의 디코드·프리필 속도, 투기적 디코딩, KV 캐시 및 TTFT를 이론 상한 계산과 대조 A/B 실험으로 최적화하는 벤치마킹 스킬."
+        }
+      }
+    },
+    {
       "id": "supabase",
       "name": "Supabase",
       "kind": "skill",
@@ -23699,6 +23804,57 @@
       }
     },
     {
+      "id": "ffmpeg-skill",
+      "name": "FFmpeg Skill MCP Server",
+      "kind": "mcp",
+      "category": "video-creation",
+      "path": "mcps/ffmpeg-skill",
+      "summary": "Local stdio MCP server exposing 41 FFmpeg video, audio, subtitle, loudness, and verification tools with a machine-readable contract and zero cloud uploads.",
+      "tags": [
+        "mcp",
+        "ffmpeg",
+        "video-editing",
+        "subtitles",
+        "audio-processing",
+        "transcoding",
+        "local-only"
+      ],
+      "upstream_url": "https://github.com/kajisho5/ffmpeg-skill",
+      "upstream_repo": "kajisho5/ffmpeg-skill",
+      "upstream_path": ".",
+      "pinned_commit": "213d61c1f1528e1c801f97fc6bcce846929ac9b3",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 14523,
+        "pushed_at": "2026-12-05T21:39:14Z",
+        "fetched_at": "2026-12-06",
+        "package_version": "4.40.8"
+      },
+      "audit": {
+        "date": "2026-12-06",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Verified published npm release ffmpeg-skill@4.40.8 (MIT); zero telemetry or outbound network calls in mcp/server.py and scripts/; upstream CI/test preflight hits are strictly defensive test/sanitizer literals."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "FFmpeg Skill MCP 服务器",
+          "summary": "本地 stdio MCP 服务器，基于机器可读契约暴露 41 项 FFmpeg 视频剪辑、字幕、响度标准化与渲染校验工具，媒体全程本地处理不上传云端。"
+        },
+        "ja": {
+          "name": "FFmpeg Skill MCP サーバー",
+          "summary": "機械可読コントラクトに基づく 41 種の FFmpeg 動画・音声編集、字幕、ラウドネス、検証ツールを提供するローカル stdio MCP サーバー（クラウド送信なし）。"
+        },
+        "ko": {
+          "name": "FFmpeg Skill MCP 서버",
+          "summary": "기계 판독 가능한 계약을 기반으로 41개의 FFmpeg 영상·오디오 편집, 자막, 라우드니스 및 검증 도구를 제공하는 로컬 stdio MCP 서버입니다."
+        }
+      }
+    },
+    {
       "id": "hexstrike-ai-mcp",
       "name": "HexStrike AI MCP",
       "kind": "mcp",
@@ -23795,6 +23951,58 @@
         "ko": {
           "name": "IDA Pro MCP",
           "summary": "IDA Pro 및 헤드리스 idalib 워커를 AI 에이전트에 연결하여 디스어셈블리, Hex-Rays 디컴파일, 타입 복원, 디버깅을 지원하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "nightingale",
+      "name": "Nightingale (n9e) MCP Server",
+      "kind": "mcp",
+      "category": "monitoring-observability",
+      "path": "mcps/nightingale",
+      "summary": "Built-in Streamable HTTP MCP server for Nightingale (n9e) observability, exposing alert rules, active/history alerts, silences, metrics, logs, datasources, and dashboards under caller RBAC.",
+      "tags": [
+        "mcp",
+        "nightingale",
+        "n9e",
+        "monitoring",
+        "alerting",
+        "prometheus",
+        "observability",
+        "streamable-http"
+      ],
+      "upstream_url": "https://github.com/ccfos/nightingale",
+      "upstream_repo": "ccfos/nightingale",
+      "upstream_path": ".",
+      "pinned_commit": "16325ddd4d76f606a218165859c68809eaf933ca",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 13546,
+        "pushed_at": "2026-12-05T11:15:26Z",
+        "fetched_at": "2026-12-06",
+        "package_version": "v9.4.0"
+      },
+      "audit": {
+        "date": "2026-12-06",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Built-in Go Streamable HTTP /mcp server (Apache-2.0) enforcing per-request X-User-Token / OAuth 2.1 RBAC and read-only default; aiagent/a2a preflight clean (0 findings), and upstream aiagent prompt/skill hits are defensive anti-injection rules and admin docs."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Nightingale (n9e) MCP 服务器",
+          "summary": "Nightingale（夜莺监控）内置的 Streamable HTTP MCP 服务器，基于调用方 RBAC 权限提供告警规则、历史告警、屏蔽策略、指标日志查询与仪表盘管理能力。"
+        },
+        "ja": {
+          "name": "Nightingale (n9e) MCP サーバー",
+          "summary": "Nightingale（n9e）組み込みの Streamable HTTP MCP サーバー。呼び出し元の RBAC 権限に基づきアラートルール、発報履歴、サイレンス、メトリクス・ログ照会、ダッシュボード操作を提供。"
+        },
+        "ko": {
+          "name": "Nightingale (n9e) MCP 서버",
+          "summary": "Nightingale(n9e)에 내장된 Streamable HTTP MCP 서버로, 호출자 RBAC 권한 하에 알림 규칙, 이력, 음소거, 메트릭·로그 조회 및 대시보드 관리를 제공합니다."
         }
       }
     },

@@ -1,0 +1,54 @@
+{
+  "id": "observability-and-instrumentation",
+  "name": "Observability and Instrumentation",
+  "kind": "skill",
+  "category": "monitoring-observability",
+  "summary": "Production observability instrumentation guide covering structured JSON logging with correlation IDs, RED/USE metrics, OpenTelemetry tracing, and symptom-based alerting with runbooks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Observability and Instrumentation（可观测性与监控埋点）",
+      "summary": "生产环境可观测性埋点指南，涵盖带关联 ID 的结构化 JSON 日志、RED/USE 指标设计、OpenTelemetry 分布式追踪与基于症状的告警及排障手册。"
+    },
+    "ja": {
+      "name": "Observability and Instrumentation（可観測性・計装）",
+      "summary": "本番環境向けの可観測性計装ガイド。相関 ID 付き構造化 JSON ログ、RED/USE メトリクス、OpenTelemetry 分散トレース、症状ベースのアラートとランブック設計を網羅。"
+    },
+    "ko": {
+      "name": "Observability and Instrumentation (관측성 및 계측)",
+      "summary": "상관 ID 기반 구조화 JSON 로깅, RED/USE 메트릭, OpenTelemetry 분산 트레이싱 및 증상 기반 알림·런북 설계를 다루는 프로덕션 관측성 계측 스킬."
+    }
+  },
+  "tags": [
+    "observability",
+    "logging",
+    "metrics",
+    "opentelemetry",
+    "alerting",
+    "runbooks"
+  ],
+  "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/observability-and-instrumentation",
+  "upstream_repo": "addyosmani/agent-skills",
+  "upstream_path": "skills/observability-and-instrumentation",
+  "pinned_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 122891,
+    "pushed_at": "2026-12-03T05:46:19Z",
+    "fetched_at": "2026-12-06",
+    "source_tier": "github_search"
+  },
+  "audit": {
+    "date": "2026-12-06",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Pure Markdown observability workflow and checklist under MIT License; zero scripts, zero network calls, zero static findings."
+  },
+  "file_sha256": {
+    "LICENSE": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+    "references/shared/observability-checklist.md": "25fcd0e854596a5ab6f11b002050d245bf78f5ae0fcbd1df699b89451ae0e1e8",
+    "SKILL.md": "34a1c3889dfd2558692fcbf1ada020e71f41116722e30c1a7dbeb6268953d4cc"
+  }
+}
