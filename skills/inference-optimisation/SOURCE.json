@@ -1,0 +1,66 @@
+{
+  "id": "inference-optimisation",
+  "name": "Inference Optimisation",
+  "kind": "skill",
+  "category": "ai-ml-model-ops",
+  "summary": "Hardware-aware hill-climbing workflow and benchmarking harness for optimizing local LLM serving speed (decode tok/s, speculative decoding, prefill, KV cache, TTFT, and startup) with theoretical ceilings and A/B controls.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Inference Optimisation（本地大模型推理性能优化）",
+      "summary": "面向本地 LLM 推理服务（vLLM、SGLang、llama.cpp 等）的硬件感知爬坡调优工作流与基准测试套件，涵盖理论上限计算、对照 A/B 实验、推测解码、KV 缓存与长上下文稳定性验证。"
+    },
+    "ja": {
+      "name": "Inference Optimisation（ローカルLLM推論最適化）",
+      "summary": "ローカル LLM 推論サーバー（vLLM、SGLang、llama.cpp 等）向けのハードウェア別性能最適化ワークフローと計測ハーネス。理論上限算出、対照実験、投機的デコード、KV キャッシュ最適化を網羅。"
+    },
+    "ko": {
+      "name": "Inference Optimisation (로컬 LLM 추론 성능 최적화)",
+      "summary": "로컬 LLM 추론 서버(vLLM, SGLang, llama.cpp 등)의 디코드·프리필 속도, 투기적 디코딩, KV 캐시 및 TTFT를 이론 상한 계산과 대조 A/B 실험으로 최적화하는 벤치마킹 스킬."
+    }
+  },
+  "tags": [
+    "llm-serving",
+    "inference",
+    "vllm",
+    "sglang",
+    "llama-cpp",
+    "benchmarking",
+    "speculative-decoding"
+  ],
+  "upstream_url": "https://github.com/sybil-solutions/inference-optimisation-skill/tree/main/skills/inference-optimisation",
+  "upstream_repo": "sybil-solutions/inference-optimisation-skill",
+  "upstream_path": "skills/inference-optimisation",
+  "pinned_commit": "fda968e7fc1996aa23c67139c755fe541c9d4be0",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 3249,
+    "pushed_at": "2026-12-04T23:01:33Z",
+    "fetched_at": "2026-12-06",
+    "source_tier": "github_search"
+  },
+  "audit": {
+    "date": "2026-12-06",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Self-contained Markdown skill, references, and stdlib-only Python/Bash benchmarking harness under MIT License; zero static findings, all HTTP calls target user-configured local OpenAI-compatible server base_url."
+  },
+  "file_sha256": {
+    "LICENSE": "8a47d077c339f9fdc9b97bc69bac8fe4ad773a3317a3bf3010e5d54f961ccb16",
+    "SKILL.md": "6932c1dc8b2c588f0303333b0772d5d0c062d86180a46e26a040eb0899cb548c",
+    "examples/ceiling-ornith-b390.json": "c7cbb6ce13a9345954e177d4ea44ac058f7c6a0b6dd22f99bc6efcb388fbe8ee",
+    "examples/config-existing-server.json": "c23ff2be892854abb7616632dc36f35501023fa63d938722882f28161ce731d0",
+    "examples/config-sglang-docker.json": "106cbca24d669cd63cfdc494bdb5712d4758c9b3c3005301743766eec5574b0e",
+    "references/ceilings.md": "97c4945f7b6d10ed1ed4fae42b8f6d91714582e634f41d166c6485b28e1679ec",
+    "references/gotchas.md": "33605ec690ccd823806af2df1fc2e7e78bb8f218b85d700f8f40f458a3f4ac8e",
+    "references/levers.md": "31fe6c2eb9f2d0e79ea912f44b88e269ea05ee3476d2a9c03638716e6d5dc5eb",
+    "references/methodology.md": "b26e2b7b900bb67d38ca0380b34e3e391e209832b659ee58d8dfeb1f4cef2f66",
+    "references/publishing.md": "23a69620d31088e970cffe416e978ec2c9fd443a090db0d6d70b79a7494a7010",
+    "scripts/bench.py": "acca9912c0013afa2bdfd47acbdc6417e079ae5b29596732029b897b3ba872ef",
+    "scripts/ceiling.py": "4854891bb61ac3137b3871853090808c247bf36bd316b27c1f05cae070385771",
+    "scripts/mem.sh": "9ab97e84c960a8f1a08519c7c1bc1b2bd55ad2f0988250ef828fcfe5101ea768",
+    "scripts/queue.sh": "f4a90dcf8abe35aac5f06a7d250eb0ae100ecd838fc344cfd802bf27078826f1"
+  }
+}

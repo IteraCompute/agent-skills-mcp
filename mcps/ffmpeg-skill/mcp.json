@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ffmpeg-skill": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ffmpeg-skill@4.40.8",
+        "mcp"
+      ]
+    }
+  }
+}
