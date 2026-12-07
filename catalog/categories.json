@@ -1400,6 +1400,23 @@
         "ja": "コーディングエージェント向けのバージョン別ライブラリ公式ドキュメント検索、APIリファレンス、アップグレードガイド、ソース文脈取得ツール。",
         "ko": "코딩 에이전트를 위한 버전별 라이브러리 공식 문서 조회, API 레퍼런스, 업그레이드 가이드 및 소스 컨텍스트 도구."
       }
+    },
+    {
+      "id": "diagramming-technical-visuals",
+      "icon": "📐",
+      "order": 900,
+      "names": {
+        "en": "Technical Diagramming & Visuals",
+        "zh-CN": "架构图解与技术可视化",
+        "ja": "技術図解・アーキテクチャ可視化",
+        "ko": "기술 다이어그램 및 아키텍처 시각화"
+      },
+      "descriptions": {
+        "en": "Architecture diagrams, draw.io/SVG schematics, UML, ERDs, flowcharts, sequence diagrams, and infrastructure visualization.",
+        "zh-CN": "架构图、draw.io 与 SVG 技术示意图、UML、ER 图、流程图、时序图及基础设施可视化。",
+        "ja": "アーキテクチャ図、draw.io・SVG 技術図解、UML、ER図、フローチャート、シーケンス図および構成可視化。",
+        "ko": "아키텍처 다이어그램, draw.io 및 SVG 기술 도식, UML, ERD, 순서도, 시퀀스 다이어그램 및 인프라 시각화."
+      }
     }
   ]
 }
