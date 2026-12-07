@@ -1,0 +1,49 @@
+{
+  "id": "semble",
+  "name": "Semble MCP Server",
+  "kind": "mcp",
+  "category": "code-search-intelligence",
+  "summary": "Local-first hybrid semantic and lexical code search MCP server powered by tree-sitter and CPU Model2Vec embeddings.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Semble 代码检索 MCP 服务器",
+      "summary": "基于 tree-sitter 与本地 CPU Model2Vec 向量/稀疏混合检索的高效代码搜索 MCP 服务器，无需 API Key 即可跨仓库检索代码片段。"
+    },
+    "ja": {
+      "name": "Semble コード検索 MCP サーバー",
+      "summary": "tree-sitter とローカル CPU 上の Model2Vec 埋め込みを用いた高速ハイブリッドコード検索 MCP サーバー。"
+    },
+    "ko": {
+      "name": "Semble 코드 검색 MCP 서버",
+      "summary": "tree-sitter 및 로컬 CPU Model2Vec 임베딩을 활용해 코드베이스를 빠르게 검색하는 하이브리드 코드 인텔리전스 MCP 서버."
+    }
+  },
+  "tags": [
+    "mcp",
+    "code-search",
+    "semantic-search",
+    "tree-sitter",
+    "hybrid-search",
+    "local-first"
+  ],
+  "upstream_url": "https://github.com/MinishLab/semble",
+  "upstream_repo": "MinishLab/semble",
+  "upstream_path": ".",
+  "pinned_commit": "22a6c4c6ec1a35ada3ac9dac7682df26f302576c",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 6530,
+    "pushed_at": "2026-12-05T12:52:51Z",
+    "fetched_at": "2026-12-07",
+    "package_version": "0.9.0"
+  },
+  "audit": {
+    "date": "2026-12-07",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 7,
+    "notes": "Verified semble[mcp]==0.9.0 (MIT); 0 critical preflight findings, 7 benign high findings (.gitignore .pypirc and U+200B zero-width spaces in docs/installation.md markdown fences). Local CPU execution with zero telemetry; downloads HuggingFace embeddings once on first use unless SEMBLE_MODEL_NAME is set locally."
+  }
+}

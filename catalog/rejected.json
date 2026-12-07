@@ -2,6 +2,46 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-07",
+      "kind": "skill",
+      "upstream_repo": "JuneYaooo/rea-video",
+      "upstream_path": "skills/rea-video",
+      "upstream_url": "https://github.com/JuneYaooo/rea-video/tree/main/skills/rea-video",
+      "pinned_commit": "93fd51cbeeeb21d4f1a6f0f77256fe816369a0cc",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell): skills/rea-video/references/chatcut.md:24-25 instructs unpinned remote script pipe execution (curl -fsSL 'https://chatcut.io/install.sh?source=rea_video' | sh and irm https://chatcut.io/install.ps1 | iex)."
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "mcp",
+      "upstream_repo": "CursorTouch/Windows-MCP",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/CursorTouch/Windows-MCP",
+      "pinned_commit": "2c1c2acaf9ffd5e0199944ba957bcab659aedffa",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 13 critical preflight findings): README.md:82 and 9 localized READMEs instruct unpinned remote script pipe execution (curl -LsSf https://astral.sh/uv/install.sh | sh), alongside prompt-injection-override/raw-public-ip-url test fixture findings."
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "mcp",
+      "upstream_repo": "tirth8205/code-review-graph",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/tirth8205/code-review-graph",
+      "pinned_commit": "bbdda4b9e4b4818a9f04d7ef96ac0e50da13f208",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 5 critical preflight findings): .beads/README.md:64 and docs/TROUBLESHOOTING.md:798 instruct unpinned remote script pipe execution (curl ... | bash and curl -LsSf https://astral.sh/uv/install.sh | sh), alongside unicode-bidi-override and prompt-injection-override findings in tests/test_uncertainty.py."
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "mcp",
+      "upstream_repo": "54yyyu/zotero-mcp",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/54yyyu/zotero-mcp",
+      "pinned_commit": "c0193115e6023de267fa6ff22ba69aefb5c3ca5c",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 9 critical preflight findings): plugin/src/zotero/doctor.ts:55 invokes '/bin/sh -c curl -LsSf https://astral.sh/uv/install.sh | sh', plus unicode-bidi-override and prompt-injection-override findings."
+    },
+    {
       "date": "2026-12-05",
       "kind": "mcp",
       "upstream_repo": "CoplayDev/unity-mcp",

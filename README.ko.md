@@ -8,15 +8,15 @@
 
 <!-- CATALOG:STATS:START -->
 <p align="center">
-  <a href="#catalog-skills"><img src="https://img.shields.io/badge/Agent_Skills-430-2563EB?style=for-the-badge" alt="Agent Skills"></a>
-  <a href="#catalog-mcps"><img src="https://img.shields.io/badge/MCP_Servers-265-7C3AED?style=for-the-badge" alt="MCP Servers"></a>
-  <a href="catalog/index.json"><img src="https://img.shields.io/badge/Total_Audited-695-10B981?style=for-the-badge" alt="Total Audited"></a>
-  <a href="catalog/categories.json"><img src="https://img.shields.io/badge/Sub--Categories-80-F59E0B?style=for-the-badge" alt="Sub-Categories"></a>
+  <a href="#catalog-skills"><img src="https://img.shields.io/badge/Agent_Skills-433-2563EB?style=for-the-badge" alt="Agent Skills"></a>
+  <a href="#catalog-mcps"><img src="https://img.shields.io/badge/MCP_Servers-266-7C3AED?style=for-the-badge" alt="MCP Servers"></a>
+  <a href="catalog/index.json"><img src="https://img.shields.io/badge/Total_Audited-699-10B981?style=for-the-badge" alt="Total Audited"></a>
+  <a href="catalog/categories.json"><img src="https://img.shields.io/badge/Sub--Categories-81-F59E0B?style=for-the-badge" alt="Sub-Categories"></a>
   <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security_Gate-Static_%2B_AI_Audit-0F172A?style=for-the-badge" alt="Security Audit"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748B?style=for-the-badge" alt="MIT License"></a>
 </p>
 
-**실시간 수록 현황**: 보안 감사 완료 Skills `430`개 · MCP Servers `265`개 · 활성 세부 카테고리 `80`개 (전체 등록 `82`개 · 자동 확장 지원)
+**실시간 수록 현황**: 보안 감사 완료 Skills `433`개 · MCP Servers `266`개 · 활성 세부 카테고리 `81`개 (전체 등록 `83`개 · 자동 확장 지원)
 <!-- CATALOG:STATS:END -->
 
 [Agent Skills 보기](#catalog-skills) · [MCP Servers 보기](#catalog-mcps) · [사용 방법](#how-to-use) · [보안 정책](SECURITY.md) · [추천 / 기여](#contribute) · [IteraCompute](https://github.com/IteraCompute/.github/blob/main/profile/README.ko.md)
@@ -39,7 +39,7 @@
 <!-- CATALOG:SKILLS:START -->
 **세부 분야 바로가기 (클릭하여 이동):**
 
-[shar 소셜 미디어 및 콘텐츠 배포 (`35`)](#skills-social-media-marketing) · [📝 문서 작성 및 퍼블리싱 (`28`)](#skills-document-writing-publishing) · [🛡️ 보안 스캔 및 컴플라이언스 감사 (`26`)](#skills-security-compliance-audit) · [🎨 프론트엔드 및 UI 엔지니어링 (`25`)](#skills-frontend-ui-design) · [smar 모바일 앱 개발 (`23`)](#skills-mobile-app-development) · [🏗️ 아키텍처 설계 및 기획 (`21`)](#skills-architecture-planning) · [cred 결제 및 전자상거래 (`17`)](#skills-payment-ecommerce) · [🐛 디버깅 및 테스트 검증 (`15`)](#skills-debugging-testing) · [🎬 영상 제작 및 편집 (`14`)](#skills-video-creation) · [🤖 AI/ML 및 모델 운영 (`14`)](#skills-ai-ml-model-ops) · [🔍 코드 리뷰 및 리팩토링 (`13`)](#skills-code-review-refactoring) · [🔎 웹 검색 및 스크래핑 (`13`)](#skills-web-search-scraping) · [📚 지식 베이스 및 협업 (`13`)](#skills-knowledge-base-notes) · [🧩 에이전트 스킬 작성 및 테스트 (`13`)](#skills-agent-skill-authoring) · [☁️ DevOps 및 클라우드 인프라 (`12`)](#skills-devops-cloud-infra) · [📈 금융 리서치 및 시장 분석 (`12`)](#skills-finance-research-quant) · [work 에이전트 워크플로우 및 오케스트레이션 (`12`)](#skills-agent-workflow-orchestration) · [📣 디지털 마케팅 및 유료 광고 (`12`)](#skills-digital-marketing-ads) · [book 창작 및 소설 집필 (`8`)](#skills-creative-writing-fiction) · [🌐 브라우저 자동화 (`7`)](#skills-browser-automation) · [🖼️ 이미지 생성 및 비주얼 에셋 (`7`)](#skills-image-generation-design) · [tren 마케팅 및 그로스 (`7`)](#skills-marketing-growth) · [🗄️ 데이터베이스 및 스토리지 (`6`)](#skills-database-storage) · [🌿 Git 및 프로젝트 관리 (`6`)](#skills-git-project-management) · [🧭 SEO·AI 검색 및 앱스토어 최적화 (`6`)](#skills-seo-search-marketing) · [📊 데이터 분석 및 시각화 (`5`)](#skills-data-analysis-visualization) · [shie 모의 침투 테스트 및 레드팀 (`5`)](#skills-penetration-testing-red-team) · [🧭 프로덕트 관리 및 디스커버리 (`5`)](#skills-product-management-discovery) · [serv 백엔드 및 API 개발 (`4`)](#skills-backend-api-development) · [Sear SEO 및 그로스 마케팅 (`4`)](#skills-seo-growth-marketing) · [targ 프로덕트 매니지먼트 및 전략 (`4`)](#skills-product-management-strategy) · [rock 스타트업 및 사업 검증 (`4`)](#skills-startup-business-validation) · [🧐 비판적 사고 및 사실 검증 (`3`)](#skills-critical-thinking-verification) · [acti 모니터링 및 관측성 (`3`)](#skills-monitoring-observability) · [comp 제품 관리 및 전략 (`3`)](#skills-product-management) · [shie 모의해킹 및 레드팀 (`3`)](#skills-penetration-testing) · [rock 제품 포지셔닝·브랜딩·출시 (`3`)](#skills-product-marketing-launch) · [brie 비즈니스 전략 및 운영 (`3`)](#skills-business-strategy-ops) · [🎓 교육 및 학습 가이드 (`2`)](#skills-education-learning-guides) · [spar 프롬프트 엔지니어링 및 평가 (`2`)](#skills-prompt-engineering-evals) · [📈 마케팅 및 프로덕트 분석 (`2`)](#skills-marketing-analytics) · [mega 마케팅 및 브랜드 성장 (`2`)](#skills-marketing-brand-growth) · [plug MCP 서버 개발 (`1`)](#skills-mcp-server-development) · [book 학술 연구 및 논문 (`1`)](#skills-academic-research-papers) · [chec 개인 생산성 및 집중 (`1`)](#skills-personal-productivity) · [hard OS 및 시스템 유틸리티 (`1`)](#skills-os-system-utilities) · [term CLI 및 터미널 도구 개발 (`1`)](#skills-cli-terminal-tooling) · [cpu 시스템 프로그래밍 (`1`)](#skills-systems-programming) · [grad 진학·커리어 자문 (`1`)](#skills-career-education-advising) · [brie 스타트업 및 비즈니스 전략 (`1`)](#skills-startup-business-strategy)
+[shar 소셜 미디어 및 콘텐츠 배포 (`35`)](#skills-social-media-marketing) · [📝 문서 작성 및 퍼블리싱 (`28`)](#skills-document-writing-publishing) · [🛡️ 보안 스캔 및 컴플라이언스 감사 (`26`)](#skills-security-compliance-audit) · [🎨 프론트엔드 및 UI 엔지니어링 (`25`)](#skills-frontend-ui-design) · [smar 모바일 앱 개발 (`23`)](#skills-mobile-app-development) · [🏗️ 아키텍처 설계 및 기획 (`21`)](#skills-architecture-planning) · [cred 결제 및 전자상거래 (`17`)](#skills-payment-ecommerce) · [🐛 디버깅 및 테스트 검증 (`15`)](#skills-debugging-testing) · [🔍 코드 리뷰 및 리팩토링 (`14`)](#skills-code-review-refactoring) · [🎬 영상 제작 및 편집 (`14`)](#skills-video-creation) · [🤖 AI/ML 및 모델 운영 (`14`)](#skills-ai-ml-model-ops) · [🔎 웹 검색 및 스크래핑 (`13`)](#skills-web-search-scraping) · [📚 지식 베이스 및 협업 (`13`)](#skills-knowledge-base-notes) · [🧩 에이전트 스킬 작성 및 테스트 (`13`)](#skills-agent-skill-authoring) · [☁️ DevOps 및 클라우드 인프라 (`12`)](#skills-devops-cloud-infra) · [📈 금융 리서치 및 시장 분석 (`12`)](#skills-finance-research-quant) · [work 에이전트 워크플로우 및 오케스트레이션 (`12`)](#skills-agent-workflow-orchestration) · [📣 디지털 마케팅 및 유료 광고 (`12`)](#skills-digital-marketing-ads) · [book 창작 및 소설 집필 (`8`)](#skills-creative-writing-fiction) · [🌐 브라우저 자동화 (`7`)](#skills-browser-automation) · [🖼️ 이미지 생성 및 비주얼 에셋 (`7`)](#skills-image-generation-design) · [tren 마케팅 및 그로스 (`7`)](#skills-marketing-growth) · [🗄️ 데이터베이스 및 스토리지 (`6`)](#skills-database-storage) · [🌿 Git 및 프로젝트 관리 (`6`)](#skills-git-project-management) · [🧭 SEO·AI 검색 및 앱스토어 최적화 (`6`)](#skills-seo-search-marketing) · [📊 데이터 분석 및 시각화 (`5`)](#skills-data-analysis-visualization) · [shie 모의 침투 테스트 및 레드팀 (`5`)](#skills-penetration-testing-red-team) · [🧭 프로덕트 관리 및 디스커버리 (`5`)](#skills-product-management-discovery) · [serv 백엔드 및 API 개발 (`4`)](#skills-backend-api-development) · [Sear SEO 및 그로스 마케팅 (`4`)](#skills-seo-growth-marketing) · [targ 프로덕트 매니지먼트 및 전략 (`4`)](#skills-product-management-strategy) · [rock 스타트업 및 사업 검증 (`4`)](#skills-startup-business-validation) · [🧐 비판적 사고 및 사실 검증 (`3`)](#skills-critical-thinking-verification) · [acti 모니터링 및 관측성 (`3`)](#skills-monitoring-observability) · [comp 제품 관리 및 전략 (`3`)](#skills-product-management) · [shie 모의해킹 및 레드팀 (`3`)](#skills-penetration-testing) · [rock 제품 포지셔닝·브랜딩·출시 (`3`)](#skills-product-marketing-launch) · [brie 비즈니스 전략 및 운영 (`3`)](#skills-business-strategy-ops) · [🎓 교육 및 학습 가이드 (`2`)](#skills-education-learning-guides) · [spar 프롬프트 엔지니어링 및 평가 (`2`)](#skills-prompt-engineering-evals) · [📈 마케팅 및 프로덕트 분석 (`2`)](#skills-marketing-analytics) · [mega 마케팅 및 브랜드 성장 (`2`)](#skills-marketing-brand-growth) · [📐 기술 다이어그램 및 아키텍처 시각화 (`2`)](#skills-diagramming-technical-visuals) · [plug MCP 서버 개발 (`1`)](#skills-mcp-server-development) · [book 학술 연구 및 논문 (`1`)](#skills-academic-research-papers) · [chec 개인 생산성 및 집중 (`1`)](#skills-personal-productivity) · [hard OS 및 시스템 유틸리티 (`1`)](#skills-os-system-utilities) · [term CLI 및 터미널 도구 개발 (`1`)](#skills-cli-terminal-tooling) · [cpu 시스템 프로그래밍 (`1`)](#skills-systems-programming) · [grad 진학·커리어 자문 (`1`)](#skills-career-education-advising) · [brie 스타트업 및 비즈니스 전략 (`1`)](#skills-startup-business-strategy)
 
 <a id="skills-architecture-planning"></a>
 #### 🏗️ 아키텍처 설계 및 기획 (21)
@@ -98,7 +98,7 @@ _근본 원인 분석, 테스트 주도 개발, 불안정 테스트 추적 및 �
 [↑ Agent Skills 분류 목차로 돌아가기](#catalog-skills)
 
 <a id="skills-code-review-refactoring"></a>
-#### 🔍 코드 리뷰 및 리팩토링 (13)
+#### 🔍 코드 리뷰 및 리팩토링 (14)
 
 _PR 리뷰, 구조 리팩토링, 성능 최적화 및 유지보수성 개선._
 
@@ -107,6 +107,7 @@ _PR 리뷰, 구조 리팩토링, 성능 최적화 및 유지보수성 개선._
 | [코드 리뷰 수용 및 검증](skills/receiving-code-review) | 코드 리뷰 피드백을 맹목적으로 수용하지 않고 코드베이스 사실 확인과 YAGNI 점검을 거쳐 기술적으로 대응하는 워크플로입니다. | `MIT` | 330,792 | [`PASS`](skills/receiving-code-review/AUDIT.md) (2026-12-02) |
 | [코드 리뷰 요청 및 템플릿](skills/requesting-code-review) | 작업 완료나 병합 전에 읽기 전용 리뷰어 서브에이전트에게 정확한 Git 범위와 요구사항을 전달해 코드 품질을 검증하는 스킬입니다. | `MIT` | 330,792 | [`PASS`](skills/requesting-code-review/AUDIT.md) (2026-12-02) |
 | [Ponytail (YAGNI·최소 변경 모드)](skills/ponytail) | 불필요한 추상화와 코드 비대화를 배제하고 가장 간결하고 안전한 최소 변경으로 문제를 해결하도록 이끄는 코딩·리팩토링 스킬. | `MIT` | 204,896 | [`PASS`](skills/ponytail/AUDIT.md) (2026-12-05) |
+| [성능 최적화](skills/performance-optimization) | 측정 우선 애플리케이션 성능 최적화 워크플로로 Core Web Vitals, TTFB 진단, SQL 실행 계획, 커넥션 풀, 캐싱 전략 및 회귀 방지를 다룹니다. | `MIT` | 123,080 | [`PASS`](skills/performance-optimization/AUDIT.md) (2026-12-07) |
 | [코드 리뷰 및 품질 관리](skills/code-review-and-quality) | 정확성, 가독성, 아키텍처, 보안, 성능의 5가지 축과 의존성 보안 기준을 바탕으로 체계적인 코드 리뷰를 수행합니다. | `MIT` | 121,920 | [`PASS`](skills/code-review-and-quality/AUDIT.md) (2026-12-02) |
 | [코드 단순화](skills/code-simplification) | 기존 동작과 테스트를 그대로 유지하면서 프로젝트 규칙에 따라 복잡한 코드를 단계적으로 정리하고 단순화합니다. | `MIT` | 121,920 | [`PASS`](skills/code-simplification/AUDIT.md) (2026-12-02) |
 | [다중 리뷰어 코드 리뷰 패턴](skills/multi-reviewer-patterns) | 차원별 체크리스트, 중복 지적 병합, 심각도 보정 및 통합 리포트 템플릿으로 병렬 다차원 코드 리뷰를 조율합니다. | `MIT` | 43,128 | [`PASS`](skills/multi-reviewer-patterns/AUDIT.md) (2026-12-02) |
@@ -971,6 +972,18 @@ _사업 계획 수립, 초기 운영 프로세스, SOP, 공급업체 소싱, 가
 
 [↑ Agent Skills 분류 목차로 돌아가기](#catalog-skills)
 
+<a id="skills-diagramming-technical-visuals"></a>
+#### 📐 기술 다이어그램 및 아키텍처 시각화 (2)
+
+_아키텍처 다이어그램, draw.io 및 SVG 기술 도식, UML, ERD, 순서도, 시퀀스 다이어그램 및 인프라 시각화._
+
+| 이름 | 요약 | 라이선스 | Stars | 보안 감사 |
+| --- | --- | --- | ---: | --- |
+| [에디토리얼 기술 다이어그램 디자인](skills/diagram-design) | 54종의 기술 다이어그램(아키텍처, 시퀀스, ER, 워들리 맵, 간트, 생키 등)을 HTML/SVG로 생성하고 기하학 검증 및 .drawio/Mermaid/Excalidraw/PlantUML 가져오기를 지원합니다. | `MIT` | 79,930 | [`PASS_WITH_NOTES`](skills/diagram-design/AUDIT.md) (2026-12-07) |
+| [Draw.io 아키텍처 스튜디오](skills/drawio-skill) | 자연어, 소스 코드, Terraform/K8s, SQL, OpenAPI, Protobuf로부터 편집 가능한 .drawio 아키텍처·UML·ERD 다이어그램을 생성, 증분 동기화 및 검증하는 스킬. | `MIT` | 11,154 | [`PASS_WITH_NOTES`](skills/drawio-skill/AUDIT.md) (2026-12-07) |
+
+[↑ Agent Skills 분류 목차로 돌아가기](#catalog-skills)
+
 <details>
 <summary>추가 등록된 세부 카테고리 (32개 대기 중 — 펼쳐서 보기 및 추천)</summary>
 
@@ -1020,7 +1033,7 @@ _사업 계획 수립, 초기 운영 프로세스, SOP, 공급업체 소싱, 가
 <!-- CATALOG:MCPS:START -->
 **세부 분야 바로가기 (클릭하여 이동):**
 
-[🔎 웹 검색 및 스크래핑 (`21`)](#mcps-web-search-scraping) · [📚 지식 베이스 및 협업 (`17`)](#mcps-knowledge-base-notes) · [🗄️ 데이터베이스 및 스토리지 (`17`)](#mcps-database-storage) · [☁️ DevOps 및 클라우드 인프라 (`15`)](#mcps-devops-cloud-infra) · [📈 금융 리서치 및 시장 분석 (`11`)](#mcps-finance-research-quant) · [bina 리버스 엔지니어링 및 바이너리 분석 (`10`)](#mcps-reverse-engineering) · [🌐 브라우저 자동화 (`9`)](#mcps-browser-automation) · [work 에이전트 워크플로우 및 오케스트레이션 (`9`)](#mcps-agent-workflow-orchestration) · [🎨 프론트엔드 및 UI 엔지니어링 (`8`)](#mcps-frontend-ui-design) · [🌿 Git 및 프로젝트 관리 (`8`)](#mcps-git-project-management) · [brai 에이전트 메모리 및 지식 그래프 (`8`)](#mcps-agent-memory-context) · [plug MCP 서버 개발 (`7`)](#mcps-mcp-server-development) · [smar 모바일 앱 개발 (`7`)](#mcps-mobile-app-development) · [Game 게임 개발 및 3D 엔진 (`7`)](#mcps-game-development) · [🎬 영상 제작 및 편집 (`6`)](#mcps-video-creation) · [🖼️ 이미지 생성 및 비주얼 에셋 (`6`)](#mcps-image-generation-design) · [📝 문서 작성 및 퍼블리싱 (`5`)](#mcps-document-writing-publishing) · [moni 데스크톱 및 GUI 자동화 (`5`)](#mcps-desktop-gui-automation) · [📊 데이터 분석 및 시각화 (`4`)](#mcps-data-analysis-visualization) · [🛡️ 보안 스캔 및 컴플라이언스 감사 (`4`)](#mcps-security-compliance-audit) · [book 학술 연구 및 논문 (`4`)](#mcps-academic-research-papers) · [shar 소셜 미디어 및 콘텐츠 배포 (`4`)](#mcps-social-media-marketing) · [Draf 3D 모델링 및 CAD (`4`)](#mcps-3d-modeling-cad) · [🏗️ 아키텍처 설계 및 기획 (`3`)](#mcps-architecture-planning) · [shie 모의해킹 및 레드팀 (`3`)](#mcps-penetration-testing) · [📣 디지털 마케팅 및 유료 광고 (`3`)](#mcps-digital-marketing-ads) · [fold 로컬 파일 시스템 작업 (`3`)](#mcps-local-filesystem-ops) · [trai 여행 및 교통 (`3`)](#mcps-travel-transportation) · [home 스마트 홈·IoT·네트워크 장비 (`3`)](#mcps-smart-home-iot) · [🐛 디버깅 및 테스트 검증 (`2`)](#mcps-debugging-testing) · [🎙️ 오디오·음성 및 음악 (`2`)](#mcps-audio-speech-music) · [🎓 교육 및 학습 가이드 (`2`)](#mcps-education-learning-guides) · [acti 모니터링 및 관측성 (`2`)](#mcps-monitoring-observability) · [serv 백엔드 및 API 개발 (`2`)](#mcps-backend-api-development) · [hard OS 및 시스템 유틸리티 (`2`)](#mcps-os-system-utilities) · [Sear SEO 및 그로스 마케팅 (`2`)](#mcps-seo-growth-marketing) · [cpu EDA 및 PCB 설계 (`2`)](#mcps-eda-pcb-design) · [scal 법령·판례 리서치 (`2`)](#mcps-legal-research-law) · [land 정부 및 공공 오픈데이터 (`2`)](#mcps-government-public-data) · [spar 멀티모달 미디어 생성 (`2`)](#mcps-multimodal-media-generation) · [glob OSINT 및 글로벌 인텔리전스 (`2`)](#mcps-osint-global-intelligence) · [Brie CRM 및 영업 운영 (`2`)](#mcps-crm-sales-ops) · [rece 회계 및 부기 (`2`)](#mcps-accounting-bookkeeping) · [code IDE 및 코드 편집기 연동 (`2`)](#mcps-ide-code-editor) · [🔍 코드 리뷰 및 리팩토링 (`1`)](#mcps-code-review-refactoring) · [🤖 AI/ML 및 모델 운영 (`1`)](#mcps-ai-ml-model-ops) · [🧐 비판적 사고 및 사실 검증 (`1`)](#mcps-critical-thinking-verification) · [cred 결제 및 전자상거래 (`1`)](#mcps-payment-ecommerce) · [tren 마케팅 및 그로스 (`1`)](#mcps-marketing-growth) · [chec 개인 생산성 및 집중 (`1`)](#mcps-personal-productivity) · [cpu 시스템 프로그래밍 (`1`)](#mcps-systems-programming) · [rock 스타트업 및 사업 검증 (`1`)](#mcps-startup-business-validation) · [Cloc 시간 및 시간대 유틸리티 (`1`)](#mcps-time-timezone-utilities) · [calc 과학 및 공학 계산 (`1`)](#mcps-scientific-engineering-computing) · [Pane CMS 및 웹사이트 빌더 (`1`)](#mcps-cms-website-management) · [hear 건강·피트니스·생체 데이터 (`1`)](#mcps-health-fitness-tracking) · [shie SecOps 및 위협 인텔리전스 (`1`)](#mcps-secops-threat-intelligence) · [code 코드 검색 및 인텔리전스 (`1`)](#mcps-code-search-intelligence) · [map- 지도 및 지리공간 (`1`)](#mcps-maps-geospatial) · [cpu 산업 자동화 및 PLC (`1`)](#mcps-industrial-automation-plc) · [wall 개인 재무 및 예산 관리 (`1`)](#mcps-personal-finance-budgeting) · [smar SMS 및 전화번호 인증 (`1`)](#mcps-sms-phone-verification) · [bloc 블록체인 & Web3 (`1`)](#mcps-blockchain-web3) · [flas API 통합 및 테스트 (`1`)](#mcps-api-integration-testing) · [📖 라이브러리 문서 및 코드 컨텍스트 (`1`)](#mcps-library-docs-context)
+[🔎 웹 검색 및 스크래핑 (`21`)](#mcps-web-search-scraping) · [📚 지식 베이스 및 협업 (`17`)](#mcps-knowledge-base-notes) · [🗄️ 데이터베이스 및 스토리지 (`17`)](#mcps-database-storage) · [☁️ DevOps 및 클라우드 인프라 (`15`)](#mcps-devops-cloud-infra) · [📈 금융 리서치 및 시장 분석 (`11`)](#mcps-finance-research-quant) · [bina 리버스 엔지니어링 및 바이너리 분석 (`10`)](#mcps-reverse-engineering) · [🌐 브라우저 자동화 (`9`)](#mcps-browser-automation) · [work 에이전트 워크플로우 및 오케스트레이션 (`9`)](#mcps-agent-workflow-orchestration) · [🎨 프론트엔드 및 UI 엔지니어링 (`8`)](#mcps-frontend-ui-design) · [🌿 Git 및 프로젝트 관리 (`8`)](#mcps-git-project-management) · [brai 에이전트 메모리 및 지식 그래프 (`8`)](#mcps-agent-memory-context) · [plug MCP 서버 개발 (`7`)](#mcps-mcp-server-development) · [smar 모바일 앱 개발 (`7`)](#mcps-mobile-app-development) · [Game 게임 개발 및 3D 엔진 (`7`)](#mcps-game-development) · [🎬 영상 제작 및 편집 (`6`)](#mcps-video-creation) · [🖼️ 이미지 생성 및 비주얼 에셋 (`6`)](#mcps-image-generation-design) · [📝 문서 작성 및 퍼블리싱 (`5`)](#mcps-document-writing-publishing) · [moni 데스크톱 및 GUI 자동화 (`5`)](#mcps-desktop-gui-automation) · [📊 데이터 분석 및 시각화 (`4`)](#mcps-data-analysis-visualization) · [🛡️ 보안 스캔 및 컴플라이언스 감사 (`4`)](#mcps-security-compliance-audit) · [book 학술 연구 및 논문 (`4`)](#mcps-academic-research-papers) · [shar 소셜 미디어 및 콘텐츠 배포 (`4`)](#mcps-social-media-marketing) · [Draf 3D 모델링 및 CAD (`4`)](#mcps-3d-modeling-cad) · [🏗️ 아키텍처 설계 및 기획 (`3`)](#mcps-architecture-planning) · [shie 모의해킹 및 레드팀 (`3`)](#mcps-penetration-testing) · [📣 디지털 마케팅 및 유료 광고 (`3`)](#mcps-digital-marketing-ads) · [fold 로컬 파일 시스템 작업 (`3`)](#mcps-local-filesystem-ops) · [trai 여행 및 교통 (`3`)](#mcps-travel-transportation) · [home 스마트 홈·IoT·네트워크 장비 (`3`)](#mcps-smart-home-iot) · [🐛 디버깅 및 테스트 검증 (`2`)](#mcps-debugging-testing) · [🎙️ 오디오·음성 및 음악 (`2`)](#mcps-audio-speech-music) · [🎓 교육 및 학습 가이드 (`2`)](#mcps-education-learning-guides) · [acti 모니터링 및 관측성 (`2`)](#mcps-monitoring-observability) · [serv 백엔드 및 API 개발 (`2`)](#mcps-backend-api-development) · [hard OS 및 시스템 유틸리티 (`2`)](#mcps-os-system-utilities) · [Sear SEO 및 그로스 마케팅 (`2`)](#mcps-seo-growth-marketing) · [cpu EDA 및 PCB 설계 (`2`)](#mcps-eda-pcb-design) · [scal 법령·판례 리서치 (`2`)](#mcps-legal-research-law) · [land 정부 및 공공 오픈데이터 (`2`)](#mcps-government-public-data) · [spar 멀티모달 미디어 생성 (`2`)](#mcps-multimodal-media-generation) · [glob OSINT 및 글로벌 인텔리전스 (`2`)](#mcps-osint-global-intelligence) · [Brie CRM 및 영업 운영 (`2`)](#mcps-crm-sales-ops) · [code 코드 검색 및 인텔리전스 (`2`)](#mcps-code-search-intelligence) · [rece 회계 및 부기 (`2`)](#mcps-accounting-bookkeeping) · [code IDE 및 코드 편집기 연동 (`2`)](#mcps-ide-code-editor) · [🔍 코드 리뷰 및 리팩토링 (`1`)](#mcps-code-review-refactoring) · [🤖 AI/ML 및 모델 운영 (`1`)](#mcps-ai-ml-model-ops) · [🧐 비판적 사고 및 사실 검증 (`1`)](#mcps-critical-thinking-verification) · [cred 결제 및 전자상거래 (`1`)](#mcps-payment-ecommerce) · [tren 마케팅 및 그로스 (`1`)](#mcps-marketing-growth) · [chec 개인 생산성 및 집중 (`1`)](#mcps-personal-productivity) · [cpu 시스템 프로그래밍 (`1`)](#mcps-systems-programming) · [rock 스타트업 및 사업 검증 (`1`)](#mcps-startup-business-validation) · [Cloc 시간 및 시간대 유틸리티 (`1`)](#mcps-time-timezone-utilities) · [calc 과학 및 공학 계산 (`1`)](#mcps-scientific-engineering-computing) · [Pane CMS 및 웹사이트 빌더 (`1`)](#mcps-cms-website-management) · [hear 건강·피트니스·생체 데이터 (`1`)](#mcps-health-fitness-tracking) · [shie SecOps 및 위협 인텔리전스 (`1`)](#mcps-secops-threat-intelligence) · [map- 지도 및 지리공간 (`1`)](#mcps-maps-geospatial) · [cpu 산업 자동화 및 PLC (`1`)](#mcps-industrial-automation-plc) · [wall 개인 재무 및 예산 관리 (`1`)](#mcps-personal-finance-budgeting) · [smar SMS 및 전화번호 인증 (`1`)](#mcps-sms-phone-verification) · [bloc 블록체인 & Web3 (`1`)](#mcps-blockchain-web3) · [flas API 통합 및 테스트 (`1`)](#mcps-api-integration-testing) · [📖 라이브러리 문서 및 코드 컨텍스트 (`1`)](#mcps-library-docs-context)
 
 <a id="mcps-architecture-planning"></a>
 #### 🏗️ 아키텍처 설계 및 기획 (3)
@@ -1811,12 +1824,13 @@ _보안 운영 센터(SIEM/SOAR), 클라우드 보안 태세 관리, 경보 트�
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <a id="mcps-code-search-intelligence"></a>
-#### code 코드 검색 및 인텔리전스 (1)
+#### code 코드 검색 및 인텔리전스 (2)
 
 _시맨틱 코드 검색, AST 구조 쿼리, 심볼 의존성 그래프 및 개발자·AI 에이전트용 코드베이스 인텔리전스 도구입니다._
 
 | 이름 | 요약 | 라이선스 | Stars | 보안 감사 |
 | --- | --- | --- | ---: | --- |
+| [Semble 코드 검색 MCP 서버](mcps/semble) | tree-sitter 및 로컬 CPU Model2Vec 임베딩을 활용해 코드베이스를 빠르게 검색하는 하이브리드 코드 인텔리전스 MCP 서버. | `MIT` | 6,530 | [`PASS_WITH_NOTES`](mcps/semble/AUDIT.md) (2026-12-07) |
 | [Ace-Mcp-Node 코드베이스 검색 MCP](mcps/ace-mcp-node) | 증분 인덱싱과 Windows·Unix·WSL 경로 정규화를 지원하며 선택적 웹 관리 UI를 제공하는 시맨틱 코드베이스 검색 MCP 서버입니다. | `NOASSERTION` | 360 | [`PASS_WITH_NOTES`](mcps/ace-mcp-node/AUDIT.md) (2026-12-02) |
 
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
@@ -1938,7 +1952,7 @@ _코딩 에이전트를 위한 버전별 라이브러리 공식 문서 조회, A
 [↑ MCP Servers 분류 목차로 돌아가기](#catalog-mcps)
 
 <details>
-<summary>추가 등록된 세부 카테고리 (17개 대기 중 — 펼쳐서 보기 및 추천)</summary>
+<summary>추가 등록된 세부 카테고리 (18개 대기 중 — 펼쳐서 보기 및 추천)</summary>
 
 새 항목은 보안 감사를 통과하면 해당 세부 카테고리에 자동 반영됩니다. 적합한 분류가 없으면 `catalog/categories.json`에 새 세부 카테고리를 추가하거나 [Issue로 추천](https://github.com/IteraCompute/agent-skills-mcp/issues/new?template=recommend-skill-mcp.yml)해 주세요.
 
@@ -1959,6 +1973,7 @@ _코딩 에이전트를 위한 버전별 라이브러리 공식 문서 조회, A
 - brie **비즈니스 전략 및 운영** (`business-strategy-ops`) — 사업 계획 수립, 초기 운영 프로세스, SOP, 공급업체 소싱, 가격 전략 및 단위 경제성 종합 분석.
 - work **워크플로 자동화 및 iPaaS** (`workflow-automation`) — 노코드/로우코드 워크플로 자동화 플랫폼, iPaaS 커넥터, 트리거 및 자동화 작업 파이프라인입니다.
 - key- **시크릿 및 비밀번호 관리** (`secrets-password-management`) — 비밀번호 관리자, 암호화 볼트, 시크릿 수명 주기 관리, TOTP/자격 증명 조회 및 조직 접근 관리.
+- 📐 **기술 다이어그램 및 아키텍처 시각화** (`diagramming-technical-visuals`) — 아키텍처 다이어그램, draw.io 및 SVG 기술 도식, UML, ERD, 순서도, 시퀀스 다이어그램 및 인프라 시각화.
 
 </details>
 <!-- CATALOG:MCPS:END -->

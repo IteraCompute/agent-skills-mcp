@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T01:45:58Z",
+  "generated_at": "2026-12-07T01:46:25Z",
   "counts": {
-    "skills": 430,
-    "mcps": 265,
-    "total": 695,
-    "registered_categories": 82,
-    "active_categories": 80
+    "skills": 433,
+    "mcps": 266,
+    "total": 699,
+    "registered_categories": 83,
+    "active_categories": 81
   },
   "categories": [
     {
@@ -1402,6 +1402,23 @@
         "ja": "コーディングエージェント向けのバージョン別ライブラリ公式ドキュメント検索、APIリファレンス、アップグレードガイド、ソース文脈取得ツール。",
         "ko": "코딩 에이전트를 위한 버전별 라이브러리 공식 문서 조회, API 레퍼런스, 업그레이드 가이드 및 소스 컨텍스트 도구."
       }
+    },
+    {
+      "id": "diagramming-technical-visuals",
+      "icon": "📐",
+      "order": 900,
+      "names": {
+        "en": "Technical Diagramming & Visuals",
+        "zh-CN": "架构图解与技术可视化",
+        "ja": "技術図解・アーキテクチャ可視化",
+        "ko": "기술 다이어그램 및 아키텍처 시각화"
+      },
+      "descriptions": {
+        "en": "Architecture diagrams, draw.io/SVG schematics, UML, ERDs, flowcharts, sequence diagrams, and infrastructure visualization.",
+        "zh-CN": "架构图、draw.io 与 SVG 技术示意图、UML、ER 图、流程图、时序图及基础设施可视化。",
+        "ja": "アーキテクチャ図、draw.io・SVG 技術図解、UML、ER図、フローチャート、シーケンス図および構成可視化。",
+        "ko": "아키텍처 다이어그램, draw.io 및 SVG 기술 도식, UML, ERD, 순서도, 시퀀스 다이어그램 및 인프라 시각화."
+      }
     }
   ],
   "by_category": {
@@ -1458,6 +1475,7 @@
         "receiving-code-review",
         "requesting-code-review",
         "ponytail",
+        "performance-optimization",
         "code-review-and-quality",
         "code-simplification",
         "multi-reviewer-patterns",
@@ -1598,6 +1616,10 @@
         "replica-deploy",
         "eas-hosting",
         "eas-workflows"
+      ],
+      "diagramming-technical-visuals": [
+        "diagram-design",
+        "drawio-skill"
       ],
       "data-analysis-visualization": [
         "ab-testing",
@@ -2090,6 +2112,10 @@
         "figma-mcp-bridge",
         "next-devtools-mcp"
       ],
+      "code-search-intelligence": [
+        "semble",
+        "ace-mcp-node"
+      ],
       "finance-research-quant": [
         "tradingmcp",
         "mcp-server",
@@ -2323,9 +2349,6 @@
       ],
       "blockchain-web3": [
         "evm-mcp-server"
-      ],
-      "code-search-intelligence": [
-        "ace-mcp-node"
       ],
       "api-integration-testing": [
         "postman-mcp-server"
@@ -3982,6 +4005,55 @@
       }
     },
     {
+      "id": "performance-optimization",
+      "name": "Performance Optimization",
+      "kind": "skill",
+      "category": "code-review-refactoring",
+      "path": "skills/performance-optimization",
+      "summary": "Measure-first application performance optimization workflow covering Core Web Vitals, TTFB diagnosis, query plans, connection pooling, caching, and regression guards.",
+      "tags": [
+        "performance",
+        "core-web-vitals",
+        "profiling",
+        "sql-tuning",
+        "caching",
+        "optimization"
+      ],
+      "upstream_url": "https://github.com/addyosmani/agent-skills/tree/main/skills/performance-optimization",
+      "upstream_repo": "addyosmani/agent-skills",
+      "upstream_path": "skills/performance-optimization",
+      "pinned_commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 123080,
+        "pushed_at": "2026-12-03T05:46:19Z",
+        "fetched_at": "2026-12-07"
+      },
+      "audit": {
+        "date": "2026-12-07",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean instructional Markdown skill (3 files) with zero security findings and strict measurement-first verification gates."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "应用性能优化",
+          "summary": "坚持先测量后优化的前后端性能调优工作流，涵盖 Core Web Vitals、TTFB 诊断、SQL 执行计划验证、连接池配置、缓存策略与回归防护。"
+        },
+        "ja": {
+          "name": "パフォーマンス最適化",
+          "summary": "計測ファーストのアプリケーション性能最適化ワークフロー。Core Web Vitals、TTFB診断、SQL実行計画、接続プール、キャッシュ戦略、回帰ガードを網羅。"
+        },
+        "ko": {
+          "name": "성능 최적화",
+          "summary": "측정 우선 애플리케이션 성능 최적화 워크플로로 Core Web Vitals, TTFB 진단, SQL 실행 계획, 커넥션 풀, 캐싱 전략 및 회귀 방지를 다룹니다."
+        }
+      }
+    },
+    {
       "id": "observability-and-instrumentation",
       "name": "Observability and Instrumentation",
       "kind": "skill",
@@ -4755,6 +4827,55 @@
         "ko": {
           "name": "의심 주도 개발 (Doubt-Driven Development)",
           "summary": "중요한 엔지니어링 결정을 격리된 컨텍스트의 적대적 리뷰로 교차 검증하고 제한된 루프와 선택적 사용자 승인 교차 모델 검토를 수행하는 프로토콜입니다."
+        }
+      }
+    },
+    {
+      "id": "diagram-design",
+      "name": "Diagram Design",
+      "kind": "skill",
+      "category": "diagramming-technical-visuals",
+      "path": "skills/diagram-design",
+      "summary": "Create 54 types of editorial HTML/SVG diagrams (architecture, sequence, ER, Wardley, Gantt, Sankey) with geometry checks and .drawio/Mermaid/Excalidraw/PlantUML import.",
+      "tags": [
+        "diagrams",
+        "architecture",
+        "svg",
+        "mermaid",
+        "drawio",
+        "technical-visuals"
+      ],
+      "upstream_url": "https://github.com/cathrynlavery/diagram-design/tree/main/skills/diagram-design",
+      "upstream_repo": "cathrynlavery/diagram-design",
+      "upstream_path": "skills/diagram-design",
+      "pinned_commit": "bba73a8115d619bf7b48256b1bf81d5351f26463",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 79930,
+        "pushed_at": "2026-12-06T17:35:54Z",
+        "fetched_at": "2026-12-07"
+      },
+      "audit": {
+        "date": "2026-12-07",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Vendored skills/diagram-design directory (336 files) passed preflight with 0 findings. Optional PNG/PDF rasterization uses Playwright locally; repo-root test fixtures excluded."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "编辑级技术图表设计",
+          "summary": "支持 54 种技术图表（架构图、时序图、ER 图、Wardley 地图、甘特图、桑基图等）的 HTML/SVG 排版生成与几何自动校验，并支持 .drawio/Mermaid/Excalidraw/PlantUML 导入。"
+        },
+        "ja": {
+          "name": "エディトリアル技術図解デザイン",
+          "summary": "54種類の技術図解（構成図、シーケンス図、ER図、ウォードリーマップ、ガント、サンキー等）を HTML/SVG で生成し、幾何検証および .drawio/Mermaid/Excalidraw/PlantUML 取込に対応します。"
+        },
+        "ko": {
+          "name": "에디토리얼 기술 다이어그램 디자인",
+          "summary": "54종의 기술 다이어그램(아키텍처, 시퀀스, ER, 워들리 맵, 간트, 생키 등)을 HTML/SVG로 생성하고 기하학 검증 및 .drawio/Mermaid/Excalidraw/PlantUML 가져오기를 지원합니다."
         }
       }
     },
@@ -13043,6 +13164,55 @@
         "ko": {
           "name": "Replica Test (E2E·QA 테스트)",
           "summary": "구현된 클론 앱을 대상으로 테스트 계획, Playwright 및 axe-core 기반 E2E 테스트, 심각도별 버그 리포트를 작성하는 QA 스킬."
+        }
+      }
+    },
+    {
+      "id": "drawio-skill",
+      "name": "Draw.io Architecture Studio",
+      "kind": "skill",
+      "category": "diagramming-technical-visuals",
+      "path": "skills/drawio-skill",
+      "summary": "Generate, sync, query, review, and export editable .drawio architecture, UML, ERD, and infrastructure diagrams from natural language, code, Terraform/K8s, SQL, OpenAPI, and Protobuf.",
+      "tags": [
+        "drawio",
+        "architecture",
+        "uml",
+        "erd",
+        "terraform",
+        "kubernetes"
+      ],
+      "upstream_url": "https://github.com/Agents365-ai/drawio-skill/tree/main/skills/drawio-skill",
+      "upstream_repo": "Agents365-ai/drawio-skill",
+      "upstream_path": "skills/drawio-skill",
+      "pinned_commit": "4b05df22fe83e7c709c1b6516747ae07f10a2fcb",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 11154,
+        "pushed_at": "2026-12-05T00:29:02Z",
+        "fetched_at": "2026-12-07"
+      },
+      "audit": {
+        "date": "2026-12-07",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Zero static preflight findings across all files. Core IR, XML, sync, and review workflows run offline with Python stdlib; native exports require local draw.io CLI."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Draw.io 架构图工作室",
+          "summary": "支持从自然语言、源码、Terraform/K8s、SQL、OpenAPI、Protobuf 等生成、增量同步、校验与导出可编辑的 .drawio 架构图与 UML/ERD 图表。"
+        },
+        "ja": {
+          "name": "Draw.io アーキテクチャスタジオ",
+          "summary": "自然言語、コード、Terraform/K8s、SQL、OpenAPI、Protobuf から編集可能な .drawio 構成図・UML・ERD を生成・差分同期・検証・出力するスキル。"
+        },
+        "ko": {
+          "name": "Draw.io 아키텍처 스튜디오",
+          "summary": "자연어, 소스 코드, Terraform/K8s, SQL, OpenAPI, Protobuf로부터 편집 가능한 .drawio 아키텍처·UML·ERD 다이어그램을 생성, 증분 동기화 및 검증하는 스킬."
         }
       }
     },
@@ -24454,6 +24624,56 @@
         "ko": {
           "name": "MobileBuildMCP",
           "summary": "iOS 및 macOS Xcode 프로젝트 빌드, 시뮬레이터 관리, 앱 유틸리티 도구를 제공하는 Sentry 공식 MCP 서버 및 CLI."
+        }
+      }
+    },
+    {
+      "id": "semble",
+      "name": "Semble MCP Server",
+      "kind": "mcp",
+      "category": "code-search-intelligence",
+      "path": "mcps/semble",
+      "summary": "Local-first hybrid semantic and lexical code search MCP server powered by tree-sitter and CPU Model2Vec embeddings.",
+      "tags": [
+        "mcp",
+        "code-search",
+        "semantic-search",
+        "tree-sitter",
+        "hybrid-search",
+        "local-first"
+      ],
+      "upstream_url": "https://github.com/MinishLab/semble",
+      "upstream_repo": "MinishLab/semble",
+      "upstream_path": ".",
+      "pinned_commit": "22a6c4c6ec1a35ada3ac9dac7682df26f302576c",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 6530,
+        "pushed_at": "2026-12-05T12:52:51Z",
+        "fetched_at": "2026-12-07",
+        "package_version": "0.9.0"
+      },
+      "audit": {
+        "date": "2026-12-07",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 7,
+        "notes": "Verified semble[mcp]==0.9.0 (MIT); 0 critical preflight findings, 7 benign high findings (.gitignore .pypirc and U+200B zero-width spaces in docs/installation.md markdown fences). Local CPU execution with zero telemetry; downloads HuggingFace embeddings once on first use unless SEMBLE_MODEL_NAME is set locally."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Semble 代码检索 MCP 服务器",
+          "summary": "基于 tree-sitter 与本地 CPU Model2Vec 向量/稀疏混合检索的高效代码搜索 MCP 服务器，无需 API Key 即可跨仓库检索代码片段。"
+        },
+        "ja": {
+          "name": "Semble コード検索 MCP サーバー",
+          "summary": "tree-sitter とローカル CPU 上の Model2Vec 埋め込みを用いた高速ハイブリッドコード検索 MCP サーバー。"
+        },
+        "ko": {
+          "name": "Semble 코드 검색 MCP 서버",
+          "summary": "tree-sitter 및 로컬 CPU Model2Vec 임베딩을 활용해 코드베이스를 빠르게 검색하는 하이브리드 코드 인텔리전스 MCP 서버."
         }
       }
     },
