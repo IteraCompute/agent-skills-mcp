@@ -1417,6 +1417,57 @@
         "ja": "アーキテクチャ図、draw.io・SVG 技術図解、UML、ER図、フローチャート、シーケンス図および構成可視化。",
         "ko": "아키텍처 다이어그램, draw.io 및 SVG 기술 도식, UML, ERD, 순서도, 시퀀스 다이어그램 및 인프라 시각화."
       }
+    },
+    {
+      "id": "project-scheduling-roadmaps",
+      "icon": "📅",
+      "order": 910,
+      "names": {
+        "en": "Project Scheduling & Gantt Roadmaps",
+        "zh-CN": "项目排期与甘特图路线图",
+        "ja": "プロジェクト工程管理・ガントチャート",
+        "ko": "프로젝트 일정 및 간트 로드맵"
+      },
+      "descriptions": {
+        "en": "Gantt timelines, Critical Path Method (CPM) analysis, schedule health auditing (DCMA-14), dependency cascading, and project roadmap management.",
+        "zh-CN": "甘特图时间线、关键路径法（CPM）分析、进度健康度审计（DCMA-14）、依赖级联推算与项目路线图管理。",
+        "ja": "ガントチャート作成、クリティカルパス法（CPM）分析、工程健全性監査（DCMA-14）、依存関係カスケードおよびロードマップ管理。",
+        "ko": "간트 차트 타임라인, 주경로법(CPM) 분석, 일정 건전성 감사(DCMA-14), 의존성 캐스케이드 및 프로젝트 로드맵 관리."
+      }
+    },
+    {
+      "id": "book-document-translation",
+      "icon": "📖",
+      "order": 920,
+      "names": {
+        "en": "Book & Long-Form Translation",
+        "zh-CN": "书籍与长文档翻译",
+        "ja": "書籍・長文ドキュメント翻訳",
+        "ko": "도서 및 장문 문서 번역"
+      },
+      "descriptions": {
+        "en": "Full-book and long-document translation pipelines (PDF/EPUB/DOCX/Markdown) with chunking, glossary consistency, and bilingual e-book publishing.",
+        "zh-CN": "面向整本 PDF/EPUB/DOCX/Markdown 书籍与长文档的切片并行翻译、术语一致性词表及双语电子书排版发布工作流。",
+        "ja": "PDF/EPUB/DOCX/Markdown 書籍のチャンク分割並列翻訳、用語集による表記統一、対訳 HTML/電子書籍ビルドのワークフロー。",
+        "ko": "PDF/EPUB/DOCX/Markdown 도서와 장문 문서의 청크 분할 병렬 번역, 용어집 일관성 유지 및 이중언어 전자책 퍼블리싱 워크플로."
+      }
+    },
+    {
+      "id": "video-analysis-perception",
+      "icon": "👁️",
+      "order": 930,
+      "names": {
+        "en": "Video Analysis & Perception",
+        "zh-CN": "视频理解与多模态感知",
+        "ja": "動画解析・マルチモーダル認識",
+        "ko": "영상 분석 및 멀티모달 인식"
+      },
+      "descriptions": {
+        "en": "Video frame extraction, scene/silence analysis, YouTube subtitle parsing, and multimodal audio-visual comprehension for AI agents.",
+        "zh-CN": "视频关键帧提取、场景与静音分析、字幕解析以及面向 AI 智能体的音视频多模态理解工具。",
+        "ja": "動画フレーム抽出、シーン・無音解析、字幕取得および AI エージェント向けマルチモーダル動画認識ツール。",
+        "ko": "비디오 프레임 추출, 장면·무음 분석, 자막 파싱 및 AI 에이전트용 멀티모달 영상 이해 도구입니다."
+      }
     }
   ]
 }

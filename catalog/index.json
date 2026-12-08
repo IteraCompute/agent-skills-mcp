@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T01:46:25Z",
+  "generated_at": "2026-12-08T01:48:08Z",
   "counts": {
-    "skills": 433,
-    "mcps": 266,
-    "total": 699,
-    "registered_categories": 83,
-    "active_categories": 81
+    "skills": 435,
+    "mcps": 268,
+    "total": 703,
+    "registered_categories": 86,
+    "active_categories": 84
   },
   "categories": [
     {
@@ -1419,6 +1419,57 @@
         "ja": "アーキテクチャ図、draw.io・SVG 技術図解、UML、ER図、フローチャート、シーケンス図および構成可視化。",
         "ko": "아키텍처 다이어그램, draw.io 및 SVG 기술 도식, UML, ERD, 순서도, 시퀀스 다이어그램 및 인프라 시각화."
       }
+    },
+    {
+      "id": "project-scheduling-roadmaps",
+      "icon": "📅",
+      "order": 910,
+      "names": {
+        "en": "Project Scheduling & Gantt Roadmaps",
+        "zh-CN": "项目排期与甘特图路线图",
+        "ja": "プロジェクト工程管理・ガントチャート",
+        "ko": "프로젝트 일정 및 간트 로드맵"
+      },
+      "descriptions": {
+        "en": "Gantt timelines, Critical Path Method (CPM) analysis, schedule health auditing (DCMA-14), dependency cascading, and project roadmap management.",
+        "zh-CN": "甘特图时间线、关键路径法（CPM）分析、进度健康度审计（DCMA-14）、依赖级联推算与项目路线图管理。",
+        "ja": "ガントチャート作成、クリティカルパス法（CPM）分析、工程健全性監査（DCMA-14）、依存関係カスケードおよびロードマップ管理。",
+        "ko": "간트 차트 타임라인, 주경로법(CPM) 분석, 일정 건전성 감사(DCMA-14), 의존성 캐스케이드 및 프로젝트 로드맵 관리."
+      }
+    },
+    {
+      "id": "book-document-translation",
+      "icon": "📖",
+      "order": 920,
+      "names": {
+        "en": "Book & Long-Form Translation",
+        "zh-CN": "书籍与长文档翻译",
+        "ja": "書籍・長文ドキュメント翻訳",
+        "ko": "도서 및 장문 문서 번역"
+      },
+      "descriptions": {
+        "en": "Full-book and long-document translation pipelines (PDF/EPUB/DOCX/Markdown) with chunking, glossary consistency, and bilingual e-book publishing.",
+        "zh-CN": "面向整本 PDF/EPUB/DOCX/Markdown 书籍与长文档的切片并行翻译、术语一致性词表及双语电子书排版发布工作流。",
+        "ja": "PDF/EPUB/DOCX/Markdown 書籍のチャンク分割並列翻訳、用語集による表記統一、対訳 HTML/電子書籍ビルドのワークフロー。",
+        "ko": "PDF/EPUB/DOCX/Markdown 도서와 장문 문서의 청크 분할 병렬 번역, 용어집 일관성 유지 및 이중언어 전자책 퍼블리싱 워크플로."
+      }
+    },
+    {
+      "id": "video-analysis-perception",
+      "icon": "👁️",
+      "order": 930,
+      "names": {
+        "en": "Video Analysis & Perception",
+        "zh-CN": "视频理解与多模态感知",
+        "ja": "動画解析・マルチモーダル認識",
+        "ko": "영상 분석 및 멀티모달 인식"
+      },
+      "descriptions": {
+        "en": "Video frame extraction, scene/silence analysis, YouTube subtitle parsing, and multimodal audio-visual comprehension for AI agents.",
+        "zh-CN": "视频关键帧提取、场景与静音分析、字幕解析以及面向 AI 智能体的音视频多模态理解工具。",
+        "ja": "動画フレーム抽出、シーン・無音解析、字幕取得および AI エージェント向けマルチモーダル動画認識ツール。",
+        "ko": "비디오 프레임 추출, 장면·무음 분석, 자막 파싱 및 AI 에이전트용 멀티모달 영상 이해 도구입니다."
+      }
     }
   ],
   "by_category": {
@@ -1619,7 +1670,8 @@
       ],
       "diagramming-technical-visuals": [
         "diagram-design",
-        "drawio-skill"
+        "drawio-skill",
+        "stack-diagram"
       ],
       "data-analysis-visualization": [
         "ab-testing",
@@ -1957,6 +2009,9 @@
         "founder-ops",
         "founder-plan",
         "founder-pricing"
+      ],
+      "book-document-translation": [
+        "translate-book"
       ]
     },
     "mcps": {
@@ -2116,6 +2171,9 @@
         "semble",
         "ace-mcp-node"
       ],
+      "project-scheduling-roadmaps": [
+        "jantt-mcp"
+      ],
       "finance-research-quant": [
         "tradingmcp",
         "mcp-server",
@@ -2250,6 +2308,9 @@
       "debugging-testing": [
         "mcp-windbg",
         "mcp-server-tauri"
+      ],
+      "video-analysis-perception": [
+        "claude-video-vision"
       ],
       "digital-marketing-ads": [
         "meta-ads-mcp",
@@ -22364,6 +22425,105 @@
       }
     },
     {
+      "id": "stack-diagram",
+      "name": "Stack Diagram",
+      "kind": "skill",
+      "category": "diagramming-technical-visuals",
+      "path": "skills/stack-diagram",
+      "summary": "Generate cloud-architecture tech stack and service topology diagrams with official brand logos (AWS, GCP, Azure, K8s, CNCF, svgl) as self-contained HTML, PNG, or TSX.",
+      "tags": [
+        "architecture",
+        "diagrams",
+        "tech-stack",
+        "cloud-icons",
+        "svg",
+        "html"
+      ],
+      "upstream_url": "https://github.com/caru-ini/stack-diagram/tree/main/skills/stack-diagram",
+      "upstream_repo": "caru-ini/stack-diagram",
+      "upstream_path": "skills/stack-diagram",
+      "pinned_commit": "1b375941783ff0b1503b91afa079cdf59a966523",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 3156,
+        "pushed_at": "2026-11-24T05:26:39Z",
+        "fetched_at": "2026-12-08"
+      },
+      "audit": {
+        "date": "2026-12-08",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Vendored skills/stack-diagram (19 files) passed preflight with 0 findings. Bundled Geist and JetBrainsMono fonts are SIL OFL 1.1; fetch_icons.py downloads vendor logos over HTTPS and share.py gallery upload is strictly opt-in requiring explicit user confirmation."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "技术栈架构图生成器",
+          "summary": "使用官方品牌图标（AWS、GCP、Azure、K8s、CNCF、svgl）生成工程制图风格的技术栈与服务拓扑图，支持自包含 HTML、PNG 与 TSX 输出。"
+        },
+        "ja": {
+          "name": "技術スタック構成図ジェネレーター",
+          "summary": "公式ブランドロゴ（AWS、GCP、Azure、K8s、CNCF、svgl）を用いた技術スタック・サービス構成図を、自己完結型 HTML・PNG・TSX として生成します。"
+        },
+        "ko": {
+          "name": "기술 스택 아키텍처 다이어그램",
+          "summary": "공식 브랜드 로고(AWS, GCP, Azure, K8s, CNCF, svgl)를 활용해 클라우드 아키텍처 및 서비스 토폴로지 다이어그램을 HTML, PNG, TSX로 생성합니다."
+        }
+      }
+    },
+    {
+      "id": "translate-book",
+      "name": "Translate Book",
+      "kind": "skill",
+      "category": "book-document-translation",
+      "path": "skills/translate-book",
+      "summary": "Translate entire books (PDF/DOCX/EPUB/Markdown) via parallel sub-agents with term-consistency glossaries, selective re-translation, and bilingual HTML/EPUB/DOCX/PDF publishing.",
+      "tags": [
+        "translation",
+        "ebook",
+        "epub",
+        "pdf",
+        "calibre",
+        "pandoc",
+        "bilingual"
+      ],
+      "upstream_url": "https://github.com/deusyu/translate-book",
+      "upstream_repo": "deusyu/translate-book",
+      "upstream_path": ".",
+      "pinned_commit": "ca755c9beb1ff14c3de8ca99ac92d6d647009819",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 2537,
+        "pushed_at": "2026-12-07T16:40:57Z",
+        "fetched_at": "2026-12-08"
+      },
+      "audit": {
+        "date": "2026-12-08",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Vendored SKILL.md, LICENSE, README*.md, and scripts/ (19 files) passed preflight with 0 findings; upstream tests/ (10.6MB EPUB baseline) and poster assets excluded. POSIX-only (macOS/Linux/WSL); requires local Calibre (ebook-convert) and Pandoc."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "全书并行翻译工作流",
+          "summary": "基于并行子智能体翻译整本 PDF/DOCX/EPUB/Markdown 书籍，提供术语一致性词表、增量重译状态管理及双语 HTML/EPUB/DOCX/PDF 排版发布。"
+        },
+        "ja": {
+          "name": "書籍並列翻訳パイプライン",
+          "summary": "PDF/DOCX/EPUB/Markdown 書籍を並列サブエージェントで翻訳し、用語集の表記統一、差分再翻訳管理、対訳 HTML/EPUB/DOCX/PDF 出力までを一貫処理します。"
+        },
+        "ko": {
+          "name": "도서 병렬 번역 파이프라인",
+          "summary": "병렬 서브에이전트로 PDF/DOCX/EPUB/Markdown 도서 전체를 번역하며 용어집 일관성 관리, 선택적 재번역 및 이중언어 HTML/EPUB/DOCX/PDF 퍼블리싱을 지원합니다."
+        }
+      }
+    },
+    {
       "id": "connect-recommend",
       "name": "Stripe Connect Recommend",
       "kind": "skill",
@@ -24724,6 +24884,57 @@
         "ko": {
           "name": "Ghidra MCP Server",
           "summary": "디컴파일, P-code 분석, 디스어셈블리, 디버거 연동 등 200개 이상의 리버스 엔지니어링 도구를 제공하는 Ghidra MCP 서버 및 브리지."
+        }
+      }
+    },
+    {
+      "id": "jantt-mcp",
+      "name": "Jantt MCP",
+      "kind": "mcp",
+      "category": "project-scheduling-roadmaps",
+      "path": "mcps/jantt-mcp",
+      "summary": "Official deterministic MCP server for Jantt Gantt timelines: critical path calculation, dependency cascading, DCMA-14 schedule health audits, plan diffs, and CSV export.",
+      "tags": [
+        "gantt",
+        "project-management",
+        "critical-path",
+        "scheduling",
+        "dcma-14",
+        "roadmap",
+        "typescript"
+      ],
+      "upstream_url": "https://github.com/AhmadHassan-BTed/Jantt/tree/main/packages/mcp",
+      "upstream_repo": "AhmadHassan-BTed/Jantt",
+      "upstream_path": "packages/mcp",
+      "pinned_commit": "91b7857bd7fcbe3083a47a2026dbaea45927fec5",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 6236,
+        "pushed_at": "2026-12-06T21:15:49Z",
+        "fetched_at": "2026-12-08",
+        "package_version": "1.1.0"
+      },
+      "audit": {
+        "date": "2026-12-08",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Official @jantt/mcp@1.1.0 package passed preflight with 0 findings across packages/mcp. Pure deterministic stdio JSON-RPC 2.0 server with single runtime dependency (@jantt/core -> fflate), zero network egress, zero filesystem writes, and zero shell execution."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Jantt 甘特图排期 MCP",
+          "summary": "Jantt 官方确定性甘特图排期 MCP 服务器，支持关键路径（CPM）计算、依赖级联推算、DCMA-14 进度健康度审计、版本差异对比与 CSV 导出。"
+        },
+        "ja": {
+          "name": "Jantt ガント工程管理 MCP",
+          "summary": "Jantt 公式の決定的ガント工程管理 MCP サーバー。クリティカルパス計算、依存関係カスケード、DCMA-14 工程健全性監査、計画差分比較、CSV 出力に対応します。"
+        },
+        "ko": {
+          "name": "Jantt 간트 일정 관리 MCP",
+          "summary": "Jantt 공식 결정론적 간트 일정 MCP 서버로, 주경로(CPM) 계산, 의존성 캐스케이드, DCMA-14 일정 건전성 감사, 계획 비교 및 CSV 내보내기를 지원합니다."
         }
       }
     },
@@ -27561,6 +27772,57 @@
         "ko": {
           "name": "AKTools MCP",
           "summary": "AI 어시스턴트가 AKShare 금융 데이터 인터페이스를 검색·조회하고 시세 및 재무 데이터를 가져오거나 CSV로 저장할 수 있는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "claude-video-vision",
+      "name": "Claude Video Vision",
+      "kind": "mcp",
+      "category": "video-analysis-perception",
+      "path": "mcps/claude-video-vision",
+      "summary": "MCP server enabling AI agents to watch and analyze local videos and YouTube URLs via adaptive ffmpeg frame extraction, scene/silence analysis, and Whisper/Gemini audio transcription.",
+      "tags": [
+        "video",
+        "vision",
+        "ffmpeg",
+        "whisper",
+        "multimodal",
+        "youtube",
+        "typescript"
+      ],
+      "upstream_url": "https://github.com/jordanrendric/claude-video-vision/tree/main/mcp-server",
+      "upstream_repo": "jordanrendric/claude-video-vision",
+      "upstream_path": "mcp-server",
+      "pinned_commit": "4a4f99016f249a24018cd19b66531ebbcd58024b",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 1568,
+        "pushed_at": "2026-10-14T21:23:24Z",
+        "fetched_at": "2026-12-08",
+        "package_version": "1.4.0"
+      },
+      "audit": {
+        "date": "2026-12-08",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "MIT-licensed MCP server v1.4.0 passed preflight with 0 critical/high findings (14 medium execFile imports). Uses execFile (no shell) for ffmpeg/ffprobe/yt-dlp/whisper, verifies HuggingFace Whisper.cpp model SHA-256 checksums, and restricts URL downloads to YouTube hostnames."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Claude Video Vision 视频理解",
+          "summary": "基于 ffmpeg 抽帧、场景静音分析与 Whisper/Gemini 音频转写的 MCP 服务器，让 AI 智能体能够观看并理解本地视频与 YouTube 链接。"
+        },
+        "ja": {
+          "name": "Claude Video Vision 動画認識",
+          "summary": "ffmpeg によるフレーム抽出、シーン・無音解析、Whisper/Gemini 音声文字起こしを通じて、ローカル動画や YouTube URL を AI エージェントが理解できる MCP サーバーです。"
+        },
+        "ko": {
+          "name": "Claude Video Vision 영상 이해",
+          "summary": "ffmpeg 프레임 추출, 장면·무음 분석 및 Whisper/Gemini 음성 전사를 통해 AI 에이전트가 로컬 동영상과 YouTube URL을 이해하도록 돕는 MCP 서버입니다."
         }
       }
     },

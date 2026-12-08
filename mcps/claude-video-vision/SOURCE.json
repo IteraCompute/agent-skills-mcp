@@ -1,0 +1,50 @@
+{
+  "id": "claude-video-vision",
+  "name": "Claude Video Vision",
+  "kind": "mcp",
+  "category": "video-analysis-perception",
+  "summary": "MCP server enabling AI agents to watch and analyze local videos and YouTube URLs via adaptive ffmpeg frame extraction, scene/silence analysis, and Whisper/Gemini audio transcription.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Claude Video Vision 视频理解",
+      "summary": "基于 ffmpeg 抽帧、场景静音分析与 Whisper/Gemini 音频转写的 MCP 服务器，让 AI 智能体能够观看并理解本地视频与 YouTube 链接。"
+    },
+    "ja": {
+      "name": "Claude Video Vision 動画認識",
+      "summary": "ffmpeg によるフレーム抽出、シーン・無音解析、Whisper/Gemini 音声文字起こしを通じて、ローカル動画や YouTube URL を AI エージェントが理解できる MCP サーバーです。"
+    },
+    "ko": {
+      "name": "Claude Video Vision 영상 이해",
+      "summary": "ffmpeg 프레임 추출, 장면·무음 분석 및 Whisper/Gemini 음성 전사를 통해 AI 에이전트가 로컬 동영상과 YouTube URL을 이해하도록 돕는 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "video",
+    "vision",
+    "ffmpeg",
+    "whisper",
+    "multimodal",
+    "youtube",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/jordanrendric/claude-video-vision/tree/main/mcp-server",
+  "upstream_repo": "jordanrendric/claude-video-vision",
+  "upstream_path": "mcp-server",
+  "pinned_commit": "4a4f99016f249a24018cd19b66531ebbcd58024b",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1568,
+    "pushed_at": "2026-10-14T21:23:24Z",
+    "fetched_at": "2026-12-08",
+    "package_version": "1.4.0"
+  },
+  "audit": {
+    "date": "2026-12-08",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "MIT-licensed MCP server v1.4.0 passed preflight with 0 critical/high findings (14 medium execFile imports). Uses execFile (no shell) for ffmpeg/ffprobe/yt-dlp/whisper, verifies HuggingFace Whisper.cpp model SHA-256 checksums, and restricts URL downloads to YouTube hostnames."
+  }
+}
