@@ -1,0 +1,70 @@
+{
+  "id": "translate-book",
+  "name": "Translate Book",
+  "kind": "skill",
+  "category": "book-document-translation",
+  "summary": "Translate entire books (PDF/DOCX/EPUB/Markdown) via parallel sub-agents with term-consistency glossaries, selective re-translation, and bilingual HTML/EPUB/DOCX/PDF publishing.",
+  "i18n": {
+    "zh-CN": {
+      "name": "全书并行翻译工作流",
+      "summary": "基于并行子智能体翻译整本 PDF/DOCX/EPUB/Markdown 书籍，提供术语一致性词表、增量重译状态管理及双语 HTML/EPUB/DOCX/PDF 排版发布。"
+    },
+    "ja": {
+      "name": "書籍並列翻訳パイプライン",
+      "summary": "PDF/DOCX/EPUB/Markdown 書籍を並列サブエージェントで翻訳し、用語集の表記統一、差分再翻訳管理、対訳 HTML/EPUB/DOCX/PDF 出力までを一貫処理します。"
+    },
+    "ko": {
+      "name": "도서 병렬 번역 파이프라인",
+      "summary": "병렬 서브에이전트로 PDF/DOCX/EPUB/Markdown 도서 전체를 번역하며 용어집 일관성 관리, 선택적 재번역 및 이중언어 HTML/EPUB/DOCX/PDF 퍼블리싱을 지원합니다."
+    }
+  },
+  "tags": [
+    "translation",
+    "ebook",
+    "epub",
+    "pdf",
+    "calibre",
+    "pandoc",
+    "bilingual"
+  ],
+  "upstream_url": "https://github.com/deusyu/translate-book",
+  "upstream_repo": "deusyu/translate-book",
+  "upstream_path": ".",
+  "pinned_commit": "ca755c9beb1ff14c3de8ca99ac92d6d647009819",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 2537,
+    "pushed_at": "2026-12-07T16:40:57Z",
+    "fetched_at": "2026-12-08"
+  },
+  "audit": {
+    "date": "2026-12-08",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Vendored SKILL.md, LICENSE, README*.md, and scripts/ (19 files) passed preflight with 0 findings; upstream tests/ (10.6MB EPUB baseline) and poster assets excluded. POSIX-only (macOS/Linux/WSL); requires local Calibre (ebook-convert) and Pandoc."
+  },
+  "file_sha256": {
+    "LICENSE": "efb91b35750f098c75d64379fb383ce19eb35d81ebe84998b6e497b3e33adde6",
+    "README.ja.md": "3495110798fcf53e15d3817802f72cc52b271be9398a8d60f2666b38b262957e",
+    "README.md": "ca903c07aebd5f54a77a99998ce9a1acf69d405e8be37b8a416ebfca663dabbd",
+    "README.zh-CN.md": "5a93c8e4afbc13aa280eaee719bf4f710704e0e6ee6b3f471e8aa3b7551187f2",
+    "scripts/bilingual.py": "1471600384bc1958830b3e35800f789e6b46949d33204ac37a1a6838dbf97f11",
+    "scripts/calibre_html_publish.py": "2ba013b0f9c3d4ffc102490732cac5d827a2fc7150c5ec8c2a8826db818ddb96",
+    "scripts/calibre_runner.py": "ae8bbaa1fa403315f4d4de3093fdefa7015b0c8b8fde41c90e119524e1f3bce3",
+    "scripts/chunk_context.py": "de4e1c60d6bcf1edc37ee33bdea0c0cf8975eadb7d45c476c06ce23fdeeb2635",
+    "scripts/convert.py": "ba481e2546833134f87e288b4fdb4e119f0daf8fe09b0c9db99a97cb013c713a",
+    "scripts/figure_text.py": "a84147412a5d36ac428ce6309a07174bb21344c51d424249c9e3163d67a2862b",
+    "scripts/glossary.py": "ecada7a288cbe3d5f120e362eb45bad679aefa6d36d17f9eb14858c7019cf151",
+    "scripts/manifest.py": "302efc5d6ae1b6889daf0e56a0ba035ccb538e3e75866260d800c97d91996c7b",
+    "scripts/merge_and_build.py": "ec7c2ccfa393ae86a67c12ad3f8330762daea2d327b40864e97ac1f1d4fa3386",
+    "scripts/merge_meta.py": "effe160eab14621df71264df15b3d047f0a98e79488c5a618838e7b527dba8db",
+    "scripts/meta.py": "6b028994fdc342e3fca5cac2a5f0935dff34b9b7cacb3df7e3ce367d60d50f7f",
+    "scripts/run_state.py": "da9cca7825c2476e37623f74ae9a92083282dadb9a4d6de0e31c30c395563ea3",
+    "scripts/template.html": "acb274a57feeb053dfc3e6d8b5de99d11ab75b3ed11f714050d87240e92bf664",
+    "scripts/template_ebook.html": "b6d19230f78f4953d0f3485db966364f26dcc18291ed6de5fcfc801d0c40448c",
+    "SKILL.md": "faac7e387a3bdca2dbc0412b68fdeade858a978e758ec50921e01a57712ad83f"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "jantt-mcp",
+  "name": "Jantt MCP",
+  "kind": "mcp",
+  "category": "project-scheduling-roadmaps",
+  "summary": "Official deterministic MCP server for Jantt Gantt timelines: critical path calculation, dependency cascading, DCMA-14 schedule health audits, plan diffs, and CSV export.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Jantt 甘特图排期 MCP",
+      "summary": "Jantt 官方确定性甘特图排期 MCP 服务器，支持关键路径（CPM）计算、依赖级联推算、DCMA-14 进度健康度审计、版本差异对比与 CSV 导出。"
+    },
+    "ja": {
+      "name": "Jantt ガント工程管理 MCP",
+      "summary": "Jantt 公式の決定的ガント工程管理 MCP サーバー。クリティカルパス計算、依存関係カスケード、DCMA-14 工程健全性監査、計画差分比較、CSV 出力に対応します。"
+    },
+    "ko": {
+      "name": "Jantt 간트 일정 관리 MCP",
+      "summary": "Jantt 공식 결정론적 간트 일정 MCP 서버로, 주경로(CPM) 계산, 의존성 캐스케이드, DCMA-14 일정 건전성 감사, 계획 비교 및 CSV 내보내기를 지원합니다."
+    }
+  },
+  "tags": [
+    "gantt",
+    "project-management",
+    "critical-path",
+    "scheduling",
+    "dcma-14",
+    "roadmap",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/AhmadHassan-BTed/Jantt/tree/main/packages/mcp",
+  "upstream_repo": "AhmadHassan-BTed/Jantt",
+  "upstream_path": "packages/mcp",
+  "pinned_commit": "91b7857bd7fcbe3083a47a2026dbaea45927fec5",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 6236,
+    "pushed_at": "2026-12-06T21:15:49Z",
+    "fetched_at": "2026-12-08",
+    "package_version": "1.1.0"
+  },
+  "audit": {
+    "date": "2026-12-08",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official @jantt/mcp@1.1.0 package passed preflight with 0 findings across packages/mcp. Pure deterministic stdio JSON-RPC 2.0 server with single runtime dependency (@jantt/core -> fflate), zero network egress, zero filesystem writes, and zero shell execution."
+  }
+}

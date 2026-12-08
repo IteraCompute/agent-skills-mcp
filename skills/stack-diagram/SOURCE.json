@@ -1,0 +1,69 @@
+{
+  "id": "stack-diagram",
+  "name": "Stack Diagram",
+  "kind": "skill",
+  "category": "diagramming-technical-visuals",
+  "summary": "Generate cloud-architecture tech stack and service topology diagrams with official brand logos (AWS, GCP, Azure, K8s, CNCF, svgl) as self-contained HTML, PNG, or TSX.",
+  "i18n": {
+    "zh-CN": {
+      "name": "技术栈架构图生成器",
+      "summary": "使用官方品牌图标（AWS、GCP、Azure、K8s、CNCF、svgl）生成工程制图风格的技术栈与服务拓扑图，支持自包含 HTML、PNG 与 TSX 输出。"
+    },
+    "ja": {
+      "name": "技術スタック構成図ジェネレーター",
+      "summary": "公式ブランドロゴ（AWS、GCP、Azure、K8s、CNCF、svgl）を用いた技術スタック・サービス構成図を、自己完結型 HTML・PNG・TSX として生成します。"
+    },
+    "ko": {
+      "name": "기술 스택 아키텍처 다이어그램",
+      "summary": "공식 브랜드 로고(AWS, GCP, Azure, K8s, CNCF, svgl)를 활용해 클라우드 아키텍처 및 서비스 토폴로지 다이어그램을 HTML, PNG, TSX로 생성합니다."
+    }
+  },
+  "tags": [
+    "architecture",
+    "diagrams",
+    "tech-stack",
+    "cloud-icons",
+    "svg",
+    "html"
+  ],
+  "upstream_url": "https://github.com/caru-ini/stack-diagram/tree/main/skills/stack-diagram",
+  "upstream_repo": "caru-ini/stack-diagram",
+  "upstream_path": "skills/stack-diagram",
+  "pinned_commit": "1b375941783ff0b1503b91afa079cdf59a966523",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 3156,
+    "pushed_at": "2026-11-24T05:26:39Z",
+    "fetched_at": "2026-12-08"
+  },
+  "audit": {
+    "date": "2026-12-08",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Vendored skills/stack-diagram (19 files) passed preflight with 0 findings. Bundled Geist and JetBrainsMono fonts are SIL OFL 1.1; fetch_icons.py downloads vendor logos over HTTPS and share.py gallery upload is strictly opt-in requiring explicit user confirmation."
+  },
+  "file_sha256": {
+    "assets/fonts/Geist.woff2": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+    "assets/fonts/JetBrainsMono.woff2": "2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4",
+    "assets/fonts/OFL-Geist.txt": "c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90",
+    "assets/fonts/OFL-JetBrainsMono.txt": "8790c0909f720c509810f95268779450cd6b0aa75b6d24e32f0878afe068427c",
+    "assets/fonts/README.md": "9b858f504cefd75b79970b724dc55c4b8e16ecb3dc59bba059bdea38c5dff551",
+    "assets/generic/browser.svg": "626b27b7681ff5ff0c25b1d235ca49883bdb59185fe2b4063b44ab9a147f88a8",
+    "assets/generic/device.svg": "abe1c203068bef6c10727e434614fefcb68d3b02139838fcfd3a9b9d2fac7f91",
+    "assets/generic/internet.svg": "f28c67cdda8b1b234f4993d1ac557b20fb8e5cb307e398c1cf720f54ef5dc3de",
+    "assets/generic/server.svg": "81a828c927db27160a7af9d076e541686ae0b6ec96794638b7a265a4e3e26289",
+    "assets/generic/user.svg": "a383d2e82346d3c14958eab164946898a0cf07f0f33defce7f55532ec1c9f1e9",
+    "assets/template.html": "ea333400a25e58008e4ef98dd052a7a1de3271cea4f0a5ab2f2f3d3445fad02f",
+    "LICENSE": "be10012fc23bb7f2e332d62312b80cfca01c3eb7abd8970ebb1cdf8ff5b04faa",
+    "references/geometry.md": "0b823440933abb5c1c25dbd19f98e74bf3289e89b4adecb970c5e99c56e09f6e",
+    "references/tsx.md": "7f39b64a61c64c2860ca78868a99b63c6f1ee909f686efd625d3bfd6d8751053",
+    "scripts/build.py": "28049a14bbec3a1264a9b61a7d6abe435f1932393ba9b991068ea5690e83d3a7",
+    "scripts/fetch_icons.py": "b8f5468704b40c5efc58b721d43a5fc55b7be76b056a9d37b4f6649b5c7e4027",
+    "scripts/render_png.py": "588873e0441cf4e796a1f916e00f90975c23c952def4a9477f01ef8ebb0f206b",
+    "scripts/share.py": "69be73b20c4fa56bad5f79466ff75a199821dfb78304de61f7f5bd074c34e5d9",
+    "SKILL.md": "4fe9f5fbec77877229ef73aee1dc1376253ab49d21daa6e30e98e3528ee50bd4"
+  }
+}

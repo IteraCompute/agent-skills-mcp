@@ -2,6 +2,86 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-08",
+      "kind": "mcp",
+      "upstream_repo": "MiniMax-AI/MiniMax-MCP",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/MiniMax-AI/MiniMax-MCP",
+      "pinned_commit": "2904f3333474cc020676b6c91676656bc4d03b3b",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 2 critical preflight findings): README.md:46 and README-CN.md:48 instruct unpinned remote script pipe execution (curl -LsSf https://astral.sh/uv/install.sh | sh)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "mcp",
+      "upstream_repo": "chunkhound/chunkhound",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/chunkhound/chunkhound",
+      "pinned_commit": "2d7432ed325e790884042b6614ee7902e4364898",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 4 critical preflight findings): README.md:58, scripts/dev-setup.sh:68, scripts/setup.sh:13, and scripts/backup/build-all-platforms.sh:300 contain unpinned curl -LsSf https://astral.sh/uv/install.sh | sh."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "mcp",
+      "upstream_repo": "metatool-ai/metamcp",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/metatool-ai/metamcp",
+      "pinned_commit": "05818ec2767b946f98d280ae9cefa401f0362d62",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 3 critical preflight findings): Dockerfile:8, Dockerfile.dev:8, and .devcontainer/Dockerfile:13 execute unpinned curl -fsSL https://deb.nodesource.com/setup_20.x | bash -, alongside an author maintenance-delay notice in README.md:27."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "mcp",
+      "upstream_repo": "openags/paper-search-mcp",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/openags/paper-search-mcp",
+      "pinned_commit": "cab1b5cc276a0cd004a0044003926a6440088049",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 2 critical preflight findings): README.md:438 and README.md:591 instruct unpinned remote script pipe execution (curl -LsSf https://astral.sh/uv/install.sh | sh)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "mcp",
+      "upstream_repo": "punitarani/fli",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/punitarani/fli",
+      "pinned_commit": "f43a92d85fcab34d80ea822c6cb0870aaeb33d90",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 2 critical preflight findings): .devcontainer/Dockerfile:11 executes unpinned curl -sSL https://raw.githubusercontent.com/nektos/act/master/install.sh | bash -s -- -b /usr/local/bin, alongside a prompt-injection-silent-exfil match at fli/search/client.py:279."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "mcp",
+      "upstream_repo": "jordan-gibbs/hyperresearch",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/jordan-gibbs/hyperresearch",
+      "pinned_commit": "b268f51d40fc0a65fece34a40550a7a9c3870f40",
+      "reason_code": "prompt-injection-override",
+      "reason": "Blocked by Security Red Line (prompt-injection-override, 4 critical preflight findings): src/hyperresearch/core/untrusted.py:57 and tests/test_cli/test_commands.py:127,158,190 trigger critical prompt-injection-override patterns."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "mcp",
+      "upstream_repo": "cortex-docs/cortex",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/cortex-docs/cortex",
+      "pinned_commit": "db50bf4e30efe3442cf248be5f46bc496a741ced",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 2 critical preflight findings): Dockerfile:10 and Dockerfile:48 execute unpinned curl | bash (nodesource) and curl | sh (rustup)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "skill",
+      "upstream_repo": "Gabberflast/academic-pptx-skill",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/Gabberflast/academic-pptx-skill",
+      "pinned_commit": "9f2b703ffe8d1449851617665ab1ffb3516d54ac",
+      "reason_code": "license-conflict",
+      "reason": "Blocked by License Compliance Gate: SKILL.md:4 declares 'license: Proprietary. LICENSE.txt has complete terms' while repo-root LICENSE and README.md:58 state MIT (and LICENSE.txt does not exist); refused to vendor ambiguous/conflicting proprietary frontmatter."
+    },
+    {
       "date": "2026-12-07",
       "kind": "skill",
       "upstream_repo": "JuneYaooo/rea-video",

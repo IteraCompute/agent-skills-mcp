@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "jantt": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@jantt/mcp@1.1.0"
+      ]
+    }
+  }
+}
