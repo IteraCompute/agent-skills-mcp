@@ -2,7 +2,7 @@
   "id": "offensive-container-escape",
   "name": "Offensive Container Escape & Breakout",
   "kind": "skill",
-  "category": "penetration-testing-red-team",
+  "category": "penetration-testing",
   "summary": "Red-team methodology for auditing Docker, containerd, and Podman isolation, covering privileged mounts, socket exposure, capabilities, cgroups, and runtime CVEs.",
   "i18n": {
     "zh-CN": {

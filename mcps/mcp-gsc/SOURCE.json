@@ -2,7 +2,7 @@
   "id": "mcp-gsc",
   "name": "Google Search Console MCP Server",
   "kind": "mcp",
-  "category": "seo-growth-marketing",
+  "category": "seo-search-marketing",
   "summary": "MCP server connecting Google Search Console to AI assistants for search analytics, URL inspection, sitemap management, and SEO insights.",
   "i18n": {
     "zh-CN": {

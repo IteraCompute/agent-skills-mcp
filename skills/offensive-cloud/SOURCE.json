@@ -2,7 +2,7 @@
   "id": "offensive-cloud",
   "name": "Offensive Cloud Testing Methodology",
   "kind": "skill",
-  "category": "penetration-testing-red-team",
+  "category": "penetration-testing",
   "summary": "Offensive security testing methodology for AWS, Azure, and GCP covering identity discovery, IAM privilege escalation, IMDS, data exposure, and posture tooling.",
   "i18n": {
     "zh-CN": {

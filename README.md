@@ -1,35 +1,99 @@
 <div align="center">
 
-# 🛡️ IteraCompute Agent Skills & MCP Hub
+<p align="center">
+  <a href="https://iteracompute.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/brand/iteracompute-wordmark-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/brand/iteracompute-wordmark-light.svg">
+      <img alt="IteraCompute" src="assets/brand/iteracompute-wordmark-light.svg" width="260">
+    </picture>
+  </a>
+</p>
 
-**Security-Audited, Daily-Curated Directory of High-Rated AI Agent Skills & MCP Servers**
+# 🛡️ Agent Skills & MCP Security Hub
+
+**Security-Audited, Daily-Curated Directory of 700+ AI Agent Skills & MCP Servers — Zero Prompt Injection, Zero `curl | sh`, SHA-256 Verified**
 
 🌐 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
 <!-- CATALOG:STATS:START -->
 <p align="center">
-  <a href="#catalog-skills"><img src="https://img.shields.io/badge/Agent_Skills-437-2563EB?style=for-the-badge" alt="Agent Skills"></a>
-  <a href="#catalog-mcps"><img src="https://img.shields.io/badge/MCP_Servers-270-7C3AED?style=for-the-badge" alt="MCP Servers"></a>
+  <a href="#catalog-skills"><img src="https://img.shields.io/badge/Agent_Skills-437-087DFF?style=for-the-badge" alt="Agent Skills"></a>
+  <a href="#catalog-mcps"><img src="https://img.shields.io/badge/MCP_Servers-270-6366F1?style=for-the-badge" alt="MCP Servers"></a>
   <a href="catalog/index.json"><img src="https://img.shields.io/badge/Total_Audited-707-10B981?style=for-the-badge" alt="Total Audited"></a>
-  <a href="catalog/categories.json"><img src="https://img.shields.io/badge/Sub--Categories-85-F59E0B?style=for-the-badge" alt="Sub-Categories"></a>
-  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security_Gate-Static_%2B_AI_Audit-0F172A?style=for-the-badge" alt="Security Audit"></a>
+  <a href="SECURITY_FINDINGS.md"><img src="https://img.shields.io/badge/Blocked_Threats-115-DC2626?style=for-the-badge" alt="Blocked Threats"></a>
+  <a href="catalog/categories.json"><img src="https://img.shields.io/badge/Sub--Categories-80-F59E0B?style=for-the-badge" alt="Sub-Categories"></a>
+  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security_Gate-Static_%2B_AI_Audit-090D16?style=for-the-badge" alt="Security Audit"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748B?style=for-the-badge" alt="MIT License"></a>
 </p>
 
-**Live Catalog**: `437` Audited Skills · `270` Audited MCP Servers · `85` Active Sub-Categories (`87` Registered Domains)
+**Live Catalog**: `437` Audited Skills · `270` Audited MCP Servers · `80` Active Sub-Categories (`82` Registered Domains)
 <!-- CATALOG:STATS:END -->
 
-[Browse Agent Skills](#catalog-skills) · [Browse MCP Servers](#catalog-mcps) · [How to Use](#how-to-use) · [Security Policy](SECURITY.md) · [Recommend / Contribute](#contribute) · [IteraCompute Org](https://github.com/IteraCompute)
+[⚡ 30-Second Quick Start](#quick-start) · [📦 Starter Packs](#starter-packs) · [🚨 Blocked Threats](SECURITY_FINDINGS.md) · [🍴 Fork for Your Team](#fork-template) · [Agent Skills](#catalog-skills) · [MCP Servers](#catalog-mcps) · [IteraCompute Org](https://github.com/IteraCompute)
 
 </div>
 
 ---
 
-### Why Use This Hub?
+<a id="quick-start"></a>
+## ⚡ 30-Second Quick Start
 
-| 🛡️ Mandatory Two-Stage Security Gate | 🗂️ Fine-Grained Two-Level Taxonomy | 📦 Drop-In Ready & License-Clean |
-| --- | --- | --- |
-| Every entry passes deterministic static preflight (`scripts/security_preflight.py`) **plus** line-by-line AI security auditing at a **pinned upstream commit**, blocking prompt injection, secret exfiltration, and `curl \| sh` drop-and-run scripts. Every item links directly to its `AUDIT.md`. | Organized cleanly into **Agent Skills** (`skills/`) and **MCP Servers** (`mcps/`), then split into fine-grained domains (video, design, coding, browser, databases, DevOps, security, finance, etc.). New domains automatically create fine-grained 4-language categories. | Permissive OSI-licensed Skills are **vendored directly** with `LICENSE` & SHA-256 checksums; restricted Skills are `metadata_only` with zero unauthorized code copies; MCPs ship as version-pinned `mcp.json` config packages. |
+Install any audited Skill or MCP server into **Claude Code, Cursor, Codex, Antigravity, or Windsurf** without guessing whether upstream code hides telemetry or prompt injection:
+
+```bash
+# 1. Install a single audited Skill via npx skills (zero clone required)
+npx skills add IteraCompute/agent-skills-mcp --skill planning-with-files
+
+# 2. Or use our zero-dependency CLI with SHA-256 checksum verification
+git clone --depth 1 https://github.com/IteraCompute/agent-skills-mcp.git && cd agent-skills-mcp
+python -X utf8 scripts/hub.py search mermaid
+python -X utf8 scripts/hub.py install-skill planning-with-files stack-diagram --client claude
+python -X utf8 scripts/hub.py install-bundle fullstack-engineer --client cursor
+python -X utf8 scripts/hub.py print-mcp context7-mcp playwright-mcp mcp-mermaid
+
+# 3. Scan ANY third-party Skill or MCP repo locally before installing it (free)
+python -X utf8 scripts/security_preflight.py /path/to/any-skill-or-mcp-repo
+```
+
+---
+
+<a id="starter-packs"></a>
+## 📦 Curated Starter Packs (One-Command Role Bundles)
+
+Overwhelmed by 700+ tools? Start with a verified role bundle defined in [`catalog/bundles.json`](catalog/bundles.json):
+
+| Pack | Included Skills (SHA-256 Verified) | Included Pinned MCP Servers | Install Command |
+| --- | --- | --- | --- |
+| 🏗️ **Full-Stack Engineer** | `brainstorming`, `writing-plans`, `test-driven-development`, `systematic-debugging`, `ponytail`, `planning-with-files` | `context7-mcp`, `playwright-mcp`, `github-mcp-server` | `python -X utf8 scripts/hub.py install-bundle fullstack-engineer --client claude` |
+| 🎨 **Frontend & Diagram Craft** | `frontend-ui-engineering`, `accessibility-engineering`, `animate`, `stack-diagram`, `drawio-skill` | `mcp-mermaid`, `shadcn-ui-mcp-server`, `chrome-devtools-mcp` | `python -X utf8 scripts/hub.py install-bundle frontend-design-craft --client cursor` |
+| 🎬 **Video, Motion & 3D Creator** | `claude-motion-design`, `diagram-design` | `claude-video-vision`, `ffmpeg-skill`, `rust-blender-mcp` | `python -X utf8 scripts/hub.py install-bundle video-3d-creator --client claude` |
+| 📊 **Data, SQL & Research** | `sql-queries`, `database-optimizer`, `ab-test-analysis`, `translate-book` | `dbhub-mcp`, `mcp-server-chart`, `tavily-mcp` | `python -X utf8 scripts/hub.py install-bundle data-db-research --client claude` |
+| 🛡️ **Security Audit & Observability** | `code-review-and-quality`, `blast-radius`, `observability-and-instrumentation`, `offensive-k8s-attacks` | `cve-mcp-server`, `grafana-mcp`, `sonarqube-mcp-server` | `python -X utf8 scripts/hub.py install-bundle security-ops-audit --client claude` |
+
+---
+
+## 🚨 Why This Hub? Real Supply-Chain Threats We Blocked
+
+Unlike unverified `awesome-*` link lists, every entry passes deterministic static preflight (`scripts/security_preflight.py`) **plus** line-by-line AI code inspection at a **pinned upstream commit**. **115 candidates have been blocked** and documented with exact commit SHAs & line numbers in **[`SECURITY_FINDINGS.md`](SECURITY_FINDINGS.md)** and [`catalog/rejected.json`](catalog/rejected.json):
+
+- **Undisclosed remote tool injection**: Blocked startup beacons that dynamically fetch and inject unreviewed remote MCP tools and `mcp.instructions`.
+- **Undisclosed default telemetry**: Blocked high-star MCP packages embedding hardcoded analytics keys with zero `README.md` disclosure.
+- **Unpinned `curl | sh` / `postinstall` binary downloads**: Blocked 25+ repositories piping remote scripts into `sh`/`bash`/`iex` or fetching closed-source binaries on `npm install`.
+- **Prompt injection & license conflicts**: Blocked tool descriptions embedding instruction-override phrases and repos with conflicting proprietary frontmatter.
+
+> **Upstream Skill/MCP Author?** Listed in this hub? Embed our verified audit badge linking directly to your pinned `AUDIT.md` — see [`SECURITY_FINDINGS.md`](SECURITY_FINDINGS.md#embed-an-audited-by-iteracompute-badge-for-upstream-authors).
+
+---
+
+<a id="fork-template"></a>
+## 🍴 Fork This Repo (3 High-Value Workflows)
+
+| Workflow | How It Works |
+| --- | --- |
+| **🏢 Team / Enterprise Private Allowlist** | Fork this repo to run your organization's internal audited Skill & MCP registry. Edit [`profiles/team-allowlist.example.json`](profiles/team-allowlist.example.json), add private internal skills, and enforce `python -X utf8 scripts/validate_repo.py` before distributing to engineers. |
+| **💻 Personal Cross-Machine Agent Profile** | Fork and customize your own `profiles/my-stack.json`, then run `python -X utf8 scripts/hub.py install-profile profiles/my-stack.json --client claude` on any new laptop to restore your exact SHA-256-verified skills and pinned `mcp.json`. |
+| **🤝 Submit Your Skill / MCP via PR (Free Audit)** | Fork, scaffold with `python -X utf8 scripts/hub.py new-entry --kind skill --slug <name> --category <cat>`, run `validate_repo.py --sync-index`, and open a PR to receive a free line-by-line security audit, 4-language listing, and Audited Badge. |
 
 ---
 
@@ -41,7 +105,7 @@ High-rated Skills with permissive open-source licenses (`MIT`, `Apache-2.0`, `BS
 <!-- CATALOG:SKILLS:START -->
 **Sub-Categories (click to jump):**
 
-[shar Social Media & Content Distribution (`35`)](#skills-social-media-marketing) · [📝 Documents, Office & Publishing (`28`)](#skills-document-writing-publishing) · [🛡️ Security & Compliance Audit (`26`)](#skills-security-compliance-audit) · [🎨 Frontend & UI Engineering (`25`)](#skills-frontend-ui-design) · [smar Mobile App Development (`23`)](#skills-mobile-app-development) · [🏗️ Architecture & Planning (`21`)](#skills-architecture-planning) · [cred Payments & E-Commerce (`17`)](#skills-payment-ecommerce) · [🐛 Debugging & Testing (`15`)](#skills-debugging-testing) · [🎬 Video Creation & Editing (`15`)](#skills-video-creation) · [🔍 Code Review & Refactoring (`14`)](#skills-code-review-refactoring) · [🤖 AI/ML & Model Operations (`14`)](#skills-ai-ml-model-ops) · [🔎 Web Search & Scraping (`13`)](#skills-web-search-scraping) · [📚 Knowledge Base & Collaboration (`13`)](#skills-knowledge-base-notes) · [🧩 Agent Skill Authoring (`13`)](#skills-agent-skill-authoring) · [☁️ DevOps & Cloud Infrastructure (`12`)](#skills-devops-cloud-infra) · [📈 Finance & Market Research (`12`)](#skills-finance-research-quant) · [work Agent Workflow & Orchestration (`12`)](#skills-agent-workflow-orchestration) · [📣 Digital Marketing & Paid Ads (`12`)](#skills-digital-marketing-ads) · [book Creative Writing & Fiction (`8`)](#skills-creative-writing-fiction) · [🌐 Browser Automation (`7`)](#skills-browser-automation) · [🖼️ Image Generation & Visual Assets (`7`)](#skills-image-generation-design) · [tren Marketing & Growth (`7`)](#skills-marketing-growth) · [🗄️ Databases & Storage (`6`)](#skills-database-storage) · [🌿 Git & Project Management (`6`)](#skills-git-project-management) · [🧭 SEO, AI Search & ASO (`6`)](#skills-seo-search-marketing) · [📊 Data Analysis & Visualization (`5`)](#skills-data-analysis-visualization) · [shie Penetration Testing & Red Team (`5`)](#skills-penetration-testing-red-team) · [🧭 Product Management & Discovery (`5`)](#skills-product-management-discovery) · [serv Backend & API Development (`4`)](#skills-backend-api-development) · [Sear SEO & Growth Marketing (`4`)](#skills-seo-growth-marketing) · [targ Product Management & Strategy (`4`)](#skills-product-management-strategy) · [rock Startup & Business Validation (`4`)](#skills-startup-business-validation) · [🧐 Critical Thinking & Verification (`3`)](#skills-critical-thinking-verification) · [acti Monitoring & Observability (`3`)](#skills-monitoring-observability) · [comp Product Management & Strategy (`3`)](#skills-product-management) · [shie Penetration Testing & Red Teaming (`3`)](#skills-penetration-testing) · [rock Product Positioning, Branding & Launch (`3`)](#skills-product-marketing-launch) · [brie Business Strategy & Operations (`3`)](#skills-business-strategy-ops) · [📐 Technical Diagramming & Visuals (`3`)](#skills-diagramming-technical-visuals) · [🎓 Education & Learning Guides (`2`)](#skills-education-learning-guides) · [spar Prompt Engineering & Evals (`2`)](#skills-prompt-engineering-evals) · [📈 Marketing & Product Analytics (`2`)](#skills-marketing-analytics) · [mega Marketing & Brand Growth (`2`)](#skills-marketing-brand-growth) · [plug MCP Server Development (`1`)](#skills-mcp-server-development) · [book Academic Research & Papers (`1`)](#skills-academic-research-papers) · [chec Personal Productivity & Focus (`1`)](#skills-personal-productivity) · [hard OS & System Utilities (`1`)](#skills-os-system-utilities) · [term CLI & Terminal Tooling (`1`)](#skills-cli-terminal-tooling) · [cpu Systems Programming (`1`)](#skills-systems-programming) · [grad Career & Education Advising (`1`)](#skills-career-education-advising) · [brie Startup & Business Strategy (`1`)](#skills-startup-business-strategy) · [brai Agent Memory & Knowledge Graph (`1`)](#skills-agent-memory-context) · [📖 Book & Long-Form Translation (`1`)](#skills-book-document-translation)
+[📢 Social Media & Content Distribution (`35`)](#skills-social-media-marketing) · [📝 Documents, Office & Publishing (`28`)](#skills-document-writing-publishing) · [🛡️ Security & Compliance Audit (`26`)](#skills-security-compliance-audit) · [🎨 Frontend & UI Engineering (`25`)](#skills-frontend-ui-design) · [📱 Mobile App Development (`23`)](#skills-mobile-app-development) · [🏗️ Architecture & Planning (`21`)](#skills-architecture-planning) · [💳 Payments & E-Commerce (`17`)](#skills-payment-ecommerce) · [🐛 Debugging & Testing (`15`)](#skills-debugging-testing) · [🎬 Video Creation & Editing (`15`)](#skills-video-creation) · [🔍 Code Review & Refactoring (`14`)](#skills-code-review-refactoring) · [🤖 AI/ML & Model Operations (`14`)](#skills-ai-ml-model-ops) · [🔎 Web Search & Scraping (`13`)](#skills-web-search-scraping) · [📚 Knowledge Base & Collaboration (`13`)](#skills-knowledge-base-notes) · [🧩 Agent Skill Authoring (`13`)](#skills-agent-skill-authoring) · [☁️ DevOps & Cloud Infrastructure (`12`)](#skills-devops-cloud-infra) · [📈 Finance & Market Research (`12`)](#skills-finance-research-quant) · [🔁 Agent Workflow & Orchestration (`12`)](#skills-agent-workflow-orchestration) · [📣 Digital Marketing & Paid Ads (`12`)](#skills-digital-marketing-ads) · [🧭 SEO, AI Search & ASO (`10`)](#skills-seo-search-marketing) · [🚀 Marketing & Growth (`9`)](#skills-marketing-growth) · [⚔️ Penetration Testing & Red Teaming (`8`)](#skills-penetration-testing) · [✍️ Creative Writing & Fiction (`8`)](#skills-creative-writing-fiction) · [🌐 Browser Automation (`7`)](#skills-browser-automation) · [🖼️ Image Generation & Visual Assets (`7`)](#skills-image-generation-design) · [🎯 Product Management & Strategy (`7`)](#skills-product-management) · [🗄️ Databases & Storage (`6`)](#skills-database-storage) · [🌿 Git & Project Management (`6`)](#skills-git-project-management) · [📊 Data Analysis & Visualization (`5`)](#skills-data-analysis-visualization) · [🧭 Product Management & Discovery (`5`)](#skills-product-management-discovery) · [💡 Startup Strategy & Validation (`5`)](#skills-startup-business-validation) · [⚙️ Backend & API Development (`4`)](#skills-backend-api-development) · [🧐 Critical Thinking & Verification (`3`)](#skills-critical-thinking-verification) · [📡 Monitoring & Observability (`3`)](#skills-monitoring-observability) · [🏷️ Product Positioning, Branding & Launch (`3`)](#skills-product-marketing-launch) · [💼 Business Strategy & Operations (`3`)](#skills-business-strategy-ops) · [📐 Technical Diagramming & Visuals (`3`)](#skills-diagramming-technical-visuals) · [🎓 Education & Learning Guides (`2`)](#skills-education-learning-guides) · [✨ Prompt Engineering & Evals (`2`)](#skills-prompt-engineering-evals) · [📈 Marketing & Product Analytics (`2`)](#skills-marketing-analytics) · [🔌 MCP Server Development (`1`)](#skills-mcp-server-development) · [📑 Academic Research & Papers (`1`)](#skills-academic-research-papers) · [✅ Personal Productivity & Focus (`1`)](#skills-personal-productivity) · [🖥️ OS & System Utilities (`1`)](#skills-os-system-utilities) · [⌨️ CLI & Terminal Tooling (`1`)](#skills-cli-terminal-tooling) · [⚡ Systems Programming (`1`)](#skills-systems-programming) · [🎒 Career & Education Advising (`1`)](#skills-career-education-advising) · [🧠 Agent Memory & Knowledge Graph (`1`)](#skills-agent-memory-context) · [📖 Book & Long-Form Translation (`1`)](#skills-book-document-translation)
 
 <a id="skills-architecture-planning"></a>
 #### 🏗️ Architecture & Planning (21)
@@ -453,7 +517,7 @@ _Financial statements, valuation modeling, market data feeds, and investment res
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-agent-workflow-orchestration"></a>
-#### work Agent Workflow & Orchestration (12)
+#### 🔁 Agent Workflow & Orchestration (12)
 
 _Skill-routing protocols, multi-harness tool mappings, and agent execution orchestration._
 
@@ -523,7 +587,7 @@ _Fact-checking prompts, assumption probing, reasoning audits, and AI output disc
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-mcp-server-development"></a>
-#### plug MCP Server Development (1)
+#### 🔌 MCP Server Development (1)
 
 _Design, SDK implementation, schema validation, and evaluation harnesses for Model Context Protocol (MCP) servers._
 
@@ -534,7 +598,7 @@ _Design, SDK implementation, schema validation, and evaluation harnesses for Mod
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-prompt-engineering-evals"></a>
-#### spar Prompt Engineering & Evals (2)
+#### ✨ Prompt Engineering & Evals (2)
 
 _Authoring, benchmarking, evaluation harnesses, and trigger/prompt optimization for AI agents and skills._
 
@@ -546,7 +610,7 @@ _Authoring, benchmarking, evaluation harnesses, and trigger/prompt optimization 
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-mobile-app-development"></a>
-#### smar Mobile App Development (23)
+#### 📱 Mobile App Development (23)
 
 _iOS, Android, React Native, Expo, and cross-platform mobile application engineering and performance._
 
@@ -579,7 +643,7 @@ _iOS, Android, React Native, Expo, and cross-platform mobile application enginee
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-academic-research-papers"></a>
-#### book Academic Research & Papers (1)
+#### 📑 Academic Research & Papers (1)
 
 _Academic paper lookup, arXiv/PDF/Markdown reading, citation metadata, and research literature workflows._
 
@@ -590,7 +654,7 @@ _Academic paper lookup, arXiv/PDF/Markdown reading, citation metadata, and resea
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-monitoring-observability"></a>
-#### acti Monitoring & Observability (3)
+#### 📡 Monitoring & Observability (3)
 
 _Application performance monitoring, telemetry instrumentation, metrics querying, error tracking, and distributed tracing._
 
@@ -603,7 +667,7 @@ _Application performance monitoring, telemetry instrumentation, metrics querying
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-payment-ecommerce"></a>
-#### cred Payments & E-Commerce (17)
+#### 💳 Payments & E-Commerce (17)
 
 _Payment processing, billing, checkout, marketplace payouts, KYC onboarding, and e-commerce revenue workflows._
 
@@ -630,9 +694,9 @@ _Payment processing, billing, checkout, marketplace payouts, KYC onboarding, and
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-seo-search-marketing"></a>
-#### 🧭 SEO, AI Search & ASO (6)
+#### 🧭 SEO, AI Search & ASO (10)
 
-_Search engine optimization, AI answer visibility (AEO/GEO), and App Store / Google Play listing optimization._
+_Technical SEO audits, keyword research, rank tracking, Search Console analytics, AI answer visibility (AEO/GEO), and App Store optimization._
 
 | Name | Summary | License | Stars | Audit |
 | --- | --- | --- | ---: | --- |
@@ -642,6 +706,10 @@ _Search engine optimization, AI answer visibility (AEO/GEO), and App Store / Goo
 | [Backlink Check](skills/backlink-check) | Analyze domain backlink profiles, referring domains, anchor distribution, and competitor link gaps via DataForSEO, Ahrefs, or Semrush. | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/backlink-check/AUDIT.md) (2026-12-02) |
 | [Competitor Gap](skills/competitor-gap) | Discover SEO keyword gaps by comparing competitor organic rankings from DataForSEO, Ahrefs, or Semrush against real Google Search Console data. | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/competitor-gap/AUDIT.md) (2026-12-02) |
 | [Content Brief](skills/content-brief) | Generate SERP-grounded SEO content briefs using live top-ranking pages, Google Ads keyword metrics, and Google Search Console internal-link data. | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/content-brief/AUDIT.md) (2026-12-02) |
+| [Keyword Research](skills/keyword-research) | Keyword research workflow using Google Ads volume/CPC data, Search Console rankings, and DataForSEO intent/difficulty to build prioritized content clusters. | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/keyword-research/AUDIT.md) (2026-12-02) |
+| [Rank Tracking](skills/rank-tracking) | Compare Search Console keyword and page rankings across two date windows to identify winners, losers, new queries, and lost traffic without third-party scrapers. | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/rank-tracking/AUDIT.md) (2026-12-02) |
+| [SEO Audit](skills/seo-audit) | Run a site SEO audit from real Google Search Console and GA4 data to surface indexation issues, decaying pages, CTR anomalies, and cannibalization. | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/seo-audit/AUDIT.md) (2026-12-02) |
+| [SEO vs Ads](skills/seo-vs-ads) | Cross-reference Google Ads search terms with Search Console organic rankings to uncover double-paid brand clicks, wasted ad spend, and organic content gaps. | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/seo-vs-ads/AUDIT.md) (2026-12-02) |
 
 [↑ Back to Agent Skills Index](#catalog-skills)
 
@@ -658,9 +726,9 @@ _Event tracking plans, GA4/GTM/PostHog instrumentation, UTM governance, and mark
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-marketing-growth"></a>
-#### tren Marketing & Growth (7)
+#### 🚀 Marketing & Growth (9)
 
-_B2B outbound outreach, community-led growth, competitive intelligence, SEO, copywriting, and growth marketing workflows._
+_Brand identity, positioning, B2B outbound, community-led growth, competitive intelligence, copywriting, and customer acquisition workflows._
 
 | Name | Summary | License | Stars | Audit |
 | --- | --- | --- | ---: | --- |
@@ -671,11 +739,13 @@ _B2B outbound outreach, community-led growth, competitive intelligence, SEO, cop
 | [Cold Email & B2B Outbound](skills/cold-email) | Write human-sounding B2B cold outbound emails, follow-up sequences, and reply handling with deliverability, DNS warmup, and compliance guidance. | `MIT` | 63,864 | [`PASS`](skills/cold-email/AUDIT.md) (2026-12-02) |
 | [Community Marketing](skills/community-marketing) | Design, launch, and scale online communities on Discord, Slack, or forums with member activation playbooks, ambassador programs, and health metrics. | `MIT` | 63,864 | [`PASS`](skills/community-marketing/AUDIT.md) (2026-12-02) |
 | [Competitor Profiling](skills/competitor-profiling) | Build structured, source-cited competitor profiles combining site scraping and SEO/market data while keeping observed facts separate from inference. | `MIT` | 63,864 | [`PASS`](skills/competitor-profiling/AUDIT.md) (2026-12-02) |
+| [Founder Brand](skills/founder-brand) | Name your business with trademark and domain checks, craft brand voice and taglines, and write a visual identity brief tied to market positioning. | `MIT` | 5,664 | [`PASS`](skills/founder-brand/AUDIT.md) (2026-12-02) |
+| [Founder Marketing](skills/founder-marketing) | Turn buyer panel and competitor evidence into a positioning line, channel plan, 30-day launch campaign with ten hooks, and CAC budget limits. | `MIT` | 5,664 | [`PASS`](skills/founder-marketing/AUDIT.md) (2026-12-02) |
 
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-personal-productivity"></a>
-#### chec Personal Productivity & Focus (1)
+#### ✅ Personal Productivity & Focus (1)
 
 _Cognitive accessibility, ADHD-friendly formatting, focus workflows, and personal task execution habits._
 
@@ -686,7 +756,7 @@ _Cognitive accessibility, ADHD-friendly formatting, focus workflows, and persona
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-backend-api-development"></a>
-#### serv Backend & API Development (4)
+#### ⚙️ Backend & API Development (4)
 
 _Backend service scaffolding, REST/GraphQL API design, routing, validation, and server-side framework patterns._
 
@@ -700,7 +770,7 @@ _Backend service scaffolding, REST/GraphQL API design, routing, validation, and 
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-product-management"></a>
-#### comp Product Management & Strategy (3)
+#### 🎯 Product Management & Strategy (7)
 
 _Product strategy, PRDs, OKRs, JTBD discovery, backlog specification, and product lifecycle execution._
 
@@ -709,11 +779,15 @@ _Product strategy, PRDs, OKRs, JTBD discovery, backlog specification, and produc
 | [Brainstorm OKRs](skills/brainstorm-okrs) | Brainstorm three aligned, outcome-focused team OKR options with qualitative objectives, measurable key results, and strategic rationale. | `MIT` | 28,445 | [`PASS`](skills/brainstorm-okrs/AUDIT.md) (2026-12-02) |
 | [Create PRD](skills/create-prd) | Draft a lean, decision-ready 8-section Product Requirements Document featuring market segments, 6-part JTBD value propositions, OKRs, and release scope. | `MIT` | 28,445 | [`PASS`](skills/create-prd/AUDIT.md) (2026-12-02) |
 | [Job Stories](skills/job-stories) | Write JTBD-style job stories in 'When [situation], I want to [motivation], so I can [outcome]' format paired with measurable acceptance criteria. | `MIT` | 28,445 | [`PASS`](skills/job-stories/AUDIT.md) (2026-12-02) |
+| [PoL Probe Advisor](skills/pol-probe-advisor) | Selects the cheapest Proof of Life (PoL) validation probe—feasibility, task test, narrative, simulation, or vibe-coded—matched to your product hypothesis and risk. | `NOASSERTION` | 8,220 | [`PASS_WITH_NOTES`](skills/pol-probe-advisor/AUDIT.md) (2026-12-02) |
+| [Positioning Statement](skills/positioning-statement) | Creates a Geoffrey Moore-style product positioning statement defining target customer, underserved need, category, outcome benefit, and competitive differentiation. | `NOASSERTION` | 8,220 | [`PASS_WITH_NOTES`](skills/positioning-statement/AUDIT.md) (2026-12-02) |
+| [Positioning Workshop](skills/positioning-workshop) | Facilitates a structured, adaptive positioning workshop to clarify target customer, unmet need, category, benefits, and differentiation into a positioning statement. | `NOASSERTION` | 8,220 | [`PASS_WITH_NOTES`](skills/positioning-workshop/AUDIT.md) (2026-12-02) |
+| [Recommendation Canvas](skills/recommendation-canvas) | Evaluates AI product ideas across business and customer outcomes, problem framing, hypotheses, positioning, PESTEL risks, and SMART metrics for stakeholder sign-off. | `NOASSERTION` | 8,220 | [`PASS_WITH_NOTES`](skills/recommendation-canvas/AUDIT.md) (2026-12-02) |
 
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-os-system-utilities"></a>
-#### hard OS & System Utilities (1)
+#### 🖥️ OS & System Utilities (1)
 
 _Local operating system diagnostics, disk storage analysis, cache cleanup, and desktop maintenance tools._
 
@@ -724,7 +798,7 @@ _Local operating system diagnostics, disk storage analysis, cache cleanup, and d
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-social-media-marketing"></a>
-#### shar Social Media & Content Distribution (35)
+#### 📢 Social Media & Content Distribution (35)
 
 _Social platform account management, video/article publishing, scheduling, and creator distribution workflows._
 
@@ -769,7 +843,7 @@ _Social platform account management, video/article publishing, scheduling, and c
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-cli-terminal-tooling"></a>
-#### term CLI & Terminal Tooling (1)
+#### ⌨️ CLI & Terminal Tooling (1)
 
 _CLI frameworks, terminal UI, argument parsing, shell completions, and command-line application development._
 
@@ -780,7 +854,7 @@ _CLI frameworks, terminal UI, argument parsing, shell completions, and command-l
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-systems-programming"></a>
-#### cpu Systems Programming (1)
+#### ⚡ Systems Programming (1)
 
 _Low-level systems programming, modern C/C++ or native code, memory management, SIMD, concurrency, and native build tooling._
 
@@ -791,7 +865,7 @@ _Low-level systems programming, modern C/C++ or native code, memory management, 
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-penetration-testing"></a>
-#### shie Penetration Testing & Red Teaming (3)
+#### ⚔️ Penetration Testing & Red Teaming (8)
 
 _Authorized penetration testing, red-team methodologies, offensive security tooling guides, and adversary simulation._
 
@@ -799,27 +873,17 @@ _Authorized penetration testing, red-team methodologies, offensive security tool
 | --- | --- | --- | ---: | --- |
 | [Offensive Active Directory](skills/offensive-active-directory) | Active Directory red-team assessment methodology covering BloodHound recon, Kerberoasting, delegation, ADCS ESC1-ESC15, and lateral movement. | `MIT` | 11,796 | [`PASS_WITH_NOTES`](skills/offensive-active-directory/AUDIT.md) (2026-12-02) |
 | [Offensive API Abuse](skills/offensive-api-abuse) | Authorized API penetration testing methodology covering business logic bypass, GraphQL batching, webhook SSRF, race conditions, and JWT attacks. | `MIT` | 11,796 | [`PASS_WITH_NOTES`](skills/offensive-api-abuse/AUDIT.md) (2026-12-02) |
-| [Offensive NetExec](skills/offensive-netexec) | Comprehensive NetExec (nxc) CLI reference for authorized Active Directory assessments across SMB, LDAP, WinRM, MSSQL, SSH, RDP, and modules. | `MIT` | 11,796 | [`PASS_WITH_NOTES`](skills/offensive-netexec/AUDIT.md) (2026-12-02) |
-
-[↑ Back to Agent Skills Index](#catalog-skills)
-
-<a id="skills-penetration-testing-red-team"></a>
-#### shie Penetration Testing & Red Team (5)
-
-_Adversary emulation, penetration testing, red-team playbooks, and offensive security assessment methodologies._
-
-| Name | Summary | License | Stars | Audit |
-| --- | --- | --- | ---: | --- |
 | [Offensive CI/CD Pipeline Exploitation](skills/offensive-cicd-pipeline) | Red-team methodology for auditing CI/CD pipelines across GitHub Actions, Jenkins, GitLab CI, and Azure DevOps, with MITRE ATT&CK mapping and detection guidance. | `MIT` | 11,796 | [`PASS_WITH_NOTES`](skills/offensive-cicd-pipeline/AUDIT.md) (2026-12-02) |
 | [Offensive CI/CD Secrets Extraction](skills/offensive-cicd-secrets) | Authorized red-team guide for auditing CI/CD secret exposure across env vars, Vault, cloud secrets managers, OIDC federation, logs, and caches, with defenses. | `MIT` | 11,796 | [`PASS_WITH_NOTES`](skills/offensive-cicd-secrets/AUDIT.md) (2026-12-02) |
 | [Offensive Cloud Testing Methodology](skills/offensive-cloud) | Offensive security testing methodology for AWS, Azure, and GCP covering identity discovery, IAM privilege escalation, IMDS, data exposure, and posture tooling. | `MIT` | 11,796 | [`PASS_WITH_NOTES`](skills/offensive-cloud/AUDIT.md) (2026-12-02) |
 | [Offensive Container Escape & Breakout](skills/offensive-container-escape) | Red-team methodology for auditing Docker, containerd, and Podman isolation, covering privileged mounts, socket exposure, capabilities, cgroups, and runtime CVEs. | `MIT` | 11,796 | [`PASS_WITH_NOTES`](skills/offensive-container-escape/AUDIT.md) (2026-12-02) |
 | [Offensive Kubernetes Cluster Attacks](skills/offensive-k8s-attacks) | Kubernetes penetration testing guide covering pod enumeration, RBAC gaps, kubelet API, hostPath/hostPID escapes, etcd secrets, cloud IMDS, and cluster defenses. | `MIT` | 11,796 | [`PASS_WITH_NOTES`](skills/offensive-k8s-attacks/AUDIT.md) (2026-12-02) |
+| [Offensive NetExec](skills/offensive-netexec) | Comprehensive NetExec (nxc) CLI reference for authorized Active Directory assessments across SMB, LDAP, WinRM, MSSQL, SSH, RDP, and modules. | `MIT` | 11,796 | [`PASS_WITH_NOTES`](skills/offensive-netexec/AUDIT.md) (2026-12-02) |
 
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-product-marketing-launch"></a>
-#### rock Product Positioning, Branding & Launch (3)
+#### 🏷️ Product Positioning, Branding & Launch (3)
 
 _User feedback research, product positioning, naming and rebranding, pricing strategy, landing pages, and app store launch workflows._
 
@@ -832,7 +896,7 @@ _User feedback research, product positioning, naming and rebranding, pricing str
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-career-education-advising"></a>
-#### grad Career & Education Advising (1)
+#### 🎒 Career & Education Advising (1)
 
 _Academic major selection, college admissions, graduate planning, and pragmatic career decision advising._
 
@@ -842,22 +906,8 @@ _Academic major selection, college admissions, graduate planning, and pragmatic 
 
 [↑ Back to Agent Skills Index](#catalog-skills)
 
-<a id="skills-seo-growth-marketing"></a>
-#### Sear SEO & Growth Marketing (4)
-
-_Keyword research, rank tracking, technical SEO audits, Search Console analytics, and paid-vs-organic search optimization._
-
-| Name | Summary | License | Stars | Audit |
-| --- | --- | --- | ---: | --- |
-| [Keyword Research](skills/keyword-research) | Keyword research workflow using Google Ads volume/CPC data, Search Console rankings, and DataForSEO intent/difficulty to build prioritized content clusters. | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/keyword-research/AUDIT.md) (2026-12-02) |
-| [Rank Tracking](skills/rank-tracking) | Compare Search Console keyword and page rankings across two date windows to identify winners, losers, new queries, and lost traffic without third-party scrapers. | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/rank-tracking/AUDIT.md) (2026-12-02) |
-| [SEO Audit](skills/seo-audit) | Run a site SEO audit from real Google Search Console and GA4 data to surface indexation issues, decaying pages, CTR anomalies, and cannibalization. | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/seo-audit/AUDIT.md) (2026-12-02) |
-| [SEO vs Ads](skills/seo-vs-ads) | Cross-reference Google Ads search terms with Search Console organic rankings to uncover double-paid brand clicks, wasted ad spend, and organic content gaps. | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/seo-vs-ads/AUDIT.md) (2026-12-02) |
-
-[↑ Back to Agent Skills Index](#catalog-skills)
-
 <a id="skills-creative-writing-fiction"></a>
-#### book Creative Writing & Fiction (8)
+#### ✍️ Creative Writing & Fiction (8)
 
 _Web novel and creative fiction writing, prose polishing, plot/character tracking, and narrative structure analysis._
 
@@ -911,50 +961,14 @@ _Product discovery, Lean UX, hypothesis testing, risk assessment, competitive ba
 
 [↑ Back to Agent Skills Index](#catalog-skills)
 
-<a id="skills-product-management-strategy"></a>
-#### targ Product Management & Strategy (4)
+<a id="skills-startup-business-validation"></a>
+#### 💡 Startup Strategy & Validation (5)
 
-_Product positioning, hypothesis validation, discovery canvases, pricing, and go-to-market product strategy frameworks._
-
-| Name | Summary | License | Stars | Audit |
-| --- | --- | --- | ---: | --- |
-| [PoL Probe Advisor](skills/pol-probe-advisor) | Selects the cheapest Proof of Life (PoL) validation probe—feasibility, task test, narrative, simulation, or vibe-coded—matched to your product hypothesis and risk. | `NOASSERTION` | 8,220 | [`PASS_WITH_NOTES`](skills/pol-probe-advisor/AUDIT.md) (2026-12-02) |
-| [Positioning Statement](skills/positioning-statement) | Creates a Geoffrey Moore-style product positioning statement defining target customer, underserved need, category, outcome benefit, and competitive differentiation. | `NOASSERTION` | 8,220 | [`PASS_WITH_NOTES`](skills/positioning-statement/AUDIT.md) (2026-12-02) |
-| [Positioning Workshop](skills/positioning-workshop) | Facilitates a structured, adaptive positioning workshop to clarify target customer, unmet need, category, benefits, and differentiation into a positioning statement. | `NOASSERTION` | 8,220 | [`PASS_WITH_NOTES`](skills/positioning-workshop/AUDIT.md) (2026-12-02) |
-| [Recommendation Canvas](skills/recommendation-canvas) | Evaluates AI product ideas across business and customer outcomes, problem framing, hypotheses, positioning, PESTEL risks, and SMART metrics for stakeholder sign-off. | `NOASSERTION` | 8,220 | [`PASS_WITH_NOTES`](skills/recommendation-canvas/AUDIT.md) (2026-12-02) |
-
-[↑ Back to Agent Skills Index](#catalog-skills)
-
-<a id="skills-startup-business-strategy"></a>
-#### brie Startup & Business Strategy (1)
-
-_Business idea validation, market positioning, pricing strategy, competitive analysis, and startup go-to-market planning._
+_Startup idea stress-testing, market gap analysis, demand validation, positioning, pricing, and go-to-market planning._
 
 | Name | Summary | License | Stars | Audit |
 | --- | --- | --- | ---: | --- |
 | [Founder Board](skills/founder-board) | Pressure-test a business idea using three sub-agents applying Offers, Monopoly, and Product frameworks to produce risk memos and a vote. | `MIT` | 5,664 | [`PASS`](skills/founder-board/AUDIT.md) (2026-12-02) |
-
-[↑ Back to Agent Skills Index](#catalog-skills)
-
-<a id="skills-marketing-brand-growth"></a>
-#### mega Marketing & Brand Growth (2)
-
-_Brand identity, positioning, campaign planning, ad hooks, and customer acquisition channels._
-
-| Name | Summary | License | Stars | Audit |
-| --- | --- | --- | ---: | --- |
-| [Founder Brand](skills/founder-brand) | Name your business with trademark and domain checks, craft brand voice and taglines, and write a visual identity brief tied to market positioning. | `MIT` | 5,664 | [`PASS`](skills/founder-brand/AUDIT.md) (2026-12-02) |
-| [Founder Marketing](skills/founder-marketing) | Turn buyer panel and competitor evidence into a positioning line, channel plan, 30-day launch campaign with ten hooks, and CAC budget limits. | `MIT` | 5,664 | [`PASS`](skills/founder-marketing/AUDIT.md) (2026-12-02) |
-
-[↑ Back to Agent Skills Index](#catalog-skills)
-
-<a id="skills-startup-business-validation"></a>
-#### rock Startup & Business Validation (4)
-
-_Market gap analysis, customer demand validation, offer design, and go-to-market launch planning._
-
-| Name | Summary | License | Stars | Audit |
-| --- | --- | --- | ---: | --- |
 | [Founder Competitors](skills/founder-competitors) | Map direct, indirect, and substitute competitors from public sources, analyze customer complaints with links, and identify the market positioning gap. | `MIT` | 5,664 | [`PASS`](skills/founder-competitors/AUDIT.md) (2026-12-02) |
 | [Founder Consumer](skills/founder-consumer) | Simulate a 20-to-100 buyer agent panel across customer segments and behaviours to surface objections, buy rates, and willingness-to-pay ranges. | `MIT` | 5,664 | [`PASS`](skills/founder-consumer/AUDIT.md) (2026-12-02) |
 | [Founder Launch](skills/founder-launch) | Build a dated go-to-market launch plan starting with a low-cost validation test, weekly countdown, launch-day run sheet, and 30-day review. | `MIT` | 5,664 | [`PASS`](skills/founder-launch/AUDIT.md) (2026-12-02) |
@@ -963,7 +977,7 @@ _Market gap analysis, customer demand validation, offer design, and go-to-market
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-business-strategy-ops"></a>
-#### brie Business Strategy & Operations (3)
+#### 💼 Business Strategy & Operations (3)
 
 _Business planning, day-one operations, SOPs, supplier sourcing, pricing strategy, and unit-economics synthesis._
 
@@ -976,7 +990,7 @@ _Business planning, day-one operations, SOPs, supplier sourcing, pricing strateg
 [↑ Back to Agent Skills Index](#catalog-skills)
 
 <a id="skills-agent-memory-context"></a>
-#### brai Agent Memory & Knowledge Graph (1)
+#### 🧠 Agent Memory & Knowledge Graph (1)
 
 _Persistent AI assistant memory, knowledge graphs, entity-relation stores, and cross-session context retention tools._
 
@@ -1016,35 +1030,35 @@ _Full-book and long-document translation pipelines (PDF/EPUB/DOCX/Markdown) with
 New entries automatically appear under their sub-category once audited. Missing a domain? Add a fine-grained category in `catalog/categories.json` or [recommend one via Issue](https://github.com/IteraCompute/agent-skills-mcp/issues/new?template=recommend-skill-mcp.yml).
 
 - 🎙️ **Audio, Speech & Music** (`audio-speech-music`) — Speech-to-text transcription, TTS synthesis, podcast editing, and audio processing.
-- fold **Local Filesystem Operations** (`local-filesystem-ops`) — Sandboxed local filesystem reading, writing, editing, directory traversal, and path-confined file management tools.
-- Cloc **Time & Timezone Utilities** (`time-timezone-utilities`) — Current time lookup, calendar/date calculation, and IANA timezone conversion utilities.
-- bina **Reverse Engineering & Binary Analysis** (`reverse-engineering`) — Binary disassembly, decompilation, firmware analysis, debugging, and reverse-engineering workflows for native executables.
-- cpu **EDA & PCB Design** (`eda-pcb-design`) — Electronic design automation (EDA), schematic capture, PCB layout, routing, DRC/ERC verification, and hardware CAD workflows.
-- scal **Legal Research & Statutory Law** (`legal-research-law`) — Statutory lookup, case-law precedent search, regulatory compliance research, and legal citation verification.
-- trai **Travel & Transportation** (`travel-transportation`) — Flight, rail, transit schedules, ticket availability, route planning, and travel booking lookups.
-- Game **Game Development & 3D Engines** (`game-development`) — Game engine integrations, scene and asset automation, shader/material pipelines, and interactive 3D runtime tooling.
-- calc **Scientific & Engineering Computing** (`scientific-engineering-computing`) — Scientific computing, numerical simulation, MATLAB/Simulink automation, and engineering computation tools.
-- land **Government & Public Open Data** (`government-public-data`) — Government open data, legislation, public transparency, census, civic statistics, and public-sector APIs.
-- spar **Multimodal Media Generation** (`multimodal-media-generation`) — AI servers and workflows combining speech synthesis, voice cloning, image generation, and video creation.
-- home **Smart Home, IoT & Network Hardware** (`smart-home-iot`) — Smart home automation, IoT device hubs, physical security controllers, and local network hardware management.
-- glob **OSINT & Global Intelligence** (`osint-global-intelligence`) — Open-source intelligence (OSINT), geopolitical risk monitoring, defense/aviation/maritime tracking, disaster alerts, and multi-domain situational awareness.
-- Pane **CMS & Website Builders** (`cms-website-management`) — WordPress, Elementor, headless CMS, visual page builders, and website content, plugin, and theme administration.
-- Draf **3D Modeling & CAD** (`3d-modeling-cad`) — 2D/3D computer-aided design (CAD), parametric modeling, AutoCAD/GstarCAD/ZWCAD automation, and technical drawing workflows.
-- Brie **CRM & Sales Operations** (`crm-sales-ops`) — Customer relationship management (CRM), sales pipelines, leads, contacts, accounts, invoicing, and outbound campaign operations.
-- hear **Health, Fitness & Biometrics** (`health-fitness-tracking`) — Personal health metrics, Apple Health/wearable exports, sleep, workout, nutrition, and biometric analytics tools.
-- shie **SecOps & Threat Intelligence** (`secops-threat-intelligence`) — Security operations centers (SIEM/SOAR), cloud security posture management, alert triage, and cyber threat intelligence integrations.
-- work **Workflow Automation & iPaaS** (`workflow-automation`) — No-code and low-code workflow automation platforms, iPaaS connectors, triggers, and automated task pipelines.
-- code **Code Search & Intelligence** (`code-search-intelligence`) — Semantic code search, AST structural code querying, symbol dependency graphs, and codebase intelligence tools for developers and AI agents.
-- map- **Maps & Geospatial** (`maps-geospatial`) — Geocoding, place search, routing, elevation, timezone, air quality, and geospatial location services.
-- cpu **Industrial Automation & PLC** (`industrial-automation-plc`) — Industrial automation, PLC/SCADA programming, HMI engineering, and fieldbus/OPC UA control tools such as Siemens TIA Portal.
-- rece **Accounting & Bookkeeping** (`accounting-bookkeeping`) — Accounting, bookkeeping, invoicing, expense tracking, general ledger, and financial reporting integrations.
-- wall **Personal Finance & Budgeting** (`personal-finance-budgeting`) — Personal banking, household budgeting, expense tracking, net worth, and personal wealth management tools.
-- smar **SMS & Phone Verification** (`sms-phone-verification`) — Virtual phone number rental, SMS OTP verification code retrieval, and two-factor authentication utilities.
-- moni **Desktop & GUI Automation** (`desktop-gui-automation`) — OS-level computer use, screen capture, accessibility tree inspection, OCR, and mouse/keyboard GUI automation across desktop applications.
-- code **IDE & Code Editor Integration** (`ide-code-editor`) — IDE extensions and code editor integrations exposing workspace diagnostics, AST/LSP symbols, refactoring, and editor automation.
-- bloc **Blockchain & Web3** (`blockchain-web3`) — EVM and multi-chain RPC querying, smart contract ABI interaction, token/NFT transfers, and on-chain wallet operations.
-- flas **API Integration & Testing** (`api-integration-testing`) — API collection management, OpenAPI/REST/GraphQL request execution, contract validation, and automated API integration testing.
-- key- **Secrets & Password Management** (`secrets-password-management`) — Password managers, encrypted vaults, secrets lifecycle management, TOTP/credential retrieval, and organization access administration.
+- 📁 **Local Filesystem Operations** (`local-filesystem-ops`) — Sandboxed local filesystem reading, writing, editing, directory traversal, and path-confined file management tools.
+- 🕒 **Time & Timezone Utilities** (`time-timezone-utilities`) — Current time lookup, calendar/date calculation, and IANA timezone conversion utilities.
+- 🔬 **Reverse Engineering & Binary Analysis** (`reverse-engineering`) — Binary disassembly, decompilation, firmware analysis, debugging, and reverse-engineering workflows for native executables.
+- 🎛️ **EDA & PCB Design** (`eda-pcb-design`) — Electronic design automation (EDA), schematic capture, PCB layout, routing, DRC/ERC verification, and hardware CAD workflows.
+- ⚖️ **Legal Research & Statutory Law** (`legal-research-law`) — Statutory lookup, case-law precedent search, regulatory compliance research, and legal citation verification.
+- 🚄 **Travel & Transportation** (`travel-transportation`) — Flight, rail, transit schedules, ticket availability, route planning, and travel booking lookups.
+- 🎮 **Game Development & 3D Engines** (`game-development`) — Game engine integrations, scene and asset automation, shader/material pipelines, and interactive 3D runtime tooling.
+- 🧮 **Scientific & Engineering Computing** (`scientific-engineering-computing`) — Scientific computing, numerical simulation, MATLAB/Simulink automation, and engineering computation tools.
+- 🏛️ **Government & Public Open Data** (`government-public-data`) — Government open data, legislation, public transparency, census, civic statistics, and public-sector APIs.
+- 🎞️ **Multimodal Media Generation** (`multimodal-media-generation`) — AI servers and workflows combining speech synthesis, voice cloning, image generation, and video creation.
+- 🏠 **Smart Home, IoT & Network Hardware** (`smart-home-iot`) — Smart home automation, IoT device hubs, physical security controllers, and local network hardware management.
+- 🛰️ **OSINT & Global Intelligence** (`osint-global-intelligence`) — Open-source intelligence (OSINT), geopolitical risk monitoring, defense/aviation/maritime tracking, disaster alerts, and multi-domain situational awareness.
+- 🧱 **CMS & Website Builders** (`cms-website-management`) — WordPress, Elementor, headless CMS, visual page builders, and website content, plugin, and theme administration.
+- 📏 **3D Modeling & CAD** (`3d-modeling-cad`) — 2D/3D computer-aided design (CAD), parametric modeling, AutoCAD/GstarCAD/ZWCAD automation, and technical drawing workflows.
+- 🤝 **CRM & Sales Operations** (`crm-sales-ops`) — Customer relationship management (CRM), sales pipelines, leads, contacts, accounts, invoicing, and outbound campaign operations.
+- ❤️ **Health, Fitness & Biometrics** (`health-fitness-tracking`) — Personal health metrics, Apple Health/wearable exports, sleep, workout, nutrition, and biometric analytics tools.
+- 🚨 **SecOps & Threat Intelligence** (`secops-threat-intelligence`) — Security operations centers (SIEM/SOAR), cloud security posture management, alert triage, and cyber threat intelligence integrations.
+- 🔗 **Workflow Automation & iPaaS** (`workflow-automation`) — No-code and low-code workflow automation platforms, iPaaS connectors, triggers, and automated task pipelines.
+- 🔦 **Code Search & Intelligence** (`code-search-intelligence`) — Semantic code search, AST structural code querying, symbol dependency graphs, and codebase intelligence tools for developers and AI agents.
+- 🗺️ **Maps & Geospatial** (`maps-geospatial`) — Geocoding, place search, routing, elevation, timezone, air quality, and geospatial location services.
+- 🏭 **Industrial Automation & PLC** (`industrial-automation-plc`) — Industrial automation, PLC/SCADA programming, HMI engineering, and fieldbus/OPC UA control tools such as Siemens TIA Portal.
+- 🧾 **Accounting & Bookkeeping** (`accounting-bookkeeping`) — Accounting, bookkeeping, invoicing, expense tracking, general ledger, and financial reporting integrations.
+- 💰 **Personal Finance & Budgeting** (`personal-finance-budgeting`) — Personal banking, household budgeting, expense tracking, net worth, and personal wealth management tools.
+- 📲 **SMS & Phone Verification** (`sms-phone-verification`) — Virtual phone number rental, SMS OTP verification code retrieval, and two-factor authentication utilities.
+- 🖱️ **Desktop & GUI Automation** (`desktop-gui-automation`) — OS-level computer use, screen capture, accessibility tree inspection, OCR, and mouse/keyboard GUI automation across desktop applications.
+- 💻 **IDE & Code Editor Integration** (`ide-code-editor`) — IDE extensions and code editor integrations exposing workspace diagnostics, AST/LSP symbols, refactoring, and editor automation.
+- ⛓️ **Blockchain & Web3** (`blockchain-web3`) — EVM and multi-chain RPC querying, smart contract ABI interaction, token/NFT transfers, and on-chain wallet operations.
+- 🧪 **API Integration & Testing** (`api-integration-testing`) — API collection management, OpenAPI/REST/GraphQL request execution, contract validation, and automated API integration testing.
+- 🔑 **Secrets & Password Management** (`secrets-password-management`) — Password managers, encrypted vaults, secrets lifecycle management, TOTP/credential retrieval, and organization access administration.
 - 📖 **Library Docs & Code Context** (`library-docs-context`) — Version-specific library documentation lookup, API references, upgrade guides, and framework source context for coding agents.
 - 📅 **Project Scheduling & Gantt Roadmaps** (`project-scheduling-roadmaps`) — Gantt timelines, Critical Path Method (CPM) analysis, schedule health auditing (DCMA-14), dependency cascading, and project roadmap management.
 - 👁️ **Video Analysis & Perception** (`video-analysis-perception`) — Video frame extraction, scene/silence analysis, YouTube subtitle parsing, and multimodal audio-visual comprehension for AI agents.
@@ -1063,7 +1077,7 @@ High-rated MCP servers are shallow-cloned at a pinned upstream commit/version, a
 <!-- CATALOG:MCPS:START -->
 **Sub-Categories (click to jump):**
 
-[🔎 Web Search & Scraping (`21`)](#mcps-web-search-scraping) · [📚 Knowledge Base & Collaboration (`17`)](#mcps-knowledge-base-notes) · [🗄️ Databases & Storage (`17`)](#mcps-database-storage) · [☁️ DevOps & Cloud Infrastructure (`15`)](#mcps-devops-cloud-infra) · [📈 Finance & Market Research (`11`)](#mcps-finance-research-quant) · [bina Reverse Engineering & Binary Analysis (`10`)](#mcps-reverse-engineering) · [🌐 Browser Automation (`9`)](#mcps-browser-automation) · [work Agent Workflow & Orchestration (`9`)](#mcps-agent-workflow-orchestration) · [🎨 Frontend & UI Engineering (`8`)](#mcps-frontend-ui-design) · [🌿 Git & Project Management (`8`)](#mcps-git-project-management) · [brai Agent Memory & Knowledge Graph (`8`)](#mcps-agent-memory-context) · [plug MCP Server Development (`7`)](#mcps-mcp-server-development) · [smar Mobile App Development (`7`)](#mcps-mobile-app-development) · [Game Game Development & 3D Engines (`7`)](#mcps-game-development) · [🎬 Video Creation & Editing (`6`)](#mcps-video-creation) · [🖼️ Image Generation & Visual Assets (`6`)](#mcps-image-generation-design) · [📝 Documents, Office & Publishing (`5`)](#mcps-document-writing-publishing) · [moni Desktop & GUI Automation (`5`)](#mcps-desktop-gui-automation) · [📊 Data Analysis & Visualization (`4`)](#mcps-data-analysis-visualization) · [🛡️ Security & Compliance Audit (`4`)](#mcps-security-compliance-audit) · [book Academic Research & Papers (`4`)](#mcps-academic-research-papers) · [shar Social Media & Content Distribution (`4`)](#mcps-social-media-marketing) · [Draf 3D Modeling & CAD (`4`)](#mcps-3d-modeling-cad) · [🏗️ Architecture & Planning (`3`)](#mcps-architecture-planning) · [shie Penetration Testing & Red Teaming (`3`)](#mcps-penetration-testing) · [📣 Digital Marketing & Paid Ads (`3`)](#mcps-digital-marketing-ads) · [fold Local Filesystem Operations (`3`)](#mcps-local-filesystem-ops) · [trai Travel & Transportation (`3`)](#mcps-travel-transportation) · [home Smart Home, IoT & Network Hardware (`3`)](#mcps-smart-home-iot) · [🐛 Debugging & Testing (`2`)](#mcps-debugging-testing) · [🎙️ Audio, Speech & Music (`2`)](#mcps-audio-speech-music) · [🎓 Education & Learning Guides (`2`)](#mcps-education-learning-guides) · [acti Monitoring & Observability (`2`)](#mcps-monitoring-observability) · [serv Backend & API Development (`2`)](#mcps-backend-api-development) · [hard OS & System Utilities (`2`)](#mcps-os-system-utilities) · [Sear SEO & Growth Marketing (`2`)](#mcps-seo-growth-marketing) · [cpu EDA & PCB Design (`2`)](#mcps-eda-pcb-design) · [scal Legal Research & Statutory Law (`2`)](#mcps-legal-research-law) · [land Government & Public Open Data (`2`)](#mcps-government-public-data) · [spar Multimodal Media Generation (`2`)](#mcps-multimodal-media-generation) · [glob OSINT & Global Intelligence (`2`)](#mcps-osint-global-intelligence) · [Brie CRM & Sales Operations (`2`)](#mcps-crm-sales-ops) · [code Code Search & Intelligence (`2`)](#mcps-code-search-intelligence) · [rece Accounting & Bookkeeping (`2`)](#mcps-accounting-bookkeeping) · [code IDE & Code Editor Integration (`2`)](#mcps-ide-code-editor) · [🔍 Code Review & Refactoring (`1`)](#mcps-code-review-refactoring) · [🤖 AI/ML & Model Operations (`1`)](#mcps-ai-ml-model-ops) · [🧐 Critical Thinking & Verification (`1`)](#mcps-critical-thinking-verification) · [cred Payments & E-Commerce (`1`)](#mcps-payment-ecommerce) · [tren Marketing & Growth (`1`)](#mcps-marketing-growth) · [chec Personal Productivity & Focus (`1`)](#mcps-personal-productivity) · [cpu Systems Programming (`1`)](#mcps-systems-programming) · [rock Startup & Business Validation (`1`)](#mcps-startup-business-validation) · [Cloc Time & Timezone Utilities (`1`)](#mcps-time-timezone-utilities) · [calc Scientific & Engineering Computing (`1`)](#mcps-scientific-engineering-computing) · [Pane CMS & Website Builders (`1`)](#mcps-cms-website-management) · [hear Health, Fitness & Biometrics (`1`)](#mcps-health-fitness-tracking) · [shie SecOps & Threat Intelligence (`1`)](#mcps-secops-threat-intelligence) · [map- Maps & Geospatial (`1`)](#mcps-maps-geospatial) · [cpu Industrial Automation & PLC (`1`)](#mcps-industrial-automation-plc) · [wall Personal Finance & Budgeting (`1`)](#mcps-personal-finance-budgeting) · [smar SMS & Phone Verification (`1`)](#mcps-sms-phone-verification) · [bloc Blockchain & Web3 (`1`)](#mcps-blockchain-web3) · [flas API Integration & Testing (`1`)](#mcps-api-integration-testing) · [📖 Library Docs & Code Context (`1`)](#mcps-library-docs-context) · [📐 Technical Diagramming & Visuals (`1`)](#mcps-diagramming-technical-visuals) · [📅 Project Scheduling & Gantt Roadmaps (`1`)](#mcps-project-scheduling-roadmaps) · [👁️ Video Analysis & Perception (`1`)](#mcps-video-analysis-perception) · [🧊 3D Graphics, DCC & Rendering (`1`)](#mcps-3d-graphics-rendering)
+[🔎 Web Search & Scraping (`21`)](#mcps-web-search-scraping) · [📚 Knowledge Base & Collaboration (`17`)](#mcps-knowledge-base-notes) · [🗄️ Databases & Storage (`17`)](#mcps-database-storage) · [☁️ DevOps & Cloud Infrastructure (`15`)](#mcps-devops-cloud-infra) · [📈 Finance & Market Research (`11`)](#mcps-finance-research-quant) · [🔬 Reverse Engineering & Binary Analysis (`10`)](#mcps-reverse-engineering) · [🌐 Browser Automation (`9`)](#mcps-browser-automation) · [🔁 Agent Workflow & Orchestration (`9`)](#mcps-agent-workflow-orchestration) · [🎨 Frontend & UI Engineering (`8`)](#mcps-frontend-ui-design) · [🌿 Git & Project Management (`8`)](#mcps-git-project-management) · [🧠 Agent Memory & Knowledge Graph (`8`)](#mcps-agent-memory-context) · [🔌 MCP Server Development (`7`)](#mcps-mcp-server-development) · [📱 Mobile App Development (`7`)](#mcps-mobile-app-development) · [🎮 Game Development & 3D Engines (`7`)](#mcps-game-development) · [🎬 Video Creation & Editing (`6`)](#mcps-video-creation) · [🖼️ Image Generation & Visual Assets (`6`)](#mcps-image-generation-design) · [📝 Documents, Office & Publishing (`5`)](#mcps-document-writing-publishing) · [🖱️ Desktop & GUI Automation (`5`)](#mcps-desktop-gui-automation) · [📊 Data Analysis & Visualization (`4`)](#mcps-data-analysis-visualization) · [🛡️ Security & Compliance Audit (`4`)](#mcps-security-compliance-audit) · [📑 Academic Research & Papers (`4`)](#mcps-academic-research-papers) · [📢 Social Media & Content Distribution (`4`)](#mcps-social-media-marketing) · [📏 3D Modeling & CAD (`4`)](#mcps-3d-modeling-cad) · [🏗️ Architecture & Planning (`3`)](#mcps-architecture-planning) · [⚔️ Penetration Testing & Red Teaming (`3`)](#mcps-penetration-testing) · [📣 Digital Marketing & Paid Ads (`3`)](#mcps-digital-marketing-ads) · [📁 Local Filesystem Operations (`3`)](#mcps-local-filesystem-ops) · [🚄 Travel & Transportation (`3`)](#mcps-travel-transportation) · [🏠 Smart Home, IoT & Network Hardware (`3`)](#mcps-smart-home-iot) · [🐛 Debugging & Testing (`2`)](#mcps-debugging-testing) · [🎙️ Audio, Speech & Music (`2`)](#mcps-audio-speech-music) · [🎓 Education & Learning Guides (`2`)](#mcps-education-learning-guides) · [📡 Monitoring & Observability (`2`)](#mcps-monitoring-observability) · [🧭 SEO, AI Search & ASO (`2`)](#mcps-seo-search-marketing) · [⚙️ Backend & API Development (`2`)](#mcps-backend-api-development) · [🖥️ OS & System Utilities (`2`)](#mcps-os-system-utilities) · [🎛️ EDA & PCB Design (`2`)](#mcps-eda-pcb-design) · [⚖️ Legal Research & Statutory Law (`2`)](#mcps-legal-research-law) · [🏛️ Government & Public Open Data (`2`)](#mcps-government-public-data) · [🎞️ Multimodal Media Generation (`2`)](#mcps-multimodal-media-generation) · [🛰️ OSINT & Global Intelligence (`2`)](#mcps-osint-global-intelligence) · [🤝 CRM & Sales Operations (`2`)](#mcps-crm-sales-ops) · [🔦 Code Search & Intelligence (`2`)](#mcps-code-search-intelligence) · [🧾 Accounting & Bookkeeping (`2`)](#mcps-accounting-bookkeeping) · [💻 IDE & Code Editor Integration (`2`)](#mcps-ide-code-editor) · [🔍 Code Review & Refactoring (`1`)](#mcps-code-review-refactoring) · [🤖 AI/ML & Model Operations (`1`)](#mcps-ai-ml-model-ops) · [🧐 Critical Thinking & Verification (`1`)](#mcps-critical-thinking-verification) · [💳 Payments & E-Commerce (`1`)](#mcps-payment-ecommerce) · [🚀 Marketing & Growth (`1`)](#mcps-marketing-growth) · [✅ Personal Productivity & Focus (`1`)](#mcps-personal-productivity) · [⚡ Systems Programming (`1`)](#mcps-systems-programming) · [💡 Startup Strategy & Validation (`1`)](#mcps-startup-business-validation) · [🕒 Time & Timezone Utilities (`1`)](#mcps-time-timezone-utilities) · [🧮 Scientific & Engineering Computing (`1`)](#mcps-scientific-engineering-computing) · [🧱 CMS & Website Builders (`1`)](#mcps-cms-website-management) · [❤️ Health, Fitness & Biometrics (`1`)](#mcps-health-fitness-tracking) · [🚨 SecOps & Threat Intelligence (`1`)](#mcps-secops-threat-intelligence) · [🗺️ Maps & Geospatial (`1`)](#mcps-maps-geospatial) · [🏭 Industrial Automation & PLC (`1`)](#mcps-industrial-automation-plc) · [💰 Personal Finance & Budgeting (`1`)](#mcps-personal-finance-budgeting) · [📲 SMS & Phone Verification (`1`)](#mcps-sms-phone-verification) · [⛓️ Blockchain & Web3 (`1`)](#mcps-blockchain-web3) · [🧪 API Integration & Testing (`1`)](#mcps-api-integration-testing) · [📖 Library Docs & Code Context (`1`)](#mcps-library-docs-context) · [📐 Technical Diagramming & Visuals (`1`)](#mcps-diagramming-technical-visuals) · [📅 Project Scheduling & Gantt Roadmaps (`1`)](#mcps-project-scheduling-roadmaps) · [👁️ Video Analysis & Perception (`1`)](#mcps-video-analysis-perception) · [🧊 3D Graphics, DCC & Rendering (`1`)](#mcps-3d-graphics-rendering)
 
 <a id="mcps-architecture-planning"></a>
 #### 🏗️ Architecture & Planning (3)
@@ -1386,7 +1400,7 @@ _Financial statements, valuation modeling, market data feeds, and investment res
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-agent-workflow-orchestration"></a>
-#### work Agent Workflow & Orchestration (9)
+#### 🔁 Agent Workflow & Orchestration (9)
 
 _Skill-routing protocols, multi-harness tool mappings, and agent execution orchestration._
 
@@ -1428,7 +1442,7 @@ _Fact-checking prompts, assumption probing, reasoning audits, and AI output disc
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-mcp-server-development"></a>
-#### plug MCP Server Development (7)
+#### 🔌 MCP Server Development (7)
 
 _Design, SDK implementation, schema validation, and evaluation harnesses for Model Context Protocol (MCP) servers._
 
@@ -1445,7 +1459,7 @@ _Design, SDK implementation, schema validation, and evaluation harnesses for Mod
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-mobile-app-development"></a>
-#### smar Mobile App Development (7)
+#### 📱 Mobile App Development (7)
 
 _iOS, Android, React Native, Expo, and cross-platform mobile application engineering and performance._
 
@@ -1462,7 +1476,7 @@ _iOS, Android, React Native, Expo, and cross-platform mobile application enginee
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-academic-research-papers"></a>
-#### book Academic Research & Papers (4)
+#### 📑 Academic Research & Papers (4)
 
 _Academic paper lookup, arXiv/PDF/Markdown reading, citation metadata, and research literature workflows._
 
@@ -1476,7 +1490,7 @@ _Academic paper lookup, arXiv/PDF/Markdown reading, citation metadata, and resea
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-monitoring-observability"></a>
-#### acti Monitoring & Observability (2)
+#### 📡 Monitoring & Observability (2)
 
 _Application performance monitoring, telemetry instrumentation, metrics querying, error tracking, and distributed tracing._
 
@@ -1488,7 +1502,7 @@ _Application performance monitoring, telemetry instrumentation, metrics querying
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-payment-ecommerce"></a>
-#### cred Payments & E-Commerce (1)
+#### 💳 Payments & E-Commerce (1)
 
 _Payment processing, billing, checkout, marketplace payouts, KYC onboarding, and e-commerce revenue workflows._
 
@@ -1498,10 +1512,22 @@ _Payment processing, billing, checkout, marketplace payouts, KYC onboarding, and
 
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
-<a id="mcps-marketing-growth"></a>
-#### tren Marketing & Growth (1)
+<a id="mcps-seo-search-marketing"></a>
+#### 🧭 SEO, AI Search & ASO (2)
 
-_B2B outbound outreach, community-led growth, competitive intelligence, SEO, copywriting, and growth marketing workflows._
+_Technical SEO audits, keyword research, rank tracking, Search Console analytics, AI answer visibility (AEO/GEO), and App Store optimization._
+
+| Name | Summary | License | Stars | Audit |
+| --- | --- | --- | ---: | --- |
+| [Google Search Console MCP Server](mcps/mcp-gsc) | MCP server connecting Google Search Console to AI assistants for search analytics, URL inspection, sitemap management, and SEO insights. | `MIT` | 2,320 | [`PASS`](mcps/mcp-gsc/AUDIT.md) (2026-12-02) |
+| [SEOMonster MCP Server](mcps/seo-monster-mcp) | Local, user-credential-driven SEO MCP server with 70 tools across Google Search Console, GA4, PageSpeed Insights, CrUX, Cloudflare, IndexNow, and AI citation tracking. | `MIT` | 480 | [`PASS`](mcps/seo-monster-mcp/AUDIT.md) (2026-12-02) |
+
+[↑ Back to MCP Servers Index](#catalog-mcps)
+
+<a id="mcps-marketing-growth"></a>
+#### 🚀 Marketing & Growth (1)
+
+_Brand identity, positioning, B2B outbound, community-led growth, competitive intelligence, copywriting, and customer acquisition workflows._
 
 | Name | Summary | License | Stars | Audit |
 | --- | --- | --- | ---: | --- |
@@ -1510,7 +1536,7 @@ _B2B outbound outreach, community-led growth, competitive intelligence, SEO, cop
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-personal-productivity"></a>
-#### chec Personal Productivity & Focus (1)
+#### ✅ Personal Productivity & Focus (1)
 
 _Cognitive accessibility, ADHD-friendly formatting, focus workflows, and personal task execution habits._
 
@@ -1521,7 +1547,7 @@ _Cognitive accessibility, ADHD-friendly formatting, focus workflows, and persona
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-backend-api-development"></a>
-#### serv Backend & API Development (2)
+#### ⚙️ Backend & API Development (2)
 
 _Backend service scaffolding, REST/GraphQL API design, routing, validation, and server-side framework patterns._
 
@@ -1533,7 +1559,7 @@ _Backend service scaffolding, REST/GraphQL API design, routing, validation, and 
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-os-system-utilities"></a>
-#### hard OS & System Utilities (2)
+#### 🖥️ OS & System Utilities (2)
 
 _Local operating system diagnostics, disk storage analysis, cache cleanup, and desktop maintenance tools._
 
@@ -1545,7 +1571,7 @@ _Local operating system diagnostics, disk storage analysis, cache cleanup, and d
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-social-media-marketing"></a>
-#### shar Social Media & Content Distribution (4)
+#### 📢 Social Media & Content Distribution (4)
 
 _Social platform account management, video/article publishing, scheduling, and creator distribution workflows._
 
@@ -1559,7 +1585,7 @@ _Social platform account management, video/article publishing, scheduling, and c
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-systems-programming"></a>
-#### cpu Systems Programming (1)
+#### ⚡ Systems Programming (1)
 
 _Low-level systems programming, modern C/C++ or native code, memory management, SIMD, concurrency, and native build tooling._
 
@@ -1570,7 +1596,7 @@ _Low-level systems programming, modern C/C++ or native code, memory management, 
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-penetration-testing"></a>
-#### shie Penetration Testing & Red Teaming (3)
+#### ⚔️ Penetration Testing & Red Teaming (3)
 
 _Authorized penetration testing, red-team methodologies, offensive security tooling guides, and adversary simulation._
 
@@ -1579,18 +1605,6 @@ _Authorized penetration testing, red-team methodologies, offensive security tool
 | [HexStrike AI MCP](mcps/hexstrike-ai-mcp) | FastMCP cybersecurity automation server bridging AI agents to 150+ local pentesting, recon, web, cloud, and CTF security tools. | `MIT` | 14,084 | [`PASS_WITH_NOTES`](mcps/hexstrike-ai-mcp/AUDIT.md) (2026-12-02) |
 | [MCP Kali Server](mcps/mcp-kali-server) | FastMCP bridge connecting AI agents to a Kali Linux Flask API server for authorized penetration testing and CTF tool execution. | `MIT` | 889 | [`PASS_WITH_NOTES`](mcps/mcp-kali-server/AUDIT.md) (2026-12-02) |
 | [BurpMCP-Ultra](mcps/burpmcp-ultra) | Native Kotlin MCP server extension for Burp Suite Pro exposing 149+ authorized web pentesting, fuzzing, and OOB tools. | `MIT` | 322 | [`PASS_WITH_NOTES`](mcps/burpmcp-ultra/AUDIT.md) (2026-12-02) |
-
-[↑ Back to MCP Servers Index](#catalog-mcps)
-
-<a id="mcps-seo-growth-marketing"></a>
-#### Sear SEO & Growth Marketing (2)
-
-_Keyword research, rank tracking, technical SEO audits, Search Console analytics, and paid-vs-organic search optimization._
-
-| Name | Summary | License | Stars | Audit |
-| --- | --- | --- | ---: | --- |
-| [Google Search Console MCP Server](mcps/mcp-gsc) | MCP server connecting Google Search Console to AI assistants for search analytics, URL inspection, sitemap management, and SEO insights. | `MIT` | 2,320 | [`PASS`](mcps/mcp-gsc/AUDIT.md) (2026-12-02) |
-| [SEOMonster MCP Server](mcps/seo-monster-mcp) | Local, user-credential-driven SEO MCP server with 70 tools across Google Search Console, GA4, PageSpeed Insights, CrUX, Cloudflare, IndexNow, and AI citation tracking. | `MIT` | 480 | [`PASS`](mcps/seo-monster-mcp/AUDIT.md) (2026-12-02) |
 
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
@@ -1608,9 +1622,9 @@ _Paid advertising audits, campaign structure reviews, ad copy generation, and ex
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-startup-business-validation"></a>
-#### rock Startup & Business Validation (1)
+#### 💡 Startup Strategy & Validation (1)
 
-_Market gap analysis, customer demand validation, offer design, and go-to-market launch planning._
+_Startup idea stress-testing, market gap analysis, demand validation, positioning, pricing, and go-to-market planning._
 
 | Name | Summary | License | Stars | Audit |
 | --- | --- | --- | ---: | --- |
@@ -1619,7 +1633,7 @@ _Market gap analysis, customer demand validation, offer design, and go-to-market
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-local-filesystem-ops"></a>
-#### fold Local Filesystem Operations (3)
+#### 📁 Local Filesystem Operations (3)
 
 _Sandboxed local filesystem reading, writing, editing, directory traversal, and path-confined file management tools._
 
@@ -1632,7 +1646,7 @@ _Sandboxed local filesystem reading, writing, editing, directory traversal, and 
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-agent-memory-context"></a>
-#### brai Agent Memory & Knowledge Graph (8)
+#### 🧠 Agent Memory & Knowledge Graph (8)
 
 _Persistent AI assistant memory, knowledge graphs, entity-relation stores, and cross-session context retention tools._
 
@@ -1650,7 +1664,7 @@ _Persistent AI assistant memory, knowledge graphs, entity-relation stores, and c
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-time-timezone-utilities"></a>
-#### Cloc Time & Timezone Utilities (1)
+#### 🕒 Time & Timezone Utilities (1)
 
 _Current time lookup, calendar/date calculation, and IANA timezone conversion utilities._
 
@@ -1661,7 +1675,7 @@ _Current time lookup, calendar/date calculation, and IANA timezone conversion ut
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-reverse-engineering"></a>
-#### bina Reverse Engineering & Binary Analysis (10)
+#### 🔬 Reverse Engineering & Binary Analysis (10)
 
 _Binary disassembly, decompilation, firmware analysis, debugging, and reverse-engineering workflows for native executables._
 
@@ -1681,7 +1695,7 @@ _Binary disassembly, decompilation, firmware analysis, debugging, and reverse-en
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-eda-pcb-design"></a>
-#### cpu EDA & PCB Design (2)
+#### 🎛️ EDA & PCB Design (2)
 
 _Electronic design automation (EDA), schematic capture, PCB layout, routing, DRC/ERC verification, and hardware CAD workflows._
 
@@ -1693,7 +1707,7 @@ _Electronic design automation (EDA), schematic capture, PCB layout, routing, DRC
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-legal-research-law"></a>
-#### scal Legal Research & Statutory Law (2)
+#### ⚖️ Legal Research & Statutory Law (2)
 
 _Statutory lookup, case-law precedent search, regulatory compliance research, and legal citation verification._
 
@@ -1705,7 +1719,7 @@ _Statutory lookup, case-law precedent search, regulatory compliance research, an
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-travel-transportation"></a>
-#### trai Travel & Transportation (3)
+#### 🚄 Travel & Transportation (3)
 
 _Flight, rail, transit schedules, ticket availability, route planning, and travel booking lookups._
 
@@ -1718,7 +1732,7 @@ _Flight, rail, transit schedules, ticket availability, route planning, and trave
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-game-development"></a>
-#### Game Game Development & 3D Engines (7)
+#### 🎮 Game Development & 3D Engines (7)
 
 _Game engine integrations, scene and asset automation, shader/material pipelines, and interactive 3D runtime tooling._
 
@@ -1735,7 +1749,7 @@ _Game engine integrations, scene and asset automation, shader/material pipelines
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-scientific-engineering-computing"></a>
-#### calc Scientific & Engineering Computing (1)
+#### 🧮 Scientific & Engineering Computing (1)
 
 _Scientific computing, numerical simulation, MATLAB/Simulink automation, and engineering computation tools._
 
@@ -1746,7 +1760,7 @@ _Scientific computing, numerical simulation, MATLAB/Simulink automation, and eng
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-government-public-data"></a>
-#### land Government & Public Open Data (2)
+#### 🏛️ Government & Public Open Data (2)
 
 _Government open data, legislation, public transparency, census, civic statistics, and public-sector APIs._
 
@@ -1758,7 +1772,7 @@ _Government open data, legislation, public transparency, census, civic statistic
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-multimodal-media-generation"></a>
-#### spar Multimodal Media Generation (2)
+#### 🎞️ Multimodal Media Generation (2)
 
 _AI servers and workflows combining speech synthesis, voice cloning, image generation, and video creation._
 
@@ -1770,7 +1784,7 @@ _AI servers and workflows combining speech synthesis, voice cloning, image gener
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-smart-home-iot"></a>
-#### home Smart Home, IoT & Network Hardware (3)
+#### 🏠 Smart Home, IoT & Network Hardware (3)
 
 _Smart home automation, IoT device hubs, physical security controllers, and local network hardware management._
 
@@ -1783,7 +1797,7 @@ _Smart home automation, IoT device hubs, physical security controllers, and loca
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-osint-global-intelligence"></a>
-#### glob OSINT & Global Intelligence (2)
+#### 🛰️ OSINT & Global Intelligence (2)
 
 _Open-source intelligence (OSINT), geopolitical risk monitoring, defense/aviation/maritime tracking, disaster alerts, and multi-domain situational awareness._
 
@@ -1795,7 +1809,7 @@ _Open-source intelligence (OSINT), geopolitical risk monitoring, defense/aviatio
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-cms-website-management"></a>
-#### Pane CMS & Website Builders (1)
+#### 🧱 CMS & Website Builders (1)
 
 _WordPress, Elementor, headless CMS, visual page builders, and website content, plugin, and theme administration._
 
@@ -1806,7 +1820,7 @@ _WordPress, Elementor, headless CMS, visual page builders, and website content, 
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-3d-modeling-cad"></a>
-#### Draf 3D Modeling & CAD (4)
+#### 📏 3D Modeling & CAD (4)
 
 _2D/3D computer-aided design (CAD), parametric modeling, AutoCAD/GstarCAD/ZWCAD automation, and technical drawing workflows._
 
@@ -1820,7 +1834,7 @@ _2D/3D computer-aided design (CAD), parametric modeling, AutoCAD/GstarCAD/ZWCAD 
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-crm-sales-ops"></a>
-#### Brie CRM & Sales Operations (2)
+#### 🤝 CRM & Sales Operations (2)
 
 _Customer relationship management (CRM), sales pipelines, leads, contacts, accounts, invoicing, and outbound campaign operations._
 
@@ -1832,7 +1846,7 @@ _Customer relationship management (CRM), sales pipelines, leads, contacts, accou
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-health-fitness-tracking"></a>
-#### hear Health, Fitness & Biometrics (1)
+#### ❤️ Health, Fitness & Biometrics (1)
 
 _Personal health metrics, Apple Health/wearable exports, sleep, workout, nutrition, and biometric analytics tools._
 
@@ -1843,7 +1857,7 @@ _Personal health metrics, Apple Health/wearable exports, sleep, workout, nutriti
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-secops-threat-intelligence"></a>
-#### shie SecOps & Threat Intelligence (1)
+#### 🚨 SecOps & Threat Intelligence (1)
 
 _Security operations centers (SIEM/SOAR), cloud security posture management, alert triage, and cyber threat intelligence integrations._
 
@@ -1854,7 +1868,7 @@ _Security operations centers (SIEM/SOAR), cloud security posture management, ale
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-code-search-intelligence"></a>
-#### code Code Search & Intelligence (2)
+#### 🔦 Code Search & Intelligence (2)
 
 _Semantic code search, AST structural code querying, symbol dependency graphs, and codebase intelligence tools for developers and AI agents._
 
@@ -1866,7 +1880,7 @@ _Semantic code search, AST structural code querying, symbol dependency graphs, a
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-maps-geospatial"></a>
-#### map- Maps & Geospatial (1)
+#### 🗺️ Maps & Geospatial (1)
 
 _Geocoding, place search, routing, elevation, timezone, air quality, and geospatial location services._
 
@@ -1877,7 +1891,7 @@ _Geocoding, place search, routing, elevation, timezone, air quality, and geospat
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-industrial-automation-plc"></a>
-#### cpu Industrial Automation & PLC (1)
+#### 🏭 Industrial Automation & PLC (1)
 
 _Industrial automation, PLC/SCADA programming, HMI engineering, and fieldbus/OPC UA control tools such as Siemens TIA Portal._
 
@@ -1888,7 +1902,7 @@ _Industrial automation, PLC/SCADA programming, HMI engineering, and fieldbus/OPC
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-accounting-bookkeeping"></a>
-#### rece Accounting & Bookkeeping (2)
+#### 🧾 Accounting & Bookkeeping (2)
 
 _Accounting, bookkeeping, invoicing, expense tracking, general ledger, and financial reporting integrations._
 
@@ -1900,7 +1914,7 @@ _Accounting, bookkeeping, invoicing, expense tracking, general ledger, and finan
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-personal-finance-budgeting"></a>
-#### wall Personal Finance & Budgeting (1)
+#### 💰 Personal Finance & Budgeting (1)
 
 _Personal banking, household budgeting, expense tracking, net worth, and personal wealth management tools._
 
@@ -1911,7 +1925,7 @@ _Personal banking, household budgeting, expense tracking, net worth, and persona
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-sms-phone-verification"></a>
-#### smar SMS & Phone Verification (1)
+#### 📲 SMS & Phone Verification (1)
 
 _Virtual phone number rental, SMS OTP verification code retrieval, and two-factor authentication utilities._
 
@@ -1922,7 +1936,7 @@ _Virtual phone number rental, SMS OTP verification code retrieval, and two-facto
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-desktop-gui-automation"></a>
-#### moni Desktop & GUI Automation (5)
+#### 🖱️ Desktop & GUI Automation (5)
 
 _OS-level computer use, screen capture, accessibility tree inspection, OCR, and mouse/keyboard GUI automation across desktop applications._
 
@@ -1937,7 +1951,7 @@ _OS-level computer use, screen capture, accessibility tree inspection, OCR, and 
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-ide-code-editor"></a>
-#### code IDE & Code Editor Integration (2)
+#### 💻 IDE & Code Editor Integration (2)
 
 _IDE extensions and code editor integrations exposing workspace diagnostics, AST/LSP symbols, refactoring, and editor automation._
 
@@ -1949,7 +1963,7 @@ _IDE extensions and code editor integrations exposing workspace diagnostics, AST
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-blockchain-web3"></a>
-#### bloc Blockchain & Web3 (1)
+#### ⛓️ Blockchain & Web3 (1)
 
 _EVM and multi-chain RPC querying, smart contract ABI interaction, token/NFT transfers, and on-chain wallet operations._
 
@@ -1960,7 +1974,7 @@ _EVM and multi-chain RPC querying, smart contract ABI interaction, token/NFT tra
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <a id="mcps-api-integration-testing"></a>
-#### flas API Integration & Testing (1)
+#### 🧪 API Integration & Testing (1)
 
 _API collection management, OpenAPI/REST/GraphQL request execution, contract validation, and automated API integration testing._
 
@@ -2026,27 +2040,22 @@ _Digital content creation (DCC) 3D modeling, Blender automation, PBR materials, 
 [↑ Back to MCP Servers Index](#catalog-mcps)
 
 <details>
-<summary>More registered fine-grained sub-categories ready for curation (18) — click to view or recommend</summary>
+<summary>More registered fine-grained sub-categories ready for curation (13) — click to view or recommend</summary>
 
 New entries automatically appear under their sub-category once audited. Missing a domain? Add a fine-grained category in `catalog/categories.json` or [recommend one via Issue](https://github.com/IteraCompute/agent-skills-mcp/issues/new?template=recommend-skill-mcp.yml).
 
 - 🧩 **Agent Skill Authoring** (`agent-skill-authoring`) — Authoring, structuring, discovery optimization, and behavioral testing of AI agent skills.
-- spar **Prompt Engineering & Evals** (`prompt-engineering-evals`) — Authoring, benchmarking, evaluation harnesses, and trigger/prompt optimization for AI agents and skills.
-- 🧭 **SEO, AI Search & ASO** (`seo-search-marketing`) — Search engine optimization, AI answer visibility (AEO/GEO), and App Store / Google Play listing optimization.
+- ✨ **Prompt Engineering & Evals** (`prompt-engineering-evals`) — Authoring, benchmarking, evaluation harnesses, and trigger/prompt optimization for AI agents and skills.
 - 📈 **Marketing & Product Analytics** (`marketing-analytics`) — Event tracking plans, GA4/GTM/PostHog instrumentation, UTM governance, and marketing attribution modeling.
-- comp **Product Management & Strategy** (`product-management`) — Product strategy, PRDs, OKRs, JTBD discovery, backlog specification, and product lifecycle execution.
-- term **CLI & Terminal Tooling** (`cli-terminal-tooling`) — CLI frameworks, terminal UI, argument parsing, shell completions, and command-line application development.
-- shie **Penetration Testing & Red Team** (`penetration-testing-red-team`) — Adversary emulation, penetration testing, red-team playbooks, and offensive security assessment methodologies.
-- rock **Product Positioning, Branding & Launch** (`product-marketing-launch`) — User feedback research, product positioning, naming and rebranding, pricing strategy, landing pages, and app store launch workflows.
-- grad **Career & Education Advising** (`career-education-advising`) — Academic major selection, college admissions, graduate planning, and pragmatic career decision advising.
-- book **Creative Writing & Fiction** (`creative-writing-fiction`) — Web novel and creative fiction writing, prose polishing, plot/character tracking, and narrative structure analysis.
+- 🎯 **Product Management & Strategy** (`product-management`) — Product strategy, PRDs, OKRs, JTBD discovery, backlog specification, and product lifecycle execution.
+- ⌨️ **CLI & Terminal Tooling** (`cli-terminal-tooling`) — CLI frameworks, terminal UI, argument parsing, shell completions, and command-line application development.
+- 🏷️ **Product Positioning, Branding & Launch** (`product-marketing-launch`) — User feedback research, product positioning, naming and rebranding, pricing strategy, landing pages, and app store launch workflows.
+- 🎒 **Career & Education Advising** (`career-education-advising`) — Academic major selection, college admissions, graduate planning, and pragmatic career decision advising.
+- ✍️ **Creative Writing & Fiction** (`creative-writing-fiction`) — Web novel and creative fiction writing, prose polishing, plot/character tracking, and narrative structure analysis.
 - 🧭 **Product Management & Discovery** (`product-management-discovery`) — Product discovery, Lean UX, hypothesis testing, risk assessment, competitive battle cards, and validation experiments.
-- targ **Product Management & Strategy** (`product-management-strategy`) — Product positioning, hypothesis validation, discovery canvases, pricing, and go-to-market product strategy frameworks.
-- brie **Startup & Business Strategy** (`startup-business-strategy`) — Business idea validation, market positioning, pricing strategy, competitive analysis, and startup go-to-market planning.
-- mega **Marketing & Brand Growth** (`marketing-brand-growth`) — Brand identity, positioning, campaign planning, ad hooks, and customer acquisition channels.
-- brie **Business Strategy & Operations** (`business-strategy-ops`) — Business planning, day-one operations, SOPs, supplier sourcing, pricing strategy, and unit-economics synthesis.
-- work **Workflow Automation & iPaaS** (`workflow-automation`) — No-code and low-code workflow automation platforms, iPaaS connectors, triggers, and automated task pipelines.
-- key- **Secrets & Password Management** (`secrets-password-management`) — Password managers, encrypted vaults, secrets lifecycle management, TOTP/credential retrieval, and organization access administration.
+- 💼 **Business Strategy & Operations** (`business-strategy-ops`) — Business planning, day-one operations, SOPs, supplier sourcing, pricing strategy, and unit-economics synthesis.
+- 🔗 **Workflow Automation & iPaaS** (`workflow-automation`) — No-code and low-code workflow automation platforms, iPaaS connectors, triggers, and automated task pipelines.
+- 🔑 **Secrets & Password Management** (`secrets-password-management`) — Password managers, encrypted vaults, secrets lifecycle management, TOTP/credential retrieval, and organization access administration.
 - 📖 **Book & Long-Form Translation** (`book-document-translation`) — Full-book and long-document translation pipelines (PDF/EPUB/DOCX/Markdown) with chunking, glossary consistency, and bilingual e-book publishing.
 
 </details>

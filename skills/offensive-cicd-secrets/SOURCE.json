@@ -2,7 +2,7 @@
   "id": "offensive-cicd-secrets",
   "name": "Offensive CI/CD Secrets Extraction",
   "kind": "skill",
-  "category": "penetration-testing-red-team",
+  "category": "penetration-testing",
   "summary": "Authorized red-team guide for auditing CI/CD secret exposure across env vars, Vault, cloud secrets managers, OIDC federation, logs, and caches, with defenses.",
   "i18n": {
     "zh-CN": {

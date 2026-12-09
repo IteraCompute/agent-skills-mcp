@@ -2,7 +2,7 @@
   "id": "keyword-research",
   "name": "Keyword Research",
   "kind": "skill",
-  "category": "seo-growth-marketing",
+  "category": "seo-search-marketing",
   "summary": "Keyword research workflow using Google Ads volume/CPC data, Search Console rankings, and DataForSEO intent/difficulty to build prioritized content clusters.",
   "i18n": {
     "zh-CN": {

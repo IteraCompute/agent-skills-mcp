@@ -3,7 +3,7 @@
 - **Upstream**: `SnailSploit/Claude-Red` (`Skills/cicd/offensive-cicd-pipeline`)
 - **Pinned Commit**: `6196ba7464662de34e8744d359f175d1a7bca530`
 - **License**: `MIT`
-- **Category**: `penetration-testing-red-team`
+- **Category**: `penetration-testing`
 - **Audit Date**: `2026-12-02`
 - **Auditor**: IteraCompute AI Security Auditor
 - **Verdict**: `PASS_WITH_NOTES`

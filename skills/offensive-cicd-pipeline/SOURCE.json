@@ -2,7 +2,7 @@
   "id": "offensive-cicd-pipeline",
   "name": "Offensive CI/CD Pipeline Exploitation",
   "kind": "skill",
-  "category": "penetration-testing-red-team",
+  "category": "penetration-testing",
   "summary": "Red-team methodology for auditing CI/CD pipelines across GitHub Actions, Jenkins, GitLab CI, and Azure DevOps, with MITRE ATT&CK mapping and detection guidance.",
   "i18n": {
     "zh-CN": {

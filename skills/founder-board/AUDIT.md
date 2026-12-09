@@ -3,7 +3,7 @@
 - **Upstream**: `Jakeschincariol/founder-skill` (`skills/founder-board`)
 - **Pinned Commit**: `fd9385b0cfe1b96bebce3898fbd506d73eff5a9d`
 - **License**: `MIT`
-- **Category**: `startup-business-strategy`
+- **Category**: `startup-business-validation`
 - **Audit Date**: `2026-12-02`
 - **Auditor**: IteraCompute AI Security Auditor
 - **Verdict**: `PASS`

@@ -2,7 +2,7 @@
   "id": "positioning-statement",
   "name": "Positioning Statement",
   "kind": "skill",
-  "category": "product-management-strategy",
+  "category": "product-management",
   "summary": "Creates a Geoffrey Moore-style product positioning statement defining target customer, underserved need, category, outcome benefit, and competitive differentiation.",
   "i18n": {
     "zh-CN": {

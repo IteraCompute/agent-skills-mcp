@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "bundles": [
+    {
+      "id": "fullstack-engineer",
+      "icon": "🏗️",
+      "names": {
+        "en": "Full-Stack Engineering Starter Pack",
+        "zh-CN": "全栈工程开发套餐",
+        "ja": "フルスタック開発スターターパック",
+        "ko": "풀스택 엔지니어링 스타터 팩"
+      },
+      "descriptions": {
+        "en": "Architecture planning, TDD, root-cause debugging, YAGNI refactoring, persistent file memory, live library docs, and Playwright browser automation.",
+        "zh-CN": "架构规划、TDD 测试驱动、根因调试、极简重构、文件化持久化记忆、实时框架文档与 Playwright 浏览器自动化。",
+        "ja": "設計計画、TDD、根本原因デバッグ、YAGNI リファクタ、永続ファイルメモリ、最新ドキュメント検索、Playwright 自動化。",
+        "ko": "아키텍처 계획, TDD, 근본 원인 디버깅, YAGNI 리팩토링, 영구 파일 메모리, 최신 라이브러리 문서 및 Playwright 자동화."
+      },
+      "skills": [
+        "brainstorming",
+        "writing-plans",
+        "test-driven-development",
+        "systematic-debugging",
+        "ponytail",
+        "planning-with-files"
+      ],
+      "mcps": [
+        "context7-mcp",
+        "playwright-mcp",
+        "github-mcp-server"
+      ]
+    },
+    {
+      "id": "frontend-design-craft",
+      "icon": "🎨",
+      "names": {
+        "en": "Frontend, UI Craft & Architecture Visuals Pack",
+        "zh-CN": "前端界面设计与架构可视化套餐",
+        "ja": "フロントエンド・UI設計・技術図解パック",
+        "ko": "프론트엔드·UI 디자인 및 아키텍처 시각화 팩"
+      },
+      "descriptions": {
+        "en": "High-craft UI systems, WCAG accessibility, smooth 60fps web motion, architecture stack diagrams, draw.io schematics, and local Mermaid rendering.",
+        "zh-CN": "高水准 UI 工程、WCAG 无障碍、60fps Web 动效、云架构技术栈图、draw.io 图解与本地 Mermaid 渲染。",
+        "ja": "高品質UI設計、WCAGアクセシビリティ、60fps Webアニメーション、技術スタック図、draw.io、ローカルMermaid描画。",
+        "ko": "고품질 UI 설계, WCAG 접근성, 60fps 웹 모션, 기술 스택 다이어그램, draw.io 및 로컬 Mermaid 렌더링."
+      },
+      "skills": [
+        "frontend-ui-engineering",
+        "accessibility-engineering",
+        "animate",
+        "stack-diagram",
+        "drawio-skill"
+      ],
+      "mcps": [
+        "mcp-mermaid",
+        "shadcn-ui-mcp-server",
+        "chrome-devtools-mcp"
+      ]
+    },
+    {
+      "id": "video-3d-creator",
+      "icon": "🎬",
+      "names": {
+        "en": "Video, Motion Design & 3D Creator Pack",
+        "zh-CN": "视频创作、代码动效与 3D 渲染套餐",
+        "ja": "動画制作・モーション・3Dクリエイターパック",
+        "ko": "영상 제작·모션 디자인 및 3D 크리에이터 팩"
+      },
+      "descriptions": {
+        "en": "Pure-code HTML/Playwright/FFmpeg motion design, video multimodal perception, FFmpeg automation, and high-speed Rust Blender 3D modeling & rendering.",
+        "zh-CN": "纯代码动效视频制作、视频帧与音轨多模态理解、FFmpeg 自动化及高性能 Rust Blender 3D 建模渲染。",
+        "ja": "コードベース動画制作、動画マルチモーダル解析、FFmpeg自動化、Rust製高速 Blender 3D ツール。",
+        "ko": "코드 기반 모션 디자인 영상 제작, 영상 멀티모달 분석, FFmpeg 자동화 및 고속 Rust Blender 3D 모델링·렌더링."
+      },
+      "skills": [
+        "claude-motion-design",
+        "diagram-design"
+      ],
+      "mcps": [
+        "claude-video-vision",
+        "ffmpeg-skill",
+        "rust-blender-mcp"
+      ]
+    },
+    {
+      "id": "data-db-research",
+      "icon": "📊",
+      "names": {
+        "en": "Data, SQL Databases & Research Pack",
+        "zh-CN": "数据分析、数据库与深度调研套餐",
+        "ja": "データ分析・DB・リサーチパック",
+        "ko": "데이터 분석·데이터베이스 및 리서치 팩"
+      },
+      "descriptions": {
+        "en": "SQL query optimization, A/B testing & cohort analysis, multi-database hub, interactive charting, web search, and long-book translation.",
+        "zh-CN": "SQL 查询优化、A/B 测试与留存分析、多数据库接入、图表可视化、联网搜索与长文档/书籍翻译。",
+        "ja": "SQL最適化、A/Bテスト・コホート分析、マルチDB接続、グラフ生成、Web検索、長文・書籍翻訳。",
+        "ko": "SQL 최적화, A/B 테스트 및 코호트 분석, 멀티 DB 연동, 차트 시각화, 웹 검색 및 장문/도서 번역."
+      },
+      "skills": [
+        "sql-queries",
+        "database-optimizer",
+        "ab-test-analysis",
+        "translate-book"
+      ],
+      "mcps": [
+        "dbhub-mcp",
+        "mcp-server-chart",
+        "tavily-mcp"
+      ]
+    },
+    {
+      "id": "security-ops-audit",
+      "icon": "🛡️",
+      "names": {
+        "en": "Security Audit, AppSec & Observability Pack",
+        "zh-CN": "安全审计、攻防验证与可观测性套餐",
+        "ja": "セキュリティ監査・AppSec・監視パック",
+        "ko": "보안 감사·AppSec 및 관측성 팩"
+      },
+      "descriptions": {
+        "en": "Code review & blast-radius checks, cloud/K8s/CI-CD offensive security playbooks, observability instrumentation, CVE lookup, and Grafana monitoring.",
+        "zh-CN": "代码安全评审与影响面验证、云/K8s/CI-CD 授权渗透测试、可观测性埋点、CVE 漏洞查询与 Grafana 监控。",
+        "ja": "コードレビュー、クラウド/K8s/CI-CDペネトレーション検証、オブザーバビリティ、CVE検索、Grafana監視。",
+        "ko": "코드 보안 리뷰, 클라우드/K8s/CI-CD 침투 테스트, 관측성 계측, CVE 취약점 조회 및 Grafana 모니터링."
+      },
+      "skills": [
+        "code-review-and-quality",
+        "blast-radius",
+        "observability-and-instrumentation",
+        "offensive-k8s-attacks"
+      ],
+      "mcps": [
+        "cve-mcp-server",
+        "grafana-mcp",
+        "sonarqube-mcp-server"
+      ]
+    }
+  ]
+}

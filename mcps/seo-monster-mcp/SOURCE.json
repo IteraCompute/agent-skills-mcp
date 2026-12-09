@@ -2,7 +2,7 @@
   "id": "seo-monster-mcp",
   "name": "SEOMonster MCP Server",
   "kind": "mcp",
-  "category": "seo-growth-marketing",
+  "category": "seo-search-marketing",
   "summary": "Local, user-credential-driven SEO MCP server with 70 tools across Google Search Console, GA4, PageSpeed Insights, CrUX, Cloudflare, IndexNow, and AI citation tracking.",
   "i18n": {
     "zh-CN": {
