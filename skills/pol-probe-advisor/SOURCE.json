@@ -2,7 +2,7 @@
   "id": "pol-probe-advisor",
   "name": "PoL Probe Advisor",
   "kind": "skill",
-  "category": "product-management-strategy",
+  "category": "product-management",
   "summary": "Selects the cheapest Proof of Life (PoL) validation probe—feasibility, task test, narrative, simulation, or vibe-coded—matched to your product hypothesis and risk.",
   "i18n": {
     "zh-CN": {

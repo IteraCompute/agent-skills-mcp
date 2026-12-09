@@ -2,7 +2,7 @@
   "id": "recommendation-canvas",
   "name": "Recommendation Canvas",
   "kind": "skill",
-  "category": "product-management-strategy",
+  "category": "product-management",
   "summary": "Evaluates AI product ideas across business and customer outcomes, problem framing, hypotheses, positioning, PESTEL risks, and SMART metrics for stakeholder sign-off.",
   "i18n": {
     "zh-CN": {

@@ -3,7 +3,7 @@
 - **Upstream**: `AminForou/mcp-gsc` (`.`)
 - **Pinned Commit**: `fb2330c16f45c0adf0a8c4981364a4b26f30df41`
 - **License**: `MIT`
-- **Category**: `seo-growth-marketing`
+- **Category**: `seo-search-marketing`
 - **Audit Date**: `2026-12-02`
 - **Auditor**: IteraCompute AI Security Auditor
 - **Verdict**: `PASS`

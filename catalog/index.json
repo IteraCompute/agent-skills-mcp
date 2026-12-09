@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T02:23:01Z",
+  "generated_at": "2026-12-09T03:26:38Z",
   "counts": {
     "skills": 437,
     "mcps": 270,
     "total": 707,
-    "registered_categories": 87,
-    "active_categories": 85
+    "registered_categories": 82,
+    "active_categories": 80
   },
   "categories": [
     {
@@ -317,7 +317,7 @@
     },
     {
       "id": "agent-workflow-orchestration",
-      "icon": "work",
+      "icon": "🔁",
       "order": 190,
       "names": {
         "en": "Agent Workflow & Orchestration",
@@ -385,7 +385,7 @@
     },
     {
       "id": "mcp-server-development",
-      "icon": "plug",
+      "icon": "🔌",
       "order": 230,
       "names": {
         "en": "MCP Server Development",
@@ -402,7 +402,7 @@
     },
     {
       "id": "prompt-engineering-evals",
-      "icon": "spar",
+      "icon": "✨",
       "order": 240,
       "names": {
         "en": "Prompt Engineering & Evals",
@@ -419,7 +419,7 @@
     },
     {
       "id": "mobile-app-development",
-      "icon": "smar",
+      "icon": "📱",
       "order": 250,
       "names": {
         "en": "Mobile App Development",
@@ -436,7 +436,7 @@
     },
     {
       "id": "academic-research-papers",
-      "icon": "book",
+      "icon": "📑",
       "order": 260,
       "names": {
         "en": "Academic Research & Papers",
@@ -453,7 +453,7 @@
     },
     {
       "id": "monitoring-observability",
-      "icon": "acti",
+      "icon": "📡",
       "order": 270,
       "names": {
         "en": "Monitoring & Observability",
@@ -470,7 +470,7 @@
     },
     {
       "id": "payment-ecommerce",
-      "icon": "cred",
+      "icon": "💳",
       "order": 280,
       "names": {
         "en": "Payments & E-Commerce",
@@ -496,10 +496,10 @@
         "ko": "SEO·AI 검색 및 앱스토어 최적화"
       },
       "descriptions": {
-        "en": "Search engine optimization, AI answer visibility (AEO/GEO), and App Store / Google Play listing optimization.",
-        "zh-CN": "搜索引擎优化、AI 回答引用可见性（AEO/GEO）以及应用商店列表优化。",
-        "ja": "検索エンジン最適化、AI検索での引用対策（AEO/GEO）、アプリストア掲載最適化。",
-        "ko": "검색엔진 최적화, AI 답변 가시성(AEO/GEO) 및 앱스토어·구글 플레이 등록 최적화."
+        "en": "Technical SEO audits, keyword research, rank tracking, Search Console analytics, AI answer visibility (AEO/GEO), and App Store optimization.",
+        "zh-CN": "技术 SEO 审计、关键词研究、排名追踪、Search Console 分析、AI 回答引用优化（AEO/GEO）及应用商店优化。",
+        "ja": "テクニカルSEO監査、キーワード調査、順位トラッキング、Search Console分析、AI検索対策（AEO/GEO）、ASO最適化。",
+        "ko": "기술 SEO 감사, 키워드 리서치, 순위 추적, Search Console 분석, AI 검색 가시성(AEO/GEO) 및 앱스토어 최적화."
       }
     },
     {
@@ -521,7 +521,7 @@
     },
     {
       "id": "marketing-growth",
-      "icon": "tren",
+      "icon": "🚀",
       "order": 330,
       "names": {
         "en": "Marketing & Growth",
@@ -530,15 +530,15 @@
         "ko": "마케팅 및 그로스"
       },
       "descriptions": {
-        "en": "B2B outbound outreach, community-led growth, competitive intelligence, SEO, copywriting, and growth marketing workflows.",
-        "zh-CN": "涵盖 B2B 冷启动外联、社区增长、竞品情报分析、SEO 优化、文案撰写与增长营销的工作流。",
-        "ja": "B2Bアウトバウンド、コミュニティ主導の成長、競合分析、SEO、コピーライティング、グロースマーケティングのワークフロー。",
-        "ko": "B2B 아웃바운드, 커뮤니티 주도 성장, 경쟁사 분석, SEO, 카피라이팅 및 그로스 마케팅 워크플로입니다."
+        "en": "Brand identity, positioning, B2B outbound, community-led growth, competitive intelligence, copywriting, and customer acquisition workflows.",
+        "zh-CN": "涵盖品牌定位、获客渠道、B2B 外联、社区增长、竞品情报、广告文案与增长营销工作流。",
+        "ja": "ブランド設計、ポジショニング、B2Bアウトバウンド、コミュニティ主導の成長、競合分析、コピーライティング、顧客獲得ワークフロー。",
+        "ko": "브랜드 포지셔닝, B2B 아웃바운드, 커뮤니티 주도 성장, 경쟁사 분석, 카피라이팅 및 고객 확보 그로스 마케팅 워크플로."
       }
     },
     {
       "id": "personal-productivity",
-      "icon": "chec",
+      "icon": "✅",
       "order": 340,
       "names": {
         "en": "Personal Productivity & Focus",
@@ -555,7 +555,7 @@
     },
     {
       "id": "backend-api-development",
-      "icon": "serv",
+      "icon": "⚙️",
       "order": 350,
       "names": {
         "en": "Backend & API Development",
@@ -572,7 +572,7 @@
     },
     {
       "id": "product-management",
-      "icon": "comp",
+      "icon": "🎯",
       "order": 360,
       "names": {
         "en": "Product Management & Strategy",
@@ -589,7 +589,7 @@
     },
     {
       "id": "os-system-utilities",
-      "icon": "hard",
+      "icon": "🖥️",
       "order": 370,
       "names": {
         "en": "OS & System Utilities",
@@ -606,7 +606,7 @@
     },
     {
       "id": "social-media-marketing",
-      "icon": "shar",
+      "icon": "📢",
       "order": 380,
       "names": {
         "en": "Social Media & Content Distribution",
@@ -623,7 +623,7 @@
     },
     {
       "id": "cli-terminal-tooling",
-      "icon": "term",
+      "icon": "⌨️",
       "order": 390,
       "names": {
         "en": "CLI & Terminal Tooling",
@@ -640,7 +640,7 @@
     },
     {
       "id": "systems-programming",
-      "icon": "cpu",
+      "icon": "⚡",
       "order": 400,
       "names": {
         "en": "Systems Programming",
@@ -657,7 +657,7 @@
     },
     {
       "id": "penetration-testing",
-      "icon": "shie",
+      "icon": "⚔️",
       "order": 410,
       "names": {
         "en": "Penetration Testing & Red Teaming",
@@ -673,25 +673,8 @@
       }
     },
     {
-      "id": "penetration-testing-red-team",
-      "icon": "shie",
-      "order": 420,
-      "names": {
-        "en": "Penetration Testing & Red Team",
-        "zh-CN": "渗透测试与红队评估",
-        "ja": "ペネトレーションテスト・レッドチーム",
-        "ko": "모의 침투 테스트 및 레드팀"
-      },
-      "descriptions": {
-        "en": "Adversary emulation, penetration testing, red-team playbooks, and offensive security assessment methodologies.",
-        "zh-CN": "红队评估、渗透测试剧本、攻击面枚举及授权对抗演练方法论。",
-        "ja": "敵対者エミュレーション、ペネトレーションテスト、レッドチームプレイブック、攻撃的セキュリティ評価手法。",
-        "ko": "적대적 에뮬레이션, 모의 침투 테스트, 레드팀 플레이북 및 공격적 보안 평가 방법론."
-      }
-    },
-    {
       "id": "product-marketing-launch",
-      "icon": "rock",
+      "icon": "🏷️",
       "order": 430,
       "names": {
         "en": "Product Positioning, Branding & Launch",
@@ -708,7 +691,7 @@
     },
     {
       "id": "career-education-advising",
-      "icon": "grad",
+      "icon": "🎒",
       "order": 440,
       "names": {
         "en": "Career & Education Advising",
@@ -724,25 +707,8 @@
       }
     },
     {
-      "id": "seo-growth-marketing",
-      "icon": "Sear",
-      "order": 450,
-      "names": {
-        "en": "SEO & Growth Marketing",
-        "zh-CN": "SEO 与增长营销",
-        "ja": "SEO・グロースマーケティング",
-        "ko": "SEO 및 그로스 마케팅"
-      },
-      "descriptions": {
-        "en": "Keyword research, rank tracking, technical SEO audits, Search Console analytics, and paid-vs-organic search optimization.",
-        "zh-CN": "关键词研究、排名追踪、技术 SEO 审计、Search Console 数据分析及自然搜索与付费广告协同优化。",
-        "ja": "キーワード調査、順位トラッキング、テクニカルSEO監査、Search Console分析、検索広告と自然検索の最適化。",
-        "ko": "키워드 리서치, 순위 추적, 기술 SEO 감사, Search Console 분석 및 유료/자연 검색 최적화."
-      }
-    },
-    {
       "id": "creative-writing-fiction",
-      "icon": "book",
+      "icon": "✍️",
       "order": 460,
       "names": {
         "en": "Creative Writing & Fiction",
@@ -792,76 +758,25 @@
       }
     },
     {
-      "id": "product-management-strategy",
-      "icon": "targ",
-      "order": 490,
-      "names": {
-        "en": "Product Management & Strategy",
-        "zh-CN": "产品管理与战略",
-        "ja": "プロダクトマネジメント・戦略",
-        "ko": "프로덕트 매니지먼트 및 전략"
-      },
-      "descriptions": {
-        "en": "Product positioning, hypothesis validation, discovery canvases, pricing, and go-to-market product strategy frameworks.",
-        "zh-CN": "产品定位、假设验证、发现画布、风险评估与商业化策略等产品管理框架。",
-        "ja": "製品ポジショニング、仮説検証、ディスカバリーキャンバス、事業性評価などのプロダクトマネジメント戦略フレームワーク。",
-        "ko": "제품 포지셔닝, 가설 검증, 디스커버리 캔버스, 리스크 평가 등 프로덕트 매니지먼트 및 전략 프레임워크."
-      }
-    },
-    {
-      "id": "startup-business-strategy",
-      "icon": "brie",
-      "order": 500,
-      "names": {
-        "en": "Startup & Business Strategy",
-        "zh-CN": "创业评估与商业策略",
-        "ja": "スタートアップ・事業戦略",
-        "ko": "스타트업 및 비즈니스 전략"
-      },
-      "descriptions": {
-        "en": "Business idea validation, market positioning, pricing strategy, competitive analysis, and startup go-to-market planning.",
-        "zh-CN": "商业创意压力测试、市场定位、定价策略、竞品分析与创业冷启动规划。",
-        "ja": "ビジネスアイデアの検証、市場ポジショニング、価格戦略、競合分析、スタートアップの事業計画。",
-        "ko": "비즈니스 아이디어 검증, 시장 포지셔닝, 가격 전략, 경쟁 분석 및 스타트업 시장 진출 계획."
-      }
-    },
-    {
-      "id": "marketing-brand-growth",
-      "icon": "mega",
-      "order": 510,
-      "names": {
-        "en": "Marketing & Brand Growth",
-        "zh-CN": "营销与品牌增长",
-        "ja": "マーケティング・ブランド成長",
-        "ko": "마케팅 및 브랜드 성장"
-      },
-      "descriptions": {
-        "en": "Brand identity, positioning, campaign planning, ad hooks, and customer acquisition channels.",
-        "zh-CN": "品牌识别、市场定位、营销活动策划、广告钩子与获客渠道规划。",
-        "ja": "ブランドアイデンティティ、ポジショニング、キャンペーン計画、広告フック、顧客獲得チャネル設計。",
-        "ko": "브랜드 아이덴티티, 포지셔닝, 캠페인 기획, 광고 훅 및 고객 확보 채널 설계."
-      }
-    },
-    {
       "id": "startup-business-validation",
-      "icon": "rock",
+      "icon": "💡",
       "order": 520,
       "names": {
-        "en": "Startup & Business Validation",
-        "zh-CN": "创业与商业验证",
-        "ja": "スタートアップ・事業検証",
-        "ko": "스타트업 및 사업 검증"
+        "en": "Startup Strategy & Validation",
+        "zh-CN": "创业战略与商业验证",
+        "ja": "スタートアップ戦略・事業検証",
+        "ko": "스타트업 전략 및 사업 검증"
       },
       "descriptions": {
-        "en": "Market gap analysis, customer demand validation, offer design, and go-to-market launch planning.",
-        "zh-CN": "市场空白分析、客户需求验证、产品方案设计与上市启动规划。",
-        "ja": "市場ギャップ分析、顧客需要検証、オファー設計、および市場投入（GTM）ローンチ計画。",
-        "ko": "시장 공백 분석, 고객 수요 검증, 오퍼 설계 및 출시(GTM) 계획 수립."
+        "en": "Startup idea stress-testing, market gap analysis, demand validation, positioning, pricing, and go-to-market planning.",
+        "zh-CN": "创业创意压力测试、市场空白分析、客户需求验证、市场定位、定价策略与冷启动规划。",
+        "ja": "事業アイデア検証、市場ギャップ分析、顧客需要検証、ポジショニング、価格戦略、GTMローンチ計画。",
+        "ko": "사업 아이디어 검증, 시장 공백 분석, 고객 수요 검증, 포지셔닝, 가격 전략 및 시장 진출(GTM) 계획 수립."
       }
     },
     {
       "id": "business-strategy-ops",
-      "icon": "brie",
+      "icon": "💼",
       "order": 530,
       "names": {
         "en": "Business Strategy & Operations",
@@ -878,7 +793,7 @@
     },
     {
       "id": "local-filesystem-ops",
-      "icon": "fold",
+      "icon": "📁",
       "order": 540,
       "names": {
         "en": "Local Filesystem Operations",
@@ -895,7 +810,7 @@
     },
     {
       "id": "agent-memory-context",
-      "icon": "brai",
+      "icon": "🧠",
       "order": 550,
       "names": {
         "en": "Agent Memory & Knowledge Graph",
@@ -912,7 +827,7 @@
     },
     {
       "id": "time-timezone-utilities",
-      "icon": "Cloc",
+      "icon": "🕒",
       "order": 560,
       "names": {
         "en": "Time & Timezone Utilities",
@@ -929,7 +844,7 @@
     },
     {
       "id": "reverse-engineering",
-      "icon": "bina",
+      "icon": "🔬",
       "order": 570,
       "names": {
         "en": "Reverse Engineering & Binary Analysis",
@@ -946,7 +861,7 @@
     },
     {
       "id": "eda-pcb-design",
-      "icon": "cpu",
+      "icon": "🎛️",
       "order": 580,
       "names": {
         "en": "EDA & PCB Design",
@@ -963,7 +878,7 @@
     },
     {
       "id": "legal-research-law",
-      "icon": "scal",
+      "icon": "⚖️",
       "order": 590,
       "names": {
         "en": "Legal Research & Statutory Law",
@@ -980,7 +895,7 @@
     },
     {
       "id": "travel-transportation",
-      "icon": "trai",
+      "icon": "🚄",
       "order": 600,
       "names": {
         "en": "Travel & Transportation",
@@ -997,7 +912,7 @@
     },
     {
       "id": "game-development",
-      "icon": "Game",
+      "icon": "🎮",
       "order": 620,
       "names": {
         "en": "Game Development & 3D Engines",
@@ -1014,7 +929,7 @@
     },
     {
       "id": "scientific-engineering-computing",
-      "icon": "calc",
+      "icon": "🧮",
       "order": 630,
       "names": {
         "en": "Scientific & Engineering Computing",
@@ -1031,7 +946,7 @@
     },
     {
       "id": "government-public-data",
-      "icon": "land",
+      "icon": "🏛️",
       "order": 640,
       "names": {
         "en": "Government & Public Open Data",
@@ -1048,7 +963,7 @@
     },
     {
       "id": "multimodal-media-generation",
-      "icon": "spar",
+      "icon": "🎞️",
       "order": 650,
       "names": {
         "en": "Multimodal Media Generation",
@@ -1065,7 +980,7 @@
     },
     {
       "id": "smart-home-iot",
-      "icon": "home",
+      "icon": "🏠",
       "order": 660,
       "names": {
         "en": "Smart Home, IoT & Network Hardware",
@@ -1082,7 +997,7 @@
     },
     {
       "id": "osint-global-intelligence",
-      "icon": "glob",
+      "icon": "🛰️",
       "order": 670,
       "names": {
         "en": "OSINT & Global Intelligence",
@@ -1099,7 +1014,7 @@
     },
     {
       "id": "cms-website-management",
-      "icon": "Pane",
+      "icon": "🧱",
       "order": 680,
       "names": {
         "en": "CMS & Website Builders",
@@ -1116,7 +1031,7 @@
     },
     {
       "id": "3d-modeling-cad",
-      "icon": "Draf",
+      "icon": "📏",
       "order": 690,
       "names": {
         "en": "3D Modeling & CAD",
@@ -1133,7 +1048,7 @@
     },
     {
       "id": "crm-sales-ops",
-      "icon": "Brie",
+      "icon": "🤝",
       "order": 700,
       "names": {
         "en": "CRM & Sales Operations",
@@ -1150,7 +1065,7 @@
     },
     {
       "id": "health-fitness-tracking",
-      "icon": "hear",
+      "icon": "❤️",
       "order": 710,
       "names": {
         "en": "Health, Fitness & Biometrics",
@@ -1167,7 +1082,7 @@
     },
     {
       "id": "secops-threat-intelligence",
-      "icon": "shie",
+      "icon": "🚨",
       "order": 720,
       "names": {
         "en": "SecOps & Threat Intelligence",
@@ -1184,7 +1099,7 @@
     },
     {
       "id": "workflow-automation",
-      "icon": "work",
+      "icon": "🔗",
       "order": 730,
       "names": {
         "en": "Workflow Automation & iPaaS",
@@ -1201,7 +1116,7 @@
     },
     {
       "id": "code-search-intelligence",
-      "icon": "code",
+      "icon": "🔦",
       "order": 740,
       "names": {
         "en": "Code Search & Intelligence",
@@ -1218,7 +1133,7 @@
     },
     {
       "id": "maps-geospatial",
-      "icon": "map-",
+      "icon": "🗺️",
       "order": 750,
       "names": {
         "en": "Maps & Geospatial",
@@ -1235,7 +1150,7 @@
     },
     {
       "id": "industrial-automation-plc",
-      "icon": "cpu",
+      "icon": "🏭",
       "order": 760,
       "names": {
         "en": "Industrial Automation & PLC",
@@ -1252,7 +1167,7 @@
     },
     {
       "id": "accounting-bookkeeping",
-      "icon": "rece",
+      "icon": "🧾",
       "order": 770,
       "names": {
         "en": "Accounting & Bookkeeping",
@@ -1269,7 +1184,7 @@
     },
     {
       "id": "personal-finance-budgeting",
-      "icon": "wall",
+      "icon": "💰",
       "order": 780,
       "names": {
         "en": "Personal Finance & Budgeting",
@@ -1286,7 +1201,7 @@
     },
     {
       "id": "sms-phone-verification",
-      "icon": "smar",
+      "icon": "📲",
       "order": 790,
       "names": {
         "en": "SMS & Phone Verification",
@@ -1303,7 +1218,7 @@
     },
     {
       "id": "desktop-gui-automation",
-      "icon": "moni",
+      "icon": "🖱️",
       "order": 800,
       "names": {
         "en": "Desktop & GUI Automation",
@@ -1320,7 +1235,7 @@
     },
     {
       "id": "ide-code-editor",
-      "icon": "code",
+      "icon": "💻",
       "order": 820,
       "names": {
         "en": "IDE & Code Editor Integration",
@@ -1337,7 +1252,7 @@
     },
     {
       "id": "blockchain-web3",
-      "icon": "bloc",
+      "icon": "⛓️",
       "order": 830,
       "names": {
         "en": "Blockchain & Web3",
@@ -1354,7 +1269,7 @@
     },
     {
       "id": "api-integration-testing",
-      "icon": "flas",
+      "icon": "🧪",
       "order": 870,
       "names": {
         "en": "API Integration & Testing",
@@ -1371,7 +1286,7 @@
     },
     {
       "id": "secrets-password-management",
-      "icon": "key-",
+      "icon": "🔑",
       "order": 880,
       "names": {
         "en": "Secrets & Password Management",
@@ -1704,7 +1619,9 @@
         "co-marketing",
         "cold-email",
         "community-marketing",
-        "competitor-profiling"
+        "competitor-profiling",
+        "founder-brand",
+        "founder-marketing"
       ],
       "seo-search-marketing": [
         "ai-seo",
@@ -1712,7 +1629,11 @@
         "ai-visibility",
         "backlink-check",
         "competitor-gap",
-        "content-brief"
+        "content-brief",
+        "keyword-research",
+        "rank-tracking",
+        "seo-audit",
+        "seo-vs-ads"
       ],
       "marketing-analytics": [
         "analytics",
@@ -1821,7 +1742,11 @@
       "product-management": [
         "brainstorm-okrs",
         "create-prd",
-        "job-stories"
+        "job-stories",
+        "pol-probe-advisor",
+        "positioning-statement",
+        "positioning-workshop",
+        "recommendation-canvas"
       ],
       "agent-memory-context": [
         "planning-with-files"
@@ -1884,14 +1809,12 @@
       "penetration-testing": [
         "offensive-active-directory",
         "offensive-api-abuse",
-        "offensive-netexec"
-      ],
-      "penetration-testing-red-team": [
         "offensive-cicd-pipeline",
         "offensive-cicd-secrets",
         "offensive-cloud",
         "offensive-container-escape",
-        "offensive-k8s-attacks"
+        "offensive-k8s-attacks",
+        "offensive-netexec"
       ],
       "ai-ml-model-ops": [
         "hf-cloud-sagemaker-deployment-planner",
@@ -1919,12 +1842,6 @@
       ],
       "career-education-advising": [
         "zhangxuefeng-skill"
-      ],
-      "seo-growth-marketing": [
-        "keyword-research",
-        "rank-tracking",
-        "seo-audit",
-        "seo-vs-ads"
       ],
       "finance-research-quant": [
         "trader-alerts",
@@ -1988,12 +1905,6 @@
         "lean-ux-canvas",
         "pol-probe"
       ],
-      "product-management-strategy": [
-        "pol-probe-advisor",
-        "positioning-statement",
-        "positioning-workshop",
-        "recommendation-canvas"
-      ],
       "payment-ecommerce": [
         "amazon-listing-competitor-analysis-skill",
         "connect-recommend",
@@ -2013,14 +1924,8 @@
         "stripe-stripe-implementation-planner",
         "stripe-stripe-pay"
       ],
-      "startup-business-strategy": [
-        "founder-board"
-      ],
-      "marketing-brand-growth": [
-        "founder-brand",
-        "founder-marketing"
-      ],
       "startup-business-validation": [
+        "founder-board",
         "founder-competitors",
         "founder-consumer",
         "founder-launch",
@@ -2303,7 +2208,7 @@
         "mcp-server-airbnb",
         "mcp-server-12306"
       ],
-      "seo-growth-marketing": [
+      "seo-search-marketing": [
         "mcp-gsc",
         "seo-monster-mcp"
       ],
@@ -11515,7 +11420,7 @@
       "id": "offensive-cicd-pipeline",
       "name": "Offensive CI/CD Pipeline Exploitation",
       "kind": "skill",
-      "category": "penetration-testing-red-team",
+      "category": "penetration-testing",
       "path": "skills/offensive-cicd-pipeline",
       "summary": "Red-team methodology for auditing CI/CD pipelines across GitHub Actions, Jenkins, GitLab CI, and Azure DevOps, with MITRE ATT&CK mapping and detection guidance.",
       "tags": [
@@ -11564,7 +11469,7 @@
       "id": "offensive-cicd-secrets",
       "name": "Offensive CI/CD Secrets Extraction",
       "kind": "skill",
-      "category": "penetration-testing-red-team",
+      "category": "penetration-testing",
       "path": "skills/offensive-cicd-secrets",
       "summary": "Authorized red-team guide for auditing CI/CD secret exposure across env vars, Vault, cloud secrets managers, OIDC federation, logs, and caches, with defenses.",
       "tags": [
@@ -11613,7 +11518,7 @@
       "id": "offensive-cloud",
       "name": "Offensive Cloud Testing Methodology",
       "kind": "skill",
-      "category": "penetration-testing-red-team",
+      "category": "penetration-testing",
       "path": "skills/offensive-cloud",
       "summary": "Offensive security testing methodology for AWS, Azure, and GCP covering identity discovery, IAM privilege escalation, IMDS, data exposure, and posture tooling.",
       "tags": [
@@ -11662,7 +11567,7 @@
       "id": "offensive-container-escape",
       "name": "Offensive Container Escape & Breakout",
       "kind": "skill",
-      "category": "penetration-testing-red-team",
+      "category": "penetration-testing",
       "path": "skills/offensive-container-escape",
       "summary": "Red-team methodology for auditing Docker, containerd, and Podman isolation, covering privileged mounts, socket exposure, capabilities, cgroups, and runtime CVEs.",
       "tags": [
@@ -11759,7 +11664,7 @@
       "id": "offensive-k8s-attacks",
       "name": "Offensive Kubernetes Cluster Attacks",
       "kind": "skill",
-      "category": "penetration-testing-red-team",
+      "category": "penetration-testing",
       "path": "skills/offensive-k8s-attacks",
       "summary": "Kubernetes penetration testing guide covering pod enumeration, RBAC gaps, kubelet API, hostPath/hostPID escapes, etcd secrets, cloud IMDS, and cluster defenses.",
       "tags": [
@@ -13598,7 +13503,7 @@
       "id": "keyword-research",
       "name": "Keyword Research",
       "kind": "skill",
-      "category": "seo-growth-marketing",
+      "category": "seo-search-marketing",
       "path": "skills/keyword-research",
       "summary": "Keyword research workflow using Google Ads volume/CPC data, Search Console rankings, and DataForSEO intent/difficulty to build prioritized content clusters.",
       "tags": [
@@ -13646,7 +13551,7 @@
       "id": "rank-tracking",
       "name": "Rank Tracking",
       "kind": "skill",
-      "category": "seo-growth-marketing",
+      "category": "seo-search-marketing",
       "path": "skills/rank-tracking",
       "summary": "Compare Search Console keyword and page rankings across two date windows to identify winners, losers, new queries, and lost traffic without third-party scrapers.",
       "tags": [
@@ -13694,7 +13599,7 @@
       "id": "seo-audit",
       "name": "SEO Audit",
       "kind": "skill",
-      "category": "seo-growth-marketing",
+      "category": "seo-search-marketing",
       "path": "skills/seo-audit",
       "summary": "Run a site SEO audit from real Google Search Console and GA4 data to surface indexation issues, decaying pages, CTR anomalies, and cannibalization.",
       "tags": [
@@ -13742,7 +13647,7 @@
       "id": "seo-vs-ads",
       "name": "SEO vs Ads",
       "kind": "skill",
-      "category": "seo-growth-marketing",
+      "category": "seo-search-marketing",
       "path": "skills/seo-vs-ads",
       "summary": "Cross-reference Google Ads search terms with Search Console organic rankings to uncover double-paid brand clicks, wasted ad spend, and organic content gaps.",
       "tags": [
@@ -17638,7 +17543,7 @@
       "id": "pol-probe-advisor",
       "name": "PoL Probe Advisor",
       "kind": "skill",
-      "category": "product-management-strategy",
+      "category": "product-management",
       "path": "skills/pol-probe-advisor",
       "summary": "Selects the cheapest Proof of Life (PoL) validation probe—feasibility, task test, narrative, simulation, or vibe-coded—matched to your product hypothesis and risk.",
       "tags": [
@@ -17686,7 +17591,7 @@
       "id": "positioning-statement",
       "name": "Positioning Statement",
       "kind": "skill",
-      "category": "product-management-strategy",
+      "category": "product-management",
       "path": "skills/positioning-statement",
       "summary": "Creates a Geoffrey Moore-style product positioning statement defining target customer, underserved need, category, outcome benefit, and competitive differentiation.",
       "tags": [
@@ -17734,7 +17639,7 @@
       "id": "positioning-workshop",
       "name": "Positioning Workshop",
       "kind": "skill",
-      "category": "product-management-strategy",
+      "category": "product-management",
       "path": "skills/positioning-workshop",
       "summary": "Facilitates a structured, adaptive positioning workshop to clarify target customer, unmet need, category, benefits, and differentiation into a positioning statement.",
       "tags": [
@@ -17782,7 +17687,7 @@
       "id": "recommendation-canvas",
       "name": "Recommendation Canvas",
       "kind": "skill",
-      "category": "product-management-strategy",
+      "category": "product-management",
       "path": "skills/recommendation-canvas",
       "summary": "Evaluates AI product ideas across business and customer outcomes, problem framing, hypotheses, positioning, PESTEL risks, and SMART metrics for stakeholder sign-off.",
       "tags": [
@@ -20615,7 +20520,7 @@
       "id": "founder-board",
       "name": "Founder Board",
       "kind": "skill",
-      "category": "startup-business-strategy",
+      "category": "startup-business-validation",
       "path": "skills/founder-board",
       "summary": "Pressure-test a business idea using three sub-agents applying Offers, Monopoly, and Product frameworks to produce risk memos and a vote.",
       "tags": [
@@ -20663,7 +20568,7 @@
       "id": "founder-brand",
       "name": "Founder Brand",
       "kind": "skill",
-      "category": "marketing-brand-growth",
+      "category": "marketing-growth",
       "path": "skills/founder-brand",
       "summary": "Name your business with trademark and domain checks, craft brand voice and taglines, and write a visual identity brief tied to market positioning.",
       "tags": [
@@ -20903,7 +20808,7 @@
       "id": "founder-marketing",
       "name": "Founder Marketing",
       "kind": "skill",
-      "category": "marketing-brand-growth",
+      "category": "marketing-growth",
       "path": "skills/founder-marketing",
       "summary": "Turn buyer panel and competitor evidence into a positioning line, channel plan, 30-day launch campaign with ten hooks, and CAC budget limits.",
       "tags": [
@@ -26517,7 +26422,7 @@
       "id": "mcp-gsc",
       "name": "Google Search Console MCP Server",
       "kind": "mcp",
-      "category": "seo-growth-marketing",
+      "category": "seo-search-marketing",
       "path": "mcps/mcp-gsc",
       "summary": "MCP server connecting Google Search Console to AI assistants for search analytics, URL inspection, sitemap management, and SEO insights.",
       "tags": [
@@ -33552,7 +33457,7 @@
       "id": "seo-monster-mcp",
       "name": "SEOMonster MCP Server",
       "kind": "mcp",
-      "category": "seo-growth-marketing",
+      "category": "seo-search-marketing",
       "path": "mcps/seo-monster-mcp",
       "summary": "Local, user-credential-driven SEO MCP server with 70 tools across Google Search Console, GA4, PageSpeed Insights, CrUX, Cloudflare, IndexNow, and AI citation tracking.",
       "tags": [

@@ -2,7 +2,7 @@
   "id": "founder-board",
   "name": "Founder Board",
   "kind": "skill",
-  "category": "startup-business-strategy",
+  "category": "startup-business-validation",
   "summary": "Pressure-test a business idea using three sub-agents applying Offers, Monopoly, and Product frameworks to produce risk memos and a vote.",
   "i18n": {
     "zh-CN": {

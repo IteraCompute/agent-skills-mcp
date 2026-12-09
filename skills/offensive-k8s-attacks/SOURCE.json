@@ -2,7 +2,7 @@
   "id": "offensive-k8s-attacks",
   "name": "Offensive Kubernetes Cluster Attacks",
   "kind": "skill",
-  "category": "penetration-testing-red-team",
+  "category": "penetration-testing",
   "summary": "Kubernetes penetration testing guide covering pod enumeration, RBAC gaps, kubelet API, hostPath/hostPID escapes, etcd secrets, cloud IMDS, and cluster defenses.",
   "i18n": {
     "zh-CN": {

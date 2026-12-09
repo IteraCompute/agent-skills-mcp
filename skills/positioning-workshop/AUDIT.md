@@ -3,7 +3,7 @@
 - **Upstream**: `deanpeters/Product-Manager-Skills` (`plugins/pm-define/skills/positioning-workshop`)
 - **Pinned Commit**: `476ae12917b8e77609eb956bcc2203a4e4ec857d`
 - **License**: `NOASSERTION`
-- **Category**: `product-management-strategy`
+- **Category**: `product-management`
 - **Audit Date**: `2026-12-02`
 - **Auditor**: IteraCompute AI Security Auditor
 - **Verdict**: `PASS_WITH_NOTES`

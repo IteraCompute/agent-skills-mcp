@@ -3,7 +3,7 @@
 - **Upstream**: `avansaber/seo-monster` (`.`)
 - **Pinned Commit**: `700811aca2b9eb76bf734b7decec3dc2c026af20`
 - **License**: `MIT`
-- **Category**: `seo-growth-marketing`
+- **Category**: `seo-search-marketing`
 - **Audit Date**: `2026-12-02`
 - **Auditor**: IteraCompute AI Security Auditor
 - **Verdict**: `PASS`

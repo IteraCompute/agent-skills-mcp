@@ -3,7 +3,7 @@
 - **Upstream**: `Ryze-AI-Adgent/open-seo-mcp-skills` (`skills/seo-vs-ads`)
 - **Pinned Commit**: `f587b0a69dc1ed92b65cdb241e4f14985b1031fd`
 - **License**: `MIT`
-- **Category**: `seo-growth-marketing`
+- **Category**: `seo-search-marketing`
 - **Audit Date**: `2026-12-02`
 - **Auditor**: IteraCompute AI Security Auditor
 - **Verdict**: `PASS_WITH_NOTES`

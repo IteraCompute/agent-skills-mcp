@@ -13,6 +13,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(SCRIPTS_DIR))
 
 import discover_candidates  # noqa: E402
+import hub  # noqa: E402
 import security_preflight  # noqa: E402
 import staging_helper  # noqa: E402
 import validate_repo  # noqa: E402
@@ -414,6 +415,68 @@ class StagingHelperTests(unittest.TestCase):
             staging_helper._validate_slug("../escape")
         with self.assertRaises(ValueError):
             staging_helper._validate_slug("Bad_Upper")
+
+
+class HubCliAndIconGuardTests(unittest.TestCase):
+    def test_rejects_ascii_placeholder_category_icon(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            RepoValidatorTests()._init_temp_repo(
+                root,
+                extra_categories=[
+                    {
+                        "id": "bad-icon-cat",
+                        "icon": "shar",
+                        "order": 30,
+                        "names": {"en": "X", "zh-CN": "X", "ja": "X", "ko": "X"},
+                        "descriptions": {"en": "D", "zh-CN": "D", "ja": "D", "ko": "D"},
+                    }
+                ],
+            )
+            errors, _ = validate_repo.validate_repository(root, sync_index=True)
+            self.assertTrue(any("ASCII placeholder icon" in e for e in errors))
+
+    def test_hub_install_skill_verifies_sha256_and_blocks_tamper(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            RepoValidatorTests()._init_temp_repo(root)
+            sdir = root / "skills" / "demo-skill"
+            sdir.mkdir()
+            skill_md = sdir / "SKILL.md"
+            skill_md.write_text("# Demo Skill\nClean instructions.\n", encoding="utf-8")
+            lic = sdir / "LICENSE"
+            lic.write_text("MIT License\nPermission is hereby granted...", encoding="utf-8")
+            (sdir / "SOURCE.json").write_text(
+                json.dumps(
+                    {
+                        "id": "demo-skill",
+                        "name": "Demo Skill",
+                        "kind": "skill",
+                        "category": "video-creation",
+                        "summary": "Demo.",
+                        "tags": ["demo"],
+                        "upstream_url": "https://github.com/example/demo",
+                        "pinned_commit": "a" * 40,
+                        "license_spdx": "MIT",
+                        "distribution_mode": "vendored",
+                        "rating_signals": {"github_stars": 100},
+                        "audit": {"date": "2026-12-09", "auditor": "AI", "verdict": "PASS", "preflight_critical": 0},
+                        "file_sha256": {
+                            "LICENSE": security_preflight.sha256_file(lic),
+                            "SKILL.md": security_preflight.sha256_file(skill_md),
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+            dest = root / "installed"
+            installed = hub.install_skill("demo-skill", dest, repo_root=root)
+            self.assertTrue((installed / "SKILL.md").is_file())
+
+            # Tampering a vendored file must block installation
+            skill_md.write_text("# Tampered\n", encoding="utf-8")
+            with self.assertRaises(RuntimeError):
+                hub.install_skill("demo-skill", dest, repo_root=root, force=True)
 
 
 if __name__ == "__main__":

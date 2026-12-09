@@ -1,0 +1,17 @@
+{
+  "name": "my-team-approved-stack",
+  "description": "Fork IteraCompute/agent-skills-mcp and edit this file to maintain your team's or personal SHA-256-verified Skill & MCP allowlist.",
+  "skills": [
+    "planning-with-files",
+    "brainstorming",
+    "systematic-debugging",
+    "test-driven-development",
+    "ponytail",
+    "stack-diagram"
+  ],
+  "mcps": [
+    "context7-mcp",
+    "playwright-mcp",
+    "mcp-mermaid"
+  ]
+}

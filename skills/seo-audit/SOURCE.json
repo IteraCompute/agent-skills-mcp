@@ -2,7 +2,7 @@
   "id": "seo-audit",
   "name": "SEO Audit",
   "kind": "skill",
-  "category": "seo-growth-marketing",
+  "category": "seo-search-marketing",
   "summary": "Run a site SEO audit from real Google Search Console and GA4 data to surface indexation issues, decaying pages, CTR anomalies, and cannibalization.",
   "i18n": {
     "zh-CN": {

@@ -187,9 +187,15 @@ def _load_categories(repo_root: Path, errors: list[str]) -> tuple[list[dict], di
                         f"catalog/categories.json: category '{cid}' missing localized description for '{loc}'"
                     )
 
+        icon = str(cat.get("icon") or "•").strip()
+        if re.fullmatch(r"[A-Za-z0-9_-]{2,}", icon):
+            errors.append(
+                f"catalog/categories.json: category '{cid}' has ASCII placeholder icon {icon!r}; use a Unicode emoji"
+            )
+
         norm = {
             "id": cid,
-            "icon": str(cat.get("icon") or "•"),
+            "icon": icon,
             "order": int(cat.get("order", 999)),
             "names": names if isinstance(names, dict) else {},
             "descriptions": descs if isinstance(descs, dict) else {},
@@ -451,17 +457,24 @@ def _render_stats_line(
     skills: list[dict],
     mcps: list[dict],
     categories: list[dict],
+    rejected_count: int = 0,
 ) -> str:
     ui = UI_STRINGS[locale]
     active_cats = {e["category"] for e in skills + mcps if e.get("category")}
     total = len(skills) + len(mcps)
+    blocked_badge = (
+        f'  <a href="SECURITY_FINDINGS.md"><img src="https://img.shields.io/badge/Blocked_Threats-{rejected_count}-DC2626?style=for-the-badge" alt="Blocked Threats"></a>\n'
+        if rejected_count > 0
+        else ""
+    )
     badges = (
         '<p align="center">\n'
-        f'  <a href="#catalog-skills"><img src="https://img.shields.io/badge/Agent_Skills-{len(skills)}-2563EB?style=for-the-badge" alt="Agent Skills"></a>\n'
-        f'  <a href="#catalog-mcps"><img src="https://img.shields.io/badge/MCP_Servers-{len(mcps)}-7C3AED?style=for-the-badge" alt="MCP Servers"></a>\n'
+        f'  <a href="#catalog-skills"><img src="https://img.shields.io/badge/Agent_Skills-{len(skills)}-087DFF?style=for-the-badge" alt="Agent Skills"></a>\n'
+        f'  <a href="#catalog-mcps"><img src="https://img.shields.io/badge/MCP_Servers-{len(mcps)}-6366F1?style=for-the-badge" alt="MCP Servers"></a>\n'
         f'  <a href="catalog/index.json"><img src="https://img.shields.io/badge/Total_Audited-{total}-10B981?style=for-the-badge" alt="Total Audited"></a>\n'
+        f"{blocked_badge}"
         f'  <a href="catalog/categories.json"><img src="https://img.shields.io/badge/Sub--Categories-{len(active_cats)}-F59E0B?style=for-the-badge" alt="Sub-Categories"></a>\n'
-        '  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security_Gate-Static_%2B_AI_Audit-0F172A?style=for-the-badge" alt="Security Audit"></a>\n'
+        '  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security_Gate-Static_%2B_AI_Audit-090D16?style=for-the-badge" alt="Security Audit"></a>\n'
         '  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748B?style=for-the-badge" alt="MIT License"></a>\n'
         "</p>\n\n"
     )
@@ -581,6 +594,7 @@ def _render_readme_content(
     skills: list[dict],
     mcps: list[dict],
     categories: list[dict],
+    rejected_count: int = 0,
 ) -> str:
     out = readme_text
     if STATS_START in out and STATS_END in out:
@@ -588,7 +602,13 @@ def _render_readme_content(
             out,
             STATS_START,
             STATS_END,
-            _render_stats_line(locale=locale, skills=skills, mcps=mcps, categories=categories),
+            _render_stats_line(
+                locale=locale,
+                skills=skills,
+                mcps=mcps,
+                categories=categories,
+                rejected_count=rejected_count,
+            ),
         )
     out = _replace_marker_block(
         out,
@@ -618,11 +638,15 @@ def validate_repository(repo_root: Path = REPO_ROOT, sync_index: bool = False) -
     try:
         categories, categories_by_id = _load_categories(REPO_ROOT, errors)
 
+        rejected_count = 0
         rejected_path = REPO_ROOT / "catalog" / "rejected.json"
         if rejected_path.is_file():
             rej = _load_json(rejected_path, errors)
-            if rej is not None and not isinstance(rej.get("entries"), list):
-                errors.append("catalog/rejected.json: 'entries' must be a list")
+            if rej is not None:
+                if not isinstance(rej.get("entries"), list):
+                    errors.append("catalog/rejected.json: 'entries' must be a list")
+                else:
+                    rejected_count = len(rej["entries"])
         else:
             errors.append("catalog/rejected.json: missing file")
 
@@ -673,6 +697,23 @@ def validate_repository(repo_root: Path = REPO_ROOT, sync_index: bool = False) -
             "mcps": mcps,
         }
 
+        bundles_path = REPO_ROOT / "catalog" / "bundles.json"
+        if bundles_path.is_file():
+            bdata = _load_json(bundles_path, errors)
+            if bdata is not None:
+                skill_map = {e["id"]: e for e in skills}
+                mcp_ids = {e["id"] for e in mcps}
+                for b in bdata.get("bundles") or []:
+                    bid = b.get("id", "<unknown>")
+                    for sid in b.get("skills") or []:
+                        if sid not in skill_map:
+                            errors.append(f"catalog/bundles.json: bundle '{bid}' references unknown skill '{sid}'")
+                        elif skill_map[sid].get("distribution_mode") != "vendored":
+                            errors.append(f"catalog/bundles.json: bundle '{bid}' skill '{sid}' must be vendored")
+                    for mid in b.get("mcps") or []:
+                        if mid not in mcp_ids:
+                            errors.append(f"catalog/bundles.json: bundle '{bid}' references unknown mcp '{mid}'")
+
         index_path = REPO_ROOT / "catalog" / "index.json"
 
         if sync_index:
@@ -692,6 +733,7 @@ def validate_repository(repo_root: Path = REPO_ROOT, sync_index: bool = False) -
                         skills=skills,
                         mcps=mcps,
                         categories=categories,
+                        rejected_count=rejected_count,
                     )
                     rpath.write_text(updated, encoding="utf-8")
                 except ValueError as exc:
@@ -726,6 +768,7 @@ def validate_repository(repo_root: Path = REPO_ROOT, sync_index: bool = False) -
                         skills=skills,
                         mcps=mcps,
                         categories=categories,
+                        rejected_count=rejected_count,
                     )
                 except ValueError as exc:
                     errors.append(f"{filename}: {exc}")

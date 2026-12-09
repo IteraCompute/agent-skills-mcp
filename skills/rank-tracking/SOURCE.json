@@ -2,7 +2,7 @@
   "id": "rank-tracking",
   "name": "Rank Tracking",
   "kind": "skill",
-  "category": "seo-growth-marketing",
+  "category": "seo-search-marketing",
   "summary": "Compare Search Console keyword and page rankings across two date windows to identify winners, losers, new queries, and lost traffic without third-party scrapers.",
   "i18n": {
     "zh-CN": {

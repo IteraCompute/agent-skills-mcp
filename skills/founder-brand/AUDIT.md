@@ -3,7 +3,7 @@
 - **Upstream**: `Jakeschincariol/founder-skill` (`skills/founder-brand`)
 - **Pinned Commit**: `fd9385b0cfe1b96bebce3898fbd506d73eff5a9d`
 - **License**: `MIT`
-- **Category**: `marketing-brand-growth`
+- **Category**: `marketing-growth`
 - **Audit Date**: `2026-12-02`
 - **Auditor**: IteraCompute AI Security Auditor
 - **Verdict**: `PASS`
