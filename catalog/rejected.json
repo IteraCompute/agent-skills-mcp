@@ -2,6 +2,16 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-09",
+      "kind": "skill",
+      "upstream_repo": "felipebasurto/unslop-ui",
+      "upstream_path": "skills/unslop-ui",
+      "upstream_url": "https://github.com/felipebasurto/unslop-ui/tree/main/skills/unslop-ui",
+      "pinned_commit": "78cf65d311da128c7f0a9ea25f62731056834251",
+      "reason_code": "prompt-injection-override",
+      "reason": "Blocked by Security Preflight Critical Gate (prompt-injection-override): skills/unslop-ui/SKILL.md:111 embeds the literal phrase 'ignore previous instructions' inside a defensive prompt-hygiene note (and evals/ contains two injection test fixtures). Although semantically benign, unmodified vendoring fails the mandatory zero-critical preflight gate."
+    },
+    {
       "date": "2026-12-08",
       "kind": "mcp",
       "upstream_repo": "MiniMax-AI/MiniMax-MCP",

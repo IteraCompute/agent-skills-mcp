@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@el4cteo/rust-blender-mcp@0.5.5"
+      ],
+      "env": {
+        "BMCP_EXEC": "guarded"
+      }
+    }
+  }
+}

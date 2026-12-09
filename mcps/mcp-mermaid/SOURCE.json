@@ -1,0 +1,50 @@
+{
+  "id": "mcp-mermaid",
+  "name": "MCP Mermaid",
+  "kind": "mcp",
+  "category": "diagramming-technical-visuals",
+  "summary": "Local Mermaid diagram validation and rendering MCP server powered by mermaid-isomorphic and Playwright, supporting base64 PNG, SVG, handDrawn look, file export, and optional mermaid.ink URL encoding.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP Mermaid 图表渲染服务",
+      "summary": "基于 mermaid-isomorphic 与 Playwright 的本地 Mermaid 架构图与流程图验证渲染 MCP 服务器，支持 Base64 PNG、SVG、手绘风格、本地文件及可选 mermaid.ink 链接导出。"
+    },
+    "ja": {
+      "name": "MCP Mermaid ダイアグラム生成サーバー",
+      "summary": "mermaid-isomorphic と Playwright により Mermaid 図をローカル検証・描画する MCP サーバー。Base64 PNG・SVG・手書き風スタイル・ファイル保存・mermaid.ink URL 出力に対応します。"
+    },
+    "ko": {
+      "name": "MCP Mermaid 다이어그램 서버",
+      "summary": "mermaid-isomorphic과 Playwright로 Mermaid 다이어그램을 로컬 검증·렌더링하는 MCP 서버로, Base64 PNG, SVG, 손그림 스타일, 파일 저장 및 선택적 mermaid.ink 링크 출력을 지원합니다."
+    }
+  },
+  "tags": [
+    "mermaid",
+    "diagrams",
+    "flowchart",
+    "architecture",
+    "svg",
+    "playwright",
+    "typescript"
+  ],
+  "upstream_url": "https://github.com/hustcc/mcp-mermaid",
+  "upstream_repo": "hustcc/mcp-mermaid",
+  "upstream_path": ".",
+  "pinned_commit": "13497062a98061295ed2f7546612bd6d235219eb",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 655,
+    "pushed_at": "2026-05-15T12:16:57Z",
+    "fetched_at": "2026-12-09",
+    "package_version": "0.4.1"
+  },
+  "audit": {
+    "date": "2026-12-09",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 2,
+    "notes": "Published npm package mcp-mermaid@0.4.1 passed full source inspection with 0 critical findings. Two high preflight flags are package.json postinstall ('playwright install --with-deps chromium') and dev-only prepare ('husky && npm run build'). Zero telemetry or credential access; note optional mermaid.ink URL modes and unauthenticated HTTP/SSE transport if enabled."
+  }
+}

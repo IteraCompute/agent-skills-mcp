@@ -1468,6 +1468,23 @@
         "ja": "動画フレーム抽出、シーン・無音解析、字幕取得および AI エージェント向けマルチモーダル動画認識ツール。",
         "ko": "비디오 프레임 추출, 장면·무음 분석, 자막 파싱 및 AI 에이전트용 멀티모달 영상 이해 도구입니다."
       }
+    },
+    {
+      "id": "3d-graphics-rendering",
+      "icon": "🧊",
+      "order": 940,
+      "names": {
+        "en": "3D Graphics, DCC & Rendering",
+        "zh-CN": "3D 图形、DCC 建模与渲染",
+        "ja": "3Dグラフィックス・DCC・レンダリング",
+        "ko": "3D 그래픽·DCC 및 렌더링"
+      },
+      "descriptions": {
+        "en": "Digital content creation (DCC) 3D modeling, Blender automation, PBR materials, UV unwrapping, animation, and photorealistic rendering.",
+        "zh-CN": "数字内容创作（DCC）三维建模、Blender 自动化控制、PBR 材质着色、UV 展平、动画与离线渲染工作流。",
+        "ja": "Blender などの DCC 3Dモデリング、PBRマテリアル、UV展開、アニメーション、フォトリアルレンダリング自動化ツール。",
+        "ko": "Blender 등 DCC 3D 모델링, PBR 머티리얼, UV 언래핑, 애니메이션 및 포토리얼 렌더링 자동화 워크플로."
+      }
     }
   ]
 }

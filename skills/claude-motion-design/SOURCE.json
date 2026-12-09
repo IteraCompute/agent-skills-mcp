@@ -1,0 +1,67 @@
+{
+  "id": "claude-motion-design",
+  "name": "Claude Motion Design",
+  "kind": "skill",
+  "category": "video-creation",
+  "summary": "Pure-code motion design video pipeline using deterministic seek(t) HTML/JS, Playwright subframe tmix motion blur, FFmpeg BT.709 encoding, two-pass -14 LUFS audio mixing, and frame-locked video remake QA.",
+  "i18n": {
+    "zh-CN": {
+      "name": "纯代码动效视频设计流水线",
+      "summary": "基于确定性 seek(t) HTML 引擎、Playwright 子帧运动模糊、FFmpeg BT.709 编码与两遍 -14 LUFS 音频混音的纯代码动效视频及逐帧复刻质检工作流。"
+    },
+    "ja": {
+      "name": "コードベース・モーションデザイン動画制作",
+      "summary": "決定的な seek(t) HTML エンジン、Playwright サブフレームモーションブラー、FFmpeg BT.709 エンコード、-14 LUFS 音声ミックスで動画を制作・検証するスキルです。"
+    },
+    "ko": {
+      "name": "코드 기반 모션 디자인 영상 파이프라인",
+      "summary": "결정론적 seek(t) HTML 엔진, Playwright 서브프레임 모션 블러, FFmpeg BT.709 인코딩 및 -14 LUFS 오디오 믹싱을 활용한 순수 코드 모션 영상 제작 스킬입니다."
+    }
+  },
+  "tags": [
+    "motion-design",
+    "video",
+    "playwright",
+    "ffmpeg",
+    "animation",
+    "html-canvas",
+    "audio-mixing"
+  ],
+  "upstream_url": "https://github.com/howseen-ai/claude-motion-design/tree/main/skill/motion-design",
+  "upstream_repo": "howseen-ai/claude-motion-design",
+  "upstream_path": "skill/motion-design",
+  "pinned_commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 937,
+    "pushed_at": "2026-10-04T05:56:51Z",
+    "fetched_at": "2026-12-09"
+  },
+  "audit": {
+    "date": "2026-12-09",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Vendored skill/motion-design (16 files with LICENSE) passed static preflight with 0 findings. Local Playwright/FFmpeg render scripts are transparent; optional helper scripts query mixkit.co, api.svgl.app, and 21st.dev (when API_KEY_21ST or ~/.config/21st.key is explicitly configured); author brand defaults should be adapted per project."
+  },
+  "file_sha256": {
+    "LICENSE": "152b772d09c1f2c3ddf6b13c410d64e017a58e03e1f504d5b142ddd10acce993",
+    "scripts/analyze_song.py": "53a0be4bb55c94bd1c93116ba6447e09b1d62ed47626613a8c57c856779d7050",
+    "scripts/audio_template.py": "2de1dc4a3751957b057485dec0f7937604c559dc46d1dfde52e554657fe1b06d",
+    "scripts/mcp21_client.py": "1165ea3304202562755af1ef737e44893e7dcdcd4a978ef335b80730fc401a11",
+    "scripts/mixkit_sfx_search.py": "5f5260bbab7181c4106a63ed44237af2b61aa19501512f75d0d835d76f37be1b",
+    "scripts/remake/BRIEF_TEMPLATE.md": "38dd1fd4d4970cfcc6712bacfe7e0f552ceeaf4dd7e488446ffe2996718cb409",
+    "scripts/remake/core.js": "b823764ed09ec8d4acba142f9467488c5647eb4cc8722b24e954d5ebafb6333f",
+    "scripts/remake/index.html": "bd3fd93d0c7a17def998aecdf2380855961a345d1396800b73b27ece6a5ff083",
+    "scripts/remake/remake_analyze.py": "66dc0eae194efbaf8b5279332599c7a4901143a11fbb56d0144760db8316915a",
+    "scripts/remake/remake_qa.py": "042335f59bf5dd5d436b4c4d66b1bba9104bdb8183722adf3f4dca022fc1851f",
+    "scripts/remake/remake_render.py": "33afb295a29248994ce947c349695cd328eb506e97ae3c64bbd3f5a3c4de8e0b",
+    "scripts/remake/remake_stub.py": "67d8cebea661b016e897ffee03f115ba94ab61e00ad2eb27b8c74296880f9c0c",
+    "scripts/remake/remake_sync.py": "b6aee43a19e4dd7379cb89f174939cfead08e66f371bae3ea9e4e6faf0ba7bd6",
+    "scripts/render_template.py": "247c6b5c81927c2d36abe486be6c6b958b045ee7f1228fbe39e42140720b0483",
+    "scripts/svgl_logos.py": "6084f8525fb551dcc793188297754c7106685dceb7d67f3b0b1716e5de267d42",
+    "SKILL.md": "f53208a8fc2bd72bb4d2f90dbf5811b2246e641e0f81800bf058c801c9534c94"
+  }
+}
