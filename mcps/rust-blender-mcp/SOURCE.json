@@ -1,0 +1,50 @@
+{
+  "id": "rust-blender-mcp",
+  "name": "Rust Blender MCP",
+  "kind": "mcp",
+  "category": "3d-graphics-rendering",
+  "summary": "High-performance Rust MCP server for Blender 4.2+ with 21 typed 3D modeling, shading, UV, animation, Poly Haven asset, and rendering tools, transactional undo/rollback, and guarded Python execution.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Rust Blender 3D 建模与渲染 MCP",
+      "summary": "基于 Rust 原生桥接的高性能 Blender 4.2+ MCP 服务器，提供 21 个强类型三维建模、材质、UV、动画、Poly Haven 资产与渲染工具，支持事务回滚与受控 Python 执行策略。"
+    },
+    "ja": {
+      "name": "Rust Blender 3D モデリング・レンダリング MCP",
+      "summary": "Rust ネイティブブリッジによる高速な Blender 4.2+ 向け MCP サーバー。21 種の型付き 3D ツール、トランザクション・ロールバック、保護付き Python 実行を備えます。"
+    },
+    "ko": {
+      "name": "Rust Blender 3D 모델링·렌더링 MCP",
+      "summary": "Rust 네이티브 브리지 기반 고속 Blender 4.2+ MCP 서버로, 21개 타입화 3D 모델링·셰이딩·UV·렌더링 도구와 트랜잭션 롤백 및 보호된 Python 실행 정책을 제공합니다."
+    }
+  },
+  "tags": [
+    "blender",
+    "3d",
+    "modeling",
+    "rendering",
+    "rust",
+    "polyhaven",
+    "dcc"
+  ],
+  "upstream_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "upstream_repo": "EL4CTEO/rust-blender-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "a54655ba1d94d91bd741008cbd6c3bf3ae7f8e13",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 1018,
+    "pushed_at": "2026-12-08T20:58:13Z",
+    "fetched_at": "2026-12-09",
+    "package_version": "0.5.5"
+  },
+  "audit": {
+    "date": "2026-12-09",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Published npm package @el4cteo/rust-blender-mcp@0.5.5 (and crate 0.5.5) passed preflight with 0 critical/high findings (4 benign medium spawn calls in npm binary wrapper and dev scripts). Zero telemetry; local IPC uses 32-byte constant-time token auth; Python exec is AST/import-guarded by default (--exec guarded) and can be disabled (--exec off) or read-only."
+  }
+}

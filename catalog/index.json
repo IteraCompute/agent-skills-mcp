@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T01:48:08Z",
+  "generated_at": "2026-12-09T02:23:01Z",
   "counts": {
-    "skills": 435,
-    "mcps": 268,
-    "total": 703,
-    "registered_categories": 86,
-    "active_categories": 84
+    "skills": 437,
+    "mcps": 270,
+    "total": 707,
+    "registered_categories": 87,
+    "active_categories": 85
   },
   "categories": [
     {
@@ -1470,6 +1470,23 @@
         "ja": "動画フレーム抽出、シーン・無音解析、字幕取得および AI エージェント向けマルチモーダル動画認識ツール。",
         "ko": "비디오 프레임 추출, 장면·무음 분석, 자막 파싱 및 AI 에이전트용 멀티모달 영상 이해 도구입니다."
       }
+    },
+    {
+      "id": "3d-graphics-rendering",
+      "icon": "🧊",
+      "order": 940,
+      "names": {
+        "en": "3D Graphics, DCC & Rendering",
+        "zh-CN": "3D 图形、DCC 建模与渲染",
+        "ja": "3Dグラフィックス・DCC・レンダリング",
+        "ko": "3D 그래픽·DCC 및 렌더링"
+      },
+      "descriptions": {
+        "en": "Digital content creation (DCC) 3D modeling, Blender automation, PBR materials, UV unwrapping, animation, and photorealistic rendering.",
+        "zh-CN": "数字内容创作（DCC）三维建模、Blender 自动化控制、PBR 材质着色、UV 展平、动画与离线渲染工作流。",
+        "ja": "Blender などの DCC 3Dモデリング、PBRマテリアル、UV展開、アニメーション、フォトリアルレンダリング自動化ツール。",
+        "ko": "Blender 등 DCC 3D 모델링, PBR 머티리얼, UV 언래핑, 애니메이션 및 포토리얼 렌더링 자동화 워크플로."
+      }
     }
   ],
   "by_category": {
@@ -1806,6 +1823,9 @@
         "create-prd",
         "job-stories"
       ],
+      "agent-memory-context": [
+        "planning-with-files"
+      ],
       "browser-automation": [
         "citrolabs-ego-browser",
         "ego-browser",
@@ -1944,7 +1964,8 @@
         "remotion-render",
         "remotion-saas",
         "remotion-studio",
-        "remotion-upgrade"
+        "remotion-upgrade",
+        "claude-motion-design"
       ],
       "digital-marketing-ads": [
         "ab-test-analyzer",
@@ -2336,6 +2357,9 @@
         "world-intel-mcp",
         "darknet-mcp-server"
       ],
+      "3d-graphics-rendering": [
+        "rust-blender-mcp"
+      ],
       "backend-api-development": [
         "openapi-mcp-server",
         "rails-mcp-server"
@@ -2355,6 +2379,9 @@
       "crm-sales-ops": [
         "nextcrm-app-mcp",
         "mcp-server-odoo"
+      ],
+      "diagramming-technical-visuals": [
+        "mcp-mermaid"
       ],
       "education-learning-guides": [
         "anki-mcp-server",
@@ -8885,6 +8912,56 @@
         "ko": {
           "name": "라이브 Q&A 운영 및 FAQ 정리",
           "summary": "전사 회의, 웨비나, 스프린트 리뷰에서 익명 Q&A 수집·검토·답변과 담당자 지정 후속 FAQ 작성을 체계적으로 지원합니다."
+        }
+      }
+    },
+    {
+      "id": "planning-with-files",
+      "name": "Planning with Files",
+      "kind": "skill",
+      "category": "agent-memory-context",
+      "path": "skills/planning-with-files",
+      "summary": "Persistent file-based working memory and crash-proof planning (task_plan.md, findings.md, progress.md) with SHA-256 plan attestation, nonce-framed hook injection, and opt-in session catchup.",
+      "tags": [
+        "memory",
+        "planning",
+        "context-engineering",
+        "session-recovery",
+        "attestation",
+        "markdown",
+        "manus"
+      ],
+      "upstream_url": "https://github.com/OthmanAdi/planning-with-files/tree/master/skills/planning-with-files",
+      "upstream_repo": "OthmanAdi/planning-with-files",
+      "upstream_path": "skills/planning-with-files",
+      "pinned_commit": "98892be34823a1c7c83d8cd0e85cea062a6bcbed",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 28445,
+        "pushed_at": "2026-12-08T18:59:20Z",
+        "fetched_at": "2026-12-09"
+      },
+      "audit": {
+        "date": "2026-12-09",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Vendored skills/planning-with-files (35 files with LICENSE) passed static preflight with 0 findings. Zero network requests across all scripts; enforces isolated python -I -B execution, O_NOFOLLOW/reparse checks, SHA-256 plan attestation, and explicit opt-in (--metadata/--replay) for local same-project session catchup."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "文件化持久化规划与记忆",
+          "summary": "基于磁盘 Markdown 文件（task_plan.md、findings.md、progress.md）的智能体持久化工作记忆与防中断规划工作流，支持 SHA-256 计划核验、防注入定界注入与可选会话接续。"
+        },
+        "ja": {
+          "name": "ファイルベース永続計画・作業メモリ",
+          "summary": "task_plan.md・findings.md・progress.md をディスク上の永続作業メモリとして活用し、SHA-256 計画検証・ノンス区切りフック注入・任意セッション復元を提供するスキルです。"
+        },
+        "ko": {
+          "name": "파일 기반 영구 계획 및 작업 메모리",
+          "summary": "task_plan.md·findings.md·progress.md를 디스크 기반 영구 작업 메모리로 활용하여 SHA-256 계획 무결성 검증, 논스 구분 훅 주입 및 선택적 세션 복구를 지원하는 스킬입니다."
         }
       }
     },
@@ -23383,6 +23460,56 @@
           "summary": "공식 Stripe CLI(`stripe directory` / `stripe pay`)로 수신자를 확인하고 드라이런 및 사용자 승인 후 다른 Stripe 비즈니스에 송금하는 스킬입니다."
         }
       }
+    },
+    {
+      "id": "claude-motion-design",
+      "name": "Claude Motion Design",
+      "kind": "skill",
+      "category": "video-creation",
+      "path": "skills/claude-motion-design",
+      "summary": "Pure-code motion design video pipeline using deterministic seek(t) HTML/JS, Playwright subframe tmix motion blur, FFmpeg BT.709 encoding, two-pass -14 LUFS audio mixing, and frame-locked video remake QA.",
+      "tags": [
+        "motion-design",
+        "video",
+        "playwright",
+        "ffmpeg",
+        "animation",
+        "html-canvas",
+        "audio-mixing"
+      ],
+      "upstream_url": "https://github.com/howseen-ai/claude-motion-design/tree/main/skill/motion-design",
+      "upstream_repo": "howseen-ai/claude-motion-design",
+      "upstream_path": "skill/motion-design",
+      "pinned_commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 937,
+        "pushed_at": "2026-10-04T05:56:51Z",
+        "fetched_at": "2026-12-09"
+      },
+      "audit": {
+        "date": "2026-12-09",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Vendored skill/motion-design (16 files with LICENSE) passed static preflight with 0 findings. Local Playwright/FFmpeg render scripts are transparent; optional helper scripts query mixkit.co, api.svgl.app, and 21st.dev (when API_KEY_21ST or ~/.config/21st.key is explicitly configured); author brand defaults should be adapted per project."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "纯代码动效视频设计流水线",
+          "summary": "基于确定性 seek(t) HTML 引擎、Playwright 子帧运动模糊、FFmpeg BT.709 编码与两遍 -14 LUFS 音频混音的纯代码动效视频及逐帧复刻质检工作流。"
+        },
+        "ja": {
+          "name": "コードベース・モーションデザイン動画制作",
+          "summary": "決定的な seek(t) HTML エンジン、Playwright サブフレームモーションブラー、FFmpeg BT.709 エンコード、-14 LUFS 音声ミックスで動画を制作・検証するスキルです。"
+        },
+        "ko": {
+          "name": "코드 기반 모션 디자인 영상 파이프라인",
+          "summary": "결정론적 seek(t) HTML 엔진, Playwright 서브프레임 모션 블러, FFmpeg BT.709 인코딩 및 -14 LUFS 오디오 믹싱을 활용한 순수 코드 모션 영상 제작 스킬입니다."
+        }
+      }
     }
   ],
   "mcps": [
@@ -29512,6 +29639,57 @@
       }
     },
     {
+      "id": "rust-blender-mcp",
+      "name": "Rust Blender MCP",
+      "kind": "mcp",
+      "category": "3d-graphics-rendering",
+      "path": "mcps/rust-blender-mcp",
+      "summary": "High-performance Rust MCP server for Blender 4.2+ with 21 typed 3D modeling, shading, UV, animation, Poly Haven asset, and rendering tools, transactional undo/rollback, and guarded Python execution.",
+      "tags": [
+        "blender",
+        "3d",
+        "modeling",
+        "rendering",
+        "rust",
+        "polyhaven",
+        "dcc"
+      ],
+      "upstream_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "upstream_repo": "EL4CTEO/rust-blender-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "a54655ba1d94d91bd741008cbd6c3bf3ae7f8e13",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 1018,
+        "pushed_at": "2026-12-08T20:58:13Z",
+        "fetched_at": "2026-12-09",
+        "package_version": "0.5.5"
+      },
+      "audit": {
+        "date": "2026-12-09",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Published npm package @el4cteo/rust-blender-mcp@0.5.5 (and crate 0.5.5) passed preflight with 0 critical/high findings (4 benign medium spawn calls in npm binary wrapper and dev scripts). Zero telemetry; local IPC uses 32-byte constant-time token auth; Python exec is AST/import-guarded by default (--exec guarded) and can be disabled (--exec off) or read-only."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Rust Blender 3D 建模与渲染 MCP",
+          "summary": "基于 Rust 原生桥接的高性能 Blender 4.2+ MCP 服务器，提供 21 个强类型三维建模、材质、UV、动画、Poly Haven 资产与渲染工具，支持事务回滚与受控 Python 执行策略。"
+        },
+        "ja": {
+          "name": "Rust Blender 3D モデリング・レンダリング MCP",
+          "summary": "Rust ネイティブブリッジによる高速な Blender 4.2+ 向け MCP サーバー。21 種の型付き 3D ツール、トランザクション・ロールバック、保護付き Python 実行を備えます。"
+        },
+        "ko": {
+          "name": "Rust Blender 3D 모델링·렌더링 MCP",
+          "summary": "Rust 네이티브 브리지 기반 고속 Blender 4.2+ MCP 서버로, 21개 타입화 3D 모델링·셰이딩·UV·렌더링 도구와 트랜잭션 롤백 및 보호된 Python 실행 정책을 제공합니다."
+        }
+      }
+    },
+    {
       "id": "x-reader-mcp",
       "name": "x-reader MCP",
       "kind": "mcp",
@@ -31691,6 +31869,57 @@
         "ko": {
           "name": "Manim MCP Server",
           "summary": "Manim 애니메이션 Python 코드를 실행해 수학·과학 시각화 영상을 생성하는 경량 stdio MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-mermaid",
+      "name": "MCP Mermaid",
+      "kind": "mcp",
+      "category": "diagramming-technical-visuals",
+      "path": "mcps/mcp-mermaid",
+      "summary": "Local Mermaid diagram validation and rendering MCP server powered by mermaid-isomorphic and Playwright, supporting base64 PNG, SVG, handDrawn look, file export, and optional mermaid.ink URL encoding.",
+      "tags": [
+        "mermaid",
+        "diagrams",
+        "flowchart",
+        "architecture",
+        "svg",
+        "playwright",
+        "typescript"
+      ],
+      "upstream_url": "https://github.com/hustcc/mcp-mermaid",
+      "upstream_repo": "hustcc/mcp-mermaid",
+      "upstream_path": ".",
+      "pinned_commit": "13497062a98061295ed2f7546612bd6d235219eb",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 655,
+        "pushed_at": "2026-05-15T12:16:57Z",
+        "fetched_at": "2026-12-09",
+        "package_version": "0.4.1"
+      },
+      "audit": {
+        "date": "2026-12-09",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 2,
+        "notes": "Published npm package mcp-mermaid@0.4.1 passed full source inspection with 0 critical findings. Two high preflight flags are package.json postinstall ('playwright install --with-deps chromium') and dev-only prepare ('husky && npm run build'). Zero telemetry or credential access; note optional mermaid.ink URL modes and unauthenticated HTTP/SSE transport if enabled."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP Mermaid 图表渲染服务",
+          "summary": "基于 mermaid-isomorphic 与 Playwright 的本地 Mermaid 架构图与流程图验证渲染 MCP 服务器，支持 Base64 PNG、SVG、手绘风格、本地文件及可选 mermaid.ink 链接导出。"
+        },
+        "ja": {
+          "name": "MCP Mermaid ダイアグラム生成サーバー",
+          "summary": "mermaid-isomorphic と Playwright により Mermaid 図をローカル検証・描画する MCP サーバー。Base64 PNG・SVG・手書き風スタイル・ファイル保存・mermaid.ink URL 出力に対応します。"
+        },
+        "ko": {
+          "name": "MCP Mermaid 다이어그램 서버",
+          "summary": "mermaid-isomorphic과 Playwright로 Mermaid 다이어그램을 로컬 검증·렌더링하는 MCP 서버로, Base64 PNG, SVG, 손그림 스타일, 파일 저장 및 선택적 mermaid.ink 링크 출력을 지원합니다."
         }
       }
     },
