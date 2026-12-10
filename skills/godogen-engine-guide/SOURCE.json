@@ -1,0 +1,60 @@
+{
+  "id": "godogen-engine-guide",
+  "name": "Godogen Engine Guide",
+  "kind": "skill",
+  "category": "game-development",
+  "summary": "Engine selection, project scaffolding, build gates, silent-failure pitfalls, and deterministic headless video/screenshot capture recipes across Godot 4 (C#/GDScript), Bevy, Babylon.js, three.js, and HTML.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Godogen 多引擎游戏与确定性视频开发指南",
+      "summary": "覆盖 Godot 4（C#/GDScript）、Bevy、Babylon.js、three.js 与 HTML 的引擎选型、工程脚手架、构建门禁、静默陷阱规避及确定性无头截图录屏工作流。"
+    },
+    "ja": {
+      "name": "Godogen ゲームエンジン選定・制作ガイド",
+      "summary": "Godot 4（C#/GDScript）、Bevy、Babylon.js、three.js、HTML におけるエンジン選定、構成設計、ビルドゲート、落とし穴回避および決定的ヘッドレス動画キャプチャ手法を提供します。"
+    },
+    "ko": {
+      "name": "Godogen 멀티 엔진 게임·영상 제작 가이드",
+      "summary": "Godot 4(C#/GDScript), Bevy, Babylon.js, three.js 및 HTML 기반 프로젝트의 엔진 선택, 빌드 게이트, 무음 실패 함정 회피, 결정론적 헤드리스 캡처 워크플로를 제공합니다."
+    }
+  },
+  "tags": [
+    "godot",
+    "bevy",
+    "babylonjs",
+    "threejs",
+    "game-dev",
+    "headless-capture",
+    "video"
+  ],
+  "upstream_url": "https://github.com/htdt/godogen/tree/main/skills/engine-guide",
+  "upstream_repo": "htdt/godogen",
+  "upstream_path": "skills/engine-guide",
+  "pinned_commit": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 7613,
+    "pushed_at": "2026-11-21T19:59:32Z",
+    "fetched_at": "2026-12-10"
+  },
+  "audit": {
+    "date": "2026-12-10",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Vendored skills/engine-guide (8 markdown guides + MIT LICENSE) passed static preflight with 0 findings across all 25 repo files. Pure reference/workflow documentation with zero executable scripts, zero telemetry, and zero piped remote shell installers."
+  },
+  "file_sha256": {
+    "LICENSE": "9994c50a3e043728bcf59106d5941c21b06e53dc64977e6bcafe9580a8a5e5d6",
+    "SKILL.md": "c49519b8ff1923cfd4a62f3f7a967f94421f577ec14b7dd0ed9adfe6fd48ba20",
+    "babylon.md": "d2154022b0a2c9b982183f0a4c47ed23ba9709ea8364db92d613c5ea41d7acf2",
+    "bevy.md": "7cded5716702684b69932622e77efbdac141759c8394bd91fd02e319abef57ae",
+    "godot-gdscript.md": "3b2f8e26fde57abde6eca1feb3edeaead80caf222c3dd13ef15ba4c57f07da85",
+    "godot.md": "1d3975055279ca265a53f9d206eeb1b9c2566a43c5f95702aabe21da52f9943e",
+    "html.md": "28938fa1619b333067df8fd617f47a9c0d6bf43e6dfae9865b5dc5dc66ece069",
+    "setup.md": "3993e01a65c2c56c7e64d02ff1c2f4382c304941df97cbab5bf9f5a11c79aeee",
+    "threejs.md": "402ae86ce1c6b108ba6d7d281aac059f4da896dd7ac4dd019d79784ec1ad710d"
+  }
+}

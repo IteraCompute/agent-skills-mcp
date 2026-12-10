@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "prest-mcp": {
+      "url": "http://127.0.0.1:3000/_mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_PREST_JWT_TOKEN"
+      }
+    }
+  }
+}

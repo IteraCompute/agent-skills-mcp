@@ -1,0 +1,50 @@
+{
+  "id": "google-analytics-mcp",
+  "name": "Google Analytics MCP Server",
+  "kind": "mcp",
+  "category": "marketing-analytics",
+  "summary": "Official Google Analytics MCP server (`analytics-mcp`) for querying GA4 account summaries, property metadata, standard/realtime/funnel/conversion reports, and opt-in property configuration.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Google Analytics 官方 MCP 服务器",
+      "summary": "Google 官方推出的 Google Analytics 4 MCP 服务器（analytics-mcp），支持查询账户摘要、媒体资源配置、标准/实时/漏斗/转化归因报表及按需开启的写入管理。"
+    },
+    "ja": {
+      "name": "Google Analytics 公式 MCP サーバー",
+      "summary": "Google Analytics 4 のアカウント概要、プロパティ設定、標準・リアルタイム・ファネル・コンバージョンレポートの取得およびオプトイン書き込み管理を行う公式 MCP サーバーです。"
+    },
+    "ko": {
+      "name": "Google Analytics 공식 MCP 서버",
+      "summary": "Google Analytics 4 계정 요약, 속성 메타데이터, 표준·실시간·유입경로·전환 보고서 조회 및 선택적 쓰기 관리를 지원하는 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "google-analytics",
+    "ga4",
+    "marketing-analytics",
+    "reporting",
+    "attribution",
+    "official",
+    "python"
+  ],
+  "upstream_url": "https://github.com/googleanalytics/google-analytics-mcp",
+  "upstream_repo": "googleanalytics/google-analytics-mcp",
+  "upstream_path": ".",
+  "pinned_commit": "32503a91ba23fc53ce9bc3a4778e458d7156d362",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 3950,
+    "pushed_at": "2026-12-07T19:59:14Z",
+    "fetched_at": "2026-12-10",
+    "package_version": "1.1.1"
+  },
+  "audit": {
+    "date": "2026-12-10",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Official Google LLC Apache-2.0 package (analytics-mcp==1.1.1) passed static preflight with 0 findings across 46 files. Write tools are gated behind explicit --allow-write; stdio mode uses local Google ADC; HTTP OAuth mode enforces loopback-only redirect defaults, DNS rebinding protection, and opaque server-side tokens."
+  }
+}

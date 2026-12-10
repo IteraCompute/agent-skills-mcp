@@ -1,0 +1,50 @@
+{
+  "id": "prest-mcp",
+  "name": "pRESTd Read-Only SQL MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Production Go server exposing instant REST and a read-only JSON-RPC MCP endpoint (/_mcp) over PostgreSQL and MySQL 8 with JWT auth, table ACL exposure controls, and 100-row query caps.",
+  "i18n": {
+    "zh-CN": {
+      "name": "pRESTd 只读数据库 MCP 服务",
+      "summary": "基于 Go 构建的开源 PostgreSQL/MySQL 8 即时 API 与只读 MCP 端点（/_mcp）服务，支持库表结构发现、100 行上限只读查询、JWT 鉴权与表级 ACL 访问控制。"
+    },
+    "ja": {
+      "name": "pRESTd 読み取り専用 SQL MCP サーバー",
+      "summary": "PostgreSQL および MySQL 8 向けに即時 REST と読み取り専用 MCP エンドポイント（/_mcp）を提供する Go サーバー。JWT 認証、テーブル ACL 制御、100 行上限制限を備えています。"
+    },
+    "ko": {
+      "name": "pRESTd 읽기 전용 SQL MCP 서버",
+      "summary": "PostgreSQL 및 MySQL 8용 즉시 REST 및 읽기 전용 MCP 엔드포인트(/_mcp)를 제공하는 Go 서버로, JWT 인증·테이블 ACL·100행 조회 제한을 지원합니다."
+    }
+  },
+  "tags": [
+    "postgresql",
+    "mysql",
+    "sql",
+    "database",
+    "read-only",
+    "golang",
+    "acl"
+  ],
+  "upstream_url": "https://github.com/prest/prest",
+  "upstream_repo": "prest/prest",
+  "upstream_path": ".",
+  "pinned_commit": "d450cefc101722031371345bbeb37453ecf81fa2",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 4641,
+    "pushed_at": "2026-12-09T19:59:01Z",
+    "fetched_at": "2026-12-10",
+    "package_version": "v2.6.0"
+  },
+  "audit": {
+    "date": "2026-12-10",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Full repository (604 files, MIT) passed static preflight with 0 findings. controllers/mcp.go exposes read-only /_mcp JSON-RPC (databases/schemas/tables/describe/select capped at 100 rows) gated by authRoute and ExposureMiddleware; telemetry/otel.go is opt-in only and fails closed when disabled."
+  }
+}

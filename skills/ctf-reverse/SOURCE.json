@@ -1,0 +1,76 @@
+{
+  "id": "ctf-reverse",
+  "name": "CTF Reverse Engineering",
+  "kind": "skill",
+  "category": "reverse-engineering",
+  "summary": "Binary, APK, WASM, firmware, and custom VM reverse-engineering playbook covering Ghidra/IDA/radare2 static decompilation, Frida/GDB debugging, angr/Unicorn/Qiling solving, and anti-analysis bypasses.",
+  "i18n": {
+    "zh-CN": {
+      "name": "CTF 逆向工程与二进制分析",
+      "summary": "涵盖二进制、APK、WASM、固件与自定义虚拟机的逆向分析手册，整合 Ghidra/IDA/radare2 静态反编译、Frida/GDB 动态调试、angr/Unicorn/Qiling 符号执行模拟及反调试绕过策略。"
+    },
+    "ja": {
+      "name": "CTF リバースエンジニアリング・バイナリ解析",
+      "summary": "バイナリ・APK・WASM・ファームウェア・独自 VM 向けの逆解析プレイブック。Ghidra/IDA/radare2 の静的解析、Frida/GDB 動的解析、angr/Unicorn/Qiling によるエミュレーションを網羅します。"
+    },
+    "ko": {
+      "name": "CTF 리버스 엔지니어링 및 바이너리 분석",
+      "summary": "바이너리·APK·WASM·펌웨어·커스텀 VM 분석을 위한 리버싱 플레이북으로 Ghidra/IDA/radare2 정적 디컴파일, Frida/GDB 동적 후킹, angr/Unicorn/Qiling 에뮬레이션 및 안티디버깅 우회를 다룹니다."
+    }
+  },
+  "tags": [
+    "reverse-engineering",
+    "ghidra",
+    "radare2",
+    "frida",
+    "angr",
+    "unicorn",
+    "binary-analysis",
+    "ctf"
+  ],
+  "upstream_url": "https://github.com/ljagiello/ctf-skills/tree/main/ctf-reverse",
+  "upstream_repo": "ljagiello/ctf-skills",
+  "upstream_path": "ctf-reverse",
+  "pinned_commit": "dc851bc2769c118bc3445fc002ea0c7bc002d3e7",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 3859,
+    "pushed_at": "2026-12-05T20:23:35Z",
+    "fetched_at": "2026-12-10"
+  },
+  "audit": {
+    "date": "2026-12-10",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Vendored ctf-reverse (23 markdown guides + MIT LICENSE) passed static preflight with 0 critical and 0 high findings (1 benign medium shell-exec-call mention of child_process.spawn in Electron ASAR analysis prose). Pure documentation with zero executable scripts. Other sibling sub-skills in upstream ljagiello/ctf-skills (ctf-ai-ml, ctf-malware, ctf-web, evals) contain offensive/injection test strings and were NOT vendored."
+  },
+  "file_sha256": {
+    "LICENSE": "25fb2cfc684b4f1e510e8ecf2deeeedfe9ee80ebae4c41b806baa439857a394b",
+    "SKILL.md": "f8df1575e6e0d2452058de2529901a60755e03d2ab8b65cb89bd68cb840229a0",
+    "anti-analysis-ctf.md": "765391aea65cc073bf805622c5b6e77b18f130501865f73e4592224087bdc22c",
+    "anti-analysis.md": "bceec4e7337f12ca7b86577b43f4854b2aa2189ba9a012646753082a5d2053c4",
+    "field-notes.md": "735d774e7fd8bff0e0fd637ae33f43eee15b488c7d996ff9c24275dda21b7655",
+    "languages-compiled.md": "e3a4c9412630ec1f3d7d6d075c66df9634be3ecf3bdcef9589f204c7ef2f0da4",
+    "languages-platforms.md": "98ee43b6c250c4c189bcabbc4408a0c63cdd9b3541308019db1078e7ea436b93",
+    "languages.md": "f065b7bbab7f269c0b1c4238cdf6424134930f32904ab480319c2d7f58a2deaa",
+    "mba-simplification.md": "614b22413d600e4dec19e31904ea7758fcd88953db2c843a96600b9ba5af4a38",
+    "patterns-ctf-2.md": "8f5d39380a11b26cfba08f72e796c284464931eac33c761b2608557706d2735c",
+    "patterns-ctf-3.md": "c08339c6e0d4a3f3803e91cea906e78c37352c3e7d99e101900af7f6f74f36cf",
+    "patterns-ctf.md": "fdc7f03538336bba962ccb84ad51af3d208e8ebe53536f97cae2080eece9ced1",
+    "patterns-runtime.md": "d48ba0d017493db44417cb4cffb128286d77dc032d4038b45ff07addf51c8495",
+    "patterns.md": "d6c3ce394122c47a77e95b3147e1c559d95030516c46cf36bf2e6b384e249314",
+    "platforms-hardware.md": "f2548b021226489270e669ad99f0a4d10fbd0df59d7a3d2fe85de01a42366e36",
+    "platforms.md": "e7592cabda16bfce9ab57c8f1f57bcc03ac1d68a725fe420643d8d3c54ca64f3",
+    "radare2-r2pipe.md": "2fe48f34d4025a93e33356ef8ee22f692a9a8d56413deaf9cf11370b752e9dbe",
+    "tools-advanced-2.md": "8726578c630285df6f9c149faffb108abfd9d73fdc1bece88797d37737ddb0e5",
+    "tools-advanced.md": "8ac3db030d0d6daf366de53005d12d9720b952ae8aa6216c97926111d8fa0b36",
+    "tools-dynamic.md": "098357a640253fbe6650173467ab82a2c2487ac8fabd06faed1849fe0824012e",
+    "tools-emulation.md": "c299a210a35d96b7d6a1840f2e4f771abea060e220fc0728e7fe411c9683e8be",
+    "tools-mcp.md": "35a18caa225131c35938343ac294022a2e6577a272aa1da2f91b087da37a7db1",
+    "tools.md": "18cca05f20ab6b687c9236281ea1040f51d37b64454605e594df29ed15b12799",
+    "unicorn-emulation.md": "58f4cdf288285c02ebf7d1ec6705cbc2f036249c8e0f9750dae6a6b633d05b7b"
+  }
+}
