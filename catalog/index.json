@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T03:26:38Z",
+  "generated_at": "2026-12-10T01:50:08Z",
   "counts": {
-    "skills": 437,
-    "mcps": 270,
-    "total": 707,
+    "skills": 439,
+    "mcps": 272,
+    "total": 711,
     "registered_categories": 82,
     "active_categories": 80
   },
@@ -1905,6 +1905,9 @@
         "lean-ux-canvas",
         "pol-probe"
       ],
+      "game-development": [
+        "godogen-engine-guide"
+      ],
       "payment-ecommerce": [
         "amazon-listing-competitor-analysis-skill",
         "connect-recommend",
@@ -1935,6 +1938,9 @@
         "founder-ops",
         "founder-plan",
         "founder-pricing"
+      ],
+      "reverse-engineering": [
+        "ctf-reverse"
       ],
       "book-document-translation": [
         "translate-book"
@@ -2113,6 +2119,26 @@
         "kite-mcp-server",
         "qanat-mcp"
       ],
+      "database-storage": [
+        "prest-mcp",
+        "dbhub-mcp",
+        "supabase-mcp",
+        "mcp-server-mysql",
+        "pg-aiguide-mcp",
+        "mysql-mcp-server",
+        "mongodb-mcp-server",
+        "mcp-server-neon",
+        "auto-ontology-mcp",
+        "mcp-server-motherduck",
+        "pg-mcp-server",
+        "db-mcp-server",
+        "airtable-mcp-server",
+        "mcp-local-rag",
+        "mcp-database-server",
+        "mssql-mcp-server",
+        "doris-mcp-server",
+        "elasticsearch-mcp-server"
+      ],
       "devops-cloud-infra": [
         "mcp-server-cloudflare",
         "kubernetes-mcp-server",
@@ -2143,24 +2169,8 @@
         "anymd-mcp",
         "negokaz-excel-mcp-server"
       ],
-      "database-storage": [
-        "dbhub-mcp",
-        "supabase-mcp",
-        "mcp-server-mysql",
-        "pg-aiguide-mcp",
-        "mysql-mcp-server",
-        "mongodb-mcp-server",
-        "mcp-server-neon",
-        "auto-ontology-mcp",
-        "mcp-server-motherduck",
-        "pg-mcp-server",
-        "db-mcp-server",
-        "airtable-mcp-server",
-        "mcp-local-rag",
-        "mcp-database-server",
-        "mssql-mcp-server",
-        "doris-mcp-server",
-        "elasticsearch-mcp-server"
+      "marketing-analytics": [
+        "google-analytics-mcp"
       ],
       "eda-pcb-design": [
         "kicad-mcp-server",
@@ -18308,6 +18318,56 @@
       }
     },
     {
+      "id": "godogen-engine-guide",
+      "name": "Godogen Engine Guide",
+      "kind": "skill",
+      "category": "game-development",
+      "path": "skills/godogen-engine-guide",
+      "summary": "Engine selection, project scaffolding, build gates, silent-failure pitfalls, and deterministic headless video/screenshot capture recipes across Godot 4 (C#/GDScript), Bevy, Babylon.js, three.js, and HTML.",
+      "tags": [
+        "godot",
+        "bevy",
+        "babylonjs",
+        "threejs",
+        "game-dev",
+        "headless-capture",
+        "video"
+      ],
+      "upstream_url": "https://github.com/htdt/godogen/tree/main/skills/engine-guide",
+      "upstream_repo": "htdt/godogen",
+      "upstream_path": "skills/engine-guide",
+      "pinned_commit": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 7613,
+        "pushed_at": "2026-11-21T19:59:32Z",
+        "fetched_at": "2026-12-10"
+      },
+      "audit": {
+        "date": "2026-12-10",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Vendored skills/engine-guide (8 markdown guides + MIT LICENSE) passed static preflight with 0 findings across all 25 repo files. Pure reference/workflow documentation with zero executable scripts, zero telemetry, and zero piped remote shell installers."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Godogen 多引擎游戏与确定性视频开发指南",
+          "summary": "覆盖 Godot 4（C#/GDScript）、Bevy、Babylon.js、three.js 与 HTML 的引擎选型、工程脚手架、构建门禁、静默陷阱规避及确定性无头截图录屏工作流。"
+        },
+        "ja": {
+          "name": "Godogen ゲームエンジン選定・制作ガイド",
+          "summary": "Godot 4（C#/GDScript）、Bevy、Babylon.js、three.js、HTML におけるエンジン選定、構成設計、ビルドゲート、落とし穴回避および決定的ヘッドレス動画キャプチャ手法を提供します。"
+        },
+        "ko": {
+          "name": "Godogen 멀티 엔진 게임·영상 제작 가이드",
+          "summary": "Godot 4(C#/GDScript), Bevy, Babylon.js, three.js 및 HTML 기반 프로젝트의 엔진 선택, 빌드 게이트, 무음 실패 함정 회피, 결정론적 헤드리스 캡처 워크플로를 제공합니다."
+        }
+      }
+    },
+    {
       "id": "commit-ko",
       "name": "Commit-ko Korean Commit Message Polisher",
       "kind": "skill",
@@ -22258,6 +22318,57 @@
       }
     },
     {
+      "id": "ctf-reverse",
+      "name": "CTF Reverse Engineering",
+      "kind": "skill",
+      "category": "reverse-engineering",
+      "path": "skills/ctf-reverse",
+      "summary": "Binary, APK, WASM, firmware, and custom VM reverse-engineering playbook covering Ghidra/IDA/radare2 static decompilation, Frida/GDB debugging, angr/Unicorn/Qiling solving, and anti-analysis bypasses.",
+      "tags": [
+        "reverse-engineering",
+        "ghidra",
+        "radare2",
+        "frida",
+        "angr",
+        "unicorn",
+        "binary-analysis",
+        "ctf"
+      ],
+      "upstream_url": "https://github.com/ljagiello/ctf-skills/tree/main/ctf-reverse",
+      "upstream_repo": "ljagiello/ctf-skills",
+      "upstream_path": "ctf-reverse",
+      "pinned_commit": "dc851bc2769c118bc3445fc002ea0c7bc002d3e7",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 3859,
+        "pushed_at": "2026-12-05T20:23:35Z",
+        "fetched_at": "2026-12-10"
+      },
+      "audit": {
+        "date": "2026-12-10",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Vendored ctf-reverse (23 markdown guides + MIT LICENSE) passed static preflight with 0 critical and 0 high findings (1 benign medium shell-exec-call mention of child_process.spawn in Electron ASAR analysis prose). Pure documentation with zero executable scripts. Other sibling sub-skills in upstream ljagiello/ctf-skills (ctf-ai-ml, ctf-malware, ctf-web, evals) contain offensive/injection test strings and were NOT vendored."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "CTF 逆向工程与二进制分析",
+          "summary": "涵盖二进制、APK、WASM、固件与自定义虚拟机的逆向分析手册，整合 Ghidra/IDA/radare2 静态反编译、Frida/GDB 动态调试、angr/Unicorn/Qiling 符号执行模拟及反调试绕过策略。"
+        },
+        "ja": {
+          "name": "CTF リバースエンジニアリング・バイナリ解析",
+          "summary": "バイナリ・APK・WASM・ファームウェア・独自 VM 向けの逆解析プレイブック。Ghidra/IDA/radare2 の静的解析、Frida/GDB 動的解析、angr/Unicorn/Qiling によるエミュレーションを網羅します。"
+        },
+        "ko": {
+          "name": "CTF 리버스 엔지니어링 및 바이너리 분석",
+          "summary": "바이너리·APK·WASM·펌웨어·커스텀 VM 분석을 위한 리버싱 플레이북으로 Ghidra/IDA/radare2 정적 디컴파일, Frida/GDB 동적 후킹, angr/Unicorn/Qiling 에뮬레이션 및 안티디버깅 우회를 다룹니다."
+        }
+      }
+    },
+    {
       "id": "inference-optimisation",
       "name": "Inference Optimisation",
       "kind": "skill",
@@ -25169,6 +25280,57 @@
       }
     },
     {
+      "id": "prest-mcp",
+      "name": "pRESTd Read-Only SQL MCP Server",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/prest-mcp",
+      "summary": "Production Go server exposing instant REST and a read-only JSON-RPC MCP endpoint (/_mcp) over PostgreSQL and MySQL 8 with JWT auth, table ACL exposure controls, and 100-row query caps.",
+      "tags": [
+        "postgresql",
+        "mysql",
+        "sql",
+        "database",
+        "read-only",
+        "golang",
+        "acl"
+      ],
+      "upstream_url": "https://github.com/prest/prest",
+      "upstream_repo": "prest/prest",
+      "upstream_path": ".",
+      "pinned_commit": "d450cefc101722031371345bbeb37453ecf81fa2",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 4641,
+        "pushed_at": "2026-12-09T19:59:01Z",
+        "fetched_at": "2026-12-10",
+        "package_version": "v2.6.0"
+      },
+      "audit": {
+        "date": "2026-12-10",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Full repository (604 files, MIT) passed static preflight with 0 findings. controllers/mcp.go exposes read-only /_mcp JSON-RPC (databases/schemas/tables/describe/select capped at 100 rows) gated by authRoute and ExposureMiddleware; telemetry/otel.go is opt-in only and fails closed when disabled."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "pRESTd 只读数据库 MCP 服务",
+          "summary": "基于 Go 构建的开源 PostgreSQL/MySQL 8 即时 API 与只读 MCP 端点（/_mcp）服务，支持库表结构发现、100 行上限只读查询、JWT 鉴权与表级 ACL 访问控制。"
+        },
+        "ja": {
+          "name": "pRESTd 読み取り専用 SQL MCP サーバー",
+          "summary": "PostgreSQL および MySQL 8 向けに即時 REST と読み取り専用 MCP エンドポイント（/_mcp）を提供する Go サーバー。JWT 認証、テーブル ACL 制御、100 行上限制限を備えています。"
+        },
+        "ko": {
+          "name": "pRESTd 읽기 전용 SQL MCP 서버",
+          "summary": "PostgreSQL 및 MySQL 8용 즉시 REST 및 읽기 전용 MCP 엔드포인트(/_mcp)를 제공하는 Go 서버로, JWT 인증·테이블 ACL·100행 조회 제한을 지원합니다."
+        }
+      }
+    },
+    {
       "id": "mcp-server-cloudflare",
       "name": "Cloudflare MCP Server",
       "kind": "mcp",
@@ -25362,6 +25524,57 @@
         "ko": {
           "name": "DBHub 데이터베이스 MCP 서버",
           "summary": "PostgreSQL, MySQL, SQLite 등 다중 DB를 지원하는 토큰 효율적인 MCP 서버. 읽기 전용 및 SSH 터널링 지원."
+        }
+      }
+    },
+    {
+      "id": "google-analytics-mcp",
+      "name": "Google Analytics MCP Server",
+      "kind": "mcp",
+      "category": "marketing-analytics",
+      "path": "mcps/google-analytics-mcp",
+      "summary": "Official Google Analytics MCP server (`analytics-mcp`) for querying GA4 account summaries, property metadata, standard/realtime/funnel/conversion reports, and opt-in property configuration.",
+      "tags": [
+        "google-analytics",
+        "ga4",
+        "marketing-analytics",
+        "reporting",
+        "attribution",
+        "official",
+        "python"
+      ],
+      "upstream_url": "https://github.com/googleanalytics/google-analytics-mcp",
+      "upstream_repo": "googleanalytics/google-analytics-mcp",
+      "upstream_path": ".",
+      "pinned_commit": "32503a91ba23fc53ce9bc3a4778e458d7156d362",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 3950,
+        "pushed_at": "2026-12-07T19:59:14Z",
+        "fetched_at": "2026-12-10",
+        "package_version": "1.1.1"
+      },
+      "audit": {
+        "date": "2026-12-10",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Official Google LLC Apache-2.0 package (analytics-mcp==1.1.1) passed static preflight with 0 findings across 46 files. Write tools are gated behind explicit --allow-write; stdio mode uses local Google ADC; HTTP OAuth mode enforces loopback-only redirect defaults, DNS rebinding protection, and opaque server-side tokens."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Google Analytics 官方 MCP 服务器",
+          "summary": "Google 官方推出的 Google Analytics 4 MCP 服务器（analytics-mcp），支持查询账户摘要、媒体资源配置、标准/实时/漏斗/转化归因报表及按需开启的写入管理。"
+        },
+        "ja": {
+          "name": "Google Analytics 公式 MCP サーバー",
+          "summary": "Google Analytics 4 のアカウント概要、プロパティ設定、標準・リアルタイム・ファネル・コンバージョンレポートの取得およびオプトイン書き込み管理を行う公式 MCP サーバーです。"
+        },
+        "ko": {
+          "name": "Google Analytics 공식 MCP 서버",
+          "summary": "Google Analytics 4 계정 요약, 속성 메타데이터, 표준·실시간·유입경로·전환 보고서 조회 및 선택적 쓰기 관리를 지원하는 공식 MCP 서버입니다."
         }
       }
     },
