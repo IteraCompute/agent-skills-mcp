@@ -1400,6 +1400,23 @@
         "ja": "Blender などの DCC 3Dモデリング、PBRマテリアル、UV展開、アニメーション、フォトリアルレンダリング自動化ツール。",
         "ko": "Blender 등 DCC 3D 모델링, PBR 머티리얼, UV 언래핑, 애니메이션 및 포토리얼 렌더링 자동화 워크플로."
       }
+    },
+    {
+      "id": "mental-models-perspectives",
+      "icon": "🪞",
+      "order": 950,
+      "names": {
+        "en": "Mental Models & Cognitive Distillation",
+        "zh-CN": "心智模型与认知蒸馏",
+        "ja": "メンタルモデル・思考フレームワーク",
+        "ko": "멘탈 모델 및 인지 증류"
+      },
+      "descriptions": {
+        "en": "Distilling mental models, decision heuristics, action playbooks, and verifiable persona perspectives from primary sources.",
+        "zh-CN": "从一手材料中提炼心智模型、决策启发式、行动招式与可验证的思维视角工具。",
+        "ja": "一次情報からメンタルモデル、意思決定ヒューリスティック、行動パターン、検証済み思考視点を抽出するスキル群。",
+        "ko": "1차 자료에서 멘탈 모델, 의사결정 휴리스틱, 행동 패턴 및 검증 가능한 사고 관점을 추출하는 스킬 모음입니다."
+      }
     }
   ]
 }

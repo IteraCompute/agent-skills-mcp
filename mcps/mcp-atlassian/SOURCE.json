@@ -1,0 +1,49 @@
+{
+  "id": "mcp-atlassian",
+  "name": "MCP Atlassian (Jira & Confluence)",
+  "kind": "mcp",
+  "category": "git-project-management",
+  "summary": "Self-hosted Python MCP server for Jira and Confluence (Cloud and Server/Data Center) exposing 98 tools for JQL/CQL search, issue transitions, and wiki page management.",
+  "i18n": {
+    "zh-CN": {
+      "name": "MCP Atlassian（Jira 与 Confluence）",
+      "summary": "支持 Atlassian Cloud 与本地 Server/Data Center 的自托管 Python MCP 服务器，提供 JQL/CQL 检索、工单流转与 Confluence 页面读写等 98 项工具。"
+    },
+    "ja": {
+      "name": "MCP Atlassian（Jira・Confluence）",
+      "summary": "Atlassian Cloud および Server/Data Center に対応したセルフホスト Python MCP サーバー。JQL/CQL 検索、課題更新、Confluence ページ管理など 98 個のツールを提供します。"
+    },
+    "ko": {
+      "name": "MCP Atlassian (Jira & Confluence)",
+      "summary": "Atlassian Cloud 및 Server/Data Center를 지원하는 셀프 호스팅 Python MCP 서버로, JQL/CQL 검색, 이슈 상태 변경, Confluence 페이지 관리 등 98개 도구를 제공합니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "atlassian",
+    "jira",
+    "confluence",
+    "issue-tracking",
+    "knowledge-base"
+  ],
+  "upstream_url": "https://github.com/sooperset/mcp-atlassian",
+  "upstream_repo": "sooperset/mcp-atlassian",
+  "upstream_path": ".",
+  "pinned_commit": "fdcec2e0ef46613ab7a4116a59278321592746a1",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 6200,
+    "pushed_at": "2026-12-10T00:27:01Z",
+    "fetched_at": "2026-12-11",
+    "package_version": "0.24.10"
+  },
+  "audit": {
+    "date": "2026-12-11",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 30,
+    "notes": "Zero critical findings. High preflight matches are defensive security controls (disabling trust_env to prevent .netrc override of PAT/OAuth, zero-width Unicode stripping, SSRF metadata-IP regression tests, and path-traversal guard tests)."
+  }
+}

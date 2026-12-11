@@ -1,0 +1,65 @@
+{
+  "id": "nuwa-skill",
+  "name": "Nuwa (Cognitive & Mental Model Distillation)",
+  "kind": "skill",
+  "category": "mental-models-perspectives",
+  "summary": "Distills any person's or domain's primary-source mental models, action moves, decision heuristics, voice DNA, and holdout-verified boundaries into an executable perspective Skill.",
+  "i18n": {
+    "zh-CN": {
+      "name": "女娲 · Skill造人术（心智模型蒸馏）",
+      "summary": "从一手著作、长访谈与真实决策记录中提炼人物或领域的思维框架、行动招式、启发式规则与边界声明，生成可验证、可运行的思维视角 Skill。"
+    },
+    "ja": {
+      "name": "Nuwa（メンタルモデル・思考フレームワーク抽出）",
+      "summary": "一次資料の著作・対話・意思決定記録から人物や分野のメンタルモデル、行動パターン、ヒューリスティック、境界条件を抽出し、検証済みの思考視点スキルを生成します。"
+    },
+    "ko": {
+      "name": "Nuwa (멘탈 모델 및 인지 증류 스킬)",
+      "summary": "1차 저작물, 심층 인터뷰 및 의사결정 기록에서 인물이나 도메인의 멘탈 모델, 행동 패턴, 휴리스틱과 한계 경계를 추출해 실행 가능한 관점 스킬로 제작합니다."
+    }
+  },
+  "tags": [
+    "mental-models",
+    "cognitive-distillation",
+    "decision-making",
+    "persona",
+    "research",
+    "fidelity-eval"
+  ],
+  "upstream_url": "https://github.com/alchaincyf/nuwa-skill",
+  "upstream_repo": "alchaincyf/nuwa-skill",
+  "upstream_path": ".",
+  "pinned_commit": "f6bd92f972c79cf40b967551170be16c8b2b0e51",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 40180,
+    "pushed_at": "2026-12-10T21:48:40Z",
+    "fetched_at": "2026-12-11",
+    "source_tier": "github_search"
+  },
+  "audit": {
+    "date": "2026-12-11",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean MIT-licensed cognitive distillation skill. Vendored core runtime files (SKILL.md, LICENSE, references/, scripts/), excluding non-runtime root marketing GIF/MP4/PDF assets. Version-check section performs optional read-only `git ls-remote` only when invoked locally inside a git clone and respects `.last-update-check` opt-out ('off')."
+  },
+  "file_sha256": {
+    "LICENSE": "d0952e801d7484cc5344f41cc0378567d20a3c996b784eb97460287adde9ab37",
+    "references/about-author.md": "e13a14ee26c0946f837da353db8ddf2245733989683ad294928d52a49ffba27f",
+    "references/diagnose-playbook.md": "4bf56987f78c5704871eb43fffc210b442e0ee77107025266364a812cad4b05c",
+    "references/extraction-framework.md": "205d391f84481a27072c750e05df38e5021ff928e5c95200248ad4ae7ba2e604",
+    "references/fidelity-scorecard.md": "507c8c5e9fc183f4717a369242a9f5fdcae0e7bc2dd10cb47bcb6c252288ffce",
+    "references/research-playbook.md": "e1d39d250a7f6a2f623c3b9601c4debb85c88bfe446e43328368293fe12b1c47",
+    "references/skill-template.md": "ee4d08e8eeba3ef4fb908bd059ca6237a7fa427d46c5c9779fb90b1516fe6d92",
+    "references/special-cases.md": "08c9e3dc6fd756cf4ad5d835e510895613e19663b6ba71a9e50554846b4afde2",
+    "references/validation-playbook.md": "2da6308b517b648e33713d64b1470f58b3693c1d6b1f5f33ba4fde9822869d7a",
+    "scripts/download_subtitles.sh": "bf347291516d0b0b2506985306c7450cf8816c222546998b10801c3250cf5b17",
+    "scripts/merge_research.py": "65f7d4c5ed47a5dd70a8ffa0205615b4203ef0c63162cb376c42c70355b5cbe7",
+    "scripts/quality_check.py": "b270bbccfdd2c310ac5fcfd5cdf05ce62beb49f7285adafca85d714e91f457cd",
+    "scripts/srt_to_transcript.py": "3850d0c134d6c0b59c0f57c6231dcc8f9ff0b11d3482c326456eb1e7a31fec57",
+    "SKILL.md": "8e2f6bf86201bba18fd39bbb181144382cb67ad71f9896f3d8dd7173c8843d39"
+  }
+}
