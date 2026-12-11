@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T01:50:08Z",
+  "generated_at": "2026-12-11T01:48:52Z",
   "counts": {
-    "skills": 439,
-    "mcps": 272,
-    "total": 711,
-    "registered_categories": 82,
-    "active_categories": 80
+    "skills": 441,
+    "mcps": 274,
+    "total": 715,
+    "registered_categories": 83,
+    "active_categories": 81
   },
   "categories": [
     {
@@ -1402,6 +1402,23 @@
         "ja": "Blender などの DCC 3Dモデリング、PBRマテリアル、UV展開、アニメーション、フォトリアルレンダリング自動化ツール。",
         "ko": "Blender 등 DCC 3D 모델링, PBR 머티리얼, UV 언래핑, 애니메이션 및 포토리얼 렌더링 자동화 워크플로."
       }
+    },
+    {
+      "id": "mental-models-perspectives",
+      "icon": "🪞",
+      "order": 950,
+      "names": {
+        "en": "Mental Models & Cognitive Distillation",
+        "zh-CN": "心智模型与认知蒸馏",
+        "ja": "メンタルモデル・思考フレームワーク",
+        "ko": "멘탈 모델 및 인지 증류"
+      },
+      "descriptions": {
+        "en": "Distilling mental models, decision heuristics, action playbooks, and verifiable persona perspectives from primary sources.",
+        "zh-CN": "从一手材料中提炼心智模型、决策启发式、行动招式与可验证的思维视角工具。",
+        "ja": "一次情報からメンタルモデル、意思決定ヒューリスティック、行動パターン、検証済み思考視点を抽出するスキル群。",
+        "ko": "1차 자료에서 멘탈 모델, 의사결정 휴리스틱, 행동 패턴 및 검증 가능한 사고 관점을 추출하는 스킬 모음입니다."
+      }
     }
   ],
   "by_category": {
@@ -1703,6 +1720,9 @@
         "csharp-developer",
         "replica-backend"
       ],
+      "mental-models-perspectives": [
+        "nuwa-skill"
+      ],
       "database-storage": [
         "gws-drive",
         "gws-drive-upload",
@@ -1762,6 +1782,24 @@
       ],
       "os-system-utilities": [
         "storage-analyzer"
+      ],
+      "video-creation": [
+        "stitch-remotion",
+        "remotion-best-practices",
+        "remotion-captions",
+        "remotion-create",
+        "remotion-docs",
+        "remotion-elements",
+        "remotion-interactivity",
+        "remotion-license",
+        "remotion-maps",
+        "remotion-markup",
+        "remotion-multimedia",
+        "remotion-render",
+        "remotion-saas",
+        "remotion-studio",
+        "remotion-upgrade",
+        "claude-motion-design"
       ],
       "social-media-marketing": [
         "alipay-upload",
@@ -1867,23 +1905,6 @@
         "story-review",
         "story-short-analyze"
       ],
-      "video-creation": [
-        "remotion-best-practices",
-        "remotion-captions",
-        "remotion-create",
-        "remotion-docs",
-        "remotion-elements",
-        "remotion-interactivity",
-        "remotion-license",
-        "remotion-maps",
-        "remotion-markup",
-        "remotion-multimedia",
-        "remotion-render",
-        "remotion-saas",
-        "remotion-studio",
-        "remotion-upgrade",
-        "claude-motion-design"
-      ],
       "digital-marketing-ads": [
         "ab-test-analyzer",
         "ab-test-setup-and-analysis",
@@ -1987,6 +2008,7 @@
       "git-project-management": [
         "git-mcp",
         "github-mcp-server",
+        "mcp-atlassian",
         "gitlab-mcp",
         "atlassian-mcp-server",
         "mcp-server-trello",
@@ -1996,6 +2018,7 @@
       ],
       "agent-memory-context": [
         "memory-mcp",
+        "engram-mcp",
         "mcp-sequential-thinking",
         "memory-bank-mcp",
         "projectmem-mcp",
@@ -6903,6 +6926,56 @@
       }
     },
     {
+      "id": "nuwa-skill",
+      "name": "Nuwa (Cognitive & Mental Model Distillation)",
+      "kind": "skill",
+      "category": "mental-models-perspectives",
+      "path": "skills/nuwa-skill",
+      "summary": "Distills any person's or domain's primary-source mental models, action moves, decision heuristics, voice DNA, and holdout-verified boundaries into an executable perspective Skill.",
+      "tags": [
+        "mental-models",
+        "cognitive-distillation",
+        "decision-making",
+        "persona",
+        "research",
+        "fidelity-eval"
+      ],
+      "upstream_url": "https://github.com/alchaincyf/nuwa-skill",
+      "upstream_repo": "alchaincyf/nuwa-skill",
+      "upstream_path": ".",
+      "pinned_commit": "f6bd92f972c79cf40b967551170be16c8b2b0e51",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 40180,
+        "pushed_at": "2026-12-10T21:48:40Z",
+        "fetched_at": "2026-12-11",
+        "source_tier": "github_search"
+      },
+      "audit": {
+        "date": "2026-12-11",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean MIT-licensed cognitive distillation skill. Vendored core runtime files (SKILL.md, LICENSE, references/, scripts/), excluding non-runtime root marketing GIF/MP4/PDF assets. Version-check section performs optional read-only `git ls-remote` only when invoked locally inside a git clone and respects `.last-update-check` opt-out ('off')."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "女娲 · Skill造人术（心智模型蒸馏）",
+          "summary": "从一手著作、长访谈与真实决策记录中提炼人物或领域的思维框架、行动招式、启发式规则与边界声明，生成可验证、可运行的思维视角 Skill。"
+        },
+        "ja": {
+          "name": "Nuwa（メンタルモデル・思考フレームワーク抽出）",
+          "summary": "一次資料の著作・対話・意思決定記録から人物や分野のメンタルモデル、行動パターン、ヒューリスティック、境界条件を抽出し、検証済みの思考視点スキルを生成します。"
+        },
+        "ko": {
+          "name": "Nuwa (멘탈 모델 및 인지 증류 스킬)",
+          "summary": "1차 저작물, 심층 인터뷰 및 의사결정 기록에서 인물이나 도메인의 멘탈 모델, 행동 패턴, 휴리스틱과 한계 경계를 추출해 실행 가능한 관점 스킬로 제작합니다."
+        }
+      }
+    },
+    {
       "id": "composition-patterns",
       "name": "React Composition Patterns",
       "kind": "skill",
@@ -9977,6 +10050,56 @@
         "ko": {
           "name": "SkillOpt-Sleep (Claude Code용)",
           "summary": "과거 Claude Code 세션을 재생·검증해 홀드아웃 게이트를 통과한 개선안만 CLAUDE.md와 SKILL.md에 반영하는 자가 최적화 스킬입니다."
+        }
+      }
+    },
+    {
+      "id": "stitch-remotion",
+      "name": "Stitch to Remotion Walkthrough Videos",
+      "kind": "skill",
+      "category": "video-creation",
+      "path": "skills/stitch-remotion",
+      "summary": "Orchestrates Stitch UI screen retrieval with Remotion React compositions to produce app walkthrough videos with spring zoom animations, transitions, and text overlays.",
+      "tags": [
+        "remotion",
+        "video-creation",
+        "stitch",
+        "walkthrough",
+        "react",
+        "motion-graphics"
+      ],
+      "upstream_url": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/remotion",
+      "upstream_repo": "google-labs-code/stitch-skills",
+      "upstream_path": "plugins/stitch-build/skills/remotion",
+      "pinned_commit": "953d8f86cb1d19517afc93350e376b56778ee73e",
+      "license_spdx": "Apache-2.0",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 17735,
+        "pushed_at": "2026-12-10T13:13:03Z",
+        "fetched_at": "2026-12-11",
+        "source_tier": "github_search"
+      },
+      "audit": {
+        "date": "2026-12-11",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean Apache-2.0 skill from google-labs-code/stitch-skills. Zero critical/high static findings; download-stitch-asset.sh enforces HTTPS-only (--proto '=https') and scopes X-Goog-Api-Key headers strictly to Stitch API download URLs without following redirects."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Stitch to Remotion 演示视频制作",
+          "summary": "结合 Stitch 设计稿检索与 Remotion React 视频合成能力，自动生成带弹簧缩放、转场动画与文字标注的产品演示视频。"
+        },
+        "ja": {
+          "name": "Stitch to Remotion ウォークスルー動画制作",
+          "summary": "Stitch の画面取得と Remotion の React 動画合成を組み合わせ、ズームやトランジション、テキストオーバーレイ付きのアプリ紹介動画を生成します。"
+        },
+        "ko": {
+          "name": "Stitch to Remotion 워크스루 영상 제작",
+          "summary": "Stitch 화면 검색과 Remotion React 영상 합성을 결합해 줌 애니메이션, 화면 전환, 텍스트 오버레이가 포함된 앱 소개 영상을 생성합니다."
         }
       }
     },
@@ -24580,6 +24703,56 @@
       }
     },
     {
+      "id": "engram-mcp",
+      "name": "Engram MCP Server",
+      "kind": "mcp",
+      "category": "agent-memory-context",
+      "path": "mcps/engram-mcp",
+      "summary": "Agent-agnostic persistent memory MCP server built as a single Go binary with SQLite + FTS5 search, session summaries, topic keys, and optional Git Sync.",
+      "tags": [
+        "mcp",
+        "memory",
+        "sqlite",
+        "fts5",
+        "golang",
+        "context-persistence"
+      ],
+      "upstream_url": "https://github.com/Gentleman-Programming/engram",
+      "upstream_repo": "Gentleman-Programming/engram",
+      "upstream_path": ".",
+      "pinned_commit": "2b5772c73db00d5c6292fdbf69a76c48af7a9214",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 8512,
+        "pushed_at": "2026-12-10T14:29:11Z",
+        "fetched_at": "2026-12-11",
+        "package_version": "v3.7.2"
+      },
+      "audit": {
+        "date": "2026-12-11",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Zero findings in runtime MCP and CLI source (internal/mcp and cmd/engram). Full-repo static preflight triggers only on anti-scam warnings inside .github/ISSUE_TEMPLATE/*.yml and test fixtures inside .github/scripts/comment_guard.py."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Engram MCP Server（持久记忆服务器）",
+          "summary": "跨宿主单二进制 Go 持久化记忆 MCP 服务器，基于 SQLite + FTS5 全文检索，提供跨会话摘要、主题键演化与可选 Git 同步能力。"
+        },
+        "ja": {
+          "name": "Engram MCP Server",
+          "summary": "SQLite + FTS5 全文検索を備えた単一 Go バイナリの永続メモリ MCP サーバー。セッション要約やトピックキー管理、任意の Git 同期を提供します。"
+        },
+        "ko": {
+          "name": "Engram MCP Server",
+          "summary": "SQLite + FTS5 전문 검색을 내장한 단일 Go 바이너리 기반 영구 메모리 MCP 서버로, 세션 요약·토픽 키 관리 및 선택적 Git 동기화를 지원합니다."
+        }
+      }
+    },
+    {
       "id": "firecrawl-mcp",
       "name": "Firecrawl MCP Server",
       "kind": "mcp",
@@ -25078,6 +25251,56 @@
         "ko": {
           "name": "Jantt 간트 일정 관리 MCP",
           "summary": "Jantt 공식 결정론적 간트 일정 MCP 서버로, 주경로(CPM) 계산, 의존성 캐스케이드, DCMA-14 일정 건전성 감사, 계획 비교 및 CSV 내보내기를 지원합니다."
+        }
+      }
+    },
+    {
+      "id": "mcp-atlassian",
+      "name": "MCP Atlassian (Jira & Confluence)",
+      "kind": "mcp",
+      "category": "git-project-management",
+      "path": "mcps/mcp-atlassian",
+      "summary": "Self-hosted Python MCP server for Jira and Confluence (Cloud and Server/Data Center) exposing 98 tools for JQL/CQL search, issue transitions, and wiki page management.",
+      "tags": [
+        "mcp",
+        "atlassian",
+        "jira",
+        "confluence",
+        "issue-tracking",
+        "knowledge-base"
+      ],
+      "upstream_url": "https://github.com/sooperset/mcp-atlassian",
+      "upstream_repo": "sooperset/mcp-atlassian",
+      "upstream_path": ".",
+      "pinned_commit": "fdcec2e0ef46613ab7a4116a59278321592746a1",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 6200,
+        "pushed_at": "2026-12-10T00:27:01Z",
+        "fetched_at": "2026-12-11",
+        "package_version": "0.24.10"
+      },
+      "audit": {
+        "date": "2026-12-11",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 30,
+        "notes": "Zero critical findings. High preflight matches are defensive security controls (disabling trust_env to prevent .netrc override of PAT/OAuth, zero-width Unicode stripping, SSRF metadata-IP regression tests, and path-traversal guard tests)."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "MCP Atlassian（Jira 与 Confluence）",
+          "summary": "支持 Atlassian Cloud 与本地 Server/Data Center 的自托管 Python MCP 服务器，提供 JQL/CQL 检索、工单流转与 Confluence 页面读写等 98 项工具。"
+        },
+        "ja": {
+          "name": "MCP Atlassian（Jira・Confluence）",
+          "summary": "Atlassian Cloud および Server/Data Center に対応したセルフホスト Python MCP サーバー。JQL/CQL 検索、課題更新、Confluence ページ管理など 98 個のツールを提供します。"
+        },
+        "ko": {
+          "name": "MCP Atlassian (Jira & Confluence)",
+          "summary": "Atlassian Cloud 및 Server/Data Center를 지원하는 셀프 호스팅 Python MCP 서버로, JQL/CQL 검색, 이슈 상태 변경, Confluence 페이지 관리 등 98개 도구를 제공합니다."
         }
       }
     },

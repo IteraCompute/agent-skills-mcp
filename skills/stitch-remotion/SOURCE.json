@@ -1,0 +1,59 @@
+{
+  "id": "stitch-remotion",
+  "name": "Stitch to Remotion Walkthrough Videos",
+  "kind": "skill",
+  "category": "video-creation",
+  "summary": "Orchestrates Stitch UI screen retrieval with Remotion React compositions to produce app walkthrough videos with spring zoom animations, transitions, and text overlays.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Stitch to Remotion 演示视频制作",
+      "summary": "结合 Stitch 设计稿检索与 Remotion React 视频合成能力，自动生成带弹簧缩放、转场动画与文字标注的产品演示视频。"
+    },
+    "ja": {
+      "name": "Stitch to Remotion ウォークスルー動画制作",
+      "summary": "Stitch の画面取得と Remotion の React 動画合成を組み合わせ、ズームやトランジション、テキストオーバーレイ付きのアプリ紹介動画を生成します。"
+    },
+    "ko": {
+      "name": "Stitch to Remotion 워크스루 영상 제작",
+      "summary": "Stitch 화면 검색과 Remotion React 영상 합성을 결합해 줌 애니메이션, 화면 전환, 텍스트 오버레이가 포함된 앱 소개 영상을 생성합니다."
+    }
+  },
+  "tags": [
+    "remotion",
+    "video-creation",
+    "stitch",
+    "walkthrough",
+    "react",
+    "motion-graphics"
+  ],
+  "upstream_url": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-build/skills/remotion",
+  "upstream_repo": "google-labs-code/stitch-skills",
+  "upstream_path": "plugins/stitch-build/skills/remotion",
+  "pinned_commit": "953d8f86cb1d19517afc93350e376b56778ee73e",
+  "license_spdx": "Apache-2.0",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 17735,
+    "pushed_at": "2026-12-10T13:13:03Z",
+    "fetched_at": "2026-12-11",
+    "source_tier": "github_search"
+  },
+  "audit": {
+    "date": "2026-12-11",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean Apache-2.0 skill from google-labs-code/stitch-skills. Zero critical/high static findings; download-stitch-asset.sh enforces HTTPS-only (--proto '=https') and scopes X-Goog-Api-Key headers strictly to Stitch API download URLs without following redirects."
+  },
+  "file_sha256": {
+    "examples/screens.json": "ab72cc535078e9d5ef1aac96b00ed4c18d2773737e454c1d345c55c6179d64e5",
+    "examples/WalkthroughComposition.tsx": "e541d0910aa0ba259b025294c5438872f82a24d7bb78ea8cded99a164cb119a9",
+    "LICENSE": "b4133a55232c0996713349891dc55469d46a16ec027c033c9e4108b2149abb42",
+    "README.md": "f1dff1065dbb3450939dd4e2daea77013723f4e6e0e11cdbff69c195e4359816",
+    "resources/composition-checklist.md": "91fc3b516e8a0ce05ea18f1c87365bc6588ea7efdb01a42c64b493d242d03846",
+    "resources/screen-slide-template.tsx": "ca2aee6787883aa45fdf7eeb5d97741b76df9f016bbe64d2f8555a894181c458",
+    "scripts/download-stitch-asset.sh": "7623af239127151ad5bb865375486d53c56bdc6f930f34eaa73b73c6f2bc0161",
+    "SKILL.md": "bcaa7f9a94085af39934fae7c221a4abea7e812d71eeedbab7c2aee97cebed2f"
+  }
+}

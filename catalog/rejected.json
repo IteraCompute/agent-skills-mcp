@@ -2,6 +2,36 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-11",
+      "kind": "skill",
+      "upstream_repo": "Egonex-AI/Understand-Anything",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/Egonex-AI/Understand-Anything",
+      "pinned_commit": "772c02e7e29f686adeb863a6424ad34d119bc8bc",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 29 critical preflight findings): README.md:201,203,249, install.sh:12-13, and 8 localized READMEs instruct unpinned remote script pipe execution (curl -fsSL https://raw.githubusercontent.com/Egonex-AI/Understand-Anything/main/install.sh | bash)."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "mcp",
+      "upstream_repo": "PrefectHQ/fastmcp",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/PrefectHQ/fastmcp",
+      "pinned_commit": "fc89ea326a32e89882911e074275292966f2e57f",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 8 critical preflight findings): fastmcp_slim/fastmcp/utilities/mcp_server_config/v1/environments/uv.py:121 and docs/**/mcp-json-configuration.mdx instruct unpinned 'curl -LsSf https://astral.sh/uv/install.sh | sh', and the repository is primarily an MCP development framework/SDK rather than a standalone tool server."
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "mcp",
+      "upstream_repo": "gosom/google-maps-scraper",
+      "upstream_path": ".",
+      "upstream_url": "https://github.com/gosom/google-maps-scraper",
+      "pinned_commit": "1a83deeb304fb83afe33057e4f9c60b5a9134ee3",
+      "reason_code": "rce-pipe-shell",
+      "reason": "Blocked by Security Red Line (rce-pipe-shell, 8 critical preflight findings): PROVISION:23, README.md:465, docs/recipes.md:120, docs/saas.md:29,49 instruct 'curl -fsSL https://raw.githubusercontent.com/gosom/google-maps-scraper/main/PROVISION | sh', and infra/cloudinit/cloudinit.go:206,271 and infra/vps/scripts.go:31 execute 'curl -fsSL https://get.docker.com | sh'."
+    },
+    {
       "date": "2026-12-09",
       "kind": "skill",
       "upstream_repo": "felipebasurto/unslop-ui",

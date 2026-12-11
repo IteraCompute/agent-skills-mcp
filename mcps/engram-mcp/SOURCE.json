@@ -1,0 +1,49 @@
+{
+  "id": "engram-mcp",
+  "name": "Engram MCP Server",
+  "kind": "mcp",
+  "category": "agent-memory-context",
+  "summary": "Agent-agnostic persistent memory MCP server built as a single Go binary with SQLite + FTS5 search, session summaries, topic keys, and optional Git Sync.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Engram MCP Server（持久记忆服务器）",
+      "summary": "跨宿主单二进制 Go 持久化记忆 MCP 服务器，基于 SQLite + FTS5 全文检索，提供跨会话摘要、主题键演化与可选 Git 同步能力。"
+    },
+    "ja": {
+      "name": "Engram MCP Server",
+      "summary": "SQLite + FTS5 全文検索を備えた単一 Go バイナリの永続メモリ MCP サーバー。セッション要約やトピックキー管理、任意の Git 同期を提供します。"
+    },
+    "ko": {
+      "name": "Engram MCP Server",
+      "summary": "SQLite + FTS5 전문 검색을 내장한 단일 Go 바이너리 기반 영구 메모리 MCP 서버로, 세션 요약·토픽 키 관리 및 선택적 Git 동기화를 지원합니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "memory",
+    "sqlite",
+    "fts5",
+    "golang",
+    "context-persistence"
+  ],
+  "upstream_url": "https://github.com/Gentleman-Programming/engram",
+  "upstream_repo": "Gentleman-Programming/engram",
+  "upstream_path": ".",
+  "pinned_commit": "2b5772c73db00d5c6292fdbf69a76c48af7a9214",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 8512,
+    "pushed_at": "2026-12-10T14:29:11Z",
+    "fetched_at": "2026-12-11",
+    "package_version": "v3.7.2"
+  },
+  "audit": {
+    "date": "2026-12-11",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Zero findings in runtime MCP and CLI source (internal/mcp and cmd/engram). Full-repo static preflight triggers only on anti-scam warnings inside .github/ISSUE_TEMPLATE/*.yml and test fixtures inside .github/scripts/comment_guard.py."
+  }
+}
