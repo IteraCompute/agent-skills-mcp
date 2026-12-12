@@ -1,0 +1,53 @@
+{
+  "id": "email-domain-security",
+  "name": "Email Domain Security",
+  "kind": "skill",
+  "category": "osint-global-intelligence",
+  "summary": "Passive DNS spoofability verdict and SPF supply-chain audit reasoning across SPF, DMARC, DKIM alignment, RFC 7208 lookup limits, and dead-include takeover checks.",
+  "i18n": {
+    "zh-CN": {
+      "name": "域名邮箱安全与防伪造审计",
+      "summary": "基于公开 DNS TXT 记录进行被动邮箱防伪造研判与 SPF 供应链风险分析，覆盖 SPF/DMARC 对齐、RFC 7208 查询上限与失效 include 接管核查。"
+    },
+    "ja": {
+      "name": "メールドメインセキュリティ・なりすまし監査",
+      "summary": "公開 DNS TXT レコードのみを用いた受動的なメールなりすまし判定と SPF サプライチェーン監査。DMARC アライメント、RFC 7208 参照上限、失効 include 検証に対応。"
+    },
+    "ko": {
+      "name": "이메일 도메인 보안 및 스푸핑 감사",
+      "summary": "공개 DNS TXT 레코드 기반의 수동 이메일 스푸핑 판정 및 SPF 공급망 감사 스킬. SPF/DMARC 정렬, RFC 7208 조회 한도 및 만료된 include 점검을 지원합니다."
+    }
+  },
+  "tags": [
+    "osint",
+    "email-security",
+    "dmarc",
+    "spf",
+    "dns",
+    "passive-recon"
+  ],
+  "upstream_url": "https://github.com/elementalsouls/Claude-OSINT/tree/main/skills/email-domain-security",
+  "upstream_repo": "elementalsouls/Claude-OSINT",
+  "upstream_path": "skills/email-domain-security",
+  "pinned_commit": "c359ec1b44d01d324ba98698277e96ccbcd3e890",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 3284,
+    "pushed_at": "2026-10-20T22:20:34Z",
+    "fetched_at": "2026-12-12"
+  },
+  "audit": {
+    "date": "2026-12-12",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean passive DNS reasoning skill with stdlib-only SPF lookup counter in SKILL.md; 0 preflight findings across all 3 vendored files and explicit prohibition on active SMTP probing or sending test emails."
+  },
+  "file_sha256": {
+    "LICENSE": "177adb7c8613539a985a98b4c6d51ba09a2d3f435eb396d25cc45f4e0bf8cb45",
+    "README.md": "dc69e0a20dc27d7a2b1c8c27b27721031c4df882a40f8deddc418fe712de1b3a",
+    "SKILL.md": "47dfa12c7dff999930789222a6efc7bfbcf01a4adc66210892fadb50582e47ba"
+  }
+}

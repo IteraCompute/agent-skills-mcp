@@ -1417,6 +1417,23 @@
         "ja": "一次情報からメンタルモデル、意思決定ヒューリスティック、行動パターン、検証済み思考視点を抽出するスキル群。",
         "ko": "1차 자료에서 멘탈 모델, 의사결정 휴리스틱, 행동 패턴 및 검증 가능한 사고 관점을 추출하는 스킬 모음입니다."
       }
+    },
+    {
+      "id": "spatial-3d-robotics",
+      "icon": "🦾",
+      "order": 960,
+      "names": {
+        "en": "Spatial 3D Reconstruction & Robotics",
+        "zh-CN": "空间三维重建与具身机器人",
+        "ja": "空間3D再構成・ロボティクス",
+        "ko": "공간 3D 복원 및 로보틱스"
+      },
+      "descriptions": {
+        "en": "3D SLAM and Gaussian-splat scene reconstruction from video, spatial measurement, navigation planning, and robotics simulation or training exports (LeRobot, Isaac Sim, MuJoCo).",
+        "zh-CN": "基于视频的三维 SLAM 与高斯泼溅场景重建、空间测量、导航路径规划以及具身智能仿真训练导出（LeRobot、Isaac Sim、MuJoCo）。",
+        "ja": "動画からの 3D SLAM・ガウシアン・スプラッティング空間再構成、空間計測、ナビゲーション計画、およびロボティクス学習・シミュレーション出力（LeRobot / Isaac Sim / MuJoCo）。",
+        "ko": "영상 기반 3D SLAM·가우시안 스플래팅 공간 복원, 공간 측정, 경로 계획 및 로보틱스 시뮬레이션·학습 데이터 내보내기(LeRobot, Isaac Sim, MuJoCo)."
+      }
     }
   ]
 }

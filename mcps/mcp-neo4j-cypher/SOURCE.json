@@ -1,0 +1,49 @@
+{
+  "id": "mcp-neo4j-cypher",
+  "name": "Neo4j Cypher MCP Server",
+  "kind": "mcp",
+  "category": "database-storage",
+  "summary": "Official Neo4j Labs MCP server for APOC graph schema inspection and EXPLAIN-checked Cypher read/write queries with query timeouts and token-limit truncation.",
+  "i18n": {
+    "zh-CN": {
+      "name": "Neo4j Cypher 图数据库 MCP 服务器",
+      "summary": "Neo4j Labs 官方图数据库 MCP 服务器，支持基于 APOC 的图谱 Schema 检查与经 EXPLAIN 校验的 Cypher 读写查询，内置超时控制与 Token 截断。"
+    },
+    "ja": {
+      "name": "Neo4j Cypher MCP サーバー",
+      "summary": "APOC スキーマ取得と EXPLAIN 検証付き Cypher クエリ実行を提供する Neo4j Labs 公式 MCP サーバー。タイムアウトやトークン上限切り詰めに対応。"
+    },
+    "ko": {
+      "name": "Neo4j Cypher MCP 서버",
+      "summary": "APOC 기반 그래프 스키마 조회와 EXPLAIN 검증 기반 Cypher 읽기/쓰기 쿼리를 지원하는 Neo4j Labs 공식 MCP 서버입니다."
+    }
+  },
+  "tags": [
+    "mcp",
+    "neo4j",
+    "cypher",
+    "graph-database",
+    "database",
+    "text2cypher"
+  ],
+  "upstream_url": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher",
+  "upstream_repo": "neo4j-contrib/mcp-neo4j",
+  "upstream_path": "servers/mcp-neo4j-cypher",
+  "pinned_commit": "1c7ad0793b5f06b42b9c44f855c23eb2064c3bb7",
+  "license_spdx": "MIT",
+  "distribution_mode": "config_package",
+  "rating_signals": {
+    "github_stars": 997,
+    "pushed_at": "2026-09-09T16:31:34Z",
+    "fetched_at": "2026-12-12",
+    "package_version": "0.6.0"
+  },
+  "audit": {
+    "date": "2026-12-12",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Verified mcp-neo4j-cypher==0.6.0 from source: 0 preflight findings in servers/mcp-neo4j-cypher; uses EXPLAIN pre-checks to separate read vs write Cypher queries and TrustedHostMiddleware for HTTP mode. Recommended NEO4J_READ_ONLY=true default."
+  }
+}

@@ -2,6 +2,16 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-12",
+      "kind": "skill",
+      "upstream_repo": "mvanhorn/last30days-skill",
+      "upstream_path": "skills/last30days",
+      "upstream_url": "https://github.com/mvanhorn/last30days-skill/tree/main/skills/last30days",
+      "pinned_commit": "3c8e96b510eff2d42de2b87468ea3210670a10b9",
+      "reason_code": "credential-cookie-scraping",
+      "reason": "Blocked by Security Red Line (browser cookie & credential store access + rce-pipe-shell): skills/last30days/scripts/lib/cookie_extract.py reads local Firefox/Chrome/Brave/Safari browser cookie databases (cookies.sqlite), scripts/lib/grok_x.py and envelope scripts reference ~/.ssh, ~/.netrc, and .env paths (12 high preflight findings), CHANGELOG.md:302,1034 instructs unpinned remote script pipe execution (curl -fsSL https://x.ai/cli/install.sh | bash), and skills/last30days/assets/ bundles ~20 MB of non-text media files."
+    },
+    {
       "date": "2026-12-11",
       "kind": "skill",
       "upstream_repo": "Egonex-AI/Understand-Anything",

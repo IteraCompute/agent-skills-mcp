@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "openreality": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "openreality-mcp@0.4.0",
+        "serve"
+      ],
+      "env": {
+        "OPENREALITY_TOKEN": "<your-openreality-token>"
+      }
+    }
+  }
+}
