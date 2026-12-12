@@ -18,16 +18,16 @@
 
 <!-- CATALOG:STATS:START -->
 <p align="center">
-  <a href="#catalog-skills"><img src="https://img.shields.io/badge/Agent_Skills-441-087DFF?style=for-the-badge" alt="Agent Skills"></a>
-  <a href="#catalog-mcps"><img src="https://img.shields.io/badge/MCP_Servers-274-6366F1?style=for-the-badge" alt="MCP Servers"></a>
-  <a href="catalog/index.json"><img src="https://img.shields.io/badge/Total_Audited-715-10B981?style=for-the-badge" alt="Total Audited"></a>
-  <a href="SECURITY_FINDINGS.md"><img src="https://img.shields.io/badge/Blocked_Threats-118-DC2626?style=for-the-badge" alt="Blocked Threats"></a>
-  <a href="catalog/categories.json"><img src="https://img.shields.io/badge/Sub--Categories-81-F59E0B?style=for-the-badge" alt="Sub-Categories"></a>
+  <a href="#catalog-skills"><img src="https://img.shields.io/badge/Agent_Skills-443-087DFF?style=for-the-badge" alt="Agent Skills"></a>
+  <a href="#catalog-mcps"><img src="https://img.shields.io/badge/MCP_Servers-276-6366F1?style=for-the-badge" alt="MCP Servers"></a>
+  <a href="catalog/index.json"><img src="https://img.shields.io/badge/Total_Audited-719-10B981?style=for-the-badge" alt="Total Audited"></a>
+  <a href="SECURITY_FINDINGS.md"><img src="https://img.shields.io/badge/Blocked_Threats-119-DC2626?style=for-the-badge" alt="Blocked Threats"></a>
+  <a href="catalog/categories.json"><img src="https://img.shields.io/badge/Sub--Categories-82-F59E0B?style=for-the-badge" alt="Sub-Categories"></a>
   <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security_Gate-Static_%2B_AI_Audit-090D16?style=for-the-badge" alt="Security Audit"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64748B?style=for-the-badge" alt="MIT License"></a>
 </p>
 
-**収録状況**：監査済み Skills `441` 件 · 監査済み MCP Servers `274` 件 · 掲載中サブカテゴリ `81` 件（登録済み細分類 `83` 件・自動拡張対応）
+**収録状況**：監査済み Skills `443` 件 · 監査済み MCP Servers `276` 件 · 掲載中サブカテゴリ `82` 件（登録済み細分類 `84` 件・自動拡張対応）
 <!-- CATALOG:STATS:END -->
 
 [⚡ 30秒クイックスタート](#quick-start) · [📦 スターターパック](#starter-packs) · [🚨 ブロック済み脅威](SECURITY_FINDINGS.md) · [🍴 チーム用 Fork](#fork-template) · [Agent Skills](#catalog-skills) · [MCP Servers](#catalog-mcps) · [IteraCompute](https://github.com/IteraCompute/.github/blob/main/profile/README.ja.md)
@@ -85,7 +85,7 @@ python -X utf8 scripts/security_preflight.py /path/to/any-skill-or-mcp-repo
 <!-- CATALOG:SKILLS:START -->
 **細分類ナビゲーション（クリックで移動）：**
 
-[📢 ソーシャルメディア・コンテンツ配信 (`35`)](#skills-social-media-marketing) · [📝 ドキュメント作成・オフィス業務 (`28`)](#skills-document-writing-publishing) · [🛡️ セキュリティ・コンプライアンス監査 (`26`)](#skills-security-compliance-audit) · [🎨 フロントエンド・UI開発 (`25`)](#skills-frontend-ui-design) · [📱 モバイルアプリ開発 (`23`)](#skills-mobile-app-development) · [🏗️ アーキテクチャ設計・計画 (`21`)](#skills-architecture-planning) · [💳 決済・EC・課金基盤 (`17`)](#skills-payment-ecommerce) · [🎬 動画制作・編集 (`16`)](#skills-video-creation) · [🐛 デバッグ・テスト検証 (`15`)](#skills-debugging-testing) · [🔍 コードレビュー・リファクタリング (`14`)](#skills-code-review-refactoring) · [🤖 AI/ML・モデル運用 (`14`)](#skills-ai-ml-model-ops) · [🔎 Web検索・スクレイピング (`13`)](#skills-web-search-scraping) · [📚 ナレッジベース・チーム連携 (`13`)](#skills-knowledge-base-notes) · [🧩 Agent スキル作成・テスト (`13`)](#skills-agent-skill-authoring) · [☁️ DevOps・クラウド基盤 (`12`)](#skills-devops-cloud-infra) · [📈 金融リサーチ・市場分析 (`12`)](#skills-finance-research-quant) · [🔁 エージェントワークフロー・オーケストレーション (`12`)](#skills-agent-workflow-orchestration) · [📣 デジタルマーケティング・運用型広告 (`12`)](#skills-digital-marketing-ads) · [🧭 SEO・AI検索・ASO最適化 (`10`)](#skills-seo-search-marketing) · [🚀 マーケティング・グロース (`9`)](#skills-marketing-growth) · [⚔️ ペネトレーションテスト・レッドチーム (`8`)](#skills-penetration-testing) · [✍️ 創作・小説執筆 (`8`)](#skills-creative-writing-fiction) · [🌐 ブラウザ自動化 (`7`)](#skills-browser-automation) · [🖼️ 画像生成・ビジュアル素材 (`7`)](#skills-image-generation-design) · [🎯 プロダクトマネジメント・戦略 (`7`)](#skills-product-management) · [🗄️ データベース・ストレージ (`6`)](#skills-database-storage) · [🌿 Git・プロジェクト管理 (`6`)](#skills-git-project-management) · [📊 データ分析・可視化 (`5`)](#skills-data-analysis-visualization) · [🧭 プロダクト管理・ディスカバリー (`5`)](#skills-product-management-discovery) · [💡 スタートアップ戦略・事業検証 (`5`)](#skills-startup-business-validation) · [⚙️ バックエンド・API開発 (`4`)](#skills-backend-api-development) · [🧐 批判的思考・事実確認 (`3`)](#skills-critical-thinking-verification) · [📡 監視・オブザーバビリティ (`3`)](#skills-monitoring-observability) · [🏷️ 製品ポジショニング・ブランド・ローンチ (`3`)](#skills-product-marketing-launch) · [💼 事業戦略・オペレーション (`3`)](#skills-business-strategy-ops) · [📐 技術図解・アーキテクチャ可視化 (`3`)](#skills-diagramming-technical-visuals) · [🎓 教育・学習ガイド (`2`)](#skills-education-learning-guides) · [✨ プロンプト設計・評価 (`2`)](#skills-prompt-engineering-evals) · [📈 マーケティング・プロダクト分析 (`2`)](#skills-marketing-analytics) · [🔌 MCP サーバー開発 (`1`)](#skills-mcp-server-development) · [📑 学術研究・論文 (`1`)](#skills-academic-research-papers) · [✅ 個人の生産性・集中支援 (`1`)](#skills-personal-productivity) · [🖥️ OS・システムユーティリティ (`1`)](#skills-os-system-utilities) · [⌨️ CLI・ターミナル開発 (`1`)](#skills-cli-terminal-tooling) · [⚡ システムプログラミング (`1`)](#skills-systems-programming) · [🎒 進路・キャリア助言 (`1`)](#skills-career-education-advising) · [🧠 エージェント記憶・ナレッジグラフ (`1`)](#skills-agent-memory-context) · [🔬 リバースエンジニアリング・バイナリ解析 (`1`)](#skills-reverse-engineering) · [🎮 ゲーム開発・3Dエンジン (`1`)](#skills-game-development) · [📖 書籍・長文ドキュメント翻訳 (`1`)](#skills-book-document-translation) · [🪞 メンタルモデル・思考フレームワーク (`1`)](#skills-mental-models-perspectives)
+[📢 ソーシャルメディア・コンテンツ配信 (`35`)](#skills-social-media-marketing) · [📝 ドキュメント作成・オフィス業務 (`28`)](#skills-document-writing-publishing) · [🛡️ セキュリティ・コンプライアンス監査 (`26`)](#skills-security-compliance-audit) · [🎨 フロントエンド・UI開発 (`25`)](#skills-frontend-ui-design) · [📱 モバイルアプリ開発 (`23`)](#skills-mobile-app-development) · [🏗️ アーキテクチャ設計・計画 (`21`)](#skills-architecture-planning) · [💳 決済・EC・課金基盤 (`17`)](#skills-payment-ecommerce) · [🎬 動画制作・編集 (`16`)](#skills-video-creation) · [🐛 デバッグ・テスト検証 (`15`)](#skills-debugging-testing) · [🔍 コードレビュー・リファクタリング (`14`)](#skills-code-review-refactoring) · [🤖 AI/ML・モデル運用 (`14`)](#skills-ai-ml-model-ops) · [🔎 Web検索・スクレイピング (`13`)](#skills-web-search-scraping) · [📚 ナレッジベース・チーム連携 (`13`)](#skills-knowledge-base-notes) · [🧩 Agent スキル作成・テスト (`13`)](#skills-agent-skill-authoring) · [☁️ DevOps・クラウド基盤 (`12`)](#skills-devops-cloud-infra) · [📈 金融リサーチ・市場分析 (`12`)](#skills-finance-research-quant) · [🔁 エージェントワークフロー・オーケストレーション (`12`)](#skills-agent-workflow-orchestration) · [📣 デジタルマーケティング・運用型広告 (`12`)](#skills-digital-marketing-ads) · [🧭 SEO・AI検索・ASO最適化 (`11`)](#skills-seo-search-marketing) · [🚀 マーケティング・グロース (`9`)](#skills-marketing-growth) · [⚔️ ペネトレーションテスト・レッドチーム (`8`)](#skills-penetration-testing) · [✍️ 創作・小説執筆 (`8`)](#skills-creative-writing-fiction) · [🌐 ブラウザ自動化 (`7`)](#skills-browser-automation) · [🖼️ 画像生成・ビジュアル素材 (`7`)](#skills-image-generation-design) · [🎯 プロダクトマネジメント・戦略 (`7`)](#skills-product-management) · [🗄️ データベース・ストレージ (`6`)](#skills-database-storage) · [🌿 Git・プロジェクト管理 (`6`)](#skills-git-project-management) · [📊 データ分析・可視化 (`5`)](#skills-data-analysis-visualization) · [🧭 プロダクト管理・ディスカバリー (`5`)](#skills-product-management-discovery) · [💡 スタートアップ戦略・事業検証 (`5`)](#skills-startup-business-validation) · [⚙️ バックエンド・API開発 (`4`)](#skills-backend-api-development) · [🧐 批判的思考・事実確認 (`3`)](#skills-critical-thinking-verification) · [📡 監視・オブザーバビリティ (`3`)](#skills-monitoring-observability) · [🏷️ 製品ポジショニング・ブランド・ローンチ (`3`)](#skills-product-marketing-launch) · [💼 事業戦略・オペレーション (`3`)](#skills-business-strategy-ops) · [📐 技術図解・アーキテクチャ可視化 (`3`)](#skills-diagramming-technical-visuals) · [🎓 教育・学習ガイド (`2`)](#skills-education-learning-guides) · [✨ プロンプト設計・評価 (`2`)](#skills-prompt-engineering-evals) · [📈 マーケティング・プロダクト分析 (`2`)](#skills-marketing-analytics) · [🔌 MCP サーバー開発 (`1`)](#skills-mcp-server-development) · [📑 学術研究・論文 (`1`)](#skills-academic-research-papers) · [✅ 個人の生産性・集中支援 (`1`)](#skills-personal-productivity) · [🖥️ OS・システムユーティリティ (`1`)](#skills-os-system-utilities) · [⌨️ CLI・ターミナル開発 (`1`)](#skills-cli-terminal-tooling) · [⚡ システムプログラミング (`1`)](#skills-systems-programming) · [🎒 進路・キャリア助言 (`1`)](#skills-career-education-advising) · [🧠 エージェント記憶・ナレッジグラフ (`1`)](#skills-agent-memory-context) · [🔬 リバースエンジニアリング・バイナリ解析 (`1`)](#skills-reverse-engineering) · [🎮 ゲーム開発・3Dエンジン (`1`)](#skills-game-development) · [🛰️ OSINT・グローバルインテリジェンス (`1`)](#skills-osint-global-intelligence) · [📖 書籍・長文ドキュメント翻訳 (`1`)](#skills-book-document-translation) · [🪞 メンタルモデル・思考フレームワーク (`1`)](#skills-mental-models-perspectives)
 
 <a id="skills-architecture-planning"></a>
 #### 🏗️ アーキテクチャ設計・計画 (21)
@@ -675,7 +675,7 @@ _決済処理、請求・課金、チェックアウト、マーケットプレ�
 [↑ Agent Skills カテゴリ一覧へ戻る](#catalog-skills)
 
 <a id="skills-seo-search-marketing"></a>
-#### 🧭 SEO・AI検索・ASO最適化 (10)
+#### 🧭 SEO・AI検索・ASO最適化 (11)
 
 _テクニカルSEO監査、キーワード調査、順位トラッキング、Search Console分析、AI検索対策（AEO/GEO）、ASO最適化。_
 
@@ -691,6 +691,7 @@ _テクニカルSEO監査、キーワード調査、順位トラッキング、S
 | [検索順位トラッキング](skills/rank-tracking) | Google Search Consoleの実データを使い、2期間の間でクエリやページの順位変動（上昇・下落・新規・消失）を比較分析するランクトラッキングスキル。 | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/rank-tracking/AUDIT.md) (2026-12-02) |
 | [SEOサイト監査](skills/seo-audit) | Google Search ConsoleとGA4の実データを分析し、インデックス状況、トラフィック減少ページ、CTR異常、カニバリゼーションを診断するSEO監査スキル。 | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/seo-audit/AUDIT.md) (2026-12-02) |
 | [SEO対広告の重複分析](skills/seo-vs-ads) | Google広告の検索語句とSearch Consoleの自然検索順位を突き合わせ、重複課金しているブランドワードや無駄な広告費、コンテンツの空白領域を特定します。 | `MIT` | 10,768 | [`PASS_WITH_NOTES`](skills/seo-vs-ads/AUDIT.md) (2026-12-02) |
+| [SEO ドメイン移行・リダイレクト設計](skills/domain-migration) | 検索順位を損なわずドメイン変更やサブドメイン統合を行うための 1 対 1 リダイレクト設計、Canonical/Schema 切替、検証スクリプト実行をガイドします。 | `MIT` | 2,372 | [`PASS_WITH_NOTES`](skills/domain-migration/AUDIT.md) (2026-12-12) |
 
 [↑ Agent Skills カテゴリ一覧へ戻る](#catalog-skills)
 
@@ -1003,6 +1004,17 @@ _ゲームエンジン連携、シーン・アセット自動化、シェーダ�
 
 [↑ Agent Skills カテゴリ一覧へ戻る](#catalog-skills)
 
+<a id="skills-osint-global-intelligence"></a>
+#### 🛰️ OSINT・グローバルインテリジェンス (1)
+
+_オープンソースインテリジェンス（OSINT）、地政学リスク監視、防衛・航空・海事トラッキング、災害アラート、マルチドメイン状況認識。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 |
+| --- | --- | --- | ---: | --- |
+| [メールドメインセキュリティ・なりすまし監査](skills/email-domain-security) | 公開 DNS TXT レコードのみを用いた受動的なメールなりすまし判定と SPF サプライチェーン監査。DMARC アライメント、RFC 7208 参照上限、失効 include 検証に対応。 | `MIT` | 3,284 | [`PASS`](skills/email-domain-security/AUDIT.md) (2026-12-12) |
+
+[↑ Agent Skills カテゴリ一覧へ戻る](#catalog-skills)
+
 <a id="skills-diagramming-technical-visuals"></a>
 #### 📐 技術図解・アーキテクチャ可視化 (3)
 
@@ -1053,7 +1065,6 @@ _一次情報からメンタルモデル、意思決定ヒューリスティッ�
 - 🏛️ **政府・公共オープンデータ** (`government-public-data`) — 政府オープンデータ、立法・司法情報、行政透明性、国勢調査、公共統計および公共機関API。
 - 🎞️ **マルチモーダルメディア生成** (`multimodal-media-generation`) — 音声合成、音声クローン、画像生成、動画生成を統合したマルチモーダルメディア生成ツール。
 - 🏠 **スマートホーム・IoT・ネットワーク機器** (`smart-home-iot`) — スマートホーム自動化、IoT デバイスハブ、物理セキュリティコントローラ、ローカルネットワーク機器管理。
-- 🛰️ **OSINT・グローバルインテリジェンス** (`osint-global-intelligence`) — オープンソースインテリジェンス（OSINT）、地政学リスク監視、防衛・航空・海事トラッキング、災害アラート、マルチドメイン状況認識。
 - 🧱 **CMS・ウェブサイトビルダー** (`cms-website-management`) — WordPress、Elementor、ヘッドレスCMS、ページビルダー、およびサイトのコンテンツ・プラグイン・テーマ管理。
 - 📏 **3Dモデリング・CAD** (`3d-modeling-cad`) — 2D/3D CAD設計、パラメトリックモデリング、AutoCAD/GstarCAD/ZWCAD 自動化、および製図ワークフロー。
 - 🤝 **CRM・営業オペレーション** (`crm-sales-ops`) — 顧客関係管理（CRM）、営業パイプライン、リード、連絡先、アカウント、請求書発行、およびキャンペーン運用。
@@ -1075,6 +1086,7 @@ _一次情報からメンタルモデル、意思決定ヒューリスティッ�
 - 📅 **プロジェクト工程管理・ガントチャート** (`project-scheduling-roadmaps`) — ガントチャート作成、クリティカルパス法（CPM）分析、工程健全性監査（DCMA-14）、依存関係カスケードおよびロードマップ管理。
 - 👁️ **動画解析・マルチモーダル認識** (`video-analysis-perception`) — 動画フレーム抽出、シーン・無音解析、字幕取得および AI エージェント向けマルチモーダル動画認識ツール。
 - 🧊 **3Dグラフィックス・DCC・レンダリング** (`3d-graphics-rendering`) — Blender などの DCC 3Dモデリング、PBRマテリアル、UV展開、アニメーション、フォトリアルレンダリング自動化ツール。
+- 🦾 **空間3D再構成・ロボティクス** (`spatial-3d-robotics`) — 動画からの 3D SLAM・ガウシアン・スプラッティング空間再構成、空間計測、ナビゲーション計画、およびロボティクス学習・シミュレーション出力（LeRobot / Isaac Sim / MuJoCo）。
 
 </details>
 <!-- CATALOG:SKILLS:END -->
@@ -1087,7 +1099,7 @@ _一次情報からメンタルモデル、意思決定ヒューリスティッ�
 <!-- CATALOG:MCPS:START -->
 **細分類ナビゲーション（クリックで移動）：**
 
-[🔎 Web検索・スクレイピング (`21`)](#mcps-web-search-scraping) · [🗄️ データベース・ストレージ (`18`)](#mcps-database-storage) · [📚 ナレッジベース・チーム連携 (`17`)](#mcps-knowledge-base-notes) · [☁️ DevOps・クラウド基盤 (`15`)](#mcps-devops-cloud-infra) · [📈 金融リサーチ・市場分析 (`11`)](#mcps-finance-research-quant) · [🔬 リバースエンジニアリング・バイナリ解析 (`10`)](#mcps-reverse-engineering) · [🌐 ブラウザ自動化 (`9`)](#mcps-browser-automation) · [🌿 Git・プロジェクト管理 (`9`)](#mcps-git-project-management) · [🔁 エージェントワークフロー・オーケストレーション (`9`)](#mcps-agent-workflow-orchestration) · [🧠 エージェント記憶・ナレッジグラフ (`9`)](#mcps-agent-memory-context) · [🎨 フロントエンド・UI開発 (`8`)](#mcps-frontend-ui-design) · [🔌 MCP サーバー開発 (`7`)](#mcps-mcp-server-development) · [📱 モバイルアプリ開発 (`7`)](#mcps-mobile-app-development) · [🎮 ゲーム開発・3Dエンジン (`7`)](#mcps-game-development) · [🎬 動画制作・編集 (`6`)](#mcps-video-creation) · [🖼️ 画像生成・ビジュアル素材 (`6`)](#mcps-image-generation-design) · [📝 ドキュメント作成・オフィス業務 (`5`)](#mcps-document-writing-publishing) · [🖱️ デスクトップ・GUI 自動化 (`5`)](#mcps-desktop-gui-automation) · [📊 データ分析・可視化 (`4`)](#mcps-data-analysis-visualization) · [🛡️ セキュリティ・コンプライアンス監査 (`4`)](#mcps-security-compliance-audit) · [📑 学術研究・論文 (`4`)](#mcps-academic-research-papers) · [📢 ソーシャルメディア・コンテンツ配信 (`4`)](#mcps-social-media-marketing) · [📏 3Dモデリング・CAD (`4`)](#mcps-3d-modeling-cad) · [🏗️ アーキテクチャ設計・計画 (`3`)](#mcps-architecture-planning) · [⚔️ ペネトレーションテスト・レッドチーム (`3`)](#mcps-penetration-testing) · [📣 デジタルマーケティング・運用型広告 (`3`)](#mcps-digital-marketing-ads) · [📁 ローカルファイルシステム操作 (`3`)](#mcps-local-filesystem-ops) · [🚄 旅行・交通機関 (`3`)](#mcps-travel-transportation) · [🏠 スマートホーム・IoT・ネットワーク機器 (`3`)](#mcps-smart-home-iot) · [🐛 デバッグ・テスト検証 (`2`)](#mcps-debugging-testing) · [🎙️ 音声・オーディオ・音楽 (`2`)](#mcps-audio-speech-music) · [🎓 教育・学習ガイド (`2`)](#mcps-education-learning-guides) · [📡 監視・オブザーバビリティ (`2`)](#mcps-monitoring-observability) · [🧭 SEO・AI検索・ASO最適化 (`2`)](#mcps-seo-search-marketing) · [⚙️ バックエンド・API開発 (`2`)](#mcps-backend-api-development) · [🖥️ OS・システムユーティリティ (`2`)](#mcps-os-system-utilities) · [🎛️ EDA・PCB 設計 (`2`)](#mcps-eda-pcb-design) · [⚖️ 法令・判例リサーチ (`2`)](#mcps-legal-research-law) · [🏛️ 政府・公共オープンデータ (`2`)](#mcps-government-public-data) · [🎞️ マルチモーダルメディア生成 (`2`)](#mcps-multimodal-media-generation) · [🛰️ OSINT・グローバルインテリジェンス (`2`)](#mcps-osint-global-intelligence) · [🤝 CRM・営業オペレーション (`2`)](#mcps-crm-sales-ops) · [🔦 コード検索・コードインテリジェンス (`2`)](#mcps-code-search-intelligence) · [🧾 会計・簿記 (`2`)](#mcps-accounting-bookkeeping) · [💻 IDE・コードエディタ連携 (`2`)](#mcps-ide-code-editor) · [🔍 コードレビュー・リファクタリング (`1`)](#mcps-code-review-refactoring) · [🤖 AI/ML・モデル運用 (`1`)](#mcps-ai-ml-model-ops) · [🧐 批判的思考・事実確認 (`1`)](#mcps-critical-thinking-verification) · [💳 決済・EC・課金基盤 (`1`)](#mcps-payment-ecommerce) · [📈 マーケティング・プロダクト分析 (`1`)](#mcps-marketing-analytics) · [🚀 マーケティング・グロース (`1`)](#mcps-marketing-growth) · [✅ 個人の生産性・集中支援 (`1`)](#mcps-personal-productivity) · [⚡ システムプログラミング (`1`)](#mcps-systems-programming) · [💡 スタートアップ戦略・事業検証 (`1`)](#mcps-startup-business-validation) · [🕒 時刻・タイムゾーンツール (`1`)](#mcps-time-timezone-utilities) · [🧮 科学技術・工学計算 (`1`)](#mcps-scientific-engineering-computing) · [🧱 CMS・ウェブサイトビルダー (`1`)](#mcps-cms-website-management) · [❤️ 健康・フィットネス・生体データ (`1`)](#mcps-health-fitness-tracking) · [🚨 SecOps・脅威インテリジェンス (`1`)](#mcps-secops-threat-intelligence) · [🗺️ 地図・地理空間 (`1`)](#mcps-maps-geospatial) · [🏭 産業オートメーション・PLC (`1`)](#mcps-industrial-automation-plc) · [💰 個人財務・家計管理 (`1`)](#mcps-personal-finance-budgeting) · [📲 SMS・電話番号認証 (`1`)](#mcps-sms-phone-verification) · [⛓️ ブロックチェーン・Web3 (`1`)](#mcps-blockchain-web3) · [🧪 API 統合・テスト (`1`)](#mcps-api-integration-testing) · [📖 ライブラリ公式ドキュメント・文脈 (`1`)](#mcps-library-docs-context) · [📐 技術図解・アーキテクチャ可視化 (`1`)](#mcps-diagramming-technical-visuals) · [📅 プロジェクト工程管理・ガントチャート (`1`)](#mcps-project-scheduling-roadmaps) · [👁️ 動画解析・マルチモーダル認識 (`1`)](#mcps-video-analysis-perception) · [🧊 3Dグラフィックス・DCC・レンダリング (`1`)](#mcps-3d-graphics-rendering)
+[🔎 Web検索・スクレイピング (`21`)](#mcps-web-search-scraping) · [🗄️ データベース・ストレージ (`19`)](#mcps-database-storage) · [📚 ナレッジベース・チーム連携 (`17`)](#mcps-knowledge-base-notes) · [☁️ DevOps・クラウド基盤 (`15`)](#mcps-devops-cloud-infra) · [📈 金融リサーチ・市場分析 (`11`)](#mcps-finance-research-quant) · [🔬 リバースエンジニアリング・バイナリ解析 (`10`)](#mcps-reverse-engineering) · [🌐 ブラウザ自動化 (`9`)](#mcps-browser-automation) · [🌿 Git・プロジェクト管理 (`9`)](#mcps-git-project-management) · [🔁 エージェントワークフロー・オーケストレーション (`9`)](#mcps-agent-workflow-orchestration) · [🧠 エージェント記憶・ナレッジグラフ (`9`)](#mcps-agent-memory-context) · [🎨 フロントエンド・UI開発 (`8`)](#mcps-frontend-ui-design) · [🔌 MCP サーバー開発 (`7`)](#mcps-mcp-server-development) · [📱 モバイルアプリ開発 (`7`)](#mcps-mobile-app-development) · [🎮 ゲーム開発・3Dエンジン (`7`)](#mcps-game-development) · [🎬 動画制作・編集 (`6`)](#mcps-video-creation) · [🖼️ 画像生成・ビジュアル素材 (`6`)](#mcps-image-generation-design) · [📝 ドキュメント作成・オフィス業務 (`5`)](#mcps-document-writing-publishing) · [🖱️ デスクトップ・GUI 自動化 (`5`)](#mcps-desktop-gui-automation) · [📊 データ分析・可視化 (`4`)](#mcps-data-analysis-visualization) · [🛡️ セキュリティ・コンプライアンス監査 (`4`)](#mcps-security-compliance-audit) · [📑 学術研究・論文 (`4`)](#mcps-academic-research-papers) · [📢 ソーシャルメディア・コンテンツ配信 (`4`)](#mcps-social-media-marketing) · [📏 3Dモデリング・CAD (`4`)](#mcps-3d-modeling-cad) · [🏗️ アーキテクチャ設計・計画 (`3`)](#mcps-architecture-planning) · [⚔️ ペネトレーションテスト・レッドチーム (`3`)](#mcps-penetration-testing) · [📣 デジタルマーケティング・運用型広告 (`3`)](#mcps-digital-marketing-ads) · [📁 ローカルファイルシステム操作 (`3`)](#mcps-local-filesystem-ops) · [🚄 旅行・交通機関 (`3`)](#mcps-travel-transportation) · [🏠 スマートホーム・IoT・ネットワーク機器 (`3`)](#mcps-smart-home-iot) · [🐛 デバッグ・テスト検証 (`2`)](#mcps-debugging-testing) · [🎙️ 音声・オーディオ・音楽 (`2`)](#mcps-audio-speech-music) · [🎓 教育・学習ガイド (`2`)](#mcps-education-learning-guides) · [📡 監視・オブザーバビリティ (`2`)](#mcps-monitoring-observability) · [🧭 SEO・AI検索・ASO最適化 (`2`)](#mcps-seo-search-marketing) · [⚙️ バックエンド・API開発 (`2`)](#mcps-backend-api-development) · [🖥️ OS・システムユーティリティ (`2`)](#mcps-os-system-utilities) · [🎛️ EDA・PCB 設計 (`2`)](#mcps-eda-pcb-design) · [⚖️ 法令・判例リサーチ (`2`)](#mcps-legal-research-law) · [🏛️ 政府・公共オープンデータ (`2`)](#mcps-government-public-data) · [🎞️ マルチモーダルメディア生成 (`2`)](#mcps-multimodal-media-generation) · [🛰️ OSINT・グローバルインテリジェンス (`2`)](#mcps-osint-global-intelligence) · [🤝 CRM・営業オペレーション (`2`)](#mcps-crm-sales-ops) · [🔦 コード検索・コードインテリジェンス (`2`)](#mcps-code-search-intelligence) · [🧾 会計・簿記 (`2`)](#mcps-accounting-bookkeeping) · [💻 IDE・コードエディタ連携 (`2`)](#mcps-ide-code-editor) · [🔍 コードレビュー・リファクタリング (`1`)](#mcps-code-review-refactoring) · [🤖 AI/ML・モデル運用 (`1`)](#mcps-ai-ml-model-ops) · [🧐 批判的思考・事実確認 (`1`)](#mcps-critical-thinking-verification) · [💳 決済・EC・課金基盤 (`1`)](#mcps-payment-ecommerce) · [📈 マーケティング・プロダクト分析 (`1`)](#mcps-marketing-analytics) · [🚀 マーケティング・グロース (`1`)](#mcps-marketing-growth) · [✅ 個人の生産性・集中支援 (`1`)](#mcps-personal-productivity) · [⚡ システムプログラミング (`1`)](#mcps-systems-programming) · [💡 スタートアップ戦略・事業検証 (`1`)](#mcps-startup-business-validation) · [🕒 時刻・タイムゾーンツール (`1`)](#mcps-time-timezone-utilities) · [🧮 科学技術・工学計算 (`1`)](#mcps-scientific-engineering-computing) · [🧱 CMS・ウェブサイトビルダー (`1`)](#mcps-cms-website-management) · [❤️ 健康・フィットネス・生体データ (`1`)](#mcps-health-fitness-tracking) · [🚨 SecOps・脅威インテリジェンス (`1`)](#mcps-secops-threat-intelligence) · [🗺️ 地図・地理空間 (`1`)](#mcps-maps-geospatial) · [🏭 産業オートメーション・PLC (`1`)](#mcps-industrial-automation-plc) · [💰 個人財務・家計管理 (`1`)](#mcps-personal-finance-budgeting) · [📲 SMS・電話番号認証 (`1`)](#mcps-sms-phone-verification) · [⛓️ ブロックチェーン・Web3 (`1`)](#mcps-blockchain-web3) · [🧪 API 統合・テスト (`1`)](#mcps-api-integration-testing) · [📖 ライブラリ公式ドキュメント・文脈 (`1`)](#mcps-library-docs-context) · [📐 技術図解・アーキテクチャ可視化 (`1`)](#mcps-diagramming-technical-visuals) · [📅 プロジェクト工程管理・ガントチャート (`1`)](#mcps-project-scheduling-roadmaps) · [👁️ 動画解析・マルチモーダル認識 (`1`)](#mcps-video-analysis-perception) · [🧊 3Dグラフィックス・DCC・レンダリング (`1`)](#mcps-3d-graphics-rendering) · [🦾 空間3D再構成・ロボティクス (`1`)](#mcps-spatial-3d-robotics)
 
 <a id="mcps-architecture-planning"></a>
 #### 🏗️ アーキテクチャ設計・計画 (3)
@@ -1294,7 +1306,7 @@ _データ探索、BIレポート、統計分析、インタラクティブグ�
 [↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
 
 <a id="mcps-database-storage"></a>
-#### 🗄️ データベース・ストレージ (18)
+#### 🗄️ データベース・ストレージ (19)
 
 _SQL/NoSQLデータベース、ベクトルDB、オブジェクトストレージ、クラウドドライブ。_
 
@@ -1307,6 +1319,7 @@ _SQL/NoSQLデータベース、ベクトルDB、オブジェクトストレー�
 | [pg-aiguide MCP Server](mcps/pg-aiguide-mcp) | PostgreSQL・TimescaleDB・PostGIS公式ドキュメントの意味検索と厳選Postgresベストプラクティスを提供するTigerData製MCPサーバー。 | `Apache-2.0` | 1,890 | [`PASS`](mcps/pg-aiguide-mcp/AUDIT.md) (2026-12-02) |
 | [MySQL MCP サーバー](mcps/mysql-mcp-server) | STDIO や SSE 経由で安全な MySQL データベース探索、スキーマ取得、データサンプリング、SQL 実行を行う MCP サーバー。 | `MIT` | 1,423 | [`PASS`](mcps/mysql-mcp-server/AUDIT.md) (2026-12-02) |
 | [MongoDB MCP サーバー](mcps/mongodb-mcp-server) | MongoDB データベースおよび MongoDB Atlas クラスターに接続し、クエリや管理を行う公式 MCP サーバー。 | `Apache-2.0` | 1,168 | [`PASS`](mcps/mongodb-mcp-server/AUDIT.md) (2026-12-02) |
+| [Neo4j Cypher MCP サーバー](mcps/mcp-neo4j-cypher) | APOC スキーマ取得と EXPLAIN 検証付き Cypher クエリ実行を提供する Neo4j Labs 公式 MCP サーバー。タイムアウトやトークン上限切り詰めに対応。 | `MIT` | 997 | [`PASS_WITH_NOTES`](mcps/mcp-neo4j-cypher/AUDIT.md) (2026-12-12) |
 | [Neon MCP Server](mcps/mcp-server-neon) | Neon Postgres データベースやプロジェクト、ブランチ、SQL 実行、マイグレーションを自然言語で管理できる Neon 公式 Streamable HTTP MCP サーバー。 | `MIT` | 667 | [`PASS_WITH_NOTES`](mcps/mcp-server-neon/AUDIT.md) (2026-12-02) |
 | [Auto Ontology MCP](mcps/auto-ontology-mcp) | SQL データベースの意味層構築・SQL 検証と、Obsidian 連携可能な個人ナレッジベースを提供する MCP サーバー。 | `Apache-2.0` | 572 | [`PASS`](mcps/auto-ontology-mcp/AUDIT.md) (2026-12-02) |
 | [MotherDuck / DuckDB MCP サーバー](mcps/mcp-server-motherduck) | DuckDB と MotherDuck 向けの公式ローカル MCP サーバー。SQL クエリ実行、カタログ参照、S3 接続、DB 切り替えに対応します。 | `MIT` | 546 | [`PASS`](mcps/mcp-server-motherduck/AUDIT.md) (2026-12-02) |
@@ -2060,6 +2073,17 @@ _Blender などの DCC 3Dモデリング、PBRマテリアル、UV展開、ア�
 | 名称 | 概要 | ライセンス | Stars | セキュリティ監査 |
 | --- | --- | --- | ---: | --- |
 | [Rust Blender 3D モデリング・レンダリング MCP](mcps/rust-blender-mcp) | Rust ネイティブブリッジによる高速な Blender 4.2+ 向け MCP サーバー。21 種の型付き 3D ツール、トランザクション・ロールバック、保護付き Python 実行を備えます。 | `Apache-2.0` | 1,018 | [`PASS_WITH_NOTES`](mcps/rust-blender-mcp/AUDIT.md) (2026-12-09) |
+
+[↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
+
+<a id="mcps-spatial-3d-robotics"></a>
+#### 🦾 空間3D再構成・ロボティクス (1)
+
+_動画からの 3D SLAM・ガウシアン・スプラッティング空間再構成、空間計測、ナビゲーション計画、およびロボティクス学習・シミュレーション出力（LeRobot / Isaac Sim / MuJoCo）。_
+
+| 名称 | 概要 | ライセンス | Stars | セキュリティ監査 |
+| --- | --- | --- | ---: | --- |
+| [Open Reality 3D空間再構成・ロボティクス MCP サーバー](mcps/openreality-mcp) | スマホ動画から AI が照会可能な 3D シーンを再構成し、空間計測・経路計画・シーンエージェント・LeRobot/Isaac/MuJoCo ロボット学習データ出力を提供します。 | `BSD-2-Clause` | 702 | [`PASS_WITH_NOTES`](mcps/openreality-mcp/AUDIT.md) (2026-12-12) |
 
 [↑ MCP Servers カテゴリ一覧へ戻る](#catalog-mcps)
 

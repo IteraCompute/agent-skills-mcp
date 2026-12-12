@@ -1,0 +1,52 @@
+{
+  "id": "domain-migration",
+  "name": "SEO Domain Migration",
+  "kind": "skill",
+  "category": "seo-search-marketing",
+  "summary": "Execute domain rebrands, subdomain-to-subfolder merges, and URL consolidations without ranking loss via 1-to-1 redirects, canonical/schema cutovers, and redirect verification.",
+  "i18n": {
+    "zh-CN": {
+      "name": "SEO 域名迁移与重定向",
+      "summary": "指导域名品牌重塑、子域名并入子目录及 URL 整合，输出 1 对 1 重定向配置（Next.js/Cloudflare/Nginx）、Canonical/Schema 切换及重定向验证脚本，避免搜索排名流失。"
+    },
+    "ja": {
+      "name": "SEO ドメイン移行・リダイレクト設計",
+      "summary": "検索順位を損なわずドメイン変更やサブドメイン統合を行うための 1 対 1 リダイレクト設計、Canonical/Schema 切替、検証スクリプト実行をガイドします。"
+    },
+    "ko": {
+      "name": "SEO 도메인 마이그레이션",
+      "summary": "검색 순위 손실 없이 도메인 변경, 서브도메인 통합 및 URL 정리를 수행할 수 있도록 1:1 리다이렉트 설정, Canonical/Schema 전환 및 검증 스크립트를 제공합니다."
+    }
+  },
+  "tags": [
+    "seo",
+    "domain-migration",
+    "redirects",
+    "canonical",
+    "technical-seo"
+  ],
+  "upstream_url": "https://github.com/Illyism/seo-skills/tree/main/seo/domain-migration",
+  "upstream_repo": "Illyism/seo-skills",
+  "upstream_path": "seo/domain-migration",
+  "pinned_commit": "8611e46c9252823953d743c0ba5dc55e9d8c4649",
+  "license_spdx": "MIT",
+  "distribution_mode": "vendored",
+  "rating_signals": {
+    "github_stars": 2372,
+    "pushed_at": "2026-12-03T13:11:02Z",
+    "fetched_at": "2026-12-12"
+  },
+  "audit": {
+    "date": "2026-12-12",
+    "auditor": "IteraCompute AI Security Auditor",
+    "verdict": "PASS_WITH_NOTES",
+    "preflight_critical": 0,
+    "preflight_high": 0,
+    "notes": "Clean technical SEO migration workflow and bash redirect verification script; 0 preflight findings across all 3 vendored files. Note: SKILL.md references optional third-party tools (aiseotracker.com, linkdr.com) for post-launch monitoring."
+  },
+  "file_sha256": {
+    "LICENSE": "d1f8fa9f8d082835be8b4b82b2c2bf35f2b4fad99f51f4e42163a7a4157f41d6",
+    "SKILL.md": "4ec4fe14aa30d7a17d4e3d44144022fee42558d0f7dd99ac04cb8eeb94448497",
+    "scripts/verify-redirects.sh": "41981d98ad33a04d4cad1f72547cc26a60b39dbc3e7424f683cb944949265e00"
+  }
+}

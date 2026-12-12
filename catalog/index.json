@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T01:48:52Z",
+  "generated_at": "2026-12-12T01:41:17Z",
   "counts": {
-    "skills": 441,
-    "mcps": 274,
-    "total": 715,
-    "registered_categories": 83,
-    "active_categories": 81
+    "skills": 443,
+    "mcps": 276,
+    "total": 719,
+    "registered_categories": 84,
+    "active_categories": 82
   },
   "categories": [
     {
@@ -1419,6 +1419,23 @@
         "ja": "一次情報からメンタルモデル、意思決定ヒューリスティック、行動パターン、検証済み思考視点を抽出するスキル群。",
         "ko": "1차 자료에서 멘탈 모델, 의사결정 휴리스틱, 행동 패턴 및 검증 가능한 사고 관점을 추출하는 스킬 모음입니다."
       }
+    },
+    {
+      "id": "spatial-3d-robotics",
+      "icon": "🦾",
+      "order": 960,
+      "names": {
+        "en": "Spatial 3D Reconstruction & Robotics",
+        "zh-CN": "空间三维重建与具身机器人",
+        "ja": "空間3D再構成・ロボティクス",
+        "ko": "공간 3D 복원 및 로보틱스"
+      },
+      "descriptions": {
+        "en": "3D SLAM and Gaussian-splat scene reconstruction from video, spatial measurement, navigation planning, and robotics simulation or training exports (LeRobot, Isaac Sim, MuJoCo).",
+        "zh-CN": "基于视频的三维 SLAM 与高斯泼溅场景重建、空间测量、导航路径规划以及具身智能仿真训练导出（LeRobot、Isaac Sim、MuJoCo）。",
+        "ja": "動画からの 3D SLAM・ガウシアン・スプラッティング空間再構成、空間計測、ナビゲーション計画、およびロボティクス学習・シミュレーション出力（LeRobot / Isaac Sim / MuJoCo）。",
+        "ko": "영상 기반 3D SLAM·가우시안 스플래팅 공간 복원, 공간 측정, 경로 계획 및 로보틱스 시뮬레이션·학습 데이터 내보내기(LeRobot, Isaac Sim, MuJoCo)."
+      }
     }
   ],
   "by_category": {
@@ -1650,7 +1667,8 @@
         "keyword-research",
         "rank-tracking",
         "seo-audit",
-        "seo-vs-ads"
+        "seo-vs-ads",
+        "domain-migration"
       ],
       "marketing-analytics": [
         "analytics",
@@ -1963,6 +1981,9 @@
       "reverse-engineering": [
         "ctf-reverse"
       ],
+      "osint-global-intelligence": [
+        "email-domain-security"
+      ],
       "book-document-translation": [
         "translate-book"
       ]
@@ -2150,6 +2171,7 @@
         "pg-aiguide-mcp",
         "mysql-mcp-server",
         "mongodb-mcp-server",
+        "mcp-neo4j-cypher",
         "mcp-server-neon",
         "auto-ontology-mcp",
         "mcp-server-motherduck",
@@ -2317,6 +2339,9 @@
       "crm-sales-ops": [
         "nextcrm-app-mcp",
         "mcp-server-odoo"
+      ],
+      "spatial-3d-robotics": [
+        "openreality-mcp"
       ],
       "diagramming-technical-visuals": [
         "mcp-mermaid"
@@ -22492,6 +22517,55 @@
       }
     },
     {
+      "id": "email-domain-security",
+      "name": "Email Domain Security",
+      "kind": "skill",
+      "category": "osint-global-intelligence",
+      "path": "skills/email-domain-security",
+      "summary": "Passive DNS spoofability verdict and SPF supply-chain audit reasoning across SPF, DMARC, DKIM alignment, RFC 7208 lookup limits, and dead-include takeover checks.",
+      "tags": [
+        "osint",
+        "email-security",
+        "dmarc",
+        "spf",
+        "dns",
+        "passive-recon"
+      ],
+      "upstream_url": "https://github.com/elementalsouls/Claude-OSINT/tree/main/skills/email-domain-security",
+      "upstream_repo": "elementalsouls/Claude-OSINT",
+      "upstream_path": "skills/email-domain-security",
+      "pinned_commit": "c359ec1b44d01d324ba98698277e96ccbcd3e890",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 3284,
+        "pushed_at": "2026-10-20T22:20:34Z",
+        "fetched_at": "2026-12-12"
+      },
+      "audit": {
+        "date": "2026-12-12",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean passive DNS reasoning skill with stdlib-only SPF lookup counter in SKILL.md; 0 preflight findings across all 3 vendored files and explicit prohibition on active SMTP probing or sending test emails."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "域名邮箱安全与防伪造审计",
+          "summary": "基于公开 DNS TXT 记录进行被动邮箱防伪造研判与 SPF 供应链风险分析，覆盖 SPF/DMARC 对齐、RFC 7208 查询上限与失效 include 接管核查。"
+        },
+        "ja": {
+          "name": "メールドメインセキュリティ・なりすまし監査",
+          "summary": "公開 DNS TXT レコードのみを用いた受動的なメールなりすまし判定と SPF サプライチェーン監査。DMARC アライメント、RFC 7208 参照上限、失効 include 検証に対応。"
+        },
+        "ko": {
+          "name": "이메일 도메인 보안 및 스푸핑 감사",
+          "summary": "공개 DNS TXT 레코드 기반의 수동 이메일 스푸핑 판정 및 SPF 공급망 감사 스킬. SPF/DMARC 정렬, RFC 7208 조회 한도 및 만료된 include 점검을 지원합니다."
+        }
+      }
+    },
+    {
       "id": "inference-optimisation",
       "name": "Inference Optimisation",
       "kind": "skill",
@@ -22736,6 +22810,54 @@
         "ko": {
           "name": "도서 병렬 번역 파이프라인",
           "summary": "병렬 서브에이전트로 PDF/DOCX/EPUB/Markdown 도서 전체를 번역하며 용어집 일관성 관리, 선택적 재번역 및 이중언어 HTML/EPUB/DOCX/PDF 퍼블리싱을 지원합니다."
+        }
+      }
+    },
+    {
+      "id": "domain-migration",
+      "name": "SEO Domain Migration",
+      "kind": "skill",
+      "category": "seo-search-marketing",
+      "path": "skills/domain-migration",
+      "summary": "Execute domain rebrands, subdomain-to-subfolder merges, and URL consolidations without ranking loss via 1-to-1 redirects, canonical/schema cutovers, and redirect verification.",
+      "tags": [
+        "seo",
+        "domain-migration",
+        "redirects",
+        "canonical",
+        "technical-seo"
+      ],
+      "upstream_url": "https://github.com/Illyism/seo-skills/tree/main/seo/domain-migration",
+      "upstream_repo": "Illyism/seo-skills",
+      "upstream_path": "seo/domain-migration",
+      "pinned_commit": "8611e46c9252823953d743c0ba5dc55e9d8c4649",
+      "license_spdx": "MIT",
+      "distribution_mode": "vendored",
+      "rating_signals": {
+        "github_stars": 2372,
+        "pushed_at": "2026-12-03T13:11:02Z",
+        "fetched_at": "2026-12-12"
+      },
+      "audit": {
+        "date": "2026-12-12",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Clean technical SEO migration workflow and bash redirect verification script; 0 preflight findings across all 3 vendored files. Note: SKILL.md references optional third-party tools (aiseotracker.com, linkdr.com) for post-launch monitoring."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "SEO 域名迁移与重定向",
+          "summary": "指导域名品牌重塑、子域名并入子目录及 URL 整合，输出 1 对 1 重定向配置（Next.js/Cloudflare/Nginx）、Canonical/Schema 切换及重定向验证脚本，避免搜索排名流失。"
+        },
+        "ja": {
+          "name": "SEO ドメイン移行・リダイレクト設計",
+          "summary": "検索順位を損なわずドメイン変更やサブドメイン統合を行うための 1 対 1 リダイレクト設計、Canonical/Schema 切替、検証スクリプト実行をガイドします。"
+        },
+        "ko": {
+          "name": "SEO 도메인 마이그레이션",
+          "summary": "검색 순위 손실 없이 도메인 변경, 서브도메인 통합 및 URL 정리를 수행할 수 있도록 1:1 리다이렉트 설정, Canonical/Schema 전환 및 검증 스크립트를 제공합니다."
         }
       }
     },
@@ -30031,6 +30153,56 @@
       }
     },
     {
+      "id": "mcp-neo4j-cypher",
+      "name": "Neo4j Cypher MCP Server",
+      "kind": "mcp",
+      "category": "database-storage",
+      "path": "mcps/mcp-neo4j-cypher",
+      "summary": "Official Neo4j Labs MCP server for APOC graph schema inspection and EXPLAIN-checked Cypher read/write queries with query timeouts and token-limit truncation.",
+      "tags": [
+        "mcp",
+        "neo4j",
+        "cypher",
+        "graph-database",
+        "database",
+        "text2cypher"
+      ],
+      "upstream_url": "https://github.com/neo4j-contrib/mcp-neo4j/tree/main/servers/mcp-neo4j-cypher",
+      "upstream_repo": "neo4j-contrib/mcp-neo4j",
+      "upstream_path": "servers/mcp-neo4j-cypher",
+      "pinned_commit": "1c7ad0793b5f06b42b9c44f855c23eb2064c3bb7",
+      "license_spdx": "MIT",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 997,
+        "pushed_at": "2026-09-09T16:31:34Z",
+        "fetched_at": "2026-12-12",
+        "package_version": "0.6.0"
+      },
+      "audit": {
+        "date": "2026-12-12",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Verified mcp-neo4j-cypher==0.6.0 from source: 0 preflight findings in servers/mcp-neo4j-cypher; uses EXPLAIN pre-checks to separate read vs write Cypher queries and TrustedHostMiddleware for HTTP mode. Recommended NEO4J_READ_ONLY=true default."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Neo4j Cypher 图数据库 MCP 服务器",
+          "summary": "Neo4j Labs 官方图数据库 MCP 服务器，支持基于 APOC 的图谱 Schema 检查与经 EXPLAIN 校验的 Cypher 读写查询，内置超时控制与 Token 截断。"
+        },
+        "ja": {
+          "name": "Neo4j Cypher MCP サーバー",
+          "summary": "APOC スキーマ取得と EXPLAIN 検証付き Cypher クエリ実行を提供する Neo4j Labs 公式 MCP サーバー。タイムアウトやトークン上限切り詰めに対応。"
+        },
+        "ko": {
+          "name": "Neo4j Cypher MCP 서버",
+          "summary": "APOC 기반 그래프 스키마 조회와 EXPLAIN 검증 기반 Cypher 읽기/쓰기 쿼리를 지원하는 Neo4j Labs 공식 MCP 서버입니다."
+        }
+      }
+    },
+    {
       "id": "x-reader-mcp",
       "name": "x-reader MCP",
       "kind": "mcp",
@@ -31916,6 +32088,57 @@
         "ko": {
           "name": "Obsidian MCP Server",
           "summary": "Local REST API 플러그인을 통해 Obsidian 노트 읽기/쓰기, 검색, 프런트매터 및 태그 편집과 폴더별 권한 제어를 제공하는 MCP 서버입니다."
+        }
+      }
+    },
+    {
+      "id": "openreality-mcp",
+      "name": "Open Reality 3D & Robotics MCP Server",
+      "kind": "mcp",
+      "category": "spatial-3d-robotics",
+      "path": "mcps/openreality-mcp",
+      "summary": "Turn phone video into AI-queryable 3D SLAM/splat scenes for spatial measurement, path planning, scene agents, and LeRobot/Isaac/MuJoCo robotics exports.",
+      "tags": [
+        "mcp",
+        "3d-reconstruction",
+        "slam",
+        "robotics",
+        "mujoco",
+        "isaac-sim",
+        "lerobot"
+      ],
+      "upstream_url": "https://github.com/reality-opened/openreality/tree/main/mcp",
+      "upstream_repo": "reality-opened/openreality",
+      "upstream_path": "mcp",
+      "pinned_commit": "86f545d1ff1c9191cedc3e85dbae9b65fec29ced",
+      "license_spdx": "BSD-2-Clause",
+      "distribution_mode": "config_package",
+      "rating_signals": {
+        "github_stars": 702,
+        "pushed_at": "2026-11-18T21:08:35Z",
+        "fetched_at": "2026-12-12",
+        "package_version": "0.4.0"
+      },
+      "audit": {
+        "date": "2026-12-12",
+        "auditor": "IteraCompute AI Security Auditor",
+        "verdict": "PASS_WITH_NOTES",
+        "preflight_critical": 0,
+        "preflight_high": 0,
+        "notes": "Verified openreality-mcp@0.4.0 (BSD-2-Clause) from source: 0 critical/high findings in mcp/; ZIP extractor enforces path-traversal checks and hardware bridge requires explicit hardware.json. Defaults to hosted Modal broker unless OPENREALITY_URL targets self-hosted or local simulator."
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Open Reality 三维重建与机器人 MCP 服务器",
+          "summary": "将手机视频重建为可查询的三维场景，提供空间测量、导航路径规划、场景智能体分析，以及 LeRobot/GR00T/Isaac Sim/MuJoCo 具身机器人数据导出工具。"
+        },
+        "ja": {
+          "name": "Open Reality 3D空間再構成・ロボティクス MCP サーバー",
+          "summary": "スマホ動画から AI が照会可能な 3D シーンを再構成し、空間計測・経路計画・シーンエージェント・LeRobot/Isaac/MuJoCo ロボット学習データ出力を提供します。"
+        },
+        "ko": {
+          "name": "Open Reality 3D 공간 복원·로보틱스 MCP 서버",
+          "summary": "스마트폰 영상을 AI가 질의할 수 있는 3D 장면으로 복원하여 공간 측정, 경로 계획, 장면 에이전트 및 LeRobot/Isaac/MuJoCo 로보틱스 데이터 내보내기를 제공합니다."
         }
       }
     },
